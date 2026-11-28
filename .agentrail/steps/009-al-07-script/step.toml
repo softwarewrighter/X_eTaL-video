@@ -1,6 +1,6 @@
-number = 10
+number = 9
 slug = "al-07-script"
-status = "pending"
+status = "in-progress"
 description = "lessons/al-07-reading/: episode 07 of the array languages series, Reading and..."
 role = "production"
 context_files = []
