@@ -1,0 +1,1 @@
+al-07-reading drafted and previewed: the syntax poster panel by panel plus macros, bound-once bindings, ! variables, passing state as a tuple, and plain/raw/code strings; 30 scenes, about 8.7 min; every sample run in the pinned xetal; review page with stills and narration text (f925f5f)

@@ -1,8 +1,9 @@
 number = 9
 slug = "al-07-script"
-status = "in-progress"
+status = "completed"
 description = "lessons/al-07-reading/: episode 07 of the array languages series, Reading and..."
 role = "production"
 context_files = []
 created_at = "2026-11-28T13:08:27"
-commits = []
+completed_at = "2026-11-28T15:27:20"
+commits = ["f925f5f55cea707cb3e700f8516741c8e0aa0072"]
