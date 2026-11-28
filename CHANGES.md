@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-11-28
+
+- Lesson: al-07-reading draft: episode 7, Reading and writing X_eTaL: the syntax poster panel by panel (research2 Video 08), 25 scenes, every sample drawn and its result from the pinned xetal (the import sample 42 c:K_ 17, from the blog lab); review page with stills and narration text before any voice.
+
 ## 2026-11-27
 
 - Lesson: al-05-idioms published: https://youtu.be/YsfU6YFgkYo (linked; series plan; episode 6 description links it); saga: cell-555 reserved for the author's review and upload; al-07-script added.
