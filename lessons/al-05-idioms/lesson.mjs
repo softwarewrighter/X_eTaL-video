@@ -90,5 +90,5 @@ const scenes = [
 ];
 const { scenes: _, youtube, poster, ...h } = l;
 h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/prelude-pulse.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
-const out = { ...h, slug: "al-05-idioms", title: "Array idioms", summary: "Array languages, episode 5: thinking without loops. Running totals with a scan, adjacent changes by shifting, normalizing with an aggregate then each item, counting occurrences with unique and a table; then positions, membership, moving windows and sorting by a key; each beside the loop it replaces, and what it costs.", order: 104, brand: "Array Languages: episode 5", scenes };
+const out = { ...h, slug: "al-05-idioms", title: "Array idioms", summary: "Array languages, episode 5: thinking without loops. Running totals with a scan, adjacent changes by shifting, normalizing with an aggregate then each item, counting occurrences with unique and a table; then positions, membership, moving windows and sorting by a key; each beside the loop it replaces, and what it costs.", order: 104, poster: 3600, youtube: "YsfU6YFgkYo", brand: "Array Languages: episode 5", scenes };
 writeFileSync("lessons/al-05-idioms/lesson.json", JSON.stringify(out, null, 2) + "\n");

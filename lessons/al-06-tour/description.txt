@@ -44,6 +44,7 @@ Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
 Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
 Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
 Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
 X_eTaL: https://github.com/softwarewrighter/X_eTaL
 The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
 

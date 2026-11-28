@@ -1,0 +1,1 @@
+Uploaded by the author: https://youtu.be/YsfU6YFgkYo; linked (card frame 3600), series plan updated, site published

@@ -1,8 +1,9 @@
 number = 9
 slug = "cell-555-video"
-status = "pending"
+status = "in-progress"
 description = "lessons/cell-555/: the assembly cell (X_eTaL-extensions) building the whole 5..."
 role = "production"
 context_files = []
 created_at = "2026-11-27T11:09:58"
 commits = []
+reserved_for = "the author: review and YouTube upload of out/cell-555-youtube/"
