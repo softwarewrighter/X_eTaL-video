@@ -1,0 +1,1 @@
+Narrate and render al-07-reading through just produce (voxq served from Terminal.app): voice-preflight first, every risky word handled; whisper fixes by rewording; then title.txt and description.txt with chapters and just youtube al-07-reading.

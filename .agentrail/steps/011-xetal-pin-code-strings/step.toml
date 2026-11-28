@@ -1,8 +1,9 @@
 number = 11
 slug = "xetal-pin-code-strings"
-status = "in-progress"
+status = "completed"
 description = "Move the X_eTaL pin from 49c00785 to d943de14 (X_eTaL step 227, a08bda1c: a c..."
 role = "legacy"
 context_files = []
 created_at = "2026-11-28T15:27:20"
-commits = []
+completed_at = "2026-11-28T15:29:28"
+commits = ["9591c952379a29630423039ee4ae48cac3fbf3d4"]

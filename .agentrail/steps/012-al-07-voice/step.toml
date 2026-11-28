@@ -1,0 +1,8 @@
+number = 12
+slug = "al-07-voice"
+status = "pending"
+description = "Narrate and render al-07-reading through just produce (voxq served from Termi..."
+role = "legacy"
+context_files = []
+created_at = "2026-11-28T15:29:28"
+commits = []
