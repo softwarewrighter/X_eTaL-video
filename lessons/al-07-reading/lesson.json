@@ -126,10 +126,10 @@
             "text": "Where it came from"
           },
           {
-            "text": "Imports"
+            "text": "Imports and macros"
           },
           {
-            "text": "Definitions"
+            "text": "Bindings and variables"
           }
         ]
       }
@@ -266,6 +266,65 @@
       }
     },
     {
+      "id": "macros",
+      "seconds": 24,
+      "heading": "2. Macros: a name ending in <",
+      "narration": "Look again at use. It ends in a less than sign. That mark makes it a macro. A macro runs before the program is checked. It takes text on each side, and writes code in its place. There are no keywords. Even if is a macro. And format fills values into text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"c:\" u_se< \"Combinators\"",
+            "label": "a macro"
+          },
+          {
+            "xtl": "\"x > 3\" i_f< \"1; 0\""
+          },
+          {
+            "box": "1",
+            "label": ""
+          },
+          {
+            "xtl": "@ f_ormat< \"x = {x}\""
+          },
+          {
+            "box": "┌→────┐\n│x = 5│\n└─────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
       "id": "define",
       "seconds": 18,
       "heading": "3. Definitions",
@@ -307,6 +366,139 @@
           [
             3,
             4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bound-once",
+      "seconds": 16,
+      "heading": "3. Bound once",
+      "narration": "A plain name is bound once. Its value never changes. Bind it again, and the program is refused, before it runs.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "x := 5"
+          },
+          {
+            "xtl": "x := 6"
+          },
+          {
+            "code": "error[rebind]: x is already bound in this scope"
+          },
+          {
+            "code": "a name is bound once; write x! for a variable that changes"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "variables",
+      "seconds": 20,
+      "heading": "3. Variables end in !",
+      "narration": "A name that ends in an exclamation mark is a variable. It may be bound again. But its type stays fixed, so text cannot replace a number. The same mark ends a function with an effect, such as print.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "count! := 0"
+          },
+          {
+            "xtl": "count! := count! + 1"
+          },
+          {
+            "box": "1",
+            "label": ""
+          },
+          {
+            "xtl": "count! := \"one\""
+          },
+          {
+            "code": "error[type-mismatch]: expected Int, found Char"
+          },
+          {
+            "xtl": "p_rint! \"hi\"",
+            "label": "an effect"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "state",
+      "seconds": 24,
+      "heading": "3. Pass the state instead",
+      "narration": "Use variables sparingly. Instead, pass the state through a pure function, often as a tuple. Here, a step takes a count and a total, and gives the next pair. Applied four times, it sums one to four. Nothing was changed in place.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:s_tep := { (n, t) -> (n + 1, t + n) }"
+          },
+          {
+            "xtl": "u:s_tep^4 (1, 0)"
+          },
+          {
+            "box": "(5, 10)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
           ]
         ]
       }
@@ -601,6 +793,9 @@
             "text": "Typed as ASCII"
           },
           {
+            "text": "Strings"
+          },
+          {
             "text": "Trains"
           }
         ]
@@ -759,6 +954,69 @@
           [
             1,
             3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "strings",
+      "seconds": 26,
+      "heading": "10. Strings: plain, raw, and code",
+      "narration": "A string is a list of characters, so tally counts them. A plain string uses escapes, so a backslash is written twice. A raw string, with {r|are} in front, keeps each backslash as typed. A code string, with {c|see} in front, holds code. It is drawn as code. A macro often takes one. All three give the same kind of value, a list of characters.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "t_ally \"a\\\\b\"",
+            "label": "plain"
+          },
+          {
+            "xtl": "t_ally r\"a\\b\"",
+            "label": "raw"
+          },
+          {
+            "box": "3    3",
+            "label": ""
+          },
+          {
+            "xtl": "c\"'+ r_/ x\"",
+            "label": "code"
+          },
+          {
+            "xtl": "c\"1 + 2\" m_atch \"1 + 2\""
+          },
+          {
+            "box": "1",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4,
             5
           ]
         ]

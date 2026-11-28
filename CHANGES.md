@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-28
 
+- Lesson: al-07-reading: macros (a name ending in <: u_se<, i_f<, f_ormat<), bound once (error[rebind]), variables end in ! (type fixed; effects end in ! too), pass the state through a pure function as a tuple instead, and the three strings (plain, raw r"...", code c"...", one Char vector); every sample run in the pinned xetal.
 - Lesson: al-07-reading draft: episode 7, Reading and writing X_eTaL: the syntax poster panel by panel (research2 Video 08), 25 scenes, every sample drawn and its result from the pinned xetal (the import sample 42 c:K_ 17, from the blog lab); review page with stills and narration text before any voice.
 
 ## 2026-11-27
