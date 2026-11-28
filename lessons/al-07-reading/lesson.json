@@ -963,7 +963,7 @@
       "id": "strings",
       "seconds": 26,
       "heading": "10. Strings: plain, raw, and code",
-      "narration": "A string is a list of characters, so tally counts them. A plain string uses escapes, so a backslash is written twice. A raw string, with {r|are} in front, keeps each backslash as typed. A code string, with {c|see} in front, holds code. It is drawn as code. A macro often takes one. All three give the same kind of value, a list of characters.",
+      "narration": "A string is a list of characters, so tally counts them. A plain string uses escapes, so a backslash is written twice. A raw string, with {r|are} in front, keeps each backslash as typed. A code string, with {c|see} in front, holds code. It is drawn as code, and checked before the program runs. A macro often takes one. All three give the same kind of value, a list of characters.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -1005,6 +1005,9 @@
           [
             1,
             2
+          ],
+          [
+            3
           ],
           [
             3
