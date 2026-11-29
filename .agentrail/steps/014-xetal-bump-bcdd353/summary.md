@@ -1,0 +1,1 @@
+X_eTaL pin moved 0854fb71 -> bcdd3530; libraries, 20 lessons and al-07 panels unchanged; underline ask partly landed. On branch claude/trusting-maxwell-tgovuq (this session's branch), not main.

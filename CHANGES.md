@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-29
 
+- Chore: step 14 (xetal-bump-bcdd353) added and closed.
 - Vendor: X_eTaL pin moved from 0854fb71 to bcdd3530 (the underline-first lint, a prefixed name never a local, `w_ithout` and `e_nlist`, an empty text padding with spaces under `t_ake` and `r_eshape`); every change reviewed against episodes 6 and 7 and the al-07 draft: none contradicts them; the libraries' baselines, all 20 lessons and al-07-reading's panels are unchanged. The underline ask is partly landed (lint; the lexer refusal is X_eTaL step 233).
 
 ## 2026-11-28

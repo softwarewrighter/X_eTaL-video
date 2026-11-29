@@ -1,0 +1,1 @@
+Move the X_eTaL pin to bcdd3530 (the user asked for pins moved across the dependent repositories); re-check libraries, lessons and al-07 panels; update the underline ask.
