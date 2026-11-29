@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-28
 
+- Lesson: al-07-reading narrated and rendered (6:57): the names scene states the first-letter rule; axes typed as an underscore and digits after the name, not part of it; if is a macro too; the reading challenge runs ('u:d_ouble e_ach x c:K_ 7, from the blog lab); sentences reworded for whisper.
 - Vendor: X_eTaL pin moved from d943de14 to 0854fb71 (an Int base with a decimal or negative superscript gives a Float, clearer power and axes messages, library globals); every change since 49c00785 reviewed against episodes 6 and 7, none contradicts them; the gate, baselines and 21 lessons pass; al-07 panels unchanged. Ask filed: an underline on a later letter of a name is accepted.
 - Vendor: X_eTaL pin moved from 49c00785 to d943de14 (step 227: a code string parses wherever it stands, from this repo's finding; the ask recorded as landed); the gate, the libraries' baselines and all 21 lessons pass; al-07-reading regenerated, results unchanged, its strings scene now says a code string is checked before the program runs.
 - Lesson: al-07-reading: macros (a name ending in <: u_se<, i_f<, f_ormat<), bound once (error[rebind]), variables end in ! (type fixed; effects end in ! too), pass the state through a pure function as a tuple instead, and the three strings (plain, raw r"...", code c"...", one Char vector); every sample run in the pinned xetal.

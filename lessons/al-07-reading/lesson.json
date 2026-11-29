@@ -37,7 +37,7 @@
     },
     {
       "id": "recap",
-      "seconds": 12,
+      "seconds": 12.1,
       "heading": "Last time",
       "narration": "Last time, we compared five array languages. We ended on one page, the syntax guide of {X_eTaL|@xtl}. Today, we {read|reed} it, one panel at a time.",
       "lines": [],
@@ -66,7 +66,7 @@
     },
     {
       "id": "two-views",
-      "seconds": 20,
+      "seconds": 16.3,
       "heading": "Two views of one program",
       "narration": "Here is one program, twice. First, as you type it, in plain {ASCII|ass key}. Then, as {X_eTaL|@xtl} draws it. It is not a second program. The drawing adds marks, and each mark carries meaning.",
       "lines": [],
@@ -136,9 +136,9 @@
     },
     {
       "id": "names",
-      "seconds": 18,
+      "seconds": 17.1,
       "heading": "1. Function or value",
-      "narration": "Start with the first letter of a name. When it is underlined, the name is a function, like reverse. With no underline, the name is a value. A number, a list, or a table.",
+      "narration": "Start with the first letter of a name. When its first letter is underlined, the name is a function, like reverse. Only the first letter, and only once. With no underline, the name is a value. A number, a list, or a table.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -170,6 +170,9 @@
             3
           ],
           [
+            0
+          ],
+          [
             1
           ],
           [
@@ -180,7 +183,7 @@
     },
     {
       "id": "where",
-      "seconds": 20,
+      "seconds": 14.9,
       "heading": "1. Where a name came from",
       "narration": "A small letter above a name says where it came from. One mark for your own program. One for a library. One for a helper, seen only in this file. And one for a macro library. So you never hunt for a definition.",
       "lines": [],
@@ -229,7 +232,7 @@
     },
     {
       "id": "import",
-      "seconds": 18,
+      "seconds": 10.4,
       "heading": "2. Import a library",
       "narration": "Importing a library gives it a short name of your choosing. Here, {c|see}. That name then shows above every name it gives you. So a reader knows which library to open.",
       "lines": [],
@@ -267,9 +270,9 @@
     },
     {
       "id": "macros",
-      "seconds": 24,
+      "seconds": 20.9,
       "heading": "2. Macros: a name ending in <",
-      "narration": "Look again at use. It ends in a less than sign. That mark makes it a macro. A macro runs before the program is checked. It takes text on each side, and writes code in its place. There are no keywords. Even if is a macro. And format fills values into text.",
+      "narration": "Look again at use. It ends in a less than sign. That mark makes it a macro. A macro runs before the program is checked. It takes text on each side, and writes code in its place. There are no keywords. The word if is a macro too. And format fills values into text.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -326,7 +329,7 @@
     },
     {
       "id": "define",
-      "seconds": 18,
+      "seconds": 13.9,
       "heading": "3. Definitions",
       "narration": "The arrow binds a name, to a value or to a function. You type it as a colon and an equals sign. The equals sign alone never binds. It compares, and gives ones and zeros.",
       "lines": [],
@@ -372,7 +375,7 @@
     },
     {
       "id": "bound-once",
-      "seconds": 16,
+      "seconds": 9.2,
       "heading": "3. Bound once",
       "narration": "A plain name is bound once. Its value never changes. Bind it again, and the program is refused, before it runs.",
       "lines": [],
@@ -409,7 +412,7 @@
     },
     {
       "id": "variables",
-      "seconds": 20,
+      "seconds": 15.2,
       "heading": "3. Variables end in !",
       "narration": "A name that ends in an exclamation mark is a variable. It may be bound again. But its type stays fixed, so text cannot replace a number. The same mark ends a function with an effect, such as print.",
       "lines": [],
@@ -460,7 +463,7 @@
     },
     {
       "id": "state",
-      "seconds": 24,
+      "seconds": 16.4,
       "heading": "3. Pass the state instead",
       "narration": "Use variables sparingly. Instead, pass the state through a pure function, often as a tuple. Here, a step takes a count and a total, and gives the next pair. Applied four times, it sums one to four. Nothing was changed in place.",
       "lines": [],
@@ -528,7 +531,7 @@
     },
     {
       "id": "pass",
-      "seconds": 22,
+      "seconds": 17.5,
       "heading": "4. Apply or pass",
       "narration": "Write a function next to a value, and it applies to it. Put a quote in front of a function, and you pass the function itself, as a value. That is how each and reduce get their work. Each negates every item. Reduce puts plus between them.",
       "lines": [],
@@ -579,9 +582,9 @@
     },
     {
       "id": "axes",
-      "seconds": 24,
+      "seconds": 22.1,
       "heading": "5. Axes",
-      "narration": "Here is a table, two rows of three. A small number below a function picks the axis it works along. Reduce sums down the first axis by default. With a two below it, it sums along each row instead.",
+      "narration": "Here is a table, two rows of three. A small number below a function picks the axis it works along. Reduce sums down the first axis by default. With a two below it, it sums along each row instead. You type it as an underscore and digits, after the name. It is not part of the name.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -604,6 +607,10 @@
           {
             "box": "┌→────┐    ┌→───┐\n│5 7 9│    │6 15│\n└~────┘    └~───┘",
             "label": ""
+          },
+          {
+            "code": "'+ r_/_2 A",
+            "label": "typed"
           }
         ],
         "focus": [
@@ -622,13 +629,21 @@
           [
             3,
             4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            5
           ]
         ]
       }
     },
     {
       "id": "rotate",
-      "seconds": 20,
+      "seconds": 11.9,
       "heading": "5. Rotate and transpose",
       "narration": "The same mark works for rotate. Rotate along axis two shifts every row by one. Transpose with no axis reverses them all, so rows become columns.",
       "lines": [],
@@ -670,7 +685,7 @@
     },
     {
       "id": "power",
-      "seconds": 22,
+      "seconds": 14.4,
       "heading": "6. Power",
       "narration": "A small number above a value is a power. So {x|ex} squared looks the way it does on paper. Above a function, it applies the function that many times. Doubling, three times, turns one into eight.",
       "lines": [],
@@ -728,7 +743,7 @@
     },
     {
       "id": "lambdas",
-      "seconds": 24,
+      "seconds": 18,
       "heading": "7. Lambdas",
       "narration": "Braces make a function with no name. Alpha is its left argument, and omega its right, as in {APL|@apl}. You type them as underscore {l|el}, and underscore {r|are}. Or name the arguments with an arrow, and even take a pair apart.",
       "lines": [],
@@ -803,7 +818,7 @@
     },
     {
       "id": "system",
-      "seconds": 20,
+      "seconds": 16.6,
       "heading": "8. System names",
       "narration": "A box in front of a name marks the system. These are what a program asks of the world outside. Reading a file, reading a typed line, drawing cells, or showing a picture. The name is still underlined. It is still a function.",
       "lines": [],
@@ -857,9 +872,9 @@
     },
     {
       "id": "guard",
-      "seconds": 24,
+      "seconds": 19.8,
       "heading": "9. The question mark",
-      "narration": "Between a test and a result, a question mark is a guard. When {n|en} is at most one, the answer is one. A semicolon separates the cases, and is drawn as a diamond. Here is factorial, for one to five. At the end of a name, the same mark is just part of the name.",
+      "narration": "Between a test and a result, a question mark is a guard. When the number is at most one, the answer is one. A semicolon separates the cases, and is drawn as a diamond. Here is factorial, for one to five. At the end of a name, the same mark is just part of the name.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -901,9 +916,9 @@
     },
     {
       "id": "ascii",
-      "seconds": 24,
+      "seconds": 20.4,
       "heading": "10. Typed as ASCII",
-      "narration": "You type all of this on an ordinary keyboard, with no special keys. An underscore after the first letter makes the underline. A caret makes the small number above. Two square brackets make the box. The editor draws the rest.",
+      "narration": "You type all of this on an ordinary keyboard, with no special keys. An underscore after the first letter makes the underline. An underscore and digits after the name make the small number below. A caret makes the small number above. Two square brackets make the box. The editor draws the rest.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -914,6 +929,14 @@
           },
           {
             "xtl": "u:s_quare",
+            "label": "drawn"
+          },
+          {
+            "code": "r_/_2",
+            "label": "typed"
+          },
+          {
+            "xtl": "r_/_2",
             "label": "drawn"
           },
           {
@@ -937,7 +960,8 @@
           [
             0,
             2,
-            4
+            4,
+            6
           ],
           [
             0,
@@ -952,16 +976,21 @@
             5
           ],
           [
+            6,
+            7
+          ],
+          [
             1,
             3,
-            5
+            5,
+            7
           ]
         ]
       }
     },
     {
       "id": "strings",
-      "seconds": 26,
+      "seconds": 29.2,
       "heading": "10. Strings: plain, raw, and code",
       "narration": "A string is a list of characters, so tally counts them. A plain string uses escapes, so a backslash is written twice. A raw string, with {r|are} in front, keeps each backslash as typed. A code string, with {c|see} in front, holds code. It is drawn as code, and checked before the program runs. A macro often takes one. All three give the same kind of value, a list of characters.",
       "lines": [],
@@ -1027,7 +1056,7 @@
     },
     {
       "id": "trains",
-      "seconds": 20,
+      "seconds": 15.1,
       "heading": "11. Trains",
       "narration": "Square brackets build a train, functions joined with no argument named. We met them last time. Two functions run one after the other. Three make a fork, so the sum divided by the count is the mean.",
       "lines": [],
@@ -1075,7 +1104,7 @@
     },
     {
       "id": "live",
-      "seconds": 18,
+      "seconds": 13.1,
       "heading": "Try it in your browser",
       "narration": "The page in your browser shows all three views at once. The {ASCII|ass key} you type, the program as drawn, and the type of every line below. You can run it there, with nothing to install.",
       "lines": [],
@@ -1085,7 +1114,7 @@
     },
     {
       "id": "challenge",
-      "seconds": 18,
+      "seconds": 11.5,
       "heading": "A reading challenge",
       "narration": "Before moving on, {read|reed} this line. Find the value, the function from this program, and the function from a library. The marks tell you, with no keywords.",
       "lines": [],
@@ -1093,10 +1122,14 @@
         "type": "code",
         "lines": [
           {
-            "xtl": "u:d_ouble e_ach c:K_ x"
+            "xtl": "'u:d_ouble e_ach x c:K_ 7"
           },
           {
             "code": "a value, your function, a library function?"
+          },
+          {
+            "box": "10",
+            "label": ""
           }
         ],
         "focus": [
@@ -1109,14 +1142,15 @@
           ],
           [
             0,
-            1
+            1,
+            2
           ]
         ]
       }
     },
     {
       "id": "next",
-      "seconds": 12,
+      "seconds": 6.9,
       "heading": "Next time: bindings, values and immutability",
       "narration": "Next time, bindings and values. What a name points to, and what can change.",
       "lines": [],
@@ -1140,7 +1174,7 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 10.6,
       "heading": "Before the next episode",
       "narration": "Before the next episode, open the syntax poster. Pick three panels, and type each sample in your browser. The links are in the description.",
       "lines": [

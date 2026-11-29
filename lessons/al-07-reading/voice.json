@@ -4,5 +4,951 @@
   "server": "VoxCPM (Gradio /generate)",
   "steps": 15,
   "cfg": 2.0,
-  "scenes": []
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, we compared five array languages. We ended on one page, the syntax guide of {X_eTaL|@xtl}. Today, we {read|reed} it, one panel at a time.",
+      "seconds": 12.1,
+      "sentences": [
+        {
+          "text": "Last time, we compared five array languages.",
+          "heard": "Last time, we compared five array languages.",
+          "sent": "Last time, we compared five array languages.",
+          "start": 0.4,
+          "end": 3.255
+        },
+        {
+          "text": "We ended on one page, the syntax guide of X_eTaL.",
+          "heard": "We ended on one page, the syntax guide of XTL.",
+          "sent": "We ended on one page, the syntax guide of xtl.",
+          "spoken": "We ended on one page, the syntax guide of @xtl.",
+          "start": 3.605,
+          "end": 7.686
+        },
+        {
+          "text": "Today, we read it, one panel at a time.",
+          "heard": "Today, we read it, one panel at a time.",
+          "sent": "Today, we reed it, one panel at a time.",
+          "spoken": "Today, we reed it, one panel at a time.",
+          "start": 8.036,
+          "end": 11.342
+        }
+      ]
+    },
+    {
+      "id": "two-views",
+      "narration": "Here is one program, twice. First, as you type it, in plain {ASCII|ass key}. Then, as {X_eTaL|@xtl} draws it. It is not a second program. The drawing adds marks, and each mark carries meaning.",
+      "seconds": 16.3,
+      "sentences": [
+        {
+          "text": "Here is one program, twice.",
+          "heard": "Here is one program, twice.",
+          "sent": "Here is one program, twice.",
+          "start": 0.4,
+          "end": 2.581
+        },
+        {
+          "text": "First, as you type it, in plain ASCII.",
+          "heard": "first as you type it in plain ass key.",
+          "sent": "First, as you type it, in plain ass key.",
+          "spoken": "First, as you type it, in plain ass key.",
+          "start": 2.931,
+          "end": 6.518
+        },
+        {
+          "text": "Then, as X_eTaL draws it.",
+          "heard": "then as XTL draws it.",
+          "sent": "Then, as xtl draws it.",
+          "spoken": "Then, as @xtl draws it.",
+          "start": 6.868,
+          "end": 9.612
+        },
+        {
+          "text": "It is not a second program.",
+          "heard": "It is not a second program.",
+          "sent": "It is not a second program.",
+          "start": 9.962,
+          "end": 11.544
+        },
+        {
+          "text": "The drawing adds marks, and each mark carries meaning.",
+          "heard": "The drawing adds marks, and each mark carries meaning.",
+          "sent": "The drawing adds marks, and each mark carries meaning.",
+          "start": 11.894,
+          "end": 15.522
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "narration": "Start with the first letter of a name. When its first letter is underlined, the name is a function, like reverse. Only the first letter, and only once. With no underline, the name is a value. A number, a list, or a table.",
+      "seconds": 17.1,
+      "sentences": [
+        {
+          "text": "Start with the first letter of a name.",
+          "heard": "Start with the first letter of a name.",
+          "sent": "Start with the first letter of a name.",
+          "start": 0.4,
+          "end": 2.164
+        },
+        {
+          "text": "When its first letter is underlined, the name is a function, like reverse.",
+          "heard": "When its first letter is underlined, the name is a function, like reverse.",
+          "sent": "When its first letter is underlined, the name is a function, like reverse.",
+          "start": 2.514,
+          "end": 7.121
+        },
+        {
+          "text": "Only the first letter, and only once.",
+          "heard": "Only the first letter, and only once.",
+          "sent": "Only the first letter, and only once.",
+          "start": 7.471,
+          "end": 10.611
+        },
+        {
+          "text": "With no underline, the name is a value.",
+          "heard": "With no underline, the name is a value.",
+          "sent": "With no underline, the name is a value.",
+          "start": 10.961,
+          "end": 13.708
+        },
+        {
+          "text": "A number, a list, or a table.",
+          "heard": "a number, a list, or a table.",
+          "sent": "A number, a list, or a table.",
+          "start": 14.058,
+          "end": 16.326
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "narration": "A small letter above a name says where it came from. One mark for your own program. One for a library. One for a helper, seen only in this file. And one for a macro library. So you never hunt for a definition.",
+      "seconds": 14.9,
+      "sentences": [
+        {
+          "text": "A small letter above a name says where it came from.",
+          "heard": "A small letter above a name says where it came from.",
+          "sent": "A small letter above a name says where it came from.",
+          "start": 0.4,
+          "end": 3.419
+        },
+        {
+          "text": "One mark for your own program.",
+          "heard": "one mark for your own program.",
+          "sent": "One mark for your own program.",
+          "start": 3.769,
+          "end": 5.109
+        },
+        {
+          "text": "One for a library.",
+          "heard": "One for a library.",
+          "sent": "One for a library.",
+          "start": 5.459,
+          "end": 6.923
+        },
+        {
+          "text": "One for a helper, seen only in this file.",
+          "heard": "One for a helper, seen only in this file.",
+          "sent": "One for a helper, seen only in this file.",
+          "start": 7.273,
+          "end": 9.951
+        },
+        {
+          "text": "And one for a macro library.",
+          "heard": "and one for macro library.",
+          "sent": "And one for a macro library.",
+          "unverified": true,
+          "start": 10.301,
+          "end": 12.241
+        },
+        {
+          "text": "So you never hunt for a definition.",
+          "heard": "so you never hunt for a definition.",
+          "sent": "So you never hunt for a definition.",
+          "start": 12.591,
+          "end": 14.156
+        }
+      ]
+    },
+    {
+      "id": "import",
+      "narration": "Importing a library gives it a short name of your choosing. Here, {c|see}. That name then shows above every name it gives you. So a reader knows which library to open.",
+      "seconds": 10.4,
+      "sentences": [
+        {
+          "text": "Importing a library gives it a short name of your choosing.",
+          "heard": "Importing a library gives it a short name of your choosing.",
+          "sent": "Importing a library gives it a short name of your choosing.",
+          "start": 0.4,
+          "end": 3.171
+        },
+        {
+          "text": "Here, c.",
+          "heard": "Here, see?",
+          "sent": "Here, see.",
+          "spoken": "Here, see.",
+          "start": 3.521,
+          "end": 4.223
+        },
+        {
+          "text": "That name then shows above every name it gives you.",
+          "heard": "That name then shows above every name it gives you.",
+          "sent": "That name then shows above every name it gives you.",
+          "start": 4.573,
+          "end": 6.84
+        },
+        {
+          "text": "So a reader knows which library to open.",
+          "heard": "so Reader knows which library to open.",
+          "sent": "So a reader knows which library to open.",
+          "unverified": true,
+          "start": 7.19,
+          "end": 9.684
+        }
+      ]
+    },
+    {
+      "id": "macros",
+      "narration": "Look again at use. It ends in a less than sign. That mark makes it a macro. A macro runs before the program is checked. It takes text on each side, and writes code in its place. There are no keywords. The word if is a macro too. And format fills values into text.",
+      "seconds": 20.9,
+      "sentences": [
+        {
+          "text": "Look again at use.",
+          "heard": "Look again at use.",
+          "sent": "Look again at use.",
+          "start": 0.4,
+          "end": 2.589
+        },
+        {
+          "text": "It ends in a less than sign.",
+          "heard": "It ends in a less than sign.",
+          "sent": "It ends in a less than sign.",
+          "start": 2.939,
+          "end": 4.381
+        },
+        {
+          "text": "That mark makes it a macro.",
+          "heard": "That mark makes it a macro.",
+          "sent": "That mark makes it a macro.",
+          "start": 4.731,
+          "end": 6.217
+        },
+        {
+          "text": "A macro runs before the program is checked.",
+          "heard": "A macro runs before the program is checked.",
+          "sent": "A macro runs before the program is checked.",
+          "start": 6.567,
+          "end": 8.983
+        },
+        {
+          "text": "It takes text on each side, and writes code in its place.",
+          "heard": "It takes text on each side and writes code in its place.",
+          "sent": "It takes text on each side, and writes code in its place.",
+          "start": 9.333,
+          "end": 13.505
+        },
+        {
+          "text": "There are no keywords.",
+          "heard": "There are no keywords.",
+          "sent": "There are no keywords.",
+          "start": 13.855,
+          "end": 15.113
+        },
+        {
+          "text": "The word if is a macro too.",
+          "heard": "The word \"if\" is a macro too.",
+          "sent": "The word if is a macro too.",
+          "start": 15.463,
+          "end": 17.933
+        },
+        {
+          "text": "And format fills values into text.",
+          "heard": "and format fills values into text.",
+          "sent": "And format fills values into text.",
+          "start": 18.283,
+          "end": 20.107
+        }
+      ]
+    },
+    {
+      "id": "define",
+      "narration": "The arrow binds a name, to a value or to a function. You type it as a colon and an equals sign. The equals sign alone never binds. It compares, and gives ones and zeros.",
+      "seconds": 13.9,
+      "sentences": [
+        {
+          "text": "The arrow binds a name, to a value or to a function.",
+          "heard": "The arrow binds a name to a value or to a function.",
+          "sent": "The arrow binds a name, to a value or to a function.",
+          "start": 0.4,
+          "end": 4.367
+        },
+        {
+          "text": "You type it as a colon and an equals sign.",
+          "heard": "You type it as a colon and an equals sign.",
+          "sent": "You type it as a colon and an equals sign.",
+          "start": 4.717,
+          "end": 7.555
+        },
+        {
+          "text": "The equals sign alone never binds.",
+          "heard": "The equal sign alone never binds.",
+          "sent": "The equals sign alone never binds.",
+          "unverified": true,
+          "start": 7.905,
+          "end": 9.852
+        },
+        {
+          "text": "It compares, and gives ones and zeros.",
+          "heard": "It compares, and gives ones and zeros.",
+          "sent": "It compares, and gives ones and zeros.",
+          "start": 10.202,
+          "end": 13.112
+        }
+      ]
+    },
+    {
+      "id": "bound-once",
+      "narration": "A plain name is bound once. Its value never changes. Bind it again, and the program is refused, before it runs.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "A plain name is bound once.",
+          "heard": "A plane name is bound once.",
+          "sent": "A plain name is bound once.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.376
+        },
+        {
+          "text": "Its value never changes.",
+          "heard": "Its value never changes.",
+          "sent": "Its value never changes.",
+          "start": 2.726,
+          "end": 4.367
+        },
+        {
+          "text": "Bind it again, and the program is refused, before it runs.",
+          "heard": "bind it again and the program is refused before it runs.",
+          "sent": "Bind it again, and the program is refused, before it runs.",
+          "start": 4.717,
+          "end": 8.45
+        }
+      ]
+    },
+    {
+      "id": "variables",
+      "narration": "A name that ends in an exclamation mark is a variable. It may be bound again. But its type stays fixed, so text cannot replace a number. The same mark ends a function with an effect, such as print.",
+      "seconds": 15.2,
+      "sentences": [
+        {
+          "text": "A name that ends in an exclamation mark is a variable.",
+          "heard": "A name that ends in an exclamation mark is a variable.",
+          "sent": "A name that ends in an exclamation mark is a variable.",
+          "start": 0.4,
+          "end": 3.97
+        },
+        {
+          "text": "It may be bound again.",
+          "heard": "it may be bound again.",
+          "sent": "It may be bound again.",
+          "start": 4.32,
+          "end": 5.751
+        },
+        {
+          "text": "But its type stays fixed, so text cannot replace a number.",
+          "heard": "but its type stays fixed, so text cannot replace a number.",
+          "sent": "But its type stays fixed, so text cannot replace a number.",
+          "start": 6.101,
+          "end": 9.649
+        },
+        {
+          "text": "The same mark ends a function with an effect, such as print.",
+          "heard": "The same mark ends a function with an effect, such as print.",
+          "sent": "The same mark ends a function with an effect, such as print.",
+          "start": 9.999,
+          "end": 14.458
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "narration": "Use variables sparingly. Instead, pass the state through a pure function, often as a tuple. Here, a step takes a count and a total, and gives the next pair. Applied four times, it sums one to four. Nothing was changed in place.",
+      "seconds": 16.4,
+      "sentences": [
+        {
+          "text": "Use variables sparingly.",
+          "heard": "Use variables sparingly.",
+          "sent": "Use variables sparingly.",
+          "start": 0.4,
+          "end": 1.88
+        },
+        {
+          "text": "Instead, pass the state through a pure function, often as a tuple.",
+          "heard": "Instead, pass the state through a pure function, often as a tuple.",
+          "sent": "Instead, pass the state through a pure function, often as a tuple.",
+          "start": 2.23,
+          "end": 5.535
+        },
+        {
+          "text": "Here, a step takes a count and a total, and gives the next pair.",
+          "heard": "Here, a step takes a count and a total and gives the next pair.",
+          "sent": "Here, a step takes a count and a total, and gives the next pair.",
+          "start": 5.885,
+          "end": 10.172
+        },
+        {
+          "text": "Applied four times, it sums one to four.",
+          "heard": "Applied four times, sums one to four.",
+          "sent": "Applied four times, it sums one to four.",
+          "unverified": true,
+          "start": 10.522,
+          "end": 13.269
+        },
+        {
+          "text": "Nothing was changed in place.",
+          "heard": "Nothing was changed in place.",
+          "sent": "Nothing was changed in place.",
+          "start": 13.619,
+          "end": 15.663
+        }
+      ]
+    },
+    {
+      "id": "pass",
+      "narration": "Write a function next to a value, and it applies to it. Put a quote in front of a function, and you pass the function itself, as a value. That is how each and reduce get their work. Each negates every item. Reduce puts plus between them.",
+      "seconds": 17.5,
+      "sentences": [
+        {
+          "text": "Write a function next to a value, and it applies to it.",
+          "heard": "Write a function next to a value and it applies to it.",
+          "sent": "Write a function next to a value, and it applies to it.",
+          "start": 0.4,
+          "end": 3.969
+        },
+        {
+          "text": "Put a quote in front of a function, and you pass the function itself, as a value.",
+          "heard": "You put a quote in front of a function and you pass the function itself as a value.",
+          "sent": "Put a quote in front of a function, and you pass the function itself, as a value.",
+          "unverified": true,
+          "start": 4.319,
+          "end": 9.569
+        },
+        {
+          "text": "That is how each and reduce get their work.",
+          "heard": "That is how each and reduce get their work.",
+          "sent": "That is how each and reduce get their work.",
+          "start": 9.919,
+          "end": 12.451
+        },
+        {
+          "text": "Each negates every item.",
+          "heard": "Each negates every item.",
+          "sent": "Each negates every item.",
+          "start": 12.801,
+          "end": 14.723
+        },
+        {
+          "text": "Reduce puts plus between them.",
+          "heard": "Reduce puts plus between them.",
+          "sent": "Reduce puts plus between them.",
+          "start": 15.073,
+          "end": 16.799
+        }
+      ]
+    },
+    {
+      "id": "axes",
+      "narration": "Here is a table, two rows of three. A small number below a function picks the axis it works along. Reduce sums down the first axis by default. With a two below it, it sums along each row instead. You type it as an underscore and digits, after the name. It is not part of the name.",
+      "seconds": 22.1,
+      "sentences": [
+        {
+          "text": "Here is a table, two rows of three.",
+          "heard": "Here is a table, two rows of three.",
+          "sent": "Here is a table, two rows of three.",
+          "start": 0.4,
+          "end": 3.779
+        },
+        {
+          "text": "A small number below a function picks the axis it works along.",
+          "heard": "A small number below a function picks the axis it works along.",
+          "sent": "A small number below a function picks the axis it works along.",
+          "start": 4.129,
+          "end": 7.701
+        },
+        {
+          "text": "Reduce sums down the first axis by default.",
+          "heard": "Reduce sums down the first axis by default.",
+          "sent": "Reduce sums down the first axis by default.",
+          "start": 8.051,
+          "end": 10.966
+        },
+        {
+          "text": "With a two below it, it sums along each row instead.",
+          "heard": "With the two below it, it sums along each row instead.",
+          "sent": "With a two below it, it sums along each row instead.",
+          "unverified": true,
+          "start": 11.316,
+          "end": 15.165
+        },
+        {
+          "text": "You type it as an underscore and digits, after the name.",
+          "heard": "You type it as an underscore in digits after the name.",
+          "sent": "You type it as an underscore and digits, after the name.",
+          "unverified": true,
+          "start": 15.515,
+          "end": 19.611
+        },
+        {
+          "text": "It is not part of the name.",
+          "heard": "It is not part of the name.",
+          "sent": "It is not part of the name.",
+          "start": 19.961,
+          "end": 21.301
+        }
+      ]
+    },
+    {
+      "id": "rotate",
+      "narration": "The same mark works for rotate. Rotate along axis two shifts every row by one. Transpose with no axis reverses them all, so rows become columns.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "The same mark works for rotate.",
+          "heard": "The same mark works for rotate.",
+          "sent": "The same mark works for rotate.",
+          "start": 0.4,
+          "end": 2.24
+        },
+        {
+          "text": "Rotate along axis two shifts every row by one.",
+          "heard": "Rotate along axis 2 shifts every row by 1.",
+          "sent": "Rotate along axis two shifts every row by one.",
+          "start": 2.59,
+          "end": 5.563
+        },
+        {
+          "text": "Transpose with no axis reverses them all, so rows become columns.",
+          "heard": "Transpose with no axis reverses them all, so rows become columns.",
+          "sent": "Transpose with no axis reverses them all, so rows become columns.",
+          "start": 5.913,
+          "end": 11.109
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "narration": "A small number above a value is a power. So {x|ex} squared looks the way it does on paper. Above a function, it applies the function that many times. Doubling, three times, turns one into eight.",
+      "seconds": 14.4,
+      "sentences": [
+        {
+          "text": "A small number above a value is a power.",
+          "heard": "A small number above a value is a power.",
+          "sent": "A small number above a value is a power.",
+          "start": 0.4,
+          "end": 2.658
+        },
+        {
+          "text": "So x squared looks the way it does on paper.",
+          "heard": "So x squared looks the way it does on paper.",
+          "sent": "So ex squared looks the way it does on paper.",
+          "spoken": "So ex squared looks the way it does on paper.",
+          "start": 3.008,
+          "end": 5.811
+        },
+        {
+          "text": "Above a function, it applies the function that many times.",
+          "heard": "Above a function, it applies the function that many times.",
+          "sent": "Above a function, it applies the function that many times.",
+          "start": 6.161,
+          "end": 9.923
+        },
+        {
+          "text": "Doubling, three times, turns one into eight.",
+          "heard": "Doubling three times turns one into eight.",
+          "sent": "Doubling, three times, turns one into eight.",
+          "start": 10.273,
+          "end": 13.644
+        }
+      ]
+    },
+    {
+      "id": "lambdas",
+      "narration": "Braces make a function with no name. Alpha is its left argument, and omega its right, as in {APL|@apl}. You type them as underscore {l|el}, and underscore {r|are}. Or name the arguments with an arrow, and even take a pair apart.",
+      "seconds": 18.0,
+      "sentences": [
+        {
+          "text": "Braces make a function with no name.",
+          "heard": "Braces make a function with no name.",
+          "sent": "Braces make a function with no name.",
+          "start": 0.4,
+          "end": 2.208
+        },
+        {
+          "text": "Alpha is its left argument, and omega its right, as in APL.",
+          "heard": "Alpha is its left argument and Omega its right, as in APL.",
+          "sent": "Alpha is its left argument, and omega its right, as in apl.",
+          "spoken": "Alpha is its left argument, and omega its right, as in @apl.",
+          "start": 2.558,
+          "end": 8.547
+        },
+        {
+          "text": "You type them as underscore l, and underscore r.",
+          "heard": "Do type them as _EL and _R.",
+          "sent": "You type them as underscore el, and underscore are.",
+          "spoken": "You type them as underscore el, and underscore are.",
+          "unverified": true,
+          "start": 8.897,
+          "end": 12.842
+        },
+        {
+          "text": "Or name the arguments with an arrow, and even take a pair apart.",
+          "heard": "or name the arguments with an arrow, and even take a pair apart.",
+          "sent": "Or name the arguments with an arrow, and even take a pair apart.",
+          "start": 13.192,
+          "end": 17.217
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "narration": "A box in front of a name marks the system. These are what a program asks of the world outside. Reading a file, reading a typed line, drawing cells, or showing a picture. The name is still underlined. It is still a function.",
+      "seconds": 16.6,
+      "sentences": [
+        {
+          "text": "A box in front of a name marks the system.",
+          "heard": "A box in front of a name marks the system.",
+          "sent": "A box in front of a name marks the system.",
+          "start": 0.4,
+          "end": 3.224
+        },
+        {
+          "text": "These are what a program asks of the world outside.",
+          "heard": "These are what a program asks of the world outside.",
+          "sent": "These are what a program asks of the world outside.",
+          "start": 3.574,
+          "end": 6.372
+        },
+        {
+          "text": "Reading a file, reading a typed line, drawing cells, or showing a picture.",
+          "heard": "reading a file, reading a typed line, drawing cells, or showing a picture.",
+          "sent": "Reading a file, reading a typed line, drawing cells, or showing a picture.",
+          "start": 6.722,
+          "end": 11.662
+        },
+        {
+          "text": "The name is still underlined.",
+          "heard": "The name is still underlined.",
+          "sent": "The name is still underlined.",
+          "start": 12.012,
+          "end": 14.145
+        },
+        {
+          "text": "It is still a function.",
+          "heard": "it is still a function.",
+          "sent": "It is still a function.",
+          "start": 14.495,
+          "end": 15.808
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "narration": "Between a test and a result, a question mark is a guard. When the number is at most one, the answer is one. A semicolon separates the cases, and is drawn as a diamond. Here is factorial, for one to five. At the end of a name, the same mark is just part of the name.",
+      "seconds": 19.8,
+      "sentences": [
+        {
+          "text": "Between a test and a result, a question mark is a guard.",
+          "heard": "between a test and a result. A question mark is a guard.",
+          "sent": "Between a test and a result, a question mark is a guard.",
+          "start": 0.4,
+          "end": 4.529
+        },
+        {
+          "text": "When the number is at most one, the answer is one.",
+          "heard": "When the number is at most 1, the answer is 1.",
+          "sent": "When the number is at most one, the answer is one.",
+          "start": 4.879,
+          "end": 8.507
+        },
+        {
+          "text": "A semicolon separates the cases, and is drawn as a diamond.",
+          "heard": "A semicolon separates the cases and is drawn as a diamond.",
+          "sent": "A semicolon separates the cases, and is drawn as a diamond.",
+          "start": 8.857,
+          "end": 12.55
+        },
+        {
+          "text": "Here is factorial, for one to five.",
+          "heard": "Here is factorial for 1 to 5.",
+          "sent": "Here is factorial, for one to five.",
+          "start": 12.9,
+          "end": 15.388
+        },
+        {
+          "text": "At the end of a name, the same mark is just part of the name.",
+          "heard": "At the end of a name, the same mark is just part of the name.",
+          "sent": "At the end of a name, the same mark is just part of the name.",
+          "start": 15.738,
+          "end": 19.051
+        }
+      ]
+    },
+    {
+      "id": "ascii",
+      "narration": "You type all of this on an ordinary keyboard, with no special keys. An underscore after the first letter makes the underline. An underscore and digits after the name make the small number below. A caret makes the small number above. Two square brackets make the box. The editor draws the rest.",
+      "seconds": 20.4,
+      "sentences": [
+        {
+          "text": "You type all of this on an ordinary keyboard, with no special keys.",
+          "heard": "You type all of this on an ordinary keyboard with no special keys.",
+          "sent": "You type all of this on an ordinary keyboard, with no special keys.",
+          "start": 0.4,
+          "end": 4.624
+        },
+        {
+          "text": "An underscore after the first letter makes the underline.",
+          "heard": "and underscore after the first letter makes the underline.",
+          "sent": "An underscore after the first letter makes the underline.",
+          "unverified": true,
+          "start": 4.974,
+          "end": 7.624
+        },
+        {
+          "text": "An underscore and digits after the name make the small number below.",
+          "heard": "and underscore and digits after the name make the small number below.",
+          "sent": "An underscore and digits after the name make the small number below.",
+          "unverified": true,
+          "start": 7.974,
+          "end": 12.482
+        },
+        {
+          "text": "A caret makes the small number above.",
+          "heard": "A carrot makes the small number above.",
+          "sent": "A caret makes the small number above.",
+          "unverified": true,
+          "start": 12.832,
+          "end": 15.163
+        },
+        {
+          "text": "Two square brackets make the box.",
+          "heard": "Two square brackets make the box.",
+          "sent": "Two square brackets make the box.",
+          "start": 15.513,
+          "end": 17.201
+        },
+        {
+          "text": "The editor draws the rest.",
+          "heard": "The editor draws the rest.",
+          "sent": "The editor draws the rest.",
+          "start": 17.551,
+          "end": 19.673
+        }
+      ]
+    },
+    {
+      "id": "strings",
+      "narration": "A string is a list of characters, so tally counts them. A plain string uses escapes, so a backslash is written twice. A raw string, with {r|are} in front, keeps each backslash as typed. A code string, with {c|see} in front, holds code. It is drawn as code, and checked before the program runs. A macro often takes one. All three give the same kind of value, a list of characters.",
+      "seconds": 29.2,
+      "sentences": [
+        {
+          "text": "A string is a list of characters, so tally counts them.",
+          "heard": "A string is a list of characters, so Tally counts them.",
+          "sent": "A string is a list of characters, so tally counts them.",
+          "start": 0.4,
+          "end": 3.191
+        },
+        {
+          "text": "A plain string uses escapes, so a backslash is written twice.",
+          "heard": "The plain string uses escapes, so a backslash is written twice.",
+          "sent": "A plain string uses escapes, so a backslash is written twice.",
+          "unverified": true,
+          "start": 3.541,
+          "end": 7.689
+        },
+        {
+          "text": "A raw string, with r in front, keeps each backslash as typed.",
+          "heard": "A raw string width, R in front, keeps each backslash as typed.",
+          "sent": "A raw string, with are in front, keeps each backslash as typed.",
+          "spoken": "A raw string, with are in front, keeps each backslash as typed.",
+          "unverified": true,
+          "start": 8.039,
+          "end": 13.588
+        },
+        {
+          "text": "A code string, with c in front, holds code.",
+          "heard": "A code string with C in front holds code.",
+          "sent": "A code string, with see in front, holds code.",
+          "spoken": "A code string, with see in front, holds code.",
+          "start": 13.938,
+          "end": 18.431
+        },
+        {
+          "text": "It is drawn as code, and checked before the program runs.",
+          "heard": "It is drawn as code and checked before the program runs.",
+          "sent": "It is drawn as code, and checked before the program runs.",
+          "start": 18.781,
+          "end": 22.72
+        },
+        {
+          "text": "A macro often takes one.",
+          "heard": "A macro often takes one.",
+          "sent": "A macro often takes one.",
+          "start": 23.07,
+          "end": 24.575
+        },
+        {
+          "text": "All three give the same kind of value, a list of characters.",
+          "heard": "All three give the same kind of value, a list of characters.",
+          "sent": "All three give the same kind of value, a list of characters.",
+          "start": 24.925,
+          "end": 28.484
+        }
+      ]
+    },
+    {
+      "id": "trains",
+      "narration": "Square brackets build a train, functions joined with no argument named. We met them last time. Two functions run one after the other. Three make a fork, so the sum divided by the count is the mean.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "Square brackets build a train, functions joined with no argument named.",
+          "heard": "Square brackets, build a train, functions joined with no argument named.",
+          "sent": "Square brackets build a train, functions joined with no argument named.",
+          "start": 0.4,
+          "end": 5.073
+        },
+        {
+          "text": "We met them last time.",
+          "heard": "We met them last time.",
+          "sent": "We met them last time.",
+          "start": 5.423,
+          "end": 6.568
+        },
+        {
+          "text": "Two functions run one after the other.",
+          "heard": "Two functions run one after the other.",
+          "sent": "Two functions run one after the other.",
+          "start": 6.918,
+          "end": 9.157
+        },
+        {
+          "text": "Three make a fork, so the sum divided by the count is the mean.",
+          "heard": "3. Make a fork. So the sum divided by the count is the mean.",
+          "sent": "Three make a fork, so the sum divided by the count is the mean.",
+          "start": 9.507,
+          "end": 14.312
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "narration": "The page in your browser shows all three views at once. The {ASCII|ass key} you type, the program as drawn, and the type of every line below. You can run it there, with nothing to install.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "The page in your browser shows all three views at once.",
+          "heard": "The page in your browser shows all three views at once.",
+          "sent": "The page in your browser shows all three views at once.",
+          "start": 0.4,
+          "end": 3.778
+        },
+        {
+          "text": "The ASCII you type, the program as drawn, and the type of every line below.",
+          "heard": "The ASCII you type, the program is drawn, and the type of every line below.",
+          "sent": "The ass key you type, the program as drawn, and the type of every line below.",
+          "spoken": "The ass key you type, the program as drawn, and the type of every line below.",
+          "unverified": true,
+          "start": 4.128,
+          "end": 8.926
+        },
+        {
+          "text": "You can run it there, with nothing to install.",
+          "heard": "You can run it there with nothing to install.",
+          "sent": "You can run it there, with nothing to install.",
+          "start": 9.276,
+          "end": 12.337
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "narration": "Before moving on, {read|reed} this line. Find the value, the function from this program, and the function from a library. The marks tell you, with no keywords.",
+      "seconds": 11.5,
+      "sentences": [
+        {
+          "text": "Before moving on, read this line.",
+          "heard": "Before moving on, read this line.",
+          "sent": "Before moving on, reed this line.",
+          "spoken": "Before moving on, reed this line.",
+          "start": 0.4,
+          "end": 3.087
+        },
+        {
+          "text": "Find the value, the function from this program, and the function from a library.",
+          "heard": "Find the value, the function from this program, and the function from a library.",
+          "sent": "Find the value, the function from this program, and the function from a library.",
+          "start": 3.437,
+          "end": 7.544
+        },
+        {
+          "text": "The marks tell you, with no keywords.",
+          "heard": "The marks tell you, with no keywords.",
+          "sent": "The marks tell you, with no keywords.",
+          "start": 7.894,
+          "end": 10.795
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, bindings and values. What a name points to, and what can change.",
+      "seconds": 6.9,
+      "sentences": [
+        {
+          "text": "Next time, bindings and values.",
+          "heard": "Next time, bindings and values",
+          "sent": "Next time, bindings and values.",
+          "start": 0.4,
+          "end": 2.638
+        },
+        {
+          "text": "What a name points to, and what can change.",
+          "heard": "what a name points to, and what can change.",
+          "sent": "What a name points to, and what can change.",
+          "start": 2.988,
+          "end": 6.169
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the syntax poster. Pick three panels, and type each sample in your browser. The links are in the description.",
+      "seconds": 10.6,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the syntax poster.",
+          "heard": "For the next episode, open the syntax poster.",
+          "sent": "Before the next episode, open the syntax poster.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 3.629
+        },
+        {
+          "text": "Pick three panels, and type each sample in your browser.",
+          "heard": "Pick three panels and type each sample in your browser.",
+          "sent": "Pick three panels, and type each sample in your browser.",
+          "start": 3.979,
+          "end": 7.917
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 8.267,
+          "end": 9.86
+        }
+      ]
+    }
+  ]
 }
