@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-11-29
+
+- Vendor: X_eTaL pin moved from 0854fb71 to bcdd3530 (the underline-first lint, a prefixed name never a local, `w_ithout` and `e_nlist`, an empty text padding with spaces under `t_ake` and `r_eshape`); every change reviewed against episodes 6 and 7 and the al-07 draft: none contradicts them; the libraries' baselines, all 20 lessons and al-07-reading's panels are unchanged. The underline ask is partly landed (lint; the lexer refusal is X_eTaL step 233).
+
 ## 2026-11-28
 
 - Lesson: al-07-reading: episode 8 previewed after its teaser with four bindings, shown and named, not explained (a lambda's own name, amend giving a new array, a tuple taken apart, a variable bound again), each run in the pinned xetal.
