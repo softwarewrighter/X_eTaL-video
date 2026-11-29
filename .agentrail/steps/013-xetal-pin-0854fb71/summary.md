@@ -1,0 +1,1 @@
+Pin moved d943de14 -> 0854fb71; changes since 49c00785 reviewed against episodes 6 and 7, none contradicts them; gate, baselines, 21 lessons pass; ask filed (underline on a later letter accepted)

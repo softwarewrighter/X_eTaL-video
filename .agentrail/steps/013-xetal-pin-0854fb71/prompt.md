@@ -1,0 +1,1 @@
+Move the X_eTaL pin from d943de14 to 0854fb71 (the author, 2026-11-28: pick up fixes, review recent changes for the videos' accuracy).

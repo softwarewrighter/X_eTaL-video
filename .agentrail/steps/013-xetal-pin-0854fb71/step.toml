@@ -1,0 +1,9 @@
+number = 13
+slug = "xetal-pin-0854fb71"
+status = "completed"
+description = "Move the X_eTaL pin from d943de14 to 0854fb71 (the author, 2026-11-28: pick u..."
+role = "production"
+context_files = []
+created_at = "2026-11-28T19:48:10"
+completed_at = "2026-11-28T19:48:10"
+commits = ["05bc5b977f2718c716af19fffd90c962356666fe"]

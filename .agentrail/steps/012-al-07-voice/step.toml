@@ -1,6 +1,6 @@
 number = 12
 slug = "al-07-voice"
-status = "pending"
+status = "in-progress"
 description = "Narrate and render al-07-reading through just produce (voxq served from Termi..."
 role = "legacy"
 context_files = []
