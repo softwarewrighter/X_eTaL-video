@@ -1,0 +1,45 @@
+Array Languages, episode 7. How to read X_eTaL, using its one-page syntax poster. The source is plain ASCII; the drawn form adds marks that carry meaning. An underlined first letter makes a name a function; a small letter above it says where it came from; a library is imported under an alias of your choosing, and that import is itself a macro, a name ending in a less-than sign. A plain name is bound once; a name ending in ! is a variable, and its type stays fixed; state is better passed through pure functions, often as a tuple. Then applying or passing a function, axes typed as an underscore and digits after a name, powers, lambdas, system names, the guard, what you type for each mark, the three kinds of string (plain, raw and code), and trains. Every sample is drawn and run by X_eTaL itself. It ends with a look at episode 8: bindings, values and immutability.
+
+Chapters:
+0:00 Reading and writing X_eTaL
+0:08 Last time
+0:20 Two views of one program
+0:36 Function or value
+0:58 Where a name came from
+1:13 Import a library
+1:23 Macros: a name ending in less-than
+1:44 Definitions
+1:58 Bound once, and variables ending in !
+2:23 Pass the state instead
+2:39 Apply or pass
+3:01 Axes
+3:24 Rotate and transpose
+3:35 Power
+3:50 Lambdas
+4:08 System names
+4:29 The question mark
+4:49 Typed as ASCII
+5:10 Strings: plain, raw and code
+5:39 Trains
+5:54 Try it in your browser
+6:07 A reading challenge
+6:19 Next time: bindings, values and immutability
+6:47 Before the next episode
+
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #Syntax
