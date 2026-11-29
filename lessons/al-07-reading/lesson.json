@@ -743,9 +743,9 @@
     },
     {
       "id": "lambdas",
-      "seconds": 18,
+      "seconds": 20.8,
       "heading": "7. Lambdas",
-      "narration": "Braces make a function with no name. Alpha is its left argument, and omega its right, as in {APL|@apl}. You type them as underscore {l|el}, and underscore {r|are}. Or name the arguments with an arrow, and even take a pair apart.",
+      "narration": "Braces make a function with no name. Alpha is its left argument, and omega its right, as in {APL|@apl}. Alpha is typed as underscore {l|@letter-l}. Omega is typed as underscore {r|@letter-r}. Or name the arguments with an arrow, and even take a pair apart.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -776,6 +776,9 @@
           [
             0,
             1
+          ],
+          [
+            2
           ],
           [
             2

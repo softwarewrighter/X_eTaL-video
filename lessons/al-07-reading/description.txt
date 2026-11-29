@@ -16,15 +16,15 @@ Chapters:
 3:24 Rotate and transpose
 3:35 Power
 3:50 Lambdas
-4:08 System names
-4:29 The question mark
-4:49 Typed as ASCII
-5:10 Strings: plain, raw and code
-5:39 Trains
-5:54 Try it in your browser
-6:07 A reading challenge
-6:19 Next time: bindings, values and immutability
-6:47 Before the next episode
+4:11 System names
+4:32 The question mark
+4:52 Typed as ASCII
+5:12 Strings: plain, raw and code
+5:42 Trains
+5:57 Try it in your browser
+6:10 A reading challenge
+6:21 Next time: bindings, values and immutability
+6:50 Before the next episode
 
 The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
 Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/

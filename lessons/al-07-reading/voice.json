@@ -574,8 +574,8 @@
     },
     {
       "id": "lambdas",
-      "narration": "Braces make a function with no name. Alpha is its left argument, and omega its right, as in {APL|@apl}. You type them as underscore {l|el}, and underscore {r|are}. Or name the arguments with an arrow, and even take a pair apart.",
-      "seconds": 18.0,
+      "narration": "Braces make a function with no name. Alpha is its left argument, and omega its right, as in {APL|@apl}. Alpha is typed as underscore {l|@letter-l}. Omega is typed as underscore {r|@letter-r}. Or name the arguments with an arrow, and even take a pair apart.",
+      "seconds": 20.8,
       "sentences": [
         {
           "text": "Braces make a function with no name.",
@@ -593,20 +593,28 @@
           "end": 8.547
         },
         {
-          "text": "You type them as underscore l, and underscore r.",
-          "heard": "Do type them as _EL and _R.",
-          "sent": "You type them as underscore el, and underscore are.",
-          "spoken": "You type them as underscore el, and underscore are.",
-          "unverified": true,
+          "text": "Alpha is typed as underscore l.",
+          "heard": "Alpha is typed as underscore L.",
+          "sent": "Alpha is typed as underscore letter l.",
+          "spoken": "Alpha is typed as underscore @letter-l.",
           "start": 8.897,
-          "end": 12.842
+          "end": 12.05
+        },
+        {
+          "text": "Omega is typed as underscore r.",
+          "heard": "Omega is typed as _r.",
+          "sent": "Omega is typed as underscore letter r.",
+          "spoken": "Omega is typed as underscore @letter-r.",
+          "unverified": true,
+          "start": 12.4,
+          "end": 15.639
         },
         {
           "text": "Or name the arguments with an arrow, and even take a pair apart.",
           "heard": "or name the arguments with an arrow, and even take a pair apart.",
           "sent": "Or name the arguments with an arrow, and even take a pair apart.",
-          "start": 13.192,
-          "end": 17.217
+          "start": 15.989,
+          "end": 20.015
         }
       ]
     },

@@ -272,6 +272,24 @@
       "ok": true,
       "date": "2026-11-27",
       "note": "the American pronunciation; spell-tested for cell-555"
+    },
+    {
+      "word": "l",
+      "use": "@letter-l",
+      "said": "L",
+      "heard": "L",
+      "ok": true,
+      "date": "2026-11-29",
+      "note": "the letter alone, as in underscore l (_l, a lambda's left argument); el was said as two letters, E L"
+    },
+    {
+      "word": "r",
+      "use": "@letter-r",
+      "said": "R",
+      "heard": "are",
+      "ok": true,
+      "date": "2026-11-29",
+      "note": "the letter alone (_r); whisper writes the sound as are; arr and ar came out as GRRR, air, error; the author judges by ear"
     }
   ]
 }
