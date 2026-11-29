@@ -1173,6 +1173,162 @@
       }
     },
     {
+      "id": "next-scope",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "A name in a new scope",
+      "narration": "A lambda can bind a name of its own.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "x := 5"
+          },
+          {
+            "xtl": "u:t_wice := { y -> x := y * 2; x }"
+          },
+          {
+            "xtl": "u:t_wice 10"
+          },
+          {
+            "box": "20",
+            "label": ""
+          },
+          {
+            "xtl": "x"
+          },
+          {
+            "box": "5",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-amend",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "A new value, the old one kept",
+      "narration": "Amend gives a new array. The old one stays as it was.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "v := 1 2 3"
+          },
+          {
+            "xtl": "w := v a_mend (2, 100)"
+          },
+          {
+            "xtl": "w"
+          },
+          {
+            "box": "┌→──────┐\n│1 100 3│\n└~──────┘",
+            "label": ""
+          },
+          {
+            "xtl": "v"
+          },
+          {
+            "box": "┌→────┐\n│1 2 3│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-tuple",
+      "seconds": 5,
+      "atLeast": 5,
+      "heading": "A tuple, taken apart",
+      "narration": "A tuple, taken apart by a pattern.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "(a, b) := (1, 2)"
+          },
+          {
+            "xtl": "(b, a)"
+          },
+          {
+            "box": "(2, 1)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-variable",
+      "seconds": 5,
+      "atLeast": 5,
+      "heading": "A variable, bound again",
+      "narration": "And a variable, bound again and again.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "total! := 0"
+          },
+          {
+            "xtl": "total! := total! + 10"
+          },
+          {
+            "xtl": "total! := total! + 5"
+          },
+          {
+            "xtl": "total!"
+          },
+          {
+            "box": "15",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
       "id": "exercise",
       "seconds": 10.6,
       "heading": "Before the next episode",

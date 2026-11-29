@@ -922,6 +922,69 @@
       ]
     },
     {
+      "id": "next-scope",
+      "narration": "A lambda can bind a name of its own.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "A lambda can bind a name of its own.",
+          "heard": "A lambda can bind a name of its own.",
+          "sent": "A lambda can bind a name of its own.",
+          "start": 0.4,
+          "end": 2.599
+        }
+      ]
+    },
+    {
+      "id": "next-amend",
+      "narration": "Amend gives a new array. The old one stays as it was.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Amend gives a new array.",
+          "heard": "amend gives a new array",
+          "sent": "Amend gives a new array.",
+          "start": 0.4,
+          "end": 1.769
+        },
+        {
+          "text": "The old one stays as it was.",
+          "heard": "The old one stays as it was.",
+          "sent": "The old one stays as it was.",
+          "start": 2.119,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "id": "next-tuple",
+      "narration": "A tuple, taken apart by a pattern.",
+      "seconds": 5.0,
+      "sentences": [
+        {
+          "text": "A tuple, taken apart by a pattern.",
+          "heard": "A tuple taken apart by a pattern.",
+          "sent": "A tuple, taken apart by a pattern.",
+          "start": 0.4,
+          "end": 3.255
+        }
+      ]
+    },
+    {
+      "id": "next-variable",
+      "narration": "And a variable, bound again and again.",
+      "seconds": 5.0,
+      "sentences": [
+        {
+          "text": "And a variable, bound again and again.",
+          "heard": "and a variable, bound again and again.",
+          "sent": "And a variable, bound again and again.",
+          "start": 0.4,
+          "end": 2.888
+        }
+      ]
+    },
+    {
       "id": "exercise",
       "narration": "Before the next episode, open the syntax poster. Pick three panels, and type each sample in your browser. The links are in the description.",
       "seconds": 10.6,
