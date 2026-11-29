@@ -66,7 +66,7 @@ for episode 01).
 
 ## X_eTaL changes coming (the author, 2026-11-19)
 
-X_eTaL is pinned at 49c00785 (moved to the latest at saga 11's
+X_eTaL is pinned at bcdd3530 (2026-11-29; 49c00785 from saga 11's
 start, 2026-11-22; it was 1df48523 for episode 01). Steps 150, 197
 and 198 have landed; the others are still coming:
 
@@ -78,6 +78,7 @@ and 198 have landed; the others are still coming:
 | 197 | a comparison's result defaulting to Int (breaking); landed | filtering, masks, counting: episodes 02, 04, 06 |
 | 198 | `c_heck<` and the stopping `a_ssert<` (breaking); landed | episode 15, errors and assertions |
 | 199 | the Never type | episode 15 |
+| (coming) | `g_lyphs`: a string's glyphs (grapheme clusters), so cafe with a precomposed or a combining accent counts the same (the author, 2026-11-29); today a Char is one Unicode code point, never a byte, and `t_ally` counts code points | a future strings episode, not episode 07 (whose narration stays as it is) |
 
 An episode that shows one of these waits for it, or is pinned and
 noted; the breaking ones are checked again when the pin moves.

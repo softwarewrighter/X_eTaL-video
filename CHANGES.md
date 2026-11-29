@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-29
 
+- Docs: series plan: g_lyphs (coming in X_eTaL) noted for a future strings episode; the pin line brought up to date.
 - Lesson: al-07-reading: underscore l and r said right: the letters as checked word clips (@letter-l, @letter-r), one sentence each, ending on its clip ("el" was said as two letters, and a piece between two clips came out as "dot"); chapters and the upload folder updated.
 - Lesson: al-07-reading: title, description with 24 chapters; out/al-07-reading-youtube/ built (7:19, 115 captions, thumbnail).
 - Chore: step 14 (xetal-bump-bcdd353) added and closed.
