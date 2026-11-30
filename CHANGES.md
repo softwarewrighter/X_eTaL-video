@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-30
 
+- Lesson: cell-mv published: https://youtu.be/pzzAfSIlk4w; title, description with 19 chapters, captions; its thumbnail the finished circuit powered on (lessons/cell-mv/thumbnail.mjs), and just youtube takes a lesson's own work/SLUG/thumbnail.jpg.
 - Lesson: cell-mv retitled "A robot cell builds two blinking LEDs"; slides on how the cell is built (layers, libraries, approach, components), the algorithms (motion, contact, heat, the circuit, the planner), real X_eTaL from the cell libraries drawn as rendered (the facade, cp:c_learance, cp:o_rder and h:t_ry, cm:b_ands, each checked against its source), rendering, and more: stereo vision and MCP (Model Context Protocol) for agents; MCP as a checked clip (Em, See, Pea); landscape, 5:44.
 - Feat: palettes for the Remotion videos (lesson.palette: blue, the default; copper for the cell; green; violet); the hard-coded blues moved into the theme.
 - Build: the review page's voice tests mark a rejected take and show the clip the narration uses.

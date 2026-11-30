@@ -59,9 +59,13 @@ if (!existsSync(video)) fail(`no ${format} video yet (just render ${slug})`);
 if (statSync(video).mtimeMs < statSync(join(dir, "voice.json")).mtimeMs) fail(`the ${format} video is older than the narration (just render ${slug})`);
 for (const f of ["portrait", "landscape"]) rmSync(join(out, `${slug}-${f}.mp4`), { force: true });
 copyFileSync(video, join(out, `${slug}-${format}.mp4`));
-// The thumbnail: a frame of the video through Remotion at 1280 by 720
-// (YouTube's size), the lesson's "thumbnail" frame, else its title card.
-{
+// The thumbnail: work/SLUG/thumbnail.jpg when a lesson makes its own (a picture of the
+// work, not the title: lessons/SLUG/thumbnail.mjs, the author 2026-11-30), else a frame of the
+// video through Remotion at 1280 by 720 (YouTube's size), the lesson's "thumbnail" frame, else
+// its title card.
+const own = join(root, "work", slug, "thumbnail.jpg");
+if (existsSync(own)) copyFileSync(own, join(out, "thumbnail.jpg"));
+else {
   const { execFileSync } = await import("node:child_process");
   const frame = lesson.thumbnail ?? Math.min(90, timing.total - 1);
   const props = join(root, "work", slug, "props.json");

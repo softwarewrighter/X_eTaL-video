@@ -1,0 +1,31 @@
+A simulated robot assembly cell builds a circuit of two blinking LEDs (two transistors taking turns), Manhattan style on a ground-plane tile, shown at 32 times speed in the browser: the resistors bent and soldered to their posts, jumpers to the supply, each transistor soldered with a pincer as its heat sink, a red LED and a capacitor on one side, a green LED and a capacitor on the other with the stage turned half round, the battery snap, and a check: eight of eight nets made, nothing damaged. Then how it is built: a Rust simulator driven from X_eTaL as an extension and run in the page as WebAssembly; the libraries; one deterministic command at a time; the components; the algorithms (closed-form kinematics, trapezoidal motion, collision checked every 0.2 mm, a thermal network for heat and solder, modified nodal analysis for the circuit, and planning by search); real X_eTaL from the cell's facade, planner and models, drawn as rendered; rendering through three.js and Blender; and the instruments, stereo vision, and MCP (Model Context Protocol) tools for AI agents.
+
+Chapters:
+0:00 A robot cell builds two blinking LEDs
+0:14 The tile and the resistors
+0:26 Jumpers to the supply
+0:40 The two transistors
+0:53 The left side: red LED and capacitor
+1:04 The right side, turned half round
+1:14 The battery, and the check
+1:27 How it is built: the layers
+1:43 The libraries
+2:00 The approach
+2:19 The components
+2:39 Driving the cell from X_eTaL
+2:58 Algorithms: motion, contact and heat
+3:31 Algorithms: the circuit and the planner
+3:59 The planner, in X_eTaL
+4:12 Order and search, in X_eTaL
+4:28 The models, in X_eTaL
+4:41 Rendering
+4:56 Instruments, stereo vision and MCP agents
+
+Try it in your browser: https://softwarewrighter.github.io/X_eTaL-extensions/cell/live/?program=multivibrator
+The cell (X_eTaL extensions): https://github.com/softwarewrighter/X_eTaL-extensions
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#Robotics #Simulation #Electronics #XeTaL #Programming
