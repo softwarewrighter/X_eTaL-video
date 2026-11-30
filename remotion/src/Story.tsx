@@ -1,6 +1,6 @@
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { theme } from "./theme";
+import { applyPalette, theme } from "./theme";
 import { Slide } from "./Slide";
 import { Panel } from "./Panel";
 import { StoryProps } from "./types";
@@ -20,6 +20,7 @@ import { StoryProps } from "./types";
 const PAGE_SOUND = 0.6;
 
 export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, story, rendered }) => {
+  applyPalette(lesson.palette);
   const frame = Math.min(useCurrentFrame(), timing.total - 1);
   const { width, height } = useVideoConfig();
   const tall = height > width;
@@ -166,7 +167,7 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
             right: tall ? 40 : undefined,
             bottom: tall ? 140 : 56,
             maxWidth: tall ? undefined : width - 160,
-            background: "rgba(13, 17, 23, 0.86)",
+            background: theme.overlay,
             borderLeft: `8px solid ${theme.accent}`,
             borderRadius: 6,
             padding: "18px 34px 20px 28px",

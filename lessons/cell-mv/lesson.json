@@ -1,8 +1,8 @@
 {
   "slug": "cell-mv",
   "kind": "story",
-  "title": "A robot cell builds a multivibrator",
-  "summary": "The X_eTaL assembly cell, simulated in the browser, builds a two-transistor astable multivibrator on a ground-plane tile at 32 times speed: the resistors, jumpers to the supply, the transistors with a pincer as heat sink, the red and green lights and capacitors on each side, the battery snap, and eight of eight nets made.",
+  "title": "A robot cell builds two blinking LEDs",
+  "summary": "The X_eTaL assembly cell, simulated in the browser, builds a circuit of two blinking LEDs (two transistors taking turns) on a ground-plane tile at 32 times speed: the resistors, jumpers to the supply, the transistors with a pincer as heat sink, the red and green lights and capacitors on each side, the battery snap, and eight of eight nets made.",
   "order": 201,
   "fps": 30,
   "brand": "X_eTaL extensions: the assembly cell",
@@ -26,11 +26,12 @@
       ]
     }
   },
+  "palette": "copper",
   "scenes": [
     {
       "id": "title",
       "seconds": 6,
-      "heading": "A robot cell builds a multivibrator",
+      "heading": "A robot cell builds two blinking LEDs",
       "lines": [
         "Simulated in the browser, at thirty-two times speed"
       ]
@@ -40,7 +41,7 @@
       "seconds": 8.5,
       "atLeast": 8.5,
       "heading": "The assembly cell",
-      "narration": "A simulated robot cell builds a two transistor multivibrator. It plays at thirty two times speed.",
+      "narration": "A simulated robot cell builds a circuit of two blinking {LEDs|el, ee, dees}. It plays at thirty two times speed.",
       "lines": [],
       "capture": {
         "recorder": "scripts/cell-run.mjs"
@@ -110,6 +111,549 @@
       "lines": [],
       "capture": {
         "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "how",
+      "seconds": 5,
+      "heading": "How it is built",
+      "lines": [],
+      "slide": {
+        "type": "flow",
+        "items": [
+          {
+            "text": "X_eTaL programs"
+          },
+          {
+            "text": "the cell extension"
+          },
+          {
+            "text": "the page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "layers",
+      "seconds": 16.3,
+      "heading": "The layers",
+      "narration": "The cell is a simulator, written in Rust. {X_eTaL|@xtl} drives it through an extension, so a program calls the cell like any library. The same code is built for the browser, as WebAssembly. The page draws what the simulator says.",
+      "lines": [],
+      "slide": {
+        "type": "flow",
+        "steps": [
+          0,
+          1,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "X_eTaL",
+            "sub": "Cell.xtl, CellPlan.xtl, CellModels.xtl"
+          },
+          {
+            "text": "Rust simulator",
+            "sub": "an X_eTaL extension"
+          },
+          {
+            "text": "WebAssembly",
+            "sub": "the same crate, in the browser"
+          },
+          {
+            "text": "three.js page",
+            "sub": "draws the timeline"
+          }
+        ]
+      }
+    },
+    {
+      "id": "libraries",
+      "seconds": 17.2,
+      "heading": "The libraries",
+      "narration": "A few libraries do the heavy lifting. One finds collisions between solid shapes. Others save and load the state as plain text data. In {X_eTaL|@xtl}, three libraries sit on top. One is the facade, one is the planner, and one describes the models.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          3
+        ],
+        "items": [
+          {
+            "text": "parry3d",
+            "sub": "collision between solids"
+          },
+          {
+            "text": "serde, serde_json, toml",
+            "sub": "the state as JSON; parts and circuits as TOML"
+          },
+          {
+            "text": "Cell.xtl (ce:)",
+            "sub": "the facade: parse, run, state, scene"
+          },
+          {
+            "text": "CellPlan.xtl (cp:), CellModels.xtl (cm:)",
+            "sub": "the planner; the models, built through Blender"
+          }
+        ]
+      }
+    },
+    {
+      "id": "approach",
+      "seconds": 19.1,
+      "heading": "The approach",
+      "narration": "The cell runs one command at a time. A program sends each one, or an agent does. The agent uses the Model Context Protocol, {MCP|@mcp}. Every outcome says what was done, or why it was refused. The same program always gives the same state, to the microsecond.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "One command at a time",
+            "sub": "text or JSON, checked against one table"
+          },
+          {
+            "text": "A program or an agent",
+            "sub": "the live page, X_eTaL, or MCP (Model Context Protocol) tools"
+          },
+          {
+            "text": "Each outcome reported",
+            "sub": "ok, refused and why, or stopped: what touched what"
+          },
+          {
+            "text": "Deterministic",
+            "sub": "the same program, the same state"
+          }
+        ]
+      }
+    },
+    {
+      "id": "components",
+      "seconds": 19.9,
+      "heading": "The components",
+      "narration": "The bench has one arm with six joints, and a rack of seven tools. A turntable carries the vise and two pincers. Stations hold an iron that feeds its own {solder|sodder}, and a welder. Each part kind is a small data file, with its pins and grasp points.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "One six-axis arm",
+            "sub": "seven tools in a rack"
+          },
+          {
+            "text": "The turntable",
+            "sub": "a vise and two pincers; it turns, tilts and presents"
+          },
+          {
+            "text": "Tool stations",
+            "sub": "an iron with a solder feeder; a welder"
+          },
+          {
+            "text": "Trays and a microscope",
+            "sub": "parts to pick; markings to read"
+          },
+          {
+            "text": "A parts library",
+            "sub": "one TOML file a kind: body, pins, grasp frames, heat data"
+          }
+        ]
+      }
+    },
+    {
+      "id": "code-facade",
+      "seconds": 18.7,
+      "heading": "Driving the cell from X_eTaL",
+      "narration": "In {X_eTaL|@xtl}, the cell is a library. Each of its functions is bound by one line, its type written beside it. A program then runs a block of commands, and gets back what each one did. The commands are a small language of their own. Pinch, touch, and feed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"ce:\" u_se< \"Cell\""
+          },
+          {
+            "xtl": "\"p_arse : text -> text\"         ffi:b_ind< \"cell/parse\""
+          },
+          {
+            "xtl": "\"r_un : text -> text\"           ffi:b_ind< \"cell/run\""
+          },
+          {
+            "xtl": "ce:r_un \"move A to=0,0,20 rpy=180,0,0\\nlift A mm=30\""
+          },
+          {
+            "code": "pinch P1 on=R1.1 at=6",
+            "label": "commands"
+          },
+          {
+            "code": "present U1.3+R1.1 at=S1"
+          },
+          {
+            "code": "touch S1 at=U1.3+R1.1 dwell=2"
+          },
+          {
+            "code": "feed S1 mm=2 rate=1"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "algo-motion",
+      "seconds": 33.4,
+      "heading": "Algorithms: motion, contact and heat",
+      "narration": "The arm has six joints. Its pose is solved in {closed|closed} form, every solution, and the one nearest the current pose is chosen. Each move speeds up, cruises, and slows down, with every joint arriving together. Along the way, contact is checked every fifth of a millimeter. Heat is a network. Each body, and each millimeter of {lead|leed}, holds heat and passes it on, in steps of a millisecond. {Solder|Sodder} melts, wets each side, and freezes, good or not.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2,
+          3,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Kinematics",
+            "sub": "six axes; inverse kinematics in closed form, the nearest solution"
+          },
+          {
+            "text": "Motion",
+            "sub": "trapezoidal profiles, every joint arriving together"
+          },
+          {
+            "text": "Collision",
+            "sub": "checked every 0.2 mm: capsules, boxes, cylinders; a stop at contact"
+          },
+          {
+            "text": "Heat",
+            "sub": "a thermal network: bodies and 1 mm lead segments, explicit 1 ms steps"
+          },
+          {
+            "text": "Solder",
+            "sub": "melts, wets, freezes: good, cold, disturbed, starved, blob, bridged"
+          }
+        ]
+      }
+    },
+    {
+      "id": "algo-circuit",
+      "seconds": 27.8,
+      "heading": "Algorithms: the circuit and the planner",
+      "narration": "Powered on, the circuit is solved as a network of nodes. Capacitors are stepped through time. The transistors and the lights are solved by repeated refinement, with the step cut short at each switching edge. The planner places parts by arrays, and orders the joints one side at a time. Then it searches. Each step has several candidates, tried side by side on copies of the cell. The first that works is kept.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        "items": [
+          {
+            "text": "The circuit",
+            "sub": "modified nodal analysis; backward Euler; damped Newton (Ebers-Moll); the step halved at an edge"
+          },
+          {
+            "text": "Placement as arrays",
+            "sub": "directions fanned out; the clearance between parts; the order of the joins"
+          },
+          {
+            "text": "Planning by search",
+            "sub": "candidates tried side by side on copies; the first taken kept"
+          }
+        ]
+      }
+    },
+    {
+      "id": "code-planner",
+      "seconds": 12.7,
+      "heading": "The planner, in X_eTaL",
+      "narration": "Here is the planner, as written. Clearance finds the distance between every pair of parts at once, with a table. It leaves out each part paired with itself, and keeps the smallest. There is no loop.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "l:c_learance := { (tips, dirs) out ->"
+          },
+          {
+            "xtl": "  c := 2 1 t_ranspose tips + out * dirs"
+          },
+          {
+            "xtl": "  x := 1 s_elect c"
+          },
+          {
+            "xtl": "  y := 2 s_elect c"
+          },
+          {
+            "xtl": "  d := s_qrt ((x '- t_able x) ^ 2) + (y '- t_able y) ^ 2"
+          },
+          {
+            "xtl": "  n := t_ally x"
+          },
+          {
+            "xtl": "  same := (r_ange n) '= t_able r_ange n"
+          },
+          {
+            "xtl": "  'm_in r_/ r_avel d + 1000.0 * f_loat same"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "code-search",
+      "seconds": 16.4,
+      "heading": "Order and search, in X_eTaL",
+      "narration": "Order is two lines. It grades the joins by side, then by pin. And here is the search. The candidates are joined into one block, and the simulator tries them side by side. If there are none, the planner says so, with a guard.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "l:o_rder := { (tips, pins) z ->"
+          },
+          {
+            "xtl": "  side := (1 s_elect 2 1 t_ranspose tips) > 0"
+          },
+          {
+            "xtl": "  g_rade (1000 * n_ot side) + pins"
+          },
+          {
+            "xtl": "}"
+          },
+          {
+            "xtl": "h:t_ry := { cs ->"
+          },
+          {
+            "xtl": "  0 = t_ally cs ? \"#!none\\n\""
+          },
+          {
+            "xtl": "  ce:t_ryFirst h:c_oncat '{ x -> e_nclose (d_isclose x) c_at \"#!next\\n\" } e_ach cs"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "code-models",
+      "seconds": 12.7,
+      "heading": "The models, in X_eTaL",
+      "narration": "The models are {X_eTaL|@xtl} too. This function gives a resistor its color bands, from its value. Two digits, a power of ten, and gold.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "l:b_ands := { ohms ->"
+          },
+          {
+            "xtl": "  e := (f_loor 0.000000001 + (l_og f_loat ohms) / l_og 10.0) - 1"
+          },
+          {
+            "xtl": "  d := f_loor 0.5 + (f_loat ohms) / e_xp (f_loat e) * l_og 10"
+          },
+          {
+            "xtl": "  4 3 r_eshape ((1 + f_loor d / 10) s_elect l:digits) c_at ((1 + d m_od 10) s_elect l:digits) c_at ((1 + e) s_elect l:digits) c_at l:gold"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rendering",
+      "seconds": 15,
+      "heading": "Rendering",
+      "narration": "Every model is described in {X_eTaL|@xtl}, and Blender builds it. The page draws the cell with WebGL, and checks the drawing against the simulator. The same timeline can also go to Blender, for a ray traced render on a farm.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Models in X_eTaL",
+            "sub": "CellModels.xtl; Blender builds each .glb and its rig"
+          },
+          {
+            "text": "The live page",
+            "sub": "three.js, WebGL (an SVG fallback without a GPU); the drawing checked to 0.01 mm"
+          },
+          {
+            "text": "Render bundles",
+            "sub": "the timeline for Blender Cycles, on a render farm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "other",
+      "seconds": 26.6,
+      "heading": "And more: instruments, vision, agents",
+      "narration": "There is more on the bench. A tester measures each part before it is placed. The microscope makes out the markings. Powered on, a meter and a scope measure the work. Cameras look across the work, and a stereo pair gives depth. Two lenses see a point, and its distance is worked out from both pictures. An agent can use it all, through the Model Context Protocol, {MCP|@mcp}.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2,
+          3,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "A component tester",
+            "sub": "each part measured, and named from its readings"
+          },
+          {
+            "text": "The microscope",
+            "sub": "reads markings"
+          },
+          {
+            "text": "Power on and measure",
+            "sub": "an ohmmeter, a voltmeter, a scope, a generator"
+          },
+          {
+            "text": "Stereo vision",
+            "sub": "cameras, and a stereo pair 40 mm apart: depth, for AI agents"
+          },
+          {
+            "text": "MCP (Model Context Protocol)",
+            "sub": "every command, instrument and camera a tool for an agent"
+          }
+        ]
       }
     },
     {

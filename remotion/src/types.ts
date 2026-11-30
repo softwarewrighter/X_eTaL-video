@@ -54,6 +54,7 @@ export type Lesson = {
   demo?: { repo: string; slug: string } | { url: string; start?: string; ready?: string };
   kind?: "lesson" | "story";
   brand?: string;
+  palette?: string;
   scenes: Scene[];
 };
 

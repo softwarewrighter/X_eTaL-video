@@ -7,22 +7,23 @@
   "scenes": [
     {
       "id": "intro",
-      "narration": "A simulated robot cell builds a two transistor multivibrator. It plays at thirty two times speed.",
+      "narration": "A simulated robot cell builds a circuit of two blinking {LEDs|el, ee, dees}. It plays at thirty two times speed.",
       "seconds": 8.5,
       "sentences": [
         {
-          "text": "A simulated robot cell builds a two transistor multivibrator.",
-          "heard": "A simulated robot cell builds a two-transistor multivibrator.",
-          "sent": "A simulated robot cell builds a two transistor multivibrator.",
+          "text": "A simulated robot cell builds a circuit of two blinking LEDs.",
+          "heard": "A simulated robot cell builds a circuit of two blinking LEDs.",
+          "sent": "A simulated robot cell builds a circuit of two blinking el, ee, dees.",
+          "spoken": "A simulated robot cell builds a circuit of two blinking el, ee, dees.",
           "start": 0.4,
-          "end": 4.638
+          "end": 4.31
         },
         {
           "text": "It plays at thirty two times speed.",
           "heard": "It plays at 32 times speed.",
           "sent": "It plays at thirty two times speed.",
-          "start": 4.988,
-          "end": 7.11
+          "start": 4.66,
+          "end": 6.782
         }
       ]
     },
@@ -155,6 +156,520 @@
           "unverified": true,
           "start": 3.1,
           "end": 4.774
+        }
+      ]
+    },
+    {
+      "id": "layers",
+      "narration": "The cell is a simulator, written in Rust. {X_eTaL|@xtl} drives it through an extension, so a program calls the cell like any library. The same code is built for the browser, as WebAssembly. The page draws what the simulator says.",
+      "seconds": 16.3,
+      "sentences": [
+        {
+          "text": "The cell is a simulator, written in Rust.",
+          "heard": "The cell is a simulator. Written in Rust.",
+          "sent": "The cell is a simulator, written in Rust.",
+          "start": 0.4,
+          "end": 3.495
+        },
+        {
+          "text": "X_eTaL drives it through an extension, so a program calls the cell like any library.",
+          "heard": "drives it through an extension, so a program calls the cell like any library.",
+          "sent": "xtl drives it through an extension, so a program calls the cell like any library.",
+          "spoken": "@xtl drives it through an extension, so a program calls the cell like any library.",
+          "unverified": true,
+          "start": 3.845,
+          "end": 8.885
+        },
+        {
+          "text": "The same code is built for the browser, as WebAssembly.",
+          "heard": "The same code is built for the browser as WebAssembly.",
+          "sent": "The same code is built for the browser, as WebAssembly.",
+          "start": 9.235,
+          "end": 12.771
+        },
+        {
+          "text": "The page draws what the simulator says.",
+          "heard": "The page draws what the simulator says.",
+          "sent": "The page draws what the simulator says.",
+          "start": 13.121,
+          "end": 15.527
+        }
+      ]
+    },
+    {
+      "id": "libraries",
+      "narration": "A few libraries do the heavy lifting. One finds collisions between solid shapes. Others save and load the state as plain text data. In {X_eTaL|@xtl}, three libraries sit on top. One is the facade, one is the planner, and one describes the models.",
+      "seconds": 17.2,
+      "sentences": [
+        {
+          "text": "A few libraries do the heavy lifting.",
+          "heard": "A few libraries do the heavy lifting.",
+          "sent": "A few libraries do the heavy lifting.",
+          "start": 0.4,
+          "end": 2.343
+        },
+        {
+          "text": "One finds collisions between solid shapes.",
+          "heard": "One finds collisions between solid shapes.",
+          "sent": "One finds collisions between solid shapes.",
+          "start": 2.693,
+          "end": 5.296
+        },
+        {
+          "text": "Others save and load the state as plain text data.",
+          "heard": "Others save and load the state as plain text data.",
+          "sent": "Others save and load the state as plain text data.",
+          "start": 5.646,
+          "end": 8.432
+        },
+        {
+          "text": "In X_eTaL, three libraries sit on top.",
+          "heard": "and xtl. Three libraries sit on top.",
+          "sent": "In xtl, three libraries sit on top.",
+          "spoken": "In @xtl, three libraries sit on top.",
+          "unverified": true,
+          "start": 8.782,
+          "end": 12.305
+        },
+        {
+          "text": "One is the facade, one is the planner, and one describes the models.",
+          "heard": "One is the facade, one is the planner, and one describes the models.",
+          "sent": "One is the facade, one is the planner, and one describes the models.",
+          "start": 12.655,
+          "end": 16.496
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "narration": "The cell runs one command at a time. A program sends each one, or an agent does. The agent uses the Model Context Protocol, {MCP|@mcp}. Every outcome says what was done, or why it was refused. The same program always gives the same state, to the microsecond.",
+      "seconds": 19.1,
+      "sentences": [
+        {
+          "text": "The cell runs one command at a time.",
+          "heard": "The cell runs one command at a time.",
+          "sent": "The cell runs one command at a time.",
+          "start": 0.4,
+          "end": 2.338
+        },
+        {
+          "text": "A program sends each one, or an agent does.",
+          "heard": "A program sends each one, or an agent does.",
+          "sent": "A program sends each one, or an agent does.",
+          "start": 2.688,
+          "end": 5.975
+        },
+        {
+          "text": "The agent uses the Model Context Protocol, MCP.",
+          "heard": "The agent uses the Model Context Protocol, MCP.",
+          "sent": "The agent uses the Model Context Protocol, mcp.",
+          "spoken": "The agent uses the Model Context Protocol, @mcp.",
+          "start": 6.325,
+          "end": 10.406
+        },
+        {
+          "text": "Every outcome says what was done, or why it was refused.",
+          "heard": "Every outcome says what was done or why it was refused.",
+          "sent": "Every outcome says what was done, or why it was refused.",
+          "start": 10.756,
+          "end": 14.098
+        },
+        {
+          "text": "The same program always gives the same state, to the microsecond.",
+          "heard": "The same program always gives the same state to the microsecond.",
+          "sent": "The same program always gives the same state, to the microsecond.",
+          "start": 14.448,
+          "end": 18.305
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "narration": "The bench has one arm with six joints, and a rack of seven tools. A turntable carries the vise and two pincers. Stations hold an iron that feeds its own {solder|sodder}, and a welder. Each part kind is a small data file, with its pins and grasp points.",
+      "seconds": 19.9,
+      "sentences": [
+        {
+          "text": "The bench has one arm with six joints, and a rack of seven tools.",
+          "heard": "The bench has one arm with six joints and a rack of seven tools.",
+          "sent": "The bench has one arm with six joints, and a rack of seven tools.",
+          "start": 0.4,
+          "end": 5.533
+        },
+        {
+          "text": "A turntable carries the vise and two pincers.",
+          "heard": "A turntable carries the vice and two pincers.",
+          "sent": "A turntable carries the vise and two pincers.",
+          "unverified": true,
+          "start": 5.883,
+          "end": 8.233
+        },
+        {
+          "text": "Stations hold an iron that feeds its own solder, and a welder.",
+          "heard": "Stations hold an iron that feeds its own solder and a welder.",
+          "sent": "Stations hold an iron that feeds its own sodder, and a welder.",
+          "spoken": "Stations hold an iron that feeds its own sodder, and a welder.",
+          "start": 8.583,
+          "end": 13.378
+        },
+        {
+          "text": "Each part kind is a small data file, with its pins and grasp points.",
+          "heard": "Each part kind is a small data file with its pins and grass points.",
+          "sent": "Each part kind is a small data file, with its pins and grasp points.",
+          "unverified": true,
+          "start": 13.728,
+          "end": 19.198
+        }
+      ]
+    },
+    {
+      "id": "code-facade",
+      "narration": "In {X_eTaL|@xtl}, the cell is a library. Each of its functions is bound by one line, its type written beside it. A program then runs a block of commands, and gets back what each one did. The commands are a small language of their own. Pinch, touch, and feed.",
+      "seconds": 18.7,
+      "sentences": [
+        {
+          "text": "In X_eTaL, the cell is a library.",
+          "heard": "in XTL. The cell is a library.",
+          "sent": "In xtl, the cell is a library.",
+          "spoken": "In @xtl, the cell is a library.",
+          "start": 0.4,
+          "end": 3.458
+        },
+        {
+          "text": "Each of its functions is bound by one line, its type written beside it.",
+          "heard": "Each of its functions is bound by one line, its type written beside it.",
+          "sent": "Each of its functions is bound by one line, its type written beside it.",
+          "start": 3.808,
+          "end": 7.778
+        },
+        {
+          "text": "A program then runs a block of commands, and gets back what each one did.",
+          "heard": "A program then runs a block of commands and gets back what each one did.",
+          "sent": "A program then runs a block of commands, and gets back what each one did.",
+          "start": 8.128,
+          "end": 12.69
+        },
+        {
+          "text": "The commands are a small language of their own.",
+          "heard": "The commands are a small language of their own.",
+          "sent": "The commands are a small language of their own.",
+          "start": 13.04,
+          "end": 15.494
+        },
+        {
+          "text": "Pinch, touch, and feed.",
+          "heard": "pinch, touch, and feed.",
+          "sent": "Pinch, touch, and feed.",
+          "start": 15.844,
+          "end": 17.902
+        }
+      ]
+    },
+    {
+      "id": "algo-motion",
+      "narration": "The arm has six joints. Its pose is solved in {closed|closed} form, every solution, and the one nearest the current pose is chosen. Each move speeds up, cruises, and slows down, with every joint arriving together. Along the way, contact is checked every fifth of a millimeter. Heat is a network. Each body, and each millimeter of {lead|leed}, holds heat and passes it on, in steps of a millisecond. {Solder|Sodder} melts, wets each side, and freezes, good or not.",
+      "seconds": 33.4,
+      "sentences": [
+        {
+          "text": "The arm has six joints.",
+          "heard": "The arm has six joints.",
+          "sent": "The arm has six joints.",
+          "start": 0.4,
+          "end": 1.921
+        },
+        {
+          "text": "Its pose is solved in closed form, every solution, and the one nearest the current pose is chosen.",
+          "heard": "Its pose is solved in closed form, every solution, and the one nearest the current pose is chosen.",
+          "sent": "Its pose is solved in closed form, every solution, and the one nearest the current pose is chosen.",
+          "start": 2.271,
+          "end": 9.21
+        },
+        {
+          "text": "Each move speeds up, cruises, and slows down, with every joint arriving together.",
+          "heard": "Each move speeds up, cruises, and slows down, with every joint arriving together.",
+          "sent": "Each move speeds up, cruises, and slows down, with every joint arriving together.",
+          "start": 9.56,
+          "end": 15.405
+        },
+        {
+          "text": "Along the way, contact is checked every fifth of a millimeter.",
+          "heard": "Along the way, contact is checked every fifth of a millimeter.",
+          "sent": "Along the way, contact is checked every fifth of a millimeter.",
+          "start": 15.755,
+          "end": 19.07
+        },
+        {
+          "text": "Heat is a network.",
+          "heard": "heat is a network.",
+          "sent": "Heat is a network.",
+          "start": 19.42,
+          "end": 21.227
+        },
+        {
+          "text": "Each body, and each millimeter of lead, holds heat and passes it on, in steps of a millisecond.",
+          "heard": "Each body and each millimeter of lead holds heat and passes it on in steps of a millisecond",
+          "sent": "Each body, and each millimeter of leed, holds heat and passes it on, in steps of a millisecond.",
+          "spoken": "Each body, and each millimeter of leed, holds heat and passes it on, in steps of a millisecond.",
+          "start": 21.577,
+          "end": 28.925
+        },
+        {
+          "text": "Solder melts, wets each side, and freezes, good or not.",
+          "heard": "Sutter melts, wets each side, and freezes. Good or not?",
+          "sent": "Sodder melts, wets each side, and freezes, good or not.",
+          "spoken": "Sodder melts, wets each side, and freezes, good or not.",
+          "unverified": true,
+          "start": 29.275,
+          "end": 32.603
+        }
+      ]
+    },
+    {
+      "id": "algo-circuit",
+      "narration": "Powered on, the circuit is solved as a network of nodes. Capacitors are stepped through time. The transistors and the lights are solved by repeated refinement, with the step cut short at each switching edge. The planner places parts by arrays, and orders the joints one side at a time. Then it searches. Each step has several candidates, tried side by side on copies of the cell. The first that works is kept.",
+      "seconds": 27.8,
+      "sentences": [
+        {
+          "text": "Powered on, the circuit is solved as a network of nodes.",
+          "heard": "Powered on, the circuit is solved as a network of nodes.",
+          "sent": "Powered on, the circuit is solved as a network of nodes.",
+          "start": 0.4,
+          "end": 4.022
+        },
+        {
+          "text": "Capacitors are stepped through time.",
+          "heard": "Capacitors are stepped through time.",
+          "sent": "Capacitors are stepped through time.",
+          "start": 4.372,
+          "end": 5.857
+        },
+        {
+          "text": "The transistors and the lights are solved by repeated refinement, with the step cut short at each switching edge.",
+          "heard": "The transistors and the lights are solved by repeated refinement, with the step cut short at each switching edge.",
+          "sent": "The transistors and the lights are solved by repeated refinement, with the step cut short at each switching edge.",
+          "start": 6.207,
+          "end": 12.658
+        },
+        {
+          "text": "The planner places parts by arrays, and orders the joints one side at a time.",
+          "heard": "The planner places parts by arrays and orders the joints one side at a time.",
+          "sent": "The planner places parts by arrays, and orders the joints one side at a time.",
+          "start": 13.008,
+          "end": 18.382
+        },
+        {
+          "text": "Then it searches.",
+          "heard": "Then it searches.",
+          "sent": "Then it searches.",
+          "start": 18.732,
+          "end": 19.956
+        },
+        {
+          "text": "Each step has several candidates, tried side by side on copies of the cell.",
+          "heard": "Each step has several candidates tried side by side on copies of the cell.",
+          "sent": "Each step has several candidates, tried side by side on copies of the cell.",
+          "start": 20.306,
+          "end": 24.676
+        },
+        {
+          "text": "The first that works is kept.",
+          "heard": "The first that works is kept.",
+          "sent": "The first that works is kept.",
+          "start": 25.026,
+          "end": 27.1
+        }
+      ]
+    },
+    {
+      "id": "code-planner",
+      "narration": "Here is the planner, as written. Clearance finds the distance between every pair of parts at once, with a table. It leaves out each part paired with itself, and keeps the smallest. There is no loop.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "Here is the planner, as written.",
+          "heard": "Here's the planner, as written.",
+          "sent": "Here is the planner, as written.",
+          "start": 0.4,
+          "end": 2.205
+        },
+        {
+          "text": "Clearance finds the distance between every pair of parts at once, with a table.",
+          "heard": "Clearance finds the distance between every pair of parts at once with a table.",
+          "sent": "Clearance finds the distance between every pair of parts at once, with a table.",
+          "start": 2.555,
+          "end": 6.682
+        },
+        {
+          "text": "It leaves out each part paired with itself, and keeps the smallest.",
+          "heard": "It leaves out each part paired with itself and keeps the smallest.",
+          "sent": "It leaves out each part paired with itself, and keeps the smallest.",
+          "start": 7.032,
+          "end": 10.883
+        },
+        {
+          "text": "There is no loop.",
+          "heard": "There's no loop.",
+          "sent": "There is no loop.",
+          "start": 11.233,
+          "end": 11.986
+        }
+      ]
+    },
+    {
+      "id": "code-search",
+      "narration": "Order is two lines. It grades the joins by side, then by pin. And here is the search. The candidates are joined into one block, and the simulator tries them side by side. If there are none, the planner says so, with a guard.",
+      "seconds": 16.4,
+      "sentences": [
+        {
+          "text": "Order is two lines.",
+          "heard": "Order is two lines.",
+          "sent": "Order is two lines.",
+          "start": 0.4,
+          "end": 2.307
+        },
+        {
+          "text": "It grades the joins by side, then by pin.",
+          "heard": "It grades the joins by side, then by pin.",
+          "sent": "It grades the joins by side, then by pin.",
+          "start": 2.657,
+          "end": 5.497
+        },
+        {
+          "text": "And here is the search.",
+          "heard": "And here is the search.",
+          "sent": "And here is the search.",
+          "start": 5.847,
+          "end": 7.122
+        },
+        {
+          "text": "The candidates are joined into one block, and the simulator tries them side by side.",
+          "heard": "The candidates are joined into one block, and the simulator tries them side by side.",
+          "sent": "The candidates are joined into one block, and the simulator tries them side by side.",
+          "start": 7.472,
+          "end": 12.675
+        },
+        {
+          "text": "If there are none, the planner says so, with a guard.",
+          "heard": "If there are none, the planner says so with a guard.",
+          "sent": "If there are none, the planner says so, with a guard.",
+          "start": 13.025,
+          "end": 15.624
+        }
+      ]
+    },
+    {
+      "id": "code-models",
+      "narration": "The models are {X_eTaL|@xtl} too. This function gives a resistor its color bands, from its value. Two digits, a power of ten, and gold.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "The models are X_eTaL too.",
+          "heard": "The models are XTL-2.",
+          "sent": "The models are xtl too.",
+          "spoken": "The models are @xtl too.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 3.35
+        },
+        {
+          "text": "This function gives a resistor its color bands, from its value.",
+          "heard": "This function gives the resistor its color bands from its value.",
+          "sent": "This function gives a resistor its color bands, from its value.",
+          "unverified": true,
+          "start": 3.7,
+          "end": 8.187
+        },
+        {
+          "text": "Two digits, a power of ten, and gold.",
+          "heard": "Two digits, a power of ten, and gold.",
+          "sent": "Two digits, a power of ten, and gold.",
+          "start": 8.537,
+          "end": 11.987
+        }
+      ]
+    },
+    {
+      "id": "rendering",
+      "narration": "Every model is described in {X_eTaL|@xtl}, and Blender builds it. The page draws the cell with WebGL, and checks the drawing against the simulator. The same timeline can also go to Blender, for a ray traced render on a farm.",
+      "seconds": 15.0,
+      "sentences": [
+        {
+          "text": "Every model is described in X_eTaL, and Blender builds it.",
+          "heard": "Every model is described in XTL, and Blender builds it.",
+          "sent": "Every model is described in xtl, and Blender builds it.",
+          "spoken": "Every model is described in @xtl, and Blender builds it.",
+          "start": 0.4,
+          "end": 4.467
+        },
+        {
+          "text": "The page draws the cell with WebGL, and checks the drawing against the simulator.",
+          "heard": "The page draws the cell with WebGL and checks the drawing against the simulator.",
+          "sent": "The page draws the cell with WebGL, and checks the drawing against the simulator.",
+          "start": 4.817,
+          "end": 9.152
+        },
+        {
+          "text": "The same timeline can also go to Blender, for a ray traced render on a farm.",
+          "heard": "The same timeline can also go to Blender for a ray traced render on a farm.",
+          "sent": "The same timeline can also go to Blender, for a ray traced render on a farm.",
+          "start": 9.502,
+          "end": 14.284
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "narration": "There is more on the bench. A tester measures each part before it is placed. The microscope makes out the markings. Powered on, a meter and a scope measure the work. Cameras look across the work, and a stereo pair gives depth. Two lenses see a point, and its distance is worked out from both pictures. An agent can use it all, through the Model Context Protocol, {MCP|@mcp}.",
+      "seconds": 26.6,
+      "sentences": [
+        {
+          "text": "There is more on the bench.",
+          "heard": "There is more on the bench.",
+          "sent": "There is more on the bench.",
+          "start": 0.4,
+          "end": 1.44
+        },
+        {
+          "text": "A tester measures each part before it is placed.",
+          "heard": "A tester measures each part before it is placed.",
+          "sent": "A tester measures each part before it is placed.",
+          "start": 1.79,
+          "end": 4.395
+        },
+        {
+          "text": "The microscope makes out the markings.",
+          "heard": "The microscope makes out the markings.",
+          "sent": "The microscope makes out the markings.",
+          "start": 4.745,
+          "end": 6.771
+        },
+        {
+          "text": "Powered on, a meter and a scope measure the work.",
+          "heard": "powered on a meter and a scope. Measure the work.",
+          "sent": "Powered on, a meter and a scope measure the work.",
+          "start": 7.121,
+          "end": 11.231
+        },
+        {
+          "text": "Cameras look across the work, and a stereo pair gives depth.",
+          "heard": "Cameras look across the work, and a stereo pair gives depth.",
+          "sent": "Cameras look across the work, and a stereo pair gives depth.",
+          "start": 11.581,
+          "end": 15.255
+        },
+        {
+          "text": "Two lenses see a point, and its distance is worked out from both pictures.",
+          "heard": "Two lenses see a point and its distance is worked out from both pictures.",
+          "sent": "Two lenses see a point, and its distance is worked out from both pictures.",
+          "start": 15.605,
+          "end": 19.913
+        },
+        {
+          "text": "An agent can use it all, through the Model Context Protocol, MCP.",
+          "heard": "An agent can use it all through the Model Context Protocol, MCP.",
+          "sent": "An agent can use it all, through the Model Context Protocol, mcp.",
+          "spoken": "An agent can use it all, through the Model Context Protocol, @mcp.",
+          "start": 20.263,
+          "end": 25.829
         }
       ]
     }

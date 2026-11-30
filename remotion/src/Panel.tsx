@@ -27,7 +27,7 @@ type Props = {
   rendered: Record<string, string>;
 };
 
-const glow = "rgba(88, 166, 255, 0.18)";
+
 const syntaxCss = Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} { color: ${color}; }`).join("\n");
 const LEFT = 120;
 const WIDTH = 1920 - 2 * LEFT;
@@ -70,9 +70,9 @@ export const Panel: React.FC<Props> = ({ panel, media, heading, brand, show, loc
             style={{
               height: tall,
               borderRadius: 10,
-              background: made ? `rgba(88, 166, 255, ${0.2 * t})` : theme.panel,
+              background: made ? `rgba(${theme.accentRgb[0]}, ${theme.accentRgb[1]}, ${theme.accentRgb[2]}, ${0.2 * t})` : theme.panel,
               border: `2px solid ${hot ? theme.hot : made ? theme.accent : theme.rule}`,
-              boxShadow: hot ? "0 0 30px rgba(255,255,255,0.45)" : `0 0 24px ${glow}`,
+              boxShadow: hot ? "0 0 30px rgba(255,255,255,0.45)" : `0 0 24px ${theme.glow}`,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -91,7 +91,7 @@ export const Panel: React.FC<Props> = ({ panel, media, heading, brand, show, loc
   );
 
   return (
-    <AbsoluteFill style={{ background: `radial-gradient(ellipse at 20% 0%, #1b2a44 0%, ${theme.bg} 60%)`, fontFamily: theme.text }}>
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse at 20% 0%, ${theme.tint} 0%, ${theme.bg} 60%)`, fontFamily: theme.text }}>
       <style>{syntaxCss}</style>
       <AbsoluteFill
         style={{
@@ -107,7 +107,7 @@ export const Panel: React.FC<Props> = ({ panel, media, heading, brand, show, loc
       </div>
 
       {panel.type === "code" ? (
-        <div style={{ position: "absolute", left: LEFT, right: LEFT, top: 330, background: theme.panel, borderRadius: 14, padding: "30px 0", boxShadow: `0 0 50px ${glow}`, opacity: show }}>
+        <div style={{ position: "absolute", left: LEFT, right: LEFT, top: 330, background: theme.panel, borderRadius: 14, padding: "30px 0", boxShadow: `0 0 50px ${theme.glow}`, opacity: show }}>
           {lines.map((l, j) => {
             const on = inFocus(j);
             const xtl = "xtl" in l;
@@ -124,7 +124,7 @@ export const Panel: React.FC<Props> = ({ panel, media, heading, brand, show, loc
                   padding: box ? "10px 0" : undefined,
                   paddingLeft: 34,
                   borderLeft: `8px solid ${on && focus.length ? theme.hot : on ? theme.accent : "transparent"}`,
-                  background: on && focus.length ? "rgba(88, 166, 255, 0.10)" : undefined,
+                  background: on && focus.length ? theme.focus : undefined,
                   opacity: r(j) * (on ? 1 : 0.3),
                   transform: `translateX(${30 * (1 - r(j))}px)`,
                 }}

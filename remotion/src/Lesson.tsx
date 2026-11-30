@@ -1,7 +1,7 @@
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, OffthreadVideo, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Boards } from "./Boards";
-import { theme } from "./theme";
+import { applyPalette, theme } from "./theme";
 import { LessonProps, Line } from "./types";
 
 // One lesson, any size. This component decides where things go; when,
@@ -30,6 +30,7 @@ const syntaxCss = Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} {
 const AREAS = { landscape: [1720, 700], portrait: [940, 1480] } as const;
 
 export const Lesson: React.FC<LessonProps> = ({ lesson, timing, frames, data, captures, rendered, voice }) => {
+  applyPalette(lesson.palette);
   const frame = Math.min(useCurrentFrame(), timing.total - 1);
   const { width, height } = useVideoConfig();
   const tall = height > width;

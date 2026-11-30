@@ -17,7 +17,7 @@ type Props = {
   rendered: Record<string, string>;
 };
 
-const glow = "rgba(88, 166, 255, 0.18)";
+
 // X_eTaL's colors for rendered source (as Lesson.tsx).
 const syntaxCss = Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} { color: ${color}; }`).join("\n");
 
@@ -37,7 +37,7 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(ellipse at 20% 0%, #1b2a44 0%, ${theme.bg} 60%)`,
+        background: `radial-gradient(ellipse at 20% 0%, ${theme.tint} 0%, ${theme.bg} 60%)`,
         fontFamily: theme.text,
       }}
     >
@@ -67,7 +67,7 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
                 borderLeft: `6px solid ${marked(j) ? theme.hot : theme.accent}`,
                 borderRadius: 10,
                 padding: "22px 28px",
-                boxShadow: `0 0 40px ${glow}`,
+                boxShadow: `0 0 40px ${theme.glow}`,
                 gridColumn: slide.items.length % 2 === 1 && j === slide.items.length - 1 ? "1 / span 2" : undefined,
               }}
             >
@@ -88,7 +88,7 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
             return (
               <div key={j} style={{ ...enter(j), position: "absolute", left: `${100 * x}%`, top: 0, width: 230, marginLeft: -115, textAlign: "center" }}>
                 <div style={{ color: marked(j) ? theme.hot : theme.accent, fontSize: marked(j) ? 52 : 44, fontWeight: 700, height: 100, display: "flex", alignItems: "flex-end", justifyContent: "center" }}>{it.year}</div>
-                <div style={{ margin: "30px auto 0", width: marked(j) ? 36 : 26, height: marked(j) ? 36 : 26, borderRadius: 18, background: marked(j) ? theme.hot : theme.accent, boxShadow: `0 0 24px ${marked(j) ? "rgba(255,255,255,0.6)" : glow}`, transform: `translateY(${marked(j) ? -5 : 0}px)` }} />
+                <div style={{ margin: "30px auto 0", width: marked(j) ? 36 : 26, height: marked(j) ? 36 : 26, borderRadius: 18, background: marked(j) ? theme.hot : theme.accent, boxShadow: `0 0 24px ${marked(j) ? "rgba(255,255,255,0.6)" : theme.glow}`, transform: `translateY(${marked(j) ? -5 : 0}px)` }} />
                 <div style={{ color: theme.ink, fontSize: 30, fontWeight: 700, marginTop: 34, lineHeight: 1.2 }}>{it.text}</div>
                 {it.sub ? <div style={{ color: theme.dim, fontSize: 24, marginTop: 10, lineHeight: 1.3 }}>{it.sub}</div> : null}
               </div>
@@ -102,7 +102,7 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
           {slide.items.map((it, j) => (
             <div key={j} style={{ display: "flex", alignItems: "center", flex: `${it.xtl ? 1.5 : 1} 1 0` }}>
               {j > 0 ? <div style={{ ...enter(j), color: theme.accent, fontSize: 64, fontWeight: 700, padding: "0 18px" }}>{"→"}</div> : null}
-              <div style={{ ...enter(j), flex: 1, alignSelf: "stretch", background: theme.panel, border: `2px solid ${marked(j) ? theme.hot : theme.rule}`, borderTop: `6px solid ${theme.accent}`, borderRadius: 12, padding: "24px 26px", boxShadow: `0 0 40px ${glow}` }}>
+              <div style={{ ...enter(j), flex: 1, alignSelf: "stretch", background: theme.panel, border: `2px solid ${marked(j) ? theme.hot : theme.rule}`, borderTop: `6px solid ${theme.accent}`, borderRadius: 12, padding: "24px 26px", boxShadow: `0 0 40px ${theme.glow}` }}>
                 <div style={{ color: theme.ink, fontSize: 38, fontWeight: 700 }}>{it.text}</div>
                 {it.sub ? <div style={{ color: theme.dim, fontSize: 26, marginTop: 10, lineHeight: 1.35 }}>{it.sub}</div> : null}
                 {code(it)}
@@ -113,7 +113,7 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
       ) : null}
 
       {slide.type === "table" ? (
-        <div style={{ position: "absolute", left: 120, right: 120, top: 330, background: theme.panel, borderRadius: 12, padding: "18px 36px", boxShadow: `0 0 40px ${glow}`, opacity: show }}>
+        <div style={{ position: "absolute", left: 120, right: 120, top: 330, background: theme.panel, borderRadius: 12, padding: "18px 36px", boxShadow: `0 0 40px ${theme.glow}`, opacity: show }}>
           <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 1fr", columnGap: 36, color: theme.dim, fontSize: 24, fontWeight: 700, letterSpacing: 2, padding: "12px 0", borderBottom: `2px solid ${theme.rule}` }}>
             <div>FROM</div>
             <div>TAKEN</div>

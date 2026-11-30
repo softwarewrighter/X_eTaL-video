@@ -20,6 +20,7 @@
     "stepFrames": { "description": "The frames a stepping board holds each step (15 if not given).", "type": "integer", "minimum": 1 },
     "kind": { "description": "'lesson' (the default: the Lesson composition, headings and lines over the schedule) or 'story' (the Story composition: full-frame pictures and recordings, a heading in the lower third, a title card and a closing segment), for a video that is not a lesson on X_eTaL.", "type": "string", "enum": ["lesson", "story"] },
     "brand": { "description": "A story's series name, shown on its title card (e.g. Throwback Thursday #15).", "type": "string", "minLength": 1 },
+    "palette": { "description": "The video's colors (remotion/src/theme.ts): blue (the default; the array languages series), copper (the assembly cell), green, violet. X_eTaL's syntax colors are the same in each.", "type": "string", "enum": ["blue", "copper", "green", "violet"] },
     "music": {
       "description": "A story's music, as in video-publishing: the track's start under the opening title, its end under the close, never under narration. The file is not tracked (an absolute path or one relative to the repository).",
       "type": "object",

@@ -13,6 +13,9 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-30
 
+- Lesson: cell-mv retitled "A robot cell builds two blinking LEDs"; slides on how the cell is built (layers, libraries, approach, components), the algorithms (motion, contact, heat, the circuit, the planner), real X_eTaL from the cell libraries drawn as rendered (the facade, cp:c_learance, cp:o_rder and h:t_ry, cm:b_ands, each checked against its source), rendering, and more: stereo vision and MCP (Model Context Protocol) for agents; MCP as a checked clip (Em, See, Pea); landscape, 5:44.
+- Feat: palettes for the Remotion videos (lesson.palette: blue, the default; copper for the cell; green; violet); the hard-coded blues moved into the theme.
+- Build: the review page's voice tests mark a rejected take and show the clip the narration uses.
 - Lesson: cell-mv: the assembly cell builds the two-transistor multivibrator at 32x, with a Remotion title and narration timed to the recording (7 stretches from the logged Play moment and the step list: tile and resistors, jumpers, transistors, left side, right side, battery and check); rendered landscape (1:43; sections to come). cell-run logs Play and the steps (run.json); produce skips the page recorder for a scene recorded by another recorder.
 
 ## 2026-11-29

@@ -76,8 +76,15 @@ const spells = Object.entries(spellAll).filter(([w]) => new RegExp(`\\b${w.toLow
     const file = `spell-${w.replace(/[^A-Za-z0-9]+/g, "-")}-${k}.wav`;
     const player = t.take && link(t.take, `words/${file}`) ? `<audio controls preload="none" src="words/${esc(file)}"></audio>` : `<span class="dim">(no take)</span>`;
     const ok = String(t.heard || "").toLowerCase().includes(String(e.expect || w).toLowerCase());
-    return `<tr><td>${k ? "" : `<b>${esc(w)}</b>`}</td><td class="sent">${esc(t.say)}</td><td>${player}</td><td class="heard${ok ? "" : " warn"}">${esc(t.heard || "")}</td></tr>`;
+    return `<tr><td>${k ? "" : `<b>${esc(w)}</b>`}</td><td class="sent">${esc(t.say)}</td><td>${player}</td><td class="heard${ok ? "" : " warn"}">${esc(t.heard || "")}${ok ? "" : ' <span class="dim">(rejected, not used)</span>'}</td></tr>`;
   }).join("");
+  // what the narration uses for this word: its clip (docs/voice-words.json), played here
+  const used = (byWord.get(w) || byWord.get(w.toLowerCase()) || []).find((x) => x.ok && x.use.startsWith("@"));
+  if (used) {
+    const name = used.use.slice(1), file = `words/${name}.wav`;
+    const player = link(join(wordDir, `${name}.wav`), file) ? `<audio controls preload="none" src="${esc(file)}"></audio>` : "";
+    return tries + `<tr><td></td><td class="sent"><b>used:</b> clip ${esc(used.use)}, sent "${esc(used.said || "")}"</td><td>${player}</td><td class="heard">${esc(used.heard || "")}</td></tr>`;
+  }
   return tries;
 }).join("");
 
