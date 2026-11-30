@@ -87,8 +87,7 @@ slides slug *ids:
 
 # Record one of the cell page's programs start to end at a menu speed, the camera gliding between clear vantage points: out/cell-PROGRAM/cell-PROGRAM-SPEEDx.mp4
 cell-run program speed="32":
-    scripts/cell-run.mjs "# The assembly cell (X_eTaL-extensions) running, recorded in real time as a person drives it (4x, Close up / Whole cell, drags, scrolls): just cell-live cell-555 [SECONDS]
-cell-live " "$2"
+    scripts/cell-run.mjs "$1" "$2"
 
 # The assembly cell (X_eTaL-extensions) running, recorded in real time as a person drives it (4x, Close up / Whole cell, drags, scrolls): just cell-live cell-555 [SECONDS]
 cell-live slug *secs:
