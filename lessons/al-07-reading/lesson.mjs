@@ -76,5 +76,5 @@ const scenes = [
 ];
 const { scenes: _, youtube, poster, ...h } = l;
 h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/minstrel-road.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
-const lesson = { ...h, slug: "al-07-reading", title: "Reading and writing X_eTaL", summary: "Array languages, episode 7: the X_eTaL syntax poster, panel by panel. Function or value, where a name came from, imports, definitions, applying or passing a function, axes, power, lambdas, system names, the guard, what you type for each, and trains; every sample drawn and run.", order: 106, brand: "Array Languages: episode 7", scenes };
+const lesson = { ...h, slug: "al-07-reading", title: "Reading and writing X_eTaL", summary: "Array languages, episode 7: the X_eTaL syntax poster, panel by panel. Function or value, where a name came from, imports, definitions, applying or passing a function, axes, power, lambdas, system names, the guard, what you type for each, and trains; every sample drawn and run.", order: 106, poster: 1080, youtube: "Ffj80qgA6WI", brand: "Array Languages: episode 7", scenes };
 writeFileSync("lessons/al-07-reading/lesson.json", JSON.stringify(lesson, null, 2) + "\n");
