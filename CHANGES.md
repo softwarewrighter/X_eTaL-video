@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-11-29
 
+- Build: just cell-run PROGRAM SPEED (scripts/cell-run.mjs): a cell program recorded start to end at a menu speed, the camera gliding between three vantage points where the work at the vise is rarely hidden (chosen from 16 angles at 10 moments of work); the two-transistor multivibrator recorded at 32x (76 s), narration to come.
 - Lesson: al-07-reading published: https://youtu.be/Ffj80qgA6WI (the card: the two views of one program); series plan updated.
 - Docs: series plan: g_lyphs (coming in X_eTaL) noted for a future strings episode; the pin line brought up to date.
 - Lesson: al-07-reading: underscore l and r said right: the letters as checked word clips (@letter-l, @letter-r), one sentence each, ending on its clip ("el" was said as two letters, and a piece between two clips came out as "dot"); chapters and the upload folder updated.
