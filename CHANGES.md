@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-11-30
+
+- Lesson: cell-mv: the assembly cell builds the two-transistor multivibrator at 32x, with a Remotion title and narration timed to the recording (7 stretches from the logged Play moment and the step list: tile and resistors, jumpers, transistors, left side, right side, battery and check); rendered landscape (1:43; sections to come). cell-run logs Play and the steps (run.json); produce skips the page recorder for a scene recorded by another recorder.
+
 ## 2026-11-29
 
 - Build: just cell-run PROGRAM SPEED (scripts/cell-run.mjs): a cell program recorded start to end at a menu speed, the camera gliding between three vantage points where the work at the vise is rarely hidden (chosen from 16 angles at 10 moments of work); the two-transistor multivibrator recorded at 32x (76 s), narration to come.

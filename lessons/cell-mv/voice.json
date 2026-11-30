@@ -1,0 +1,162 @@
+{
+  "sample": "mike-medium-ref-1.wav",
+  "sampleSha256": "a57fe277f7ce93d5cac4e0e2ed21d770b7d05cab5b20b338dd55aece009d7211",
+  "server": "VoxCPM (Gradio /generate)",
+  "steps": 15,
+  "cfg": 2.0,
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "A simulated robot cell builds a two transistor multivibrator. It plays at thirty two times speed.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "A simulated robot cell builds a two transistor multivibrator.",
+          "heard": "A simulated robot cell builds a two-transistor multivibrator.",
+          "sent": "A simulated robot cell builds a two transistor multivibrator.",
+          "start": 0.4,
+          "end": 4.638
+        },
+        {
+          "text": "It plays at thirty two times speed.",
+          "heard": "It plays at 32 times speed.",
+          "sent": "It plays at thirty two times speed.",
+          "start": 4.988,
+          "end": 7.11
+        }
+      ]
+    },
+    {
+      "id": "tile",
+      "narration": "The tile goes in the vise, posts up, and a jumper joins its two supply posts. Then each resistor is laid on its post, and {soldered|soddered}.",
+      "seconds": 11.77,
+      "sentences": [
+        {
+          "text": "The tile goes in the vise, posts up, and a jumper joins its two supply posts.",
+          "heard": "The tile goes in the vice posts up and a jumper joins its two supply posts.",
+          "sent": "The tile goes in the vise, posts up, and a jumper joins its two supply posts.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 6.183
+        },
+        {
+          "text": "Then each resistor is laid on its post, and soldered.",
+          "heard": "Then each resistor is laid on its post and soldered.",
+          "sent": "Then each resistor is laid on its post, and soddered.",
+          "spoken": "Then each resistor is laid on its post, and soddered.",
+          "start": 6.533,
+          "end": 10.077
+        }
+      ]
+    },
+    {
+      "id": "jumpers",
+      "narration": "Thin jumpers join each resistor to the supply. Each end is laid along its {lead|leed}, {soldered|soddered}, and inspected.",
+      "seconds": 13.94,
+      "sentences": [
+        {
+          "text": "Thin jumpers join each resistor to the supply.",
+          "heard": "thin jumpers join each resistor to the supply.",
+          "sent": "Thin jumpers join each resistor to the supply.",
+          "start": 0.4,
+          "end": 3.209
+        },
+        {
+          "text": "Each end is laid along its lead, soldered, and inspected.",
+          "heard": "Each end is laid along its lead, soldered and inspected.",
+          "sent": "Each end is laid along its leed, soddered, and inspected.",
+          "spoken": "Each end is laid along its leed, soddered, and inspected.",
+          "start": 3.559,
+          "end": 8.192
+        }
+      ]
+    },
+    {
+      "id": "transistors",
+      "narration": "Next, the two transistors. A pincer holds each {lead|leed} as a heat sink, while it is {soldered|soddered}. Then the emitter and base are jumped across.",
+      "seconds": 13.73,
+      "sentences": [
+        {
+          "text": "Next, the two transistors.",
+          "heard": "Next, the two transistors.",
+          "sent": "Next, the two transistors.",
+          "start": 0.4,
+          "end": 2.299
+        },
+        {
+          "text": "A pincer holds each lead as a heat sink, while it is soldered.",
+          "heard": "A pincer holds each lead as a heat sink while it is soldered.",
+          "sent": "A pincer holds each leed as a heat sink, while it is soddered.",
+          "spoken": "A pincer holds each leed as a heat sink, while it is soddered.",
+          "start": 2.649,
+          "end": 7.771
+        },
+        {
+          "text": "Then the emitter and base are jumped across.",
+          "heard": "Then the emitter and base are jumped across.",
+          "sent": "Then the emitter and base are jumped across.",
+          "start": 8.121,
+          "end": 10.873
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "narration": "On the left, the red light, then a capacitor, each jumped to its collector post.",
+      "seconds": 10.72,
+      "sentences": [
+        {
+          "text": "On the left, the red light, then a capacitor, each jumped to its collector post.",
+          "heard": "On the left, the red light, then a capacitor, each jumped to its collector post.",
+          "sent": "On the left, the red light, then a capacitor, each jumped to its collector post.",
+          "start": 0.4,
+          "end": 6.59
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "narration": "The stage turns half round. The right side gets the green light, and the other capacitor.",
+      "seconds": 9.52,
+      "sentences": [
+        {
+          "text": "The stage turns half round.",
+          "heard": "the stage turns half round.",
+          "sent": "The stage turns half round.",
+          "start": 0.4,
+          "end": 2.015
+        },
+        {
+          "text": "The right side gets the green light, and the other capacitor.",
+          "heard": "But the right side gets the green light and the other capacitor.",
+          "sent": "The right side gets the green light, and the other capacitor.",
+          "unverified": true,
+          "start": 2.365,
+          "end": 6.157
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "narration": "Last, the battery snap and its two jumpers. Eight of eight nets are made.",
+      "seconds": 8.05,
+      "sentences": [
+        {
+          "text": "Last, the battery snap and its two jumpers.",
+          "heard": "Last, the battery snap and its two jumpers.",
+          "sent": "Last, the battery snap and its two jumpers.",
+          "start": 0.4,
+          "end": 2.75
+        },
+        {
+          "text": "Eight of eight nets are made.",
+          "heard": "8 of 8 knits are made.",
+          "sent": "Eight of eight nets are made.",
+          "unverified": true,
+          "start": 3.1,
+          "end": 4.774
+        }
+      ]
+    }
+  ]
+}

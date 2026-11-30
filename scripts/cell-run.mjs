@@ -62,7 +62,7 @@ const drag = async (dx, dy, secs = 1.2) => {
 const scroll = async (dy, steps = 6) => { for (let k = 0; k < steps; k++) { await page.mouse.wheel(0, dy / steps); await sleep(50); } };
 
 // the screencast: every frame Chrome paints, written as it comes
-rmSync(work, { recursive: true, force: true }); mkdirSync(raw, { recursive: true }); mkdirSync(frames, { recursive: true });
+rmSync(work, { recursive: true, force: true }); mkdirSync(raw, { recursive: true }); mkdirSync(frames, { recursive: true }); mkdirSync(join(root, "out", `cell-${program}`), { recursive: true });
 const shots = [];
 const cdp = await context.newCDPSession(page);
 cdp.on("Page.screencastFrame", async (e) => { const file = join(raw, `${shots.length}.jpg`); writeFileSync(file, Buffer.from(e.data, "base64")); shots.push({ t: e.metadata.timestamp, file }); try { await cdp.send("Page.screencastFrameAck", { sessionId: e.sessionId }); } catch {} });
@@ -82,6 +82,7 @@ await menu.selectOption({ label: `${speed}x` }); await page.evaluate((s) => { ce
 await sleep(400);
 await press("Play");
 const started = now();
+console.log(`cell-run: Play pressed at ${started.toFixed(2)} s of the recording`);
 
 // while it plays: the camera glides between vantage points where the work at the vise is
 // rarely hidden by the arm or a tool (found by rendering 16 views at 10 moments of the work:
@@ -124,6 +125,9 @@ const watch = async () => {
 };
 await Promise.all([watch(), director(), follow()]);
 const total = now(), simEnd = await page.evaluate(() => cell.state.t);
+// the timeline, for narration: when Play was pressed, and each step's text and simulated span
+const steps = await page.evaluate(() => [...document.querySelectorAll("#cellsteps li")].map((li, i) => { const m = /([\d.]+) to ([\d.]+)/.exec(li.title || ""); return { n: i + 1, text: li.textContent.trim(), from: m ? +m[1] : null, to: m ? +m[2] : null }; }));
+writeFileSync(join(root, "out", `cell-${program}`, "run.json"), JSON.stringify({ program, speed, duration: info.duration, playAt: +started.toFixed(3), recording: +total.toFixed(3), steps }, null, 1) + "\n");
 await cdp.send("Page.stopScreencast");
 await browser.close();
 if (simEnd < info.duration - 1e-6) console.error(`cell-run: stopped at ${simEnd.toFixed(1)} of ${info.duration.toFixed(1)} simulated s`);

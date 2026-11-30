@@ -1,0 +1,148 @@
+{
+  "slug": "cell-mv",
+  "kind": "story",
+  "title": "A robot cell builds a multivibrator",
+  "summary": "The X_eTaL assembly cell, simulated in the browser, builds a two-transistor astable multivibrator on a ground-plane tile at 32 times speed: the resistors, jumpers to the supply, the transistors with a pincer as heat sink, the red and green lights and capacitors on each side, the battery snap, and eight of eight nets made.",
+  "order": 201,
+  "fps": 30,
+  "brand": "X_eTaL extensions: the assembly cell",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/game-music/march-C.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 6,
+      "heading": "A robot cell builds a multivibrator",
+      "lines": [
+        "Simulated in the browser, at thirty-two times speed"
+      ]
+    },
+    {
+      "id": "intro",
+      "seconds": 8.5,
+      "atLeast": 8.5,
+      "heading": "The assembly cell",
+      "narration": "A simulated robot cell builds a two transistor multivibrator. It plays at thirty two times speed.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "tile",
+      "seconds": 11.77,
+      "atLeast": 11.77,
+      "heading": "The tile and the resistors",
+      "narration": "The tile goes in the vise, posts up, and a jumper joins its two supply posts. Then each resistor is laid on its post, and {soldered|soddered}.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "jumpers",
+      "seconds": 13.94,
+      "atLeast": 13.94,
+      "heading": "Jumpers to the supply",
+      "narration": "Thin jumpers join each resistor to the supply. Each end is laid along its {lead|leed}, {soldered|soddered}, and inspected.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "transistors",
+      "seconds": 13.73,
+      "atLeast": 13.73,
+      "heading": "The two transistors",
+      "narration": "Next, the two transistors. A pincer holds each {lead|leed} as a heat sink, while it is {soldered|soddered}. Then the emitter and base are jumped across.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "left",
+      "seconds": 10.72,
+      "atLeast": 10.72,
+      "heading": "The left side: red light and capacitor",
+      "narration": "On the left, the red light, then a capacitor, each jumped to its collector post.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "right",
+      "seconds": 9.52,
+      "atLeast": 9.52,
+      "heading": "The right side, turned half round",
+      "narration": "The stage turns half round. The right side gets the green light, and the other capacitor.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "battery",
+      "seconds": 8.05,
+      "atLeast": 8.05,
+      "heading": "The battery, and the check",
+      "narration": "Last, the battery snap and its two jumpers. Eight of eight nets are made.",
+      "lines": [],
+      "capture": {
+        "recorder": "scripts/cell-run.mjs"
+      }
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

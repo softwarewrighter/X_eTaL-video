@@ -1,0 +1,3873 @@
+{
+ "program": "multivibrator",
+ "speed": 32,
+ "duration": 2098.472561,
+ "playAt": 8.068,
+ "recording": 76.238,
+ "steps": [
+  {
+   "n": 1,
+   "text": "reset circuit=multivibrator",
+   "from": 0,
+   "to": 0
+  },
+  {
+   "n": 2,
+   "text": "tool A tweezers",
+   "from": 0,
+   "to": 13.94
+  },
+  {
+   "n": 3,
+   "text": "pick A T1 grasp=body",
+   "from": 13.94,
+   "to": 22.05
+  },
+  {
+   "n": 4,
+   "text": "place A T1 at=0,0,-24 rpy=0,0,90",
+   "from": 22.05,
+   "to": 26.3
+  },
+  {
+   "n": 5,
+   "text": "vise close",
+   "from": 26.3,
+   "to": 26.8
+  },
+  {
+   "n": 6,
+   "text": "release A T1",
+   "from": 26.8,
+   "to": 27.1
+  },
+  {
+   "n": 7,
+   "text": "lift A mm=60",
+   "from": 27.1,
+   "to": 27.8
+  },
+  {
+   "n": 8,
+   "text": "wire S5 awg=30 via=0,15.24,-16.5 lap=3.2 span=T1.5.tip+T1.10.tip enamel=yes",
+   "from": 27.8,
+   "to": 28.59
+  },
+  {
+   "n": 9,
+   "text": "pick A W1 grasp=middle",
+   "from": 28.59,
+   "to": 32.12
+  },
+  {
+   "n": 10,
+   "text": "cut S5",
+   "from": 32.12,
+   "to": 32.12
+  },
+  {
+   "n": 11,
+   "text": "lift A mm=60",
+   "from": 32.12,
+   "to": 32.82
+  },
+  {
+   "n": 12,
+   "text": "lay A W1",
+   "from": 32.82,
+   "to": 36.58
+  },
+  {
+   "n": 13,
+   "text": "pinch P1 on=W1.1 at=1.5",
+   "from": 36.58,
+   "to": 38.91
+  },
+  {
+   "n": 14,
+   "text": "release A W1",
+   "from": 38.91,
+   "to": 39.21
+  },
+  {
+   "n": 15,
+   "text": "lift A mm=60",
+   "from": 39.21,
+   "to": 39.91
+  },
+  {
+   "n": 16,
+   "text": "move A to=0,60,60",
+   "from": 39.91,
+   "to": 40.49
+  },
+  {
+   "n": 17,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 40.49,
+   "to": 41.43
+  },
+  {
+   "n": 18,
+   "text": "present T1.5+W1.1 at=S1",
+   "from": 41.43,
+   "to": 42.29
+  },
+  {
+   "n": 19,
+   "text": "touch S1 at=T1.5+W1.1 dwell=1.5 temp=400",
+   "from": 42.29,
+   "to": 49.04
+  },
+  {
+   "n": 20,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 49.04,
+   "to": 51.04
+  },
+  {
+   "n": 21,
+   "text": "back S1",
+   "from": 51.04,
+   "to": 55.29
+  },
+  {
+   "n": 22,
+   "text": "wait until=T1.5+W1.1 below=100",
+   "from": 55.29,
+   "to": 55.29
+  },
+  {
+   "n": 23,
+   "text": "inspect T1.5+W1.1",
+   "from": 55.29,
+   "to": 55.29
+  },
+  {
+   "n": 24,
+   "text": "present T1.10+W1.2 at=S1",
+   "from": 55.29,
+   "to": 56.54
+  },
+  {
+   "n": 25,
+   "text": "touch S1 at=T1.10+W1.2 dwell=1.5 temp=400",
+   "from": 56.54,
+   "to": 63.29
+  },
+  {
+   "n": 26,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 63.29,
+   "to": 65.29
+  },
+  {
+   "n": 27,
+   "text": "back S1",
+   "from": 65.29,
+   "to": 69.54
+  },
+  {
+   "n": 28,
+   "text": "wait until=T1.10+W1.2 below=100",
+   "from": 69.54,
+   "to": 80.04
+  },
+  {
+   "n": 29,
+   "text": "inspect T1.10+W1.2",
+   "from": 80.04,
+   "to": 80.04
+  },
+  {
+   "n": 30,
+   "text": "unpinch P1",
+   "from": 80.04,
+   "to": 81.79
+  },
+  {
+   "n": 31,
+   "text": "park P1",
+   "from": 81.79,
+   "to": 82.37
+  },
+  {
+   "n": 32,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 82.37,
+   "to": 83.22
+  },
+  {
+   "n": 33,
+   "text": "stage to=0",
+   "from": 83.22,
+   "to": 84.47
+  },
+  {
+   "n": 34,
+   "text": "pick A R1 grasp=body",
+   "from": 84.47,
+   "to": 92.73
+  },
+  {
+   "n": 35,
+   "text": "lift A mm=60",
+   "from": 92.73,
+   "to": 93.43
+  },
+  {
+   "n": 36,
+   "text": "insert A on=R1.2 at=12",
+   "from": 93.43,
+   "to": 97.74
+  },
+  {
+   "n": 37,
+   "text": "form angle=90",
+   "from": 97.74,
+   "to": 99.84
+  },
+  {
+   "n": 38,
+   "text": "lift A mm=30",
+   "from": 99.84,
+   "to": 100.24
+  },
+  {
+   "n": 39,
+   "text": "shear A on=R1.2 at=17.2",
+   "from": 100.24,
+   "to": 104.23
+  },
+  {
+   "n": 40,
+   "text": "lift A mm=60",
+   "from": 104.23,
+   "to": 104.93
+  },
+  {
+   "n": 41,
+   "text": "bring A R1.2 to=T1.2.tip along=-0.95,-0.3,0 lap=3.2",
+   "from": 104.93,
+   "to": 109.82
+  },
+  {
+   "n": 42,
+   "text": "pinch P2 on=R1.2 at=3",
+   "from": 109.82,
+   "to": 112.72
+  },
+  {
+   "n": 43,
+   "text": "release A R1",
+   "from": 112.72,
+   "to": 113.02
+  },
+  {
+   "n": 44,
+   "text": "lift A mm=60",
+   "from": 113.02,
+   "to": 113.72
+  },
+  {
+   "n": 45,
+   "text": "move A to=0,60,60",
+   "from": 113.72,
+   "to": 114.6
+  },
+  {
+   "n": 46,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 114.6,
+   "to": 115.55
+  },
+  {
+   "n": 47,
+   "text": "present T1.2+R1.2 at=S1",
+   "from": 115.55,
+   "to": 116.38
+  },
+  {
+   "n": 48,
+   "text": "touch S1 at=T1.2+R1.2 dwell=1.5 temp=400",
+   "from": 116.38,
+   "to": 123.13
+  },
+  {
+   "n": 49,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 123.13,
+   "to": 125.13
+  },
+  {
+   "n": 50,
+   "text": "back S1",
+   "from": 125.13,
+   "to": 129.38
+  },
+  {
+   "n": 51,
+   "text": "wait until=T1.2+R1.2 below=100",
+   "from": 129.38,
+   "to": 152.88
+  },
+  {
+   "n": 52,
+   "text": "inspect T1.2+R1.2",
+   "from": 152.88,
+   "to": 152.88
+  },
+  {
+   "n": 53,
+   "text": "present R1.1.10 at=S4",
+   "from": 152.88,
+   "to": 153.92
+  },
+  {
+   "n": 54,
+   "text": "trim S4 on=R1.1 at=10",
+   "from": 153.92,
+   "to": 163.62
+  },
+  {
+   "n": 55,
+   "text": "back S4",
+   "from": 163.62,
+   "to": 163.62
+  },
+  {
+   "n": 56,
+   "text": "unpinch P2",
+   "from": 163.62,
+   "to": 165.11
+  },
+  {
+   "n": 57,
+   "text": "park P2",
+   "from": 165.11,
+   "to": 166.53
+  },
+  {
+   "n": 58,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 166.53,
+   "to": 167.8
+  },
+  {
+   "n": 59,
+   "text": "stage to=0",
+   "from": 167.8,
+   "to": 167.8
+  },
+  {
+   "n": 60,
+   "text": "pick A R2 grasp=body",
+   "from": 167.8,
+   "to": 175.59
+  },
+  {
+   "n": 61,
+   "text": "lift A mm=60",
+   "from": 175.59,
+   "to": 176.29
+  },
+  {
+   "n": 62,
+   "text": "insert A on=R2.2 at=12",
+   "from": 176.29,
+   "to": 180.32
+  },
+  {
+   "n": 63,
+   "text": "form angle=90",
+   "from": 180.32,
+   "to": 182.42
+  },
+  {
+   "n": 64,
+   "text": "lift A mm=30",
+   "from": 182.42,
+   "to": 182.82
+  },
+  {
+   "n": 65,
+   "text": "shear A on=R2.2 at=17.2",
+   "from": 182.82,
+   "to": 186.8
+  },
+  {
+   "n": 66,
+   "text": "lift A mm=60",
+   "from": 186.8,
+   "to": 187.5
+  },
+  {
+   "n": 67,
+   "text": "bring A R2.2 to=T1.4.tip along=-0.95,0.3,0 lap=3.2",
+   "from": 187.5,
+   "to": 192.29
+  },
+  {
+   "n": 68,
+   "text": "pinch P2 on=R2.2 at=3",
+   "from": 192.29,
+   "to": 194.08
+  },
+  {
+   "n": 69,
+   "text": "release A R2",
+   "from": 194.08,
+   "to": 194.38
+  },
+  {
+   "n": 70,
+   "text": "lift A mm=60",
+   "from": 194.38,
+   "to": 195.08
+  },
+  {
+   "n": 71,
+   "text": "move A to=0,60,60",
+   "from": 195.08,
+   "to": 195.72
+  },
+  {
+   "n": 72,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 195.72,
+   "to": 196.84
+  },
+  {
+   "n": 73,
+   "text": "present T1.4+R2.2 at=S1",
+   "from": 196.84,
+   "to": 197.68
+  },
+  {
+   "n": 74,
+   "text": "touch S1 at=T1.4+R2.2 dwell=1.5 temp=400",
+   "from": 197.68,
+   "to": 204.43
+  },
+  {
+   "n": 75,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 204.43,
+   "to": 206.43
+  },
+  {
+   "n": 76,
+   "text": "back S1",
+   "from": 206.43,
+   "to": 210.68
+  },
+  {
+   "n": 77,
+   "text": "wait until=T1.4+R2.2 below=100",
+   "from": 210.68,
+   "to": 228.18
+  },
+  {
+   "n": 78,
+   "text": "inspect T1.4+R2.2",
+   "from": 228.18,
+   "to": 228.18
+  },
+  {
+   "n": 79,
+   "text": "present R2.1.10 at=S4",
+   "from": 228.18,
+   "to": 229.17
+  },
+  {
+   "n": 80,
+   "text": "trim S4 on=R2.1 at=10",
+   "from": 229.17,
+   "to": 238.87
+  },
+  {
+   "n": 81,
+   "text": "back S4",
+   "from": 238.87,
+   "to": 238.87
+  },
+  {
+   "n": 82,
+   "text": "unpinch P2",
+   "from": 238.87,
+   "to": 240.08
+  },
+  {
+   "n": 83,
+   "text": "park P2",
+   "from": 240.08,
+   "to": 240.66
+  },
+  {
+   "n": 84,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 240.66,
+   "to": 241.94
+  },
+  {
+   "n": 85,
+   "text": "stage to=0",
+   "from": 241.94,
+   "to": 242.35
+  },
+  {
+   "n": 86,
+   "text": "pick A R4 grasp=body",
+   "from": 242.35,
+   "to": 250.39
+  },
+  {
+   "n": 87,
+   "text": "lift A mm=60",
+   "from": 250.39,
+   "to": 251.09
+  },
+  {
+   "n": 88,
+   "text": "insert A on=R4.2 at=12",
+   "from": 251.09,
+   "to": 255.31
+  },
+  {
+   "n": 89,
+   "text": "form angle=90",
+   "from": 255.31,
+   "to": 257.41
+  },
+  {
+   "n": 90,
+   "text": "lift A mm=30",
+   "from": 257.41,
+   "to": 257.81
+  },
+  {
+   "n": 91,
+   "text": "shear A on=R4.2 at=17.2",
+   "from": 257.81,
+   "to": 261.79
+  },
+  {
+   "n": 92,
+   "text": "lift A mm=60",
+   "from": 261.79,
+   "to": 262.49
+  },
+  {
+   "n": 93,
+   "text": "bring A R4.2 to=T1.7.tip along=0.95,-0.3,0 lap=3.2",
+   "from": 262.49,
+   "to": 267.38
+  },
+  {
+   "n": 94,
+   "text": "pinch P2 on=R4.2 at=3",
+   "from": 267.38,
+   "to": 270.29
+  },
+  {
+   "n": 95,
+   "text": "release A R4",
+   "from": 270.29,
+   "to": 270.59
+  },
+  {
+   "n": 96,
+   "text": "lift A mm=60",
+   "from": 270.59,
+   "to": 271.29
+  },
+  {
+   "n": 97,
+   "text": "move A to=0,60,60",
+   "from": 271.29,
+   "to": 272.17
+  },
+  {
+   "n": 98,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 272.17,
+   "to": 272.67
+  },
+  {
+   "n": 99,
+   "text": "present T1.7+R4.2 at=S1",
+   "from": 272.67,
+   "to": 274.08
+  },
+  {
+   "n": 100,
+   "text": "touch S1 at=T1.7+R4.2 dwell=1.5 temp=400",
+   "from": 274.08,
+   "to": 280.83
+  },
+  {
+   "n": 101,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 280.83,
+   "to": 282.83
+  },
+  {
+   "n": 102,
+   "text": "back S1",
+   "from": 282.83,
+   "to": 287.08
+  },
+  {
+   "n": 103,
+   "text": "wait until=T1.7+R4.2 below=100",
+   "from": 287.08,
+   "to": 302.58
+  },
+  {
+   "n": 104,
+   "text": "inspect T1.7+R4.2",
+   "from": 302.58,
+   "to": 302.58
+  },
+  {
+   "n": 105,
+   "text": "present R4.1.10 at=S4",
+   "from": 302.58,
+   "to": 303.58
+  },
+  {
+   "n": 106,
+   "text": "trim S4 on=R4.1 at=10",
+   "from": 303.58,
+   "to": 313.28
+  },
+  {
+   "n": 107,
+   "text": "back S4",
+   "from": 313.28,
+   "to": 313.28
+  },
+  {
+   "n": 108,
+   "text": "unpinch P2",
+   "from": 313.28,
+   "to": 314.77
+  },
+  {
+   "n": 109,
+   "text": "park P2",
+   "from": 314.77,
+   "to": 316.19
+  },
+  {
+   "n": 110,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 316.19,
+   "to": 317.46
+  },
+  {
+   "n": 111,
+   "text": "stage to=0",
+   "from": 317.46,
+   "to": 318.88
+  },
+  {
+   "n": 112,
+   "text": "pick A R3 grasp=body",
+   "from": 318.88,
+   "to": 326.78
+  },
+  {
+   "n": 113,
+   "text": "lift A mm=60",
+   "from": 326.78,
+   "to": 327.48
+  },
+  {
+   "n": 114,
+   "text": "insert A on=R3.2 at=12",
+   "from": 327.48,
+   "to": 331.61
+  },
+  {
+   "n": 115,
+   "text": "form angle=90",
+   "from": 331.61,
+   "to": 333.71
+  },
+  {
+   "n": 116,
+   "text": "lift A mm=30",
+   "from": 333.71,
+   "to": 334.11
+  },
+  {
+   "n": 117,
+   "text": "shear A on=R3.2 at=17.2",
+   "from": 334.11,
+   "to": 338.09
+  },
+  {
+   "n": 118,
+   "text": "lift A mm=60",
+   "from": 338.09,
+   "to": 338.79
+  },
+  {
+   "n": 119,
+   "text": "bring A R3.2 to=T1.9.tip along=0.95,0.3,0 lap=3.2",
+   "from": 338.79,
+   "to": 343.58
+  },
+  {
+   "n": 120,
+   "text": "pinch P2 on=R3.2 at=3",
+   "from": 343.58,
+   "to": 345.37
+  },
+  {
+   "n": 121,
+   "text": "release A R3",
+   "from": 345.37,
+   "to": 345.67
+  },
+  {
+   "n": 122,
+   "text": "lift A mm=60",
+   "from": 345.67,
+   "to": 346.37
+  },
+  {
+   "n": 123,
+   "text": "move A to=0,60,60",
+   "from": 346.37,
+   "to": 347.01
+  },
+  {
+   "n": 124,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 347.01,
+   "to": 347.51
+  },
+  {
+   "n": 125,
+   "text": "present T1.9+R3.2 at=S1",
+   "from": 347.51,
+   "to": 348.93
+  },
+  {
+   "n": 126,
+   "text": "touch S1 at=T1.9+R3.2 dwell=1.5 temp=400",
+   "from": 348.93,
+   "to": 355.68
+  },
+  {
+   "n": 127,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 355.68,
+   "to": 357.68
+  },
+  {
+   "n": 128,
+   "text": "back S1",
+   "from": 357.68,
+   "to": 361.93
+  },
+  {
+   "n": 129,
+   "text": "wait until=T1.9+R3.2 below=100",
+   "from": 361.93,
+   "to": 375.43
+  },
+  {
+   "n": 130,
+   "text": "inspect T1.9+R3.2",
+   "from": 375.43,
+   "to": 375.43
+  },
+  {
+   "n": 131,
+   "text": "present R3.1.10 at=S4",
+   "from": 375.43,
+   "to": 376.42
+  },
+  {
+   "n": 132,
+   "text": "trim S4 on=R3.1 at=10",
+   "from": 376.42,
+   "to": 386.12
+  },
+  {
+   "n": 133,
+   "text": "back S4",
+   "from": 386.12,
+   "to": 386.12
+  },
+  {
+   "n": 134,
+   "text": "unpinch P2",
+   "from": 386.12,
+   "to": 387.32
+  },
+  {
+   "n": 135,
+   "text": "park P2",
+   "from": 387.32,
+   "to": 387.91
+  },
+  {
+   "n": 136,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 387.91,
+   "to": 389.19
+  },
+  {
+   "n": 137,
+   "text": "stage to=0",
+   "from": 389.19,
+   "to": 390.6
+  },
+  {
+   "n": 138,
+   "text": "wire S5 awg=30 via=-24,4,-12 lap=3.2 span=R1.1.tip+T1.5.tip enamel=yes",
+   "from": 390.6,
+   "to": 393.18
+  },
+  {
+   "n": 139,
+   "text": "pick A W2 grasp=middle",
+   "from": 393.18,
+   "to": 398.49
+  },
+  {
+   "n": 140,
+   "text": "cut S5",
+   "from": 398.49,
+   "to": 398.49
+  },
+  {
+   "n": 141,
+   "text": "lift A mm=60",
+   "from": 398.49,
+   "to": 399.19
+  },
+  {
+   "n": 142,
+   "text": "lay A W2",
+   "from": 399.19,
+   "to": 402.87
+  },
+  {
+   "n": 143,
+   "text": "pinch P2 on=W2.1 at=1.5",
+   "from": 402.87,
+   "to": 411.63
+  },
+  {
+   "n": 144,
+   "text": "release A W2",
+   "from": 411.63,
+   "to": 411.93
+  },
+  {
+   "n": 145,
+   "text": "lift A mm=60",
+   "from": 411.93,
+   "to": 412.63
+  },
+  {
+   "n": 146,
+   "text": "move A to=0,60,60",
+   "from": 412.63,
+   "to": 413.35
+  },
+  {
+   "n": 147,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 413.35,
+   "to": 414.29
+  },
+  {
+   "n": 148,
+   "text": "present R1.1+W2.1 at=S1",
+   "from": 414.29,
+   "to": 415.5
+  },
+  {
+   "n": 149,
+   "text": "touch S1 at=R1.1+W2.1 dwell=1.5 temp=400",
+   "from": 415.5,
+   "to": 422.25
+  },
+  {
+   "n": 150,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 422.25,
+   "to": 424.25
+  },
+  {
+   "n": 151,
+   "text": "back S1",
+   "from": 424.25,
+   "to": 428.5
+  },
+  {
+   "n": 152,
+   "text": "wait until=R1.1+W2.1 below=100",
+   "from": 428.5,
+   "to": 445
+  },
+  {
+   "n": 153,
+   "text": "inspect R1.1+W2.1",
+   "from": 445,
+   "to": 445
+  },
+  {
+   "n": 154,
+   "text": "present T1.5+W2.2 at=S1",
+   "from": 445,
+   "to": 446.24
+  },
+  {
+   "n": 155,
+   "text": "touch S1 at=T1.5+W2.2 dwell=1.5 temp=400",
+   "from": 446.24,
+   "to": 452.99
+  },
+  {
+   "n": 156,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 452.99,
+   "to": 454.99
+  },
+  {
+   "n": 157,
+   "text": "back S1",
+   "from": 454.99,
+   "to": 459.24
+  },
+  {
+   "n": 158,
+   "text": "wait until=T1.5+W2.2 below=100",
+   "from": 459.24,
+   "to": 491.24
+  },
+  {
+   "n": 159,
+   "text": "inspect T1.5+W2.2",
+   "from": 491.24,
+   "to": 491.24
+  },
+  {
+   "n": 160,
+   "text": "unpinch P2",
+   "from": 491.24,
+   "to": 493.18
+  },
+  {
+   "n": 161,
+   "text": "park P2",
+   "from": 493.18,
+   "to": 499.99
+  },
+  {
+   "n": 162,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 499.99,
+   "to": 500.85
+  },
+  {
+   "n": 163,
+   "text": "stage to=0",
+   "from": 500.85,
+   "to": 500.85
+  },
+  {
+   "n": 164,
+   "text": "wire S5 awg=30 lap=3.2 span=R2.1.tip+T1.5.tip enamel=yes",
+   "from": 500.85,
+   "to": 502.55
+  },
+  {
+   "n": 165,
+   "text": "pick A W3 grasp=middle",
+   "from": 502.55,
+   "to": 507.92
+  },
+  {
+   "n": 166,
+   "text": "cut S5",
+   "from": 507.92,
+   "to": 507.92
+  },
+  {
+   "n": 167,
+   "text": "lift A mm=60",
+   "from": 507.92,
+   "to": 508.62
+  },
+  {
+   "n": 168,
+   "text": "lay A W3",
+   "from": 508.62,
+   "to": 512.29
+  },
+  {
+   "n": 169,
+   "text": "pinch P2 on=W3.1 at=1.5",
+   "from": 512.29,
+   "to": 513.82
+  },
+  {
+   "n": 170,
+   "text": "release A W3",
+   "from": 513.82,
+   "to": 514.12
+  },
+  {
+   "n": 171,
+   "text": "lift A mm=60",
+   "from": 514.12,
+   "to": 514.82
+  },
+  {
+   "n": 172,
+   "text": "move A to=0,60,60",
+   "from": 514.82,
+   "to": 515.43
+  },
+  {
+   "n": 173,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 515.43,
+   "to": 516.37
+  },
+  {
+   "n": 174,
+   "text": "present R2.1+W3.1 at=S1",
+   "from": 516.37,
+   "to": 517.58
+  },
+  {
+   "n": 175,
+   "text": "touch S1 at=R2.1+W3.1 dwell=1.5 temp=400",
+   "from": 517.58,
+   "to": 524.33
+  },
+  {
+   "n": 176,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 524.33,
+   "to": 526.33
+  },
+  {
+   "n": 177,
+   "text": "back S1",
+   "from": 526.33,
+   "to": 530.58
+  },
+  {
+   "n": 178,
+   "text": "wait until=R2.1+W3.1 below=100",
+   "from": 530.58,
+   "to": 545.58
+  },
+  {
+   "n": 179,
+   "text": "inspect R2.1+W3.1",
+   "from": 545.58,
+   "to": 545.58
+  },
+  {
+   "n": 180,
+   "text": "present T1.5+W3.2 at=S1",
+   "from": 545.58,
+   "to": 546.45
+  },
+  {
+   "n": 181,
+   "text": "touch S1 at=T1.5+W3.2 dwell=1.5 temp=400",
+   "from": 546.45,
+   "to": 553.2
+  },
+  {
+   "n": 182,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 553.2,
+   "to": 555.2
+  },
+  {
+   "n": 183,
+   "text": "back S1",
+   "from": 555.2,
+   "to": 559.45
+  },
+  {
+   "n": 184,
+   "text": "wait until=T1.5+W3.2 below=100",
+   "from": 559.45,
+   "to": 602.45
+  },
+  {
+   "n": 185,
+   "text": "inspect T1.5+W3.2",
+   "from": 602.45,
+   "to": 602.45
+  },
+  {
+   "n": 186,
+   "text": "unpinch P2",
+   "from": 602.45,
+   "to": 603.42
+  },
+  {
+   "n": 187,
+   "text": "park P2",
+   "from": 603.42,
+   "to": 603.98
+  },
+  {
+   "n": 188,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 603.98,
+   "to": 604.84
+  },
+  {
+   "n": 189,
+   "text": "stage to=0",
+   "from": 604.84,
+   "to": 604.84
+  },
+  {
+   "n": 190,
+   "text": "wire S5 awg=30 via=24,4,-12 lap=3.2 span=R4.1.tip+T1.10.tip enamel=yes",
+   "from": 604.84,
+   "to": 607.42
+  },
+  {
+   "n": 191,
+   "text": "pick A W4 grasp=middle",
+   "from": 607.42,
+   "to": 612.73
+  },
+  {
+   "n": 192,
+   "text": "cut S5",
+   "from": 612.73,
+   "to": 612.73
+  },
+  {
+   "n": 193,
+   "text": "lift A mm=60",
+   "from": 612.73,
+   "to": 613.43
+  },
+  {
+   "n": 194,
+   "text": "lay A W4",
+   "from": 613.43,
+   "to": 617.22
+  },
+  {
+   "n": 195,
+   "text": "pinch P1 on=W4.1 at=1.5",
+   "from": 617.22,
+   "to": 622.57
+  },
+  {
+   "n": 196,
+   "text": "release A W4",
+   "from": 622.57,
+   "to": 622.87
+  },
+  {
+   "n": 197,
+   "text": "lift A mm=60",
+   "from": 622.87,
+   "to": 623.57
+  },
+  {
+   "n": 198,
+   "text": "move A to=0,60,60",
+   "from": 623.57,
+   "to": 624.29
+  },
+  {
+   "n": 199,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 624.29,
+   "to": 625.23
+  },
+  {
+   "n": 200,
+   "text": "present R4.1+W4.1 at=S1",
+   "from": 625.23,
+   "to": 626.43
+  },
+  {
+   "n": 201,
+   "text": "touch S1 at=R4.1+W4.1 dwell=1.5 temp=400",
+   "from": 626.43,
+   "to": 633.18
+  },
+  {
+   "n": 202,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 633.18,
+   "to": 635.18
+  },
+  {
+   "n": 203,
+   "text": "back S1",
+   "from": 635.18,
+   "to": 639.43
+  },
+  {
+   "n": 204,
+   "text": "wait until=R4.1+W4.1 below=100",
+   "from": 639.43,
+   "to": 660.43
+  },
+  {
+   "n": 205,
+   "text": "inspect R4.1+W4.1",
+   "from": 660.43,
+   "to": 660.43
+  },
+  {
+   "n": 206,
+   "text": "present T1.10+W4.2 at=S1",
+   "from": 660.43,
+   "to": 661.94
+  },
+  {
+   "n": 207,
+   "text": "touch S1 at=T1.10+W4.2 dwell=1.5 temp=400",
+   "from": 661.94,
+   "to": 668.69
+  },
+  {
+   "n": 208,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 668.69,
+   "to": 670.69
+  },
+  {
+   "n": 209,
+   "text": "back S1",
+   "from": 670.69,
+   "to": 674.94
+  },
+  {
+   "n": 210,
+   "text": "wait until=T1.10+W4.2 below=100",
+   "from": 674.94,
+   "to": 711.44
+  },
+  {
+   "n": 211,
+   "text": "inspect T1.10+W4.2",
+   "from": 711.44,
+   "to": 711.44
+  },
+  {
+   "n": 212,
+   "text": "unpinch P1",
+   "from": 711.44,
+   "to": 713.39
+  },
+  {
+   "n": 213,
+   "text": "park P1",
+   "from": 713.39,
+   "to": 716.79
+  },
+  {
+   "n": 214,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 716.79,
+   "to": 717.65
+  },
+  {
+   "n": 215,
+   "text": "stage to=0",
+   "from": 717.65,
+   "to": 718.9
+  },
+  {
+   "n": 216,
+   "text": "wire S5 awg=30 lap=3.2 span=R3.1.tip+T1.10.tip enamel=yes",
+   "from": 718.9,
+   "to": 720.6
+  },
+  {
+   "n": 217,
+   "text": "pick A W5 grasp=middle",
+   "from": 720.6,
+   "to": 725.97
+  },
+  {
+   "n": 218,
+   "text": "cut S5",
+   "from": 725.97,
+   "to": 725.97
+  },
+  {
+   "n": 219,
+   "text": "lift A mm=60",
+   "from": 725.97,
+   "to": 726.67
+  },
+  {
+   "n": 220,
+   "text": "lay A W5",
+   "from": 726.67,
+   "to": 730.43
+  },
+  {
+   "n": 221,
+   "text": "pinch P1 on=W5.1 at=1.5",
+   "from": 730.43,
+   "to": 740.02
+  },
+  {
+   "n": 222,
+   "text": "release A W5",
+   "from": 740.02,
+   "to": 740.32
+  },
+  {
+   "n": 223,
+   "text": "lift A mm=60",
+   "from": 740.32,
+   "to": 741.02
+  },
+  {
+   "n": 224,
+   "text": "move A to=0,60,60",
+   "from": 741.02,
+   "to": 741.63
+  },
+  {
+   "n": 225,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 741.63,
+   "to": 742.57
+  },
+  {
+   "n": 226,
+   "text": "present R3.1+W5.1 at=S1",
+   "from": 742.57,
+   "to": 743.78
+  },
+  {
+   "n": 227,
+   "text": "touch S1 at=R3.1+W5.1 dwell=1.5 temp=400",
+   "from": 743.78,
+   "to": 750.53
+  },
+  {
+   "n": 228,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 750.53,
+   "to": 752.53
+  },
+  {
+   "n": 229,
+   "text": "back S1",
+   "from": 752.53,
+   "to": 756.78
+  },
+  {
+   "n": 230,
+   "text": "wait until=R3.1+W5.1 below=100",
+   "from": 756.78,
+   "to": 771.28
+  },
+  {
+   "n": 231,
+   "text": "inspect R3.1+W5.1",
+   "from": 771.28,
+   "to": 771.28
+  },
+  {
+   "n": 232,
+   "text": "present T1.10+W5.2 at=S1",
+   "from": 771.28,
+   "to": 772.24
+  },
+  {
+   "n": 233,
+   "text": "touch S1 at=T1.10+W5.2 dwell=1.5 temp=400",
+   "from": 772.24,
+   "to": 778.99
+  },
+  {
+   "n": 234,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 778.99,
+   "to": 780.99
+  },
+  {
+   "n": 235,
+   "text": "back S1",
+   "from": 780.99,
+   "to": 785.24
+  },
+  {
+   "n": 236,
+   "text": "wait until=T1.10+W5.2 below=100",
+   "from": 785.24,
+   "to": 825.74
+  },
+  {
+   "n": 237,
+   "text": "inspect T1.10+W5.2",
+   "from": 825.74,
+   "to": 825.74
+  },
+  {
+   "n": 238,
+   "text": "unpinch P1",
+   "from": 825.74,
+   "to": 826.54
+  },
+  {
+   "n": 239,
+   "text": "park P1",
+   "from": 826.54,
+   "to": 835.34
+  },
+  {
+   "n": 240,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 835.34,
+   "to": 836.22
+  },
+  {
+   "n": 241,
+   "text": "stage to=0",
+   "from": 836.22,
+   "to": 836.8
+  },
+  {
+   "n": 242,
+   "text": "pick A Q1 grasp=body",
+   "from": 836.8,
+   "to": 844.64
+  },
+  {
+   "n": 243,
+   "text": "lift A mm=60",
+   "from": 844.64,
+   "to": 845.34
+  },
+  {
+   "n": 244,
+   "text": "bring A Q1.3 to=T1.3.tip along=-1,0,0 from=0,0,1 lap=3.2",
+   "from": 845.34,
+   "to": 850.11
+  },
+  {
+   "n": 245,
+   "text": "pinch P2 on=Q1.3 at=3",
+   "from": 850.11,
+   "to": 852.2
+  },
+  {
+   "n": 246,
+   "text": "release A Q1",
+   "from": 852.2,
+   "to": 852.5
+  },
+  {
+   "n": 247,
+   "text": "lift A mm=60",
+   "from": 852.5,
+   "to": 853.2
+  },
+  {
+   "n": 248,
+   "text": "move A to=0,60,60",
+   "from": 853.2,
+   "to": 853.91
+  },
+  {
+   "n": 249,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 853.91,
+   "to": 854.94
+  },
+  {
+   "n": 250,
+   "text": "present T1.3+Q1.3 at=S1",
+   "from": 854.94,
+   "to": 855.74
+  },
+  {
+   "n": 251,
+   "text": "touch S1 at=T1.3+Q1.3 dwell=1.5 temp=400",
+   "from": 855.74,
+   "to": 862.49
+  },
+  {
+   "n": 252,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 862.49,
+   "to": 864.49
+  },
+  {
+   "n": 253,
+   "text": "back S1",
+   "from": 864.49,
+   "to": 868.74
+  },
+  {
+   "n": 254,
+   "text": "wait until=T1.3+Q1.3 below=100",
+   "from": 868.74,
+   "to": 885.74
+  },
+  {
+   "n": 255,
+   "text": "inspect T1.3+Q1.3",
+   "from": 885.74,
+   "to": 885.74
+  },
+  {
+   "n": 256,
+   "text": "bend P1 on=Q1.1 at=8 angle=90 toward=-0.6,-1,0",
+   "from": 885.74,
+   "to": 898.17
+  },
+  {
+   "n": 257,
+   "text": "bend P1 on=Q1.2 at=6 angle=90 toward=-0.6,1,0",
+   "from": 898.17,
+   "to": 913.68
+  },
+  {
+   "n": 258,
+   "text": "unpinch P2",
+   "from": 913.68,
+   "to": 915.06
+  },
+  {
+   "n": 259,
+   "text": "park P2",
+   "from": 915.06,
+   "to": 915.76
+  },
+  {
+   "n": 260,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 915.76,
+   "to": 916.57
+  },
+  {
+   "n": 261,
+   "text": "stage to=0",
+   "from": 916.57,
+   "to": 916.97
+  },
+  {
+   "n": 262,
+   "text": "wire S5 awg=30 via=-9,-8,-12 lap=3.2 span=Q1.1.tip+T1.1.tip enamel=yes",
+   "from": 916.97,
+   "to": 918.15
+  },
+  {
+   "n": 263,
+   "text": "pick A W6 grasp=middle",
+   "from": 918.15,
+   "to": 923.54
+  },
+  {
+   "n": 264,
+   "text": "cut S5",
+   "from": 923.54,
+   "to": 923.54
+  },
+  {
+   "n": 265,
+   "text": "lift A mm=60",
+   "from": 923.54,
+   "to": 924.24
+  },
+  {
+   "n": 266,
+   "text": "lay A W6",
+   "from": 924.24,
+   "to": 928.01
+  },
+  {
+   "n": 267,
+   "text": "pinch P2 on=W6.1 at=1.5",
+   "from": 928.01,
+   "to": 935.62
+  },
+  {
+   "n": 268,
+   "text": "release A W6",
+   "from": 935.62,
+   "to": 935.92
+  },
+  {
+   "n": 269,
+   "text": "lift A mm=60",
+   "from": 935.92,
+   "to": 936.62
+  },
+  {
+   "n": 270,
+   "text": "move A to=0,60,60",
+   "from": 936.62,
+   "to": 937.43
+  },
+  {
+   "n": 271,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 937.43,
+   "to": 938.37
+  },
+  {
+   "n": 272,
+   "text": "present Q1.1+W6.1 at=S1",
+   "from": 938.37,
+   "to": 939.1
+  },
+  {
+   "n": 273,
+   "text": "touch S1 at=Q1.1+W6.1 dwell=1.5 temp=400",
+   "from": 939.1,
+   "to": 945.85
+  },
+  {
+   "n": 274,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 945.85,
+   "to": 947.85
+  },
+  {
+   "n": 275,
+   "text": "back S1",
+   "from": 947.85,
+   "to": 952.1
+  },
+  {
+   "n": 276,
+   "text": "wait until=Q1.1+W6.1 below=100",
+   "from": 952.1,
+   "to": 952.1
+  },
+  {
+   "n": 277,
+   "text": "inspect Q1.1+W6.1",
+   "from": 952.1,
+   "to": 952.1
+  },
+  {
+   "n": 278,
+   "text": "present T1.1+W6.2 at=S1",
+   "from": 952.1,
+   "to": 952.73
+  },
+  {
+   "n": 279,
+   "text": "touch S1 at=T1.1+W6.2 dwell=1.5 temp=400",
+   "from": 952.73,
+   "to": 959.48
+  },
+  {
+   "n": 280,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 959.48,
+   "to": 961.48
+  },
+  {
+   "n": 281,
+   "text": "back S1",
+   "from": 961.48,
+   "to": 965.73
+  },
+  {
+   "n": 282,
+   "text": "wait until=T1.1+W6.2 below=100",
+   "from": 965.73,
+   "to": 979.23
+  },
+  {
+   "n": 283,
+   "text": "inspect T1.1+W6.2",
+   "from": 979.23,
+   "to": 979.23
+  },
+  {
+   "n": 284,
+   "text": "unpinch P2",
+   "from": 979.23,
+   "to": 980.32
+  },
+  {
+   "n": 285,
+   "text": "park P2",
+   "from": 980.32,
+   "to": 986.85
+  },
+  {
+   "n": 286,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 986.85,
+   "to": 987.76
+  },
+  {
+   "n": 287,
+   "text": "stage to=0",
+   "from": 987.76,
+   "to": 987.76
+  },
+  {
+   "n": 288,
+   "text": "wire S5 awg=30 via=0,6,-12 lap=3.2 span=Q1.2.tip+T1.9.tip enamel=yes",
+   "from": 987.76,
+   "to": 988.92
+  },
+  {
+   "n": 289,
+   "text": "pick A W7 grasp=middle",
+   "from": 988.92,
+   "to": 994.32
+  },
+  {
+   "n": 290,
+   "text": "cut S5",
+   "from": 994.32,
+   "to": 994.32
+  },
+  {
+   "n": 291,
+   "text": "lift A mm=60",
+   "from": 994.32,
+   "to": 995.02
+  },
+  {
+   "n": 292,
+   "text": "lay A W7",
+   "from": 995.02,
+   "to": 998.81
+  },
+  {
+   "n": 293,
+   "text": "pinch P2 on=W7.1 at=1.5",
+   "from": 998.81,
+   "to": 1000.72
+  },
+  {
+   "n": 294,
+   "text": "release A W7",
+   "from": 1000.72,
+   "to": 1001.02
+  },
+  {
+   "n": 295,
+   "text": "lift A mm=60",
+   "from": 1001.02,
+   "to": 1001.72
+  },
+  {
+   "n": 296,
+   "text": "move A to=0,60,60",
+   "from": 1001.72,
+   "to": 1002.37
+  },
+  {
+   "n": 297,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1002.37,
+   "to": 1003.31
+  },
+  {
+   "n": 298,
+   "text": "present Q1.2+W7.1 at=S1",
+   "from": 1003.31,
+   "to": 1003.99
+  },
+  {
+   "n": 299,
+   "text": "touch S1 at=Q1.2+W7.1 dwell=1.5 temp=400",
+   "from": 1003.99,
+   "to": 1010.74
+  },
+  {
+   "n": 300,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1010.74,
+   "to": 1012.74
+  },
+  {
+   "n": 301,
+   "text": "back S1",
+   "from": 1012.74,
+   "to": 1016.99
+  },
+  {
+   "n": 302,
+   "text": "wait until=Q1.2+W7.1 below=100",
+   "from": 1016.99,
+   "to": 1016.99
+  },
+  {
+   "n": 303,
+   "text": "inspect Q1.2+W7.1",
+   "from": 1016.99,
+   "to": 1016.99
+  },
+  {
+   "n": 304,
+   "text": "present T1.9+W7.2 at=S1",
+   "from": 1016.99,
+   "to": 1018.41
+  },
+  {
+   "n": 305,
+   "text": "touch S1 at=T1.9+W7.2 dwell=1.5 temp=400",
+   "from": 1018.41,
+   "to": 1025.16
+  },
+  {
+   "n": 306,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1025.16,
+   "to": 1027.16
+  },
+  {
+   "n": 307,
+   "text": "back S1",
+   "from": 1027.16,
+   "to": 1031.41
+  },
+  {
+   "n": 308,
+   "text": "wait until=T1.9+W7.2 below=100",
+   "from": 1031.41,
+   "to": 1070.41
+  },
+  {
+   "n": 309,
+   "text": "inspect T1.9+W7.2",
+   "from": 1070.41,
+   "to": 1070.41
+  },
+  {
+   "n": 310,
+   "text": "unpinch P2",
+   "from": 1070.41,
+   "to": 1071.63
+  },
+  {
+   "n": 311,
+   "text": "park P2",
+   "from": 1071.63,
+   "to": 1072.32
+  },
+  {
+   "n": 312,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1072.32,
+   "to": 1073.15
+  },
+  {
+   "n": 313,
+   "text": "stage to=0",
+   "from": 1073.15,
+   "to": 1074.56
+  },
+  {
+   "n": 314,
+   "text": "pick A Q2 grasp=body",
+   "from": 1074.56,
+   "to": 1082.55
+  },
+  {
+   "n": 315,
+   "text": "lift A mm=60",
+   "from": 1082.55,
+   "to": 1083.25
+  },
+  {
+   "n": 316,
+   "text": "bring A Q2.3 to=T1.8.tip along=1,0,0 from=0,0,1 lap=3.2",
+   "from": 1083.25,
+   "to": 1088.07
+  },
+  {
+   "n": 317,
+   "text": "pinch P1 on=Q2.3 at=3",
+   "from": 1088.07,
+   "to": 1089.48
+  },
+  {
+   "n": 318,
+   "text": "release A Q2",
+   "from": 1089.48,
+   "to": 1089.78
+  },
+  {
+   "n": 319,
+   "text": "lift A mm=60",
+   "from": 1089.78,
+   "to": 1090.48
+  },
+  {
+   "n": 320,
+   "text": "move A to=0,60,60",
+   "from": 1090.48,
+   "to": 1091.19
+  },
+  {
+   "n": 321,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1091.19,
+   "to": 1091.69
+  },
+  {
+   "n": 322,
+   "text": "present T1.8+Q2.3 at=S1",
+   "from": 1091.69,
+   "to": 1093.1
+  },
+  {
+   "n": 323,
+   "text": "touch S1 at=T1.8+Q2.3 dwell=1.5 temp=400",
+   "from": 1093.1,
+   "to": 1099.85
+  },
+  {
+   "n": 324,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1099.85,
+   "to": 1101.85
+  },
+  {
+   "n": 325,
+   "text": "back S1",
+   "from": 1101.85,
+   "to": 1106.1
+  },
+  {
+   "n": 326,
+   "text": "wait until=T1.8+Q2.3 below=100",
+   "from": 1106.1,
+   "to": 1122.6
+  },
+  {
+   "n": 327,
+   "text": "inspect T1.8+Q2.3",
+   "from": 1122.6,
+   "to": 1122.6
+  },
+  {
+   "n": 328,
+   "text": "bend P2 on=Q2.1 at=8 angle=90 toward=0.6,-1,0",
+   "from": 1122.6,
+   "to": 1134.42
+  },
+  {
+   "n": 329,
+   "text": "bend P2 on=Q2.2 at=6 angle=90 toward=0.6,1,0",
+   "from": 1134.42,
+   "to": 1138.31
+  },
+  {
+   "n": 330,
+   "text": "unpinch P1",
+   "from": 1138.31,
+   "to": 1139.59
+  },
+  {
+   "n": 331,
+   "text": "park P1",
+   "from": 1139.59,
+   "to": 1141.86
+  },
+  {
+   "n": 332,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1141.86,
+   "to": 1142.66
+  },
+  {
+   "n": 333,
+   "text": "stage to=0",
+   "from": 1142.66,
+   "to": 1144.08
+  },
+  {
+   "n": 334,
+   "text": "wire S5 awg=30 via=9,-8,-12 lap=3.2 span=Q2.1.tip+T1.6.tip enamel=yes",
+   "from": 1144.08,
+   "to": 1145.51
+  },
+  {
+   "n": 335,
+   "text": "pick A W8 grasp=middle",
+   "from": 1145.51,
+   "to": 1150.89
+  },
+  {
+   "n": 336,
+   "text": "cut S5",
+   "from": 1150.89,
+   "to": 1150.89
+  },
+  {
+   "n": 337,
+   "text": "lift A mm=60",
+   "from": 1150.89,
+   "to": 1151.59
+  },
+  {
+   "n": 338,
+   "text": "lay A W8",
+   "from": 1151.59,
+   "to": 1155.39
+  },
+  {
+   "n": 339,
+   "text": "pinch P1 on=W8.1 at=1.5",
+   "from": 1155.39,
+   "to": 1159.05
+  },
+  {
+   "n": 340,
+   "text": "release A W8",
+   "from": 1159.05,
+   "to": 1159.35
+  },
+  {
+   "n": 341,
+   "text": "lift A mm=60",
+   "from": 1159.35,
+   "to": 1160.05
+  },
+  {
+   "n": 342,
+   "text": "move A to=0,60,60",
+   "from": 1160.05,
+   "to": 1160.84
+  },
+  {
+   "n": 343,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1160.84,
+   "to": 1161.78
+  },
+  {
+   "n": 344,
+   "text": "present Q2.1+W8.1 at=S1",
+   "from": 1161.78,
+   "to": 1162.86
+  },
+  {
+   "n": 345,
+   "text": "touch S1 at=Q2.1+W8.1 dwell=1.5 temp=400",
+   "from": 1162.86,
+   "to": 1169.61
+  },
+  {
+   "n": 346,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1169.61,
+   "to": 1171.61
+  },
+  {
+   "n": 347,
+   "text": "back S1",
+   "from": 1171.61,
+   "to": 1175.86
+  },
+  {
+   "n": 348,
+   "text": "wait until=Q2.1+W8.1 below=100",
+   "from": 1175.86,
+   "to": 1175.86
+  },
+  {
+   "n": 349,
+   "text": "inspect Q2.1+W8.1",
+   "from": 1175.86,
+   "to": 1175.86
+  },
+  {
+   "n": 350,
+   "text": "present T1.6+W8.2 at=S1",
+   "from": 1175.86,
+   "to": 1176.53
+  },
+  {
+   "n": 351,
+   "text": "touch S1 at=T1.6+W8.2 dwell=1.5 temp=400",
+   "from": 1176.53,
+   "to": 1183.28
+  },
+  {
+   "n": 352,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1183.28,
+   "to": 1185.28
+  },
+  {
+   "n": 353,
+   "text": "back S1",
+   "from": 1185.28,
+   "to": 1189.53
+  },
+  {
+   "n": 354,
+   "text": "wait until=T1.6+W8.2 below=100",
+   "from": 1189.53,
+   "to": 1205.03
+  },
+  {
+   "n": 355,
+   "text": "inspect T1.6+W8.2",
+   "from": 1205.03,
+   "to": 1205.03
+  },
+  {
+   "n": 356,
+   "text": "unpinch P1",
+   "from": 1205.03,
+   "to": 1206.14
+  },
+  {
+   "n": 357,
+   "text": "park P1",
+   "from": 1206.14,
+   "to": 1208.69
+  },
+  {
+   "n": 358,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1208.69,
+   "to": 1209.61
+  },
+  {
+   "n": 359,
+   "text": "stage to=0",
+   "from": 1209.61,
+   "to": 1210.69
+  },
+  {
+   "n": 360,
+   "text": "wire S5 awg=30 via=0,9,-8 lap=3.2 span=Q2.2.tip+T1.4.tip enamel=yes",
+   "from": 1210.69,
+   "to": 1212.07
+  },
+  {
+   "n": 361,
+   "text": "pick A W9 grasp=middle",
+   "from": 1212.07,
+   "to": 1217.45
+  },
+  {
+   "n": 362,
+   "text": "cut S5",
+   "from": 1217.45,
+   "to": 1217.45
+  },
+  {
+   "n": 363,
+   "text": "lift A mm=60",
+   "from": 1217.45,
+   "to": 1218.15
+  },
+  {
+   "n": 364,
+   "text": "lay A W9",
+   "from": 1218.15,
+   "to": 1221.97
+  },
+  {
+   "n": 365,
+   "text": "pinch P1 on=W9.1 at=1.5",
+   "from": 1221.97,
+   "to": 1228.19
+  },
+  {
+   "n": 366,
+   "text": "release A W9",
+   "from": 1228.19,
+   "to": 1228.49
+  },
+  {
+   "n": 367,
+   "text": "lift A mm=60",
+   "from": 1228.49,
+   "to": 1229.19
+  },
+  {
+   "n": 368,
+   "text": "move A to=0,60,60",
+   "from": 1229.19,
+   "to": 1229.81
+  },
+  {
+   "n": 369,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1229.81,
+   "to": 1230.75
+  },
+  {
+   "n": 370,
+   "text": "present Q2.2+W9.1 at=S1",
+   "from": 1230.75,
+   "to": 1231.78
+  },
+  {
+   "n": 371,
+   "text": "touch S1 at=Q2.2+W9.1 dwell=1.5 temp=400",
+   "from": 1231.78,
+   "to": 1238.53
+  },
+  {
+   "n": 372,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1238.53,
+   "to": 1240.53
+  },
+  {
+   "n": 373,
+   "text": "back S1",
+   "from": 1240.53,
+   "to": 1244.78
+  },
+  {
+   "n": 374,
+   "text": "wait until=Q2.2+W9.1 below=100",
+   "from": 1244.78,
+   "to": 1244.78
+  },
+  {
+   "n": 375,
+   "text": "inspect Q2.2+W9.1",
+   "from": 1244.78,
+   "to": 1244.78
+  },
+  {
+   "n": 376,
+   "text": "present T1.4+W9.2 at=S1",
+   "from": 1244.78,
+   "to": 1245.53
+  },
+  {
+   "n": 377,
+   "text": "touch S1 at=T1.4+W9.2 dwell=1.5 temp=400",
+   "from": 1245.53,
+   "to": 1252.28
+  },
+  {
+   "n": 378,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1252.28,
+   "to": 1254.28
+  },
+  {
+   "n": 379,
+   "text": "back S1",
+   "from": 1254.28,
+   "to": 1258.53
+  },
+  {
+   "n": 380,
+   "text": "wait until=T1.4+W9.2 below=100",
+   "from": 1258.53,
+   "to": 1268.53
+  },
+  {
+   "n": 381,
+   "text": "inspect T1.4+W9.2",
+   "from": 1268.53,
+   "to": 1268.53
+  },
+  {
+   "n": 382,
+   "text": "unpinch P1",
+   "from": 1268.53,
+   "to": 1269.93
+  },
+  {
+   "n": 383,
+   "text": "park P1",
+   "from": 1269.93,
+   "to": 1274.75
+  },
+  {
+   "n": 384,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1274.75,
+   "to": 1275.72
+  },
+  {
+   "n": 385,
+   "text": "stage to=0",
+   "from": 1275.72,
+   "to": 1276.31
+  },
+  {
+   "n": 386,
+   "text": "pick A D1 grasp=body",
+   "from": 1276.31,
+   "to": 1284.33
+  },
+  {
+   "n": 387,
+   "text": "lift A mm=60",
+   "from": 1284.33,
+   "to": 1285.03
+  },
+  {
+   "n": 388,
+   "text": "bring A D1.1 to=T1.2.tip along=0,1,0 from=0,0,1 lap=3.2",
+   "from": 1285.03,
+   "to": 1289.83
+  },
+  {
+   "n": 389,
+   "text": "pinch P2 on=D1.1 at=3",
+   "from": 1289.83,
+   "to": 1297.05
+  },
+  {
+   "n": 390,
+   "text": "release A D1",
+   "from": 1297.05,
+   "to": 1297.35
+  },
+  {
+   "n": 391,
+   "text": "lift A mm=60",
+   "from": 1297.35,
+   "to": 1298.05
+  },
+  {
+   "n": 392,
+   "text": "move A to=-40,80,80",
+   "from": 1298.05,
+   "to": 1299.08
+  },
+  {
+   "n": 393,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1299.08,
+   "to": 1299.63
+  },
+  {
+   "n": 394,
+   "text": "present T1.2+D1.1 at=S1",
+   "from": 1299.63,
+   "to": 1300.46
+  },
+  {
+   "n": 395,
+   "text": "touch S1 at=T1.2+D1.1 dwell=1.5 temp=400",
+   "from": 1300.46,
+   "to": 1307.21
+  },
+  {
+   "n": 396,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1307.21,
+   "to": 1309.21
+  },
+  {
+   "n": 397,
+   "text": "back S1",
+   "from": 1309.21,
+   "to": 1313.46
+  },
+  {
+   "n": 398,
+   "text": "wait until=T1.2+D1.1 below=100",
+   "from": 1313.46,
+   "to": 1354.46
+  },
+  {
+   "n": 399,
+   "text": "inspect T1.2+D1.1",
+   "from": 1354.46,
+   "to": 1354.46
+  },
+  {
+   "n": 400,
+   "text": "unpinch P2",
+   "from": 1354.46,
+   "to": 1356.01
+  },
+  {
+   "n": 401,
+   "text": "park P2",
+   "from": 1356.01,
+   "to": 1357.07
+  },
+  {
+   "n": 402,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1357.07,
+   "to": 1357.9
+  },
+  {
+   "n": 403,
+   "text": "stage to=0",
+   "from": 1357.9,
+   "to": 1358.31
+  },
+  {
+   "n": 404,
+   "text": "bend P1 on=D1.2 at=8 angle=90 toward=0,1,0",
+   "from": 1358.31,
+   "to": 1370.52
+  },
+  {
+   "n": 405,
+   "text": "present D1.2.13.5 at=S4",
+   "from": 1370.52,
+   "to": 1370.91
+  },
+  {
+   "n": 406,
+   "text": "trim S4 on=D1.2 at=13.5",
+   "from": 1370.91,
+   "to": 1380.61
+  },
+  {
+   "n": 407,
+   "text": "back S4",
+   "from": 1380.61,
+   "to": 1380.61
+  },
+  {
+   "n": 408,
+   "text": "park P1",
+   "from": 1380.61,
+   "to": 1385.71
+  },
+  {
+   "n": 409,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1385.71,
+   "to": 1386.1
+  },
+  {
+   "n": 410,
+   "text": "stage to=0",
+   "from": 1386.1,
+   "to": 1386.1
+  },
+  {
+   "n": 411,
+   "text": "wire S5 awg=30 lap=3.2 span=D1.2.tip+T1.3.tip enamel=yes",
+   "from": 1386.1,
+   "to": 1387.16
+  },
+  {
+   "n": 412,
+   "text": "pick A W10 grasp=middle",
+   "from": 1387.16,
+   "to": 1392.57
+  },
+  {
+   "n": 413,
+   "text": "cut S5",
+   "from": 1392.57,
+   "to": 1392.57
+  },
+  {
+   "n": 414,
+   "text": "lift A mm=60",
+   "from": 1392.57,
+   "to": 1393.27
+  },
+  {
+   "n": 415,
+   "text": "lay A W10",
+   "from": 1393.27,
+   "to": 1397.07
+  },
+  {
+   "n": 416,
+   "text": "pinch P2 on=W10.1 at=1.5",
+   "from": 1397.07,
+   "to": 1403.42
+  },
+  {
+   "n": 417,
+   "text": "release A W10",
+   "from": 1403.42,
+   "to": 1403.72
+  },
+  {
+   "n": 418,
+   "text": "lift A mm=60",
+   "from": 1403.72,
+   "to": 1404.42
+  },
+  {
+   "n": 419,
+   "text": "move A to=0,60,60",
+   "from": 1404.42,
+   "to": 1405.13
+  },
+  {
+   "n": 420,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1405.13,
+   "to": 1406.07
+  },
+  {
+   "n": 421,
+   "text": "present D1.2+W10.1 at=S1",
+   "from": 1406.07,
+   "to": 1406.45
+  },
+  {
+   "n": 422,
+   "text": "touch S1 at=D1.2+W10.1 dwell=1.5 temp=400",
+   "from": 1406.45,
+   "to": 1413.2
+  },
+  {
+   "n": 423,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1413.2,
+   "to": 1415.2
+  },
+  {
+   "n": 424,
+   "text": "back S1",
+   "from": 1415.2,
+   "to": 1419.45
+  },
+  {
+   "n": 425,
+   "text": "wait until=D1.2+W10.1 below=100",
+   "from": 1419.45,
+   "to": 1419.45
+  },
+  {
+   "n": 426,
+   "text": "inspect D1.2+W10.1",
+   "from": 1419.45,
+   "to": 1419.45
+  },
+  {
+   "n": 427,
+   "text": "present T1.3+W10.2 at=S1",
+   "from": 1419.45,
+   "to": 1420.08
+  },
+  {
+   "n": 428,
+   "text": "touch S1 at=T1.3+W10.2 dwell=1.5 temp=400",
+   "from": 1420.08,
+   "to": 1426.83
+  },
+  {
+   "n": 429,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1426.83,
+   "to": 1428.83
+  },
+  {
+   "n": 430,
+   "text": "back S1",
+   "from": 1428.83,
+   "to": 1433.08
+  },
+  {
+   "n": 431,
+   "text": "wait until=T1.3+W10.2 below=100",
+   "from": 1433.08,
+   "to": 1441.58
+  },
+  {
+   "n": 432,
+   "text": "inspect T1.3+W10.2",
+   "from": 1441.58,
+   "to": 1441.58
+  },
+  {
+   "n": 433,
+   "text": "unpinch P2",
+   "from": 1441.58,
+   "to": 1442.83
+  },
+  {
+   "n": 434,
+   "text": "park P2",
+   "from": 1442.83,
+   "to": 1447.93
+  },
+  {
+   "n": 435,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1447.93,
+   "to": 1448.66
+  },
+  {
+   "n": 436,
+   "text": "stage to=0",
+   "from": 1448.66,
+   "to": 1448.66
+  },
+  {
+   "n": 437,
+   "text": "pick A C1 grasp=body",
+   "from": 1448.66,
+   "to": 1456.67
+  },
+  {
+   "n": 438,
+   "text": "lift A mm=60",
+   "from": 1456.67,
+   "to": 1457.37
+  },
+  {
+   "n": 439,
+   "text": "bring A C1.2 to=T1.4.tip along=0,-1,0 from=0,0,1 lap=3.2",
+   "from": 1457.37,
+   "to": 1462.29
+  },
+  {
+   "n": 440,
+   "text": "pinch P2 on=C1.2 at=3",
+   "from": 1462.29,
+   "to": 1464.26
+  },
+  {
+   "n": 441,
+   "text": "release A C1",
+   "from": 1464.26,
+   "to": 1464.56
+  },
+  {
+   "n": 442,
+   "text": "lift A mm=60",
+   "from": 1464.56,
+   "to": 1465.26
+  },
+  {
+   "n": 443,
+   "text": "move A to=-40,80,80",
+   "from": 1465.26,
+   "to": 1466.21
+  },
+  {
+   "n": 444,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1466.21,
+   "to": 1466.76
+  },
+  {
+   "n": 445,
+   "text": "present T1.4+C1.2 at=S1",
+   "from": 1466.76,
+   "to": 1467.59
+  },
+  {
+   "n": 446,
+   "text": "touch S1 at=T1.4+C1.2 dwell=1.5 temp=400",
+   "from": 1467.59,
+   "to": 1474.34
+  },
+  {
+   "n": 447,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1474.34,
+   "to": 1476.34
+  },
+  {
+   "n": 448,
+   "text": "back S1",
+   "from": 1476.34,
+   "to": 1480.59
+  },
+  {
+   "n": 449,
+   "text": "wait until=T1.4+C1.2 below=100",
+   "from": 1480.59,
+   "to": 1514.09
+  },
+  {
+   "n": 450,
+   "text": "inspect T1.4+C1.2",
+   "from": 1514.09,
+   "to": 1514.09
+  },
+  {
+   "n": 451,
+   "text": "bend P1 on=C1.1 at=8 angle=90 toward=0,-1,0",
+   "from": 1514.09,
+   "to": 1522.75
+  },
+  {
+   "n": 452,
+   "text": "unpinch P2",
+   "from": 1522.75,
+   "to": 1523.95
+  },
+  {
+   "n": 453,
+   "text": "park P2",
+   "from": 1523.95,
+   "to": 1524.72
+  },
+  {
+   "n": 454,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1524.72,
+   "to": 1525.55
+  },
+  {
+   "n": 455,
+   "text": "stage to=0",
+   "from": 1525.55,
+   "to": 1525.95
+  },
+  {
+   "n": 456,
+   "text": "wire S5 awg=30 via=-9,4,-10 lap=3.2 span=C1.1.tip+T1.3.tip enamel=yes",
+   "from": 1525.95,
+   "to": 1527.2
+  },
+  {
+   "n": 457,
+   "text": "pick A W11 grasp=middle",
+   "from": 1527.2,
+   "to": 1532.59
+  },
+  {
+   "n": 458,
+   "text": "cut S5",
+   "from": 1532.59,
+   "to": 1532.59
+  },
+  {
+   "n": 459,
+   "text": "lift A mm=60",
+   "from": 1532.59,
+   "to": 1533.29
+  },
+  {
+   "n": 460,
+   "text": "lay A W11",
+   "from": 1533.29,
+   "to": 1537.08
+  },
+  {
+   "n": 461,
+   "text": "pinch P2 on=W11.1 at=1.5",
+   "from": 1537.08,
+   "to": 1544.52
+  },
+  {
+   "n": 462,
+   "text": "release A W11",
+   "from": 1544.52,
+   "to": 1544.82
+  },
+  {
+   "n": 463,
+   "text": "lift A mm=60",
+   "from": 1544.82,
+   "to": 1545.52
+  },
+  {
+   "n": 464,
+   "text": "move A to=0,60,60",
+   "from": 1545.52,
+   "to": 1546.2
+  },
+  {
+   "n": 465,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1546.2,
+   "to": 1547.14
+  },
+  {
+   "n": 466,
+   "text": "present C1.1+W11.1 at=S1",
+   "from": 1547.14,
+   "to": 1547.79
+  },
+  {
+   "n": 467,
+   "text": "touch S1 at=C1.1+W11.1 dwell=1.5 temp=400",
+   "from": 1547.79,
+   "to": 1554.54
+  },
+  {
+   "n": 468,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1554.54,
+   "to": 1556.54
+  },
+  {
+   "n": 469,
+   "text": "back S1",
+   "from": 1556.54,
+   "to": 1560.79
+  },
+  {
+   "n": 470,
+   "text": "wait until=C1.1+W11.1 below=100",
+   "from": 1560.79,
+   "to": 1560.79
+  },
+  {
+   "n": 471,
+   "text": "inspect C1.1+W11.1",
+   "from": 1560.79,
+   "to": 1560.79
+  },
+  {
+   "n": 472,
+   "text": "present T1.3+W11.2 at=S1",
+   "from": 1560.79,
+   "to": 1561.2
+  },
+  {
+   "n": 473,
+   "text": "touch S1 at=T1.3+W11.2 dwell=1.5 temp=400",
+   "from": 1561.2,
+   "to": 1567.95
+  },
+  {
+   "n": 474,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1567.95,
+   "to": 1569.95
+  },
+  {
+   "n": 475,
+   "text": "back S1",
+   "from": 1569.95,
+   "to": 1574.2
+  },
+  {
+   "n": 476,
+   "text": "wait until=T1.3+W11.2 below=100",
+   "from": 1574.2,
+   "to": 1610.7
+  },
+  {
+   "n": 477,
+   "text": "inspect T1.3+W11.2",
+   "from": 1610.7,
+   "to": 1610.7
+  },
+  {
+   "n": 478,
+   "text": "unpinch P2",
+   "from": 1610.7,
+   "to": 1611.9
+  },
+  {
+   "n": 479,
+   "text": "park P2",
+   "from": 1611.9,
+   "to": 1618.14
+  },
+  {
+   "n": 480,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1618.14,
+   "to": 1618.94
+  },
+  {
+   "n": 481,
+   "text": "stage to=0",
+   "from": 1618.94,
+   "to": 1619.35
+  },
+  {
+   "n": 482,
+   "text": "stage to=180",
+   "from": 1619.35,
+   "to": 1621.6
+  },
+  {
+   "n": 483,
+   "text": "pick A D2 grasp=body",
+   "from": 1621.6,
+   "to": 1629.76
+  },
+  {
+   "n": 484,
+   "text": "lift A mm=60",
+   "from": 1629.76,
+   "to": 1630.46
+  },
+  {
+   "n": 485,
+   "text": "bring A D2.1 to=T1.7.tip along=0,-1,0 from=0,0,1 lap=3.2",
+   "from": 1630.46,
+   "to": 1635.32
+  },
+  {
+   "n": 486,
+   "text": "pinch P2 on=D2.1 at=3",
+   "from": 1635.32,
+   "to": 1637.93
+  },
+  {
+   "n": 487,
+   "text": "release A D2",
+   "from": 1637.93,
+   "to": 1638.23
+  },
+  {
+   "n": 488,
+   "text": "lift A mm=60",
+   "from": 1638.23,
+   "to": 1638.93
+  },
+  {
+   "n": 489,
+   "text": "move A to=-40,80,80",
+   "from": 1638.93,
+   "to": 1639.86
+  },
+  {
+   "n": 490,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1639.86,
+   "to": 1641.31
+  },
+  {
+   "n": 491,
+   "text": "present T1.7+D2.1 at=S1",
+   "from": 1641.31,
+   "to": 1642.07
+  },
+  {
+   "n": 492,
+   "text": "touch S1 at=T1.7+D2.1 dwell=1.5 temp=400",
+   "from": 1642.07,
+   "to": 1648.82
+  },
+  {
+   "n": 493,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1648.82,
+   "to": 1650.82
+  },
+  {
+   "n": 494,
+   "text": "back S1",
+   "from": 1650.82,
+   "to": 1655.07
+  },
+  {
+   "n": 495,
+   "text": "wait until=T1.7+D2.1 below=100",
+   "from": 1655.07,
+   "to": 1669.07
+  },
+  {
+   "n": 496,
+   "text": "inspect T1.7+D2.1",
+   "from": 1669.07,
+   "to": 1669.07
+  },
+  {
+   "n": 497,
+   "text": "unpinch P2",
+   "from": 1669.07,
+   "to": 1670.62
+  },
+  {
+   "n": 498,
+   "text": "park P2",
+   "from": 1670.62,
+   "to": 1671.68
+  },
+  {
+   "n": 499,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1671.68,
+   "to": 1672.44
+  },
+  {
+   "n": 500,
+   "text": "stage to=180",
+   "from": 1672.44,
+   "to": 1672.44
+  },
+  {
+   "n": 501,
+   "text": "bend P1 on=D2.2 at=8 angle=90 toward=0,-1,0",
+   "from": 1672.44,
+   "to": 1684.61
+  },
+  {
+   "n": 502,
+   "text": "present D2.2.13.5 at=S4",
+   "from": 1684.61,
+   "to": 1685.68
+  },
+  {
+   "n": 503,
+   "text": "trim S4 on=D2.2 at=13.5",
+   "from": 1685.68,
+   "to": 1695.38
+  },
+  {
+   "n": 504,
+   "text": "back S4",
+   "from": 1695.38,
+   "to": 1695.38
+  },
+  {
+   "n": 505,
+   "text": "park P1",
+   "from": 1695.38,
+   "to": 1700.49
+  },
+  {
+   "n": 506,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1700.49,
+   "to": 1701.56
+  },
+  {
+   "n": 507,
+   "text": "stage to=180",
+   "from": 1701.56,
+   "to": 1701.97
+  },
+  {
+   "n": 508,
+   "text": "wire S5 awg=30 lap=3.2 span=D2.2.tip+T1.8.tip enamel=yes",
+   "from": 1701.97,
+   "to": 1703.03
+  },
+  {
+   "n": 509,
+   "text": "pick A W12 grasp=middle",
+   "from": 1703.03,
+   "to": 1708.44
+  },
+  {
+   "n": 510,
+   "text": "cut S5",
+   "from": 1708.44,
+   "to": 1708.44
+  },
+  {
+   "n": 511,
+   "text": "lift A mm=60",
+   "from": 1708.44,
+   "to": 1709.14
+  },
+  {
+   "n": 512,
+   "text": "lay A W12",
+   "from": 1709.14,
+   "to": 1712.94
+  },
+  {
+   "n": 513,
+   "text": "pinch P2 on=W12.1 at=1.5",
+   "from": 1712.94,
+   "to": 1719.29
+  },
+  {
+   "n": 514,
+   "text": "release A W12",
+   "from": 1719.29,
+   "to": 1719.59
+  },
+  {
+   "n": 515,
+   "text": "lift A mm=60",
+   "from": 1719.59,
+   "to": 1720.29
+  },
+  {
+   "n": 516,
+   "text": "move A to=0,60,60",
+   "from": 1720.29,
+   "to": 1721.01
+  },
+  {
+   "n": 517,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1721.01,
+   "to": 1721.95
+  },
+  {
+   "n": 518,
+   "text": "present D2.2+W12.1 at=S1",
+   "from": 1721.95,
+   "to": 1722.36
+  },
+  {
+   "n": 519,
+   "text": "touch S1 at=D2.2+W12.1 dwell=1.5 temp=400",
+   "from": 1722.36,
+   "to": 1729.11
+  },
+  {
+   "n": 520,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1729.11,
+   "to": 1731.11
+  },
+  {
+   "n": 521,
+   "text": "back S1",
+   "from": 1731.11,
+   "to": 1735.36
+  },
+  {
+   "n": 522,
+   "text": "wait until=D2.2+W12.1 below=100",
+   "from": 1735.36,
+   "to": 1735.36
+  },
+  {
+   "n": 523,
+   "text": "inspect D2.2+W12.1",
+   "from": 1735.36,
+   "to": 1735.36
+  },
+  {
+   "n": 524,
+   "text": "present T1.8+W12.2 at=S1",
+   "from": 1735.36,
+   "to": 1736.09
+  },
+  {
+   "n": 525,
+   "text": "touch S1 at=T1.8+W12.2 dwell=1.5 temp=400",
+   "from": 1736.09,
+   "to": 1742.84
+  },
+  {
+   "n": 526,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1742.84,
+   "to": 1744.84
+  },
+  {
+   "n": 527,
+   "text": "back S1",
+   "from": 1744.84,
+   "to": 1749.09
+  },
+  {
+   "n": 528,
+   "text": "wait until=T1.8+W12.2 below=100",
+   "from": 1749.09,
+   "to": 1772.09
+  },
+  {
+   "n": 529,
+   "text": "inspect T1.8+W12.2",
+   "from": 1772.09,
+   "to": 1772.09
+  },
+  {
+   "n": 530,
+   "text": "unpinch P2",
+   "from": 1772.09,
+   "to": 1773.34
+  },
+  {
+   "n": 531,
+   "text": "park P2",
+   "from": 1773.34,
+   "to": 1778.44
+  },
+  {
+   "n": 532,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1778.44,
+   "to": 1779.24
+  },
+  {
+   "n": 533,
+   "text": "stage to=180",
+   "from": 1779.24,
+   "to": 1779.65
+  },
+  {
+   "n": 534,
+   "text": "pick A C2 grasp=body",
+   "from": 1779.65,
+   "to": 1787.62
+  },
+  {
+   "n": 535,
+   "text": "lift A mm=60",
+   "from": 1787.62,
+   "to": 1788.32
+  },
+  {
+   "n": 536,
+   "text": "bring A C2.2 to=T1.9.tip along=0,1,0 from=0,0,1 lap=3.2",
+   "from": 1788.32,
+   "to": 1793.04
+  },
+  {
+   "n": 537,
+   "text": "pinch P2 on=C2.2 at=3",
+   "from": 1793.04,
+   "to": 1795.01
+  },
+  {
+   "n": 538,
+   "text": "release A C2",
+   "from": 1795.01,
+   "to": 1795.31
+  },
+  {
+   "n": 539,
+   "text": "lift A mm=60",
+   "from": 1795.31,
+   "to": 1796.01
+  },
+  {
+   "n": 540,
+   "text": "move A to=-40,80,80",
+   "from": 1796.01,
+   "to": 1797.06
+  },
+  {
+   "n": 541,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1797.06,
+   "to": 1798.51
+  },
+  {
+   "n": 542,
+   "text": "present T1.9+C2.2 at=S1",
+   "from": 1798.51,
+   "to": 1799.34
+  },
+  {
+   "n": 543,
+   "text": "touch S1 at=T1.9+C2.2 dwell=1.5 temp=400",
+   "from": 1799.34,
+   "to": 1806.09
+  },
+  {
+   "n": 544,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1806.09,
+   "to": 1808.09
+  },
+  {
+   "n": 545,
+   "text": "back S1",
+   "from": 1808.09,
+   "to": 1812.34
+  },
+  {
+   "n": 546,
+   "text": "wait until=T1.9+C2.2 below=100",
+   "from": 1812.34,
+   "to": 1845.34
+  },
+  {
+   "n": 547,
+   "text": "inspect T1.9+C2.2",
+   "from": 1845.34,
+   "to": 1845.34
+  },
+  {
+   "n": 548,
+   "text": "unpinch P2",
+   "from": 1845.34,
+   "to": 1846.55
+  },
+  {
+   "n": 549,
+   "text": "park P2",
+   "from": 1846.55,
+   "to": 1847.31
+  },
+  {
+   "n": 550,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1847.31,
+   "to": 1848.14
+  },
+  {
+   "n": 551,
+   "text": "stage to=180",
+   "from": 1848.14,
+   "to": 1848.55
+  },
+  {
+   "n": 552,
+   "text": "bend P1 on=C2.1 at=8 angle=90 toward=-1,0,0",
+   "from": 1848.55,
+   "to": 1853.65
+  },
+  {
+   "n": 553,
+   "text": "park P1",
+   "from": 1853.65,
+   "to": 1854.5
+  },
+  {
+   "n": 554,
+   "text": "wire S5 awg=30 via=-12,-4,-10 lap=3.2 span=C2.1.tip+T1.8.tip enamel=yes",
+   "from": 1854.5,
+   "to": 1855.62
+  },
+  {
+   "n": 555,
+   "text": "pick A W13 grasp=middle",
+   "from": 1855.62,
+   "to": 1861.02
+  },
+  {
+   "n": 556,
+   "text": "cut S5",
+   "from": 1861.02,
+   "to": 1861.02
+  },
+  {
+   "n": 557,
+   "text": "lift A mm=60",
+   "from": 1861.02,
+   "to": 1861.72
+  },
+  {
+   "n": 558,
+   "text": "lay A W13",
+   "from": 1861.72,
+   "to": 1865.5
+  },
+  {
+   "n": 559,
+   "text": "pinch P2 on=W13.1 at=1.5",
+   "from": 1865.5,
+   "to": 1868.34
+  },
+  {
+   "n": 560,
+   "text": "release A W13",
+   "from": 1868.34,
+   "to": 1868.64
+  },
+  {
+   "n": 561,
+   "text": "lift A mm=60",
+   "from": 1868.64,
+   "to": 1869.34
+  },
+  {
+   "n": 562,
+   "text": "move A to=0,60,60",
+   "from": 1869.34,
+   "to": 1870.09
+  },
+  {
+   "n": 563,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1870.09,
+   "to": 1871.03
+  },
+  {
+   "n": 564,
+   "text": "present C2.1+W13.1 at=S1",
+   "from": 1871.03,
+   "to": 1871.8
+  },
+  {
+   "n": 565,
+   "text": "touch S1 at=C2.1+W13.1 dwell=1.5 temp=400",
+   "from": 1871.8,
+   "to": 1878.55
+  },
+  {
+   "n": 566,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1878.55,
+   "to": 1880.55
+  },
+  {
+   "n": 567,
+   "text": "back S1",
+   "from": 1880.55,
+   "to": 1884.8
+  },
+  {
+   "n": 568,
+   "text": "wait until=C2.1+W13.1 below=100",
+   "from": 1884.8,
+   "to": 1884.8
+  },
+  {
+   "n": 569,
+   "text": "inspect C2.1+W13.1",
+   "from": 1884.8,
+   "to": 1884.8
+  },
+  {
+   "n": 570,
+   "text": "present T1.8+W13.2 at=S1",
+   "from": 1884.8,
+   "to": 1885.31
+  },
+  {
+   "n": 571,
+   "text": "touch S1 at=T1.8+W13.2 dwell=1.5 temp=400",
+   "from": 1885.31,
+   "to": 1892.06
+  },
+  {
+   "n": 572,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1892.06,
+   "to": 1894.06
+  },
+  {
+   "n": 573,
+   "text": "back S1",
+   "from": 1894.06,
+   "to": 1898.31
+  },
+  {
+   "n": 574,
+   "text": "wait until=T1.8+W13.2 below=100",
+   "from": 1898.31,
+   "to": 1915.31
+  },
+  {
+   "n": 575,
+   "text": "inspect T1.8+W13.2",
+   "from": 1915.31,
+   "to": 1915.31
+  },
+  {
+   "n": 576,
+   "text": "unpinch P2",
+   "from": 1915.31,
+   "to": 1916.73
+  },
+  {
+   "n": 577,
+   "text": "park P2",
+   "from": 1916.73,
+   "to": 1918.15
+  },
+  {
+   "n": 578,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 1918.15,
+   "to": 1918.88
+  },
+  {
+   "n": 579,
+   "text": "stage to=180",
+   "from": 1918.88,
+   "to": 1919.46
+  },
+  {
+   "n": 580,
+   "text": "stage to=0",
+   "from": 1919.46,
+   "to": 1921.71
+  },
+  {
+   "n": 581,
+   "text": "stage to=180",
+   "from": 1921.71,
+   "to": 1923.96
+  },
+  {
+   "n": 582,
+   "text": "pick A BT1 grasp=body",
+   "from": 1923.96,
+   "to": 1932.48
+  },
+  {
+   "n": 583,
+   "text": "lift A mm=60",
+   "from": 1932.48,
+   "to": 1933.18
+  },
+  {
+   "n": 584,
+   "text": "move A to=0,-38,20",
+   "from": 1933.18,
+   "to": 1936.98
+  },
+  {
+   "n": 585,
+   "text": "place A BT1 at=0,-38,-56.4 rpy=0,0,180",
+   "from": 1936.98,
+   "to": 1939.06
+  },
+  {
+   "n": 586,
+   "text": "release A BT1",
+   "from": 1939.06,
+   "to": 1939.37
+  },
+  {
+   "n": 587,
+   "text": "lift A mm=60",
+   "from": 1939.37,
+   "to": 1940.07
+  },
+  {
+   "n": 588,
+   "text": "move A to=0,60,60",
+   "from": 1940.07,
+   "to": 1941.3
+  },
+  {
+   "n": 589,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1941.3,
+   "to": 1941.88
+  },
+  {
+   "n": 590,
+   "text": "wire S5 awg=30 via=4,-24,-34 lap=3.2 span=BT1.1.tip+T1.5.tip enamel=yes",
+   "from": 1941.88,
+   "to": 1944.21
+  },
+  {
+   "n": 591,
+   "text": "pick A W14 grasp=middle",
+   "from": 1944.21,
+   "to": 1949.54
+  },
+  {
+   "n": 592,
+   "text": "cut S5",
+   "from": 1949.54,
+   "to": 1949.54
+  },
+  {
+   "n": 593,
+   "text": "lift A mm=60",
+   "from": 1949.54,
+   "to": 1950.24
+  },
+  {
+   "n": 594,
+   "text": "lay A W14",
+   "from": 1950.24,
+   "to": 1953.75
+  },
+  {
+   "n": 595,
+   "text": "pinch P1 on=W14.1 at=1.5",
+   "from": 1953.75,
+   "to": 1960.85
+  },
+  {
+   "n": 596,
+   "text": "release A W14",
+   "from": 1960.85,
+   "to": 1961.15
+  },
+  {
+   "n": 597,
+   "text": "lift A mm=60",
+   "from": 1961.15,
+   "to": 1961.85
+  },
+  {
+   "n": 598,
+   "text": "move A to=0,60,60",
+   "from": 1961.85,
+   "to": 1962.86
+  },
+  {
+   "n": 599,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 1962.86,
+   "to": 1963.8
+  },
+  {
+   "n": 600,
+   "text": "present BT1.1+W14.1 at=S1",
+   "from": 1963.8,
+   "to": 1965.55
+  },
+  {
+   "n": 601,
+   "text": "touch S1 at=BT1.1+W14.1 dwell=1.5 temp=400",
+   "from": 1965.55,
+   "to": 1972.3
+  },
+  {
+   "n": 602,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1972.3,
+   "to": 1974.3
+  },
+  {
+   "n": 603,
+   "text": "back S1",
+   "from": 1974.3,
+   "to": 1978.55
+  },
+  {
+   "n": 604,
+   "text": "wait until=BT1.1+W14.1 below=100",
+   "from": 1978.55,
+   "to": 1978.55
+  },
+  {
+   "n": 605,
+   "text": "inspect BT1.1+W14.1",
+   "from": 1978.55,
+   "to": 1978.55
+  },
+  {
+   "n": 606,
+   "text": "present T1.5+W14.2 at=S1",
+   "from": 1978.55,
+   "to": 1979.76
+  },
+  {
+   "n": 607,
+   "text": "touch S1 at=T1.5+W14.2 dwell=1.5 temp=400",
+   "from": 1979.76,
+   "to": 1986.51
+  },
+  {
+   "n": 608,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 1986.51,
+   "to": 1988.51
+  },
+  {
+   "n": 609,
+   "text": "back S1",
+   "from": 1988.51,
+   "to": 1992.76
+  },
+  {
+   "n": 610,
+   "text": "wait until=T1.5+W14.2 below=100",
+   "from": 1992.76,
+   "to": 2016.26
+  },
+  {
+   "n": 611,
+   "text": "inspect T1.5+W14.2",
+   "from": 2016.26,
+   "to": 2016.26
+  },
+  {
+   "n": 612,
+   "text": "unpinch P1",
+   "from": 2016.26,
+   "to": 2017.69
+  },
+  {
+   "n": 613,
+   "text": "park P1",
+   "from": 2017.69,
+   "to": 2023.36
+  },
+  {
+   "n": 614,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 2023.36,
+   "to": 2024.52
+  },
+  {
+   "n": 615,
+   "text": "stage to=180",
+   "from": 2024.52,
+   "to": 2025.93
+  },
+  {
+   "n": 616,
+   "text": "wire S5 awg=30 via=-1,-22,-28 via2=-14,0,25 lap=3.2 span=BT1.2.tip+T1.6.tip enamel=yes",
+   "from": 2025.93,
+   "to": 2032.93
+  },
+  {
+   "n": 617,
+   "text": "pick A W15 grasp=middle",
+   "from": 2032.93,
+   "to": 2038
+  },
+  {
+   "n": 618,
+   "text": "cut S5",
+   "from": 2038,
+   "to": 2038
+  },
+  {
+   "n": 619,
+   "text": "lift A mm=60",
+   "from": 2038,
+   "to": 2038.7
+  },
+  {
+   "n": 620,
+   "text": "lay A W15",
+   "from": 2038.7,
+   "to": 2042.41
+  },
+  {
+   "n": 621,
+   "text": "pinch P2 on=W15.1 at=1.5",
+   "from": 2042.41,
+   "to": 2046.6
+  },
+  {
+   "n": 622,
+   "text": "release A W15",
+   "from": 2046.6,
+   "to": 2046.9
+  },
+  {
+   "n": 623,
+   "text": "lift A mm=60",
+   "from": 2046.9,
+   "to": 2047.6
+  },
+  {
+   "n": 624,
+   "text": "move A to=0,60,60",
+   "from": 2047.6,
+   "to": 2048.39
+  },
+  {
+   "n": 625,
+   "text": "joints A 0 0 0 0 90 0",
+   "from": 2048.39,
+   "to": 2049.33
+  },
+  {
+   "n": 626,
+   "text": "present BT1.2+W15.1 at=S1",
+   "from": 2049.33,
+   "to": 2050.92
+  },
+  {
+   "n": 627,
+   "text": "touch S1 at=BT1.2+W15.1 dwell=1.5 temp=400",
+   "from": 2050.92,
+   "to": 2057.67
+  },
+  {
+   "n": 628,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 2057.67,
+   "to": 2059.67
+  },
+  {
+   "n": 629,
+   "text": "back S1",
+   "from": 2059.67,
+   "to": 2063.92
+  },
+  {
+   "n": 630,
+   "text": "wait until=BT1.2+W15.1 below=100",
+   "from": 2063.92,
+   "to": 2063.92
+  },
+  {
+   "n": 631,
+   "text": "inspect BT1.2+W15.1",
+   "from": 2063.92,
+   "to": 2063.92
+  },
+  {
+   "n": 632,
+   "text": "present T1.6+W15.2 at=S1",
+   "from": 2063.92,
+   "to": 2065.49
+  },
+  {
+   "n": 633,
+   "text": "touch S1 at=T1.6+W15.2 dwell=1.5 temp=400",
+   "from": 2065.49,
+   "to": 2072.24
+  },
+  {
+   "n": 634,
+   "text": "feed S1 mm=2 rate=1",
+   "from": 2072.24,
+   "to": 2074.24
+  },
+  {
+   "n": 635,
+   "text": "back S1",
+   "from": 2074.24,
+   "to": 2078.49
+  },
+  {
+   "n": 636,
+   "text": "wait until=T1.6+W15.2 below=100",
+   "from": 2078.49,
+   "to": 2088.49
+  },
+  {
+   "n": 637,
+   "text": "inspect T1.6+W15.2",
+   "from": 2088.49,
+   "to": 2088.49
+  },
+  {
+   "n": 638,
+   "text": "unpinch P2",
+   "from": 2088.49,
+   "to": 2089.56
+  },
+  {
+   "n": 639,
+   "text": "park P2",
+   "from": 2089.56,
+   "to": 2092.68
+  },
+  {
+   "n": 640,
+   "text": "stage tilt=0 at=0,0,0",
+   "from": 2092.68,
+   "to": 2094.47
+  },
+  {
+   "n": 641,
+   "text": "stage to=180",
+   "from": 2094.47,
+   "to": 2096.22
+  },
+  {
+   "n": 642,
+   "text": "stage to=0",
+   "from": 2096.22,
+   "to": 2098.47
+  },
+  {
+   "n": 643,
+   "text": "inspect shorts",
+   "from": 2098.47,
+   "to": 2098.47
+  },
+  {
+   "n": 644,
+   "text": "check",
+   "from": 2098.47,
+   "to": 2098.47
+  }
+ ]
+}
