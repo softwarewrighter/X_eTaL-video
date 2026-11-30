@@ -1,0 +1,1 @@
+al-07-reading narrated, rendered (7:22), uploaded by the author (https://youtu.be/Ffj80qgA6WI), linked and published; underscore l and r as letter clips; episode 8 previewed with four bindings

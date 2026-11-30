@@ -1,8 +1,9 @@
 number = 12
 slug = "al-07-voice"
-status = "in-progress"
+status = "completed"
 description = "Narrate and render al-07-reading through just produce (voxq served from Termi..."
 role = "legacy"
 context_files = []
 created_at = "2026-11-28T15:29:28"
-commits = []
+completed_at = "2026-11-29T16:05:27"
+commits = ["2f2cc8e1a2329bbcc95a99bbcab93fd6883604ad"]
