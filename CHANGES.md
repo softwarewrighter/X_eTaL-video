@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-01
+
+- 11:44 `vendor` X_eTaL pin to 095b39d8: functions use locals (M6, steps 235 to 237). A name bound in a function is the function's own, a `!` one too; a function changes a global only through `h:n!` (or a library's `l:n!`); the lints global-assigned-in-function, global-mutable and shadowed-global. Every `!` line in the lessons is at the top level, so no lesson changes; the libraries' baselines, the 21 lessons' schema and X_eTaL timing, the preflight, spelling and markdown pass. Episode 08 can present M6 as the current rule.
+
 ## 2026-11-30
 
 - Lesson: cell-mv published: https://youtu.be/pzzAfSIlk4w; title, description with 19 chapters, captions; its thumbnail the finished circuit powered on (lessons/cell-mv/thumbnail.mjs), and just youtube takes a lesson's own work/SLUG/thumbnail.jpg.
