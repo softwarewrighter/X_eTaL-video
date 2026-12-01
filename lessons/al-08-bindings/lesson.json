@@ -1,0 +1,1122 @@
+{
+  "slug": "al-08-bindings",
+  "kind": "story",
+  "title": "Bindings, values and immutability",
+  "summary": "Array languages, episode 8: a name and its value in X_eTaL. Bound once, new values from old with amend, scopes, the discard, variables that end in !, hidden state and globals, tuples and patterns, and state passed through a pure function as a tuple; compared with Rust and APL.",
+  "order": 107,
+  "fps": 30,
+  "brand": "Array Languages: episode 8",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/sonata-sprint.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Bindings, values and immutability",
+      "lines": [
+        "What a name points to, and what can change"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 14,
+      "heading": "Last time",
+      "narration": "Last time, we went through the syntax poster of {X_eTaL|@xtl}. It ended with four bindings, shown but not explained. Today, we explain them.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "the syntax poster"
+          },
+          {
+            "text": "Four bindings",
+            "sub": "shown, not explained"
+          },
+          {
+            "text": "Today",
+            "sub": "what each one means"
+          }
+        ]
+      }
+    },
+    {
+      "id": "name-value",
+      "seconds": 20,
+      "heading": "A name and a value",
+      "narration": "A binding joins a name to a value. The arrow is typed as a colon and an equals sign. The value is five. The name is just a way to refer to it. Use the name, and you get the value.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "x := 5"
+          },
+          {
+            "code": "x := 5",
+            "label": "typed"
+          },
+          {
+            "xtl": "x * x"
+          },
+          {
+            "box": "25",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-1",
+      "seconds": 5,
+      "heading": "Values",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Bound once"
+          },
+          {
+            "text": "New values from old"
+          },
+          {
+            "text": "Scopes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bound-once",
+      "seconds": 20,
+      "heading": "Bound once",
+      "narration": "A plain name is bound once. Bind it again, and the program is refused. That happens when the program is checked, before any of it runs. So within its scope, a name means one thing.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "x := 5"
+          },
+          {
+            "xtl": "x := 6"
+          },
+          {
+            "code": "error[rebind]: x is already bound in this scope"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-once",
+      "seconds": 18,
+      "heading": "Why bind once",
+      "narration": "This rule lets you trust a name. Wherever you see it, it has the value it was given. You never search the code above for a later change.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Trust a name",
+            "sub": "one value in its scope"
+          },
+          {
+            "text": "Read it anywhere",
+            "sub": "the same value"
+          },
+          {
+            "text": "No search",
+            "sub": "for a later change"
+          }
+        ]
+      }
+    },
+    {
+      "id": "amend",
+      "seconds": 22,
+      "heading": "A new value from an old one",
+      "narration": "To change something, you make a new value from the old one. Amend puts one hundred at position two. It gives a new array, bound to a new name. The old array is still one, two, three.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "v := 1 2 3"
+          },
+          {
+            "xtl": "w := v a_mend (2, 100)"
+          },
+          {
+            "xtl": "w"
+          },
+          {
+            "box": "┌→──────┐\n│1 100 3│\n└~──────┘",
+            "label": ""
+          },
+          {
+            "xtl": "v"
+          },
+          {
+            "box": "┌→────┐\n│1 2 3│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "amend-many",
+      "seconds": 14,
+      "heading": "Several positions at once",
+      "narration": "Amend can take several positions at once. Here, the first and the third become zero.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "v a_mend (1 3, 0)"
+          },
+          {
+            "box": "┌→────┐\n│0 2 0│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "scope",
+      "seconds": 22,
+      "heading": "A name in a new scope",
+      "narration": "A function body is a new scope. Inside it, a name may be bound again, as its own. This function binds its own {x|ex}, and returns twenty. Outside, {x|ex} is still five.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "x := 5"
+          },
+          {
+            "xtl": "u:t_wice := { y -> x := y * 2; x }"
+          },
+          {
+            "xtl": "u:t_wice 10"
+          },
+          {
+            "box": "20",
+            "label": ""
+          },
+          {
+            "xtl": "x"
+          },
+          {
+            "box": "5",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "scope-once",
+      "seconds": 14,
+      "heading": "Bound once inside too",
+      "narration": "Inside the function, the same rule holds. Bind {a|ay} twice there, and the program is refused.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:f_ := { x -> a := 1; a := 2; a }"
+          },
+          {
+            "code": "error[rebind]: a is already bound in this scope"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "discard",
+      "seconds": 18,
+      "heading": "Binding nothing",
+      "narration": "Sometimes you want an effect, not a value. An underscore on the left binds nothing. It may repeat as often as you like. Here, it prints two lines.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "_ := p_rint! \"hi\""
+          },
+          {
+            "xtl": "_ := p_rint! \"again\""
+          },
+          {
+            "box": "┌→─┐\n│hi│\n└──┘\n┌→────┐\n│again│\n└─────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-2",
+      "seconds": 5,
+      "heading": "Variables",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Names that end in !"
+          },
+          {
+            "text": "The type stays"
+          },
+          {
+            "text": "Hidden state"
+          },
+          {
+            "text": "Globals"
+          }
+        ]
+      }
+    },
+    {
+      "id": "variables",
+      "seconds": 20,
+      "heading": "Variables end in !",
+      "narration": "When you do need a name to change, end it with an exclamation mark. Now it is a variable, and it may be bound again. The mark shows wherever the name appears. So a change is never hidden.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "count! := 0"
+          },
+          {
+            "xtl": "count! := count! + 1"
+          },
+          {
+            "xtl": "count!"
+          },
+          {
+            "box": "1",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "type-stays",
+      "seconds": 20,
+      "heading": "The type stays",
+      "narration": "A variable keeps the type of its first value. It began as a whole number, so a fraction is refused. To hold fractions, start it as one, with a decimal point.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "a! := 42"
+          },
+          {
+            "xtl": "a! := 3.2"
+          },
+          {
+            "code": "error[type-mismatch]: expected Int, found Float"
+          },
+          {
+            "xtl": "b! := 42.0"
+          },
+          {
+            "xtl": "b! := 3.2"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hidden-state",
+      "seconds": 24,
+      "heading": "The same call, two answers",
+      "narration": "Here is why variables are discouraged. This function multiplies by a rate, and the rate is a variable. Call it with ten, and you get twenty. Change the rate, and the same call gives thirty. The answer depends on more than the argument.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "rate! := 2"
+          },
+          {
+            "xtl": "u:c_ost := { _r * rate! }"
+          },
+          {
+            "xtl": "u:c_ost 10"
+          },
+          {
+            "box": "20",
+            "label": ""
+          },
+          {
+            "xtl": "rate! := 3"
+          },
+          {
+            "xtl": "u:c_ost 10"
+          },
+          {
+            "box": "30",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "globals",
+      "seconds": 26,
+      "heading": "Globals: marked, and rare",
+      "narration": "In {X_eTaL|@xtl} today, a function that assigns a global variable changes it. The plan is for every name a function binds to be its own. A function would then change a global only through a marked name. The hidden marker shows it belongs to this file. Either way, globals should be rare.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "n! := 0"
+          },
+          {
+            "xtl": "u:b_ump := { k -> n! := n! + k; n! }"
+          },
+          {
+            "xtl": "h:n! := 0",
+            "label": "planned: the marked global"
+          },
+          {
+            "xtl": "u:b_ump := { k -> h:n! := h:n! + k; h:n! }"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "library-global",
+      "seconds": 24,
+      "heading": "A library variable",
+      "narration": "A library may hold a variable too. Your program can {read|reed} it, through the library name. Only the library can change it, through its own functions. Assign it yourself, and the program is refused.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"k:\" u_se< \"Counter\""
+          },
+          {
+            "xtl": "k:a_dd 3"
+          },
+          {
+            "xtl": "k:a_dd 4"
+          },
+          {
+            "box": "3\n7",
+            "label": ""
+          },
+          {
+            "xtl": "k:count! := 99"
+          },
+          {
+            "code": "error[imported-name]: k:count!"
+          },
+          {
+            "code": "belongs to the library imported as k:"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-3",
+      "seconds": 5,
+      "heading": "Tuples",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Values side by side"
+          },
+          {
+            "text": "Taken apart"
+          },
+          {
+            "text": "Built anew"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tuple",
+      "seconds": 20,
+      "heading": "A tuple",
+      "narration": "A tuple holds values of different kinds, side by side. Parentheses and commas build it. Each part keeps its own type and shape. Here, a list, a number, and some text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "(1 2 3, 4.5, \"abc\")"
+          },
+          {
+            "box": "(1:\n ┌→────┐\n │1 2 3│\n └~────┘\n, 2: 4.5\n, 3:\n ┌→──┐\n │abc│\n └───┘\n)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "patterns",
+      "seconds": 22,
+      "heading": "Taken apart by a pattern",
+      "narration": "A pattern takes a tuple apart, by position. Each part gets a name of its own. An underscore skips a part. The tuple itself is never changed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "pt := (7, \"seven\")"
+          },
+          {
+            "xtl": "(num, word) := pt"
+          },
+          {
+            "xtl": "word"
+          },
+          {
+            "box": "┌→────┐\n│seven│\n└─────┘",
+            "label": ""
+          },
+          {
+            "xtl": "(lo, _, hi) := (1, 2, 3)"
+          },
+          {
+            "xtl": "lo + hi"
+          },
+          {
+            "box": "4",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tuple-new",
+      "seconds": 18,
+      "heading": "A new tuple",
+      "narration": "To change one part, build a new tuple. Take the old one apart, and put it back together with the new part. Here, seven becomes eight. The word comes along.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "pt := (7, \"seven\")"
+          },
+          {
+            "xtl": "(n, w) := pt"
+          },
+          {
+            "xtl": "(n + 1, w)"
+          },
+          {
+            "box": "(1: 8\n, 2:\n ┌→────┐\n │seven│\n └─────┘\n)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-4",
+      "seconds": 5,
+      "heading": "Passing state",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "State as a tuple"
+          },
+          {
+            "text": "Through a pure function"
+          }
+        ]
+      }
+    },
+    {
+      "id": "state",
+      "seconds": 26,
+      "heading": "Pass the state through",
+      "narration": "So instead of variables, pass the state along. Keep it in a tuple, here a balance and a count of years. One step adds five percent, and counts a year. Applied three times, it gives the balance after three years. No name was changed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:y_ear := { (bal, n) -> (bal * 1.05, n + 1) }"
+          },
+          {
+            "xtl": "u:y_ear^3 (100.0, 0)"
+          },
+          {
+            "box": "(115.7625, 3)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "state-why",
+      "seconds": 20,
+      "heading": "Why it pays",
+      "narration": "The step is a pure function. Its answer depends only on its argument. You can test it with any state, in any order. And nothing else in the program can change what it does.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "A pure function",
+            "sub": "its argument is all it sees"
+          },
+          {
+            "text": "Easy to test",
+            "sub": "any state, any order"
+          },
+          {
+            "text": "Easy to trust",
+            "sub": "nothing else can change it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-5",
+      "seconds": 5,
+      "heading": "Compared",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Rust"
+          },
+          {
+            "text": "APL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rust",
+      "seconds": 24,
+      "heading": "Compared with Rust",
+      "narration": "Rust is similar. Its names are fixed unless marked mutable, and a variable keeps its type. But Rust lets you bind the same name again, in the same scope. The new one hides the old. {X_eTaL|@xtl} refuses that, and asks for a new name.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "let x = 5;",
+            "label": "Rust"
+          },
+          {
+            "code": "let mut n = 0;  n += 1;",
+            "label": "Rust"
+          },
+          {
+            "code": "let x = x + 1;  // allowed: shadows",
+            "label": "Rust"
+          },
+          {
+            "xtl": "x := 5"
+          },
+          {
+            "xtl": "x := x + 1"
+          },
+          {
+            "code": "error[rebind]: x is already bound in this scope"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "apl",
+      "seconds": 18,
+      "heading": "Compared with APL",
+      "narration": "In {APL|@apl}, any name may be assigned again, with any kind of value. {X_eTaL|@xtl} keeps arrays as values, as {APL|@apl} does. It just makes change visible, with the exclamation mark.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "x←5",
+            "label": "APL"
+          },
+          {
+            "code": "x←'one'",
+            "label": "APL"
+          },
+          {
+            "xtl": "x := 5",
+            "label": "X_eTaL"
+          },
+          {
+            "xtl": "count! := 0",
+            "label": "X_eTaL"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "seconds": 20,
+      "heading": "In short",
+      "narration": "To sum up. A plain name is bound once. A new value comes from an old one. A variable ends in an exclamation mark, and keeps its type. And state is best passed through pure functions, as a tuple.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Bound once",
+            "sub": "a plain name"
+          },
+          {
+            "text": "New from old",
+            "sub": "amend, a new tuple"
+          },
+          {
+            "text": "Variables end in !",
+            "sub": "the type stays"
+          },
+          {
+            "text": "Pass the state",
+            "sub": "a tuple, a pure function"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 12,
+      "heading": "Next time: functions as values",
+      "narration": "Next time, functions as values. Passed, returned, and joined together.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Episode 9",
+            "sub": "functions as values"
+          },
+          {
+            "text": "Passed, returned, joined"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 14,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, write a step function of your own. Keep its state in a tuple, and apply it with a power. The links are in the description.",
+      "lines": [
+        "write a step function",
+        "keep its state in a tuple",
+        "apply it with a power",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

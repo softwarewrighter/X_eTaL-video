@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-01
 
+- Lesson: al-08-bindings drafted (episode 8, Bindings, values and immutability, about 8:45): bound once and error[rebind], amend, scopes, the discard, ! variables and their fixed type, hidden state, globals (to be rewritten at the next pin: M6 locals landed upstream), a library variable (error[imported-name]), tuples and patterns, state through a pure function as a tuple, Rust and APL compared; every result and error from the pinned xetal; pre-voice preview.
 - 11:44 `vendor` X_eTaL pin to 095b39d8: functions use locals (M6, steps 235 to 237). A name bound in a function is the function's own, a `!` one too; a function changes a global only through `h:n!` (or a library's `l:n!`); the lints global-assigned-in-function, global-mutable and shadowed-global. Every `!` line in the lessons is at the top level, so no lesson changes; the libraries' baselines, the 21 lessons' schema and X_eTaL timing, the preflight, spelling and markdown pass. Episode 08 can present M6 as the current rule.
 
 ## 2026-11-30
