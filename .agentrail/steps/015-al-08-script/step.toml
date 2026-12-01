@@ -1,6 +1,6 @@
 number = 15
 slug = "al-08-script"
-status = "pending"
+status = "in-progress"
 description = "lessons/al-08-bindings/: episode 08 of the array languages series, Bindings, ..."
 role = "legacy"
 context_files = []
