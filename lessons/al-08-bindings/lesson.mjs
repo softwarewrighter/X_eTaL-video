@@ -4,8 +4,6 @@
 // (M2, M5), hidden state, globals (M6, PN4), tuples and patterns (TU), and state passed through a pure
 // function as a tuple (the author's advice). Every X_eTaL line is drawn ({ xtl }); every result is what the
 // pinned bin/xetal --box prints, never typed.
-// PIN: scenes marked PIN depend on X_eTaL asks being fixed (a new pin is expected before publishing):
-// revisit their wording and results after the pin moves.
 import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -23,7 +21,8 @@ const err = (expr, label) => { const r = run(expr); if (r.ok) throw new Error(`$
 const l = JSON.parse(readFileSync("lessons/al-02-loops/lesson.json", "utf8"));
 const S = (id) => l.scenes.find((s) => s.id === id);
 const x = (s, label) => ({ xtl: s, ...(label ? { label } : {}) }), o = (s, label) => ({ code: s, ...(label ? { label } : {}) });
-const r = (expr) => ({ box: out(expr), label: "" });                // a result, as the pinned xetal prints it
+const r = (expr) => ({ box: out(expr), label: "" });
+const last = (expr) => ({ box: out(expr).split("\n").pop(), label: "" });   // only the last line printed (a scalar)                // a result, as the pinned xetal prints it
 const rr = (...exprs) => {
   const cols = exprs.map((e) => out(e).split("\n")), tall = Math.max(...cols.map((c) => c.length));
   const pad = (c) => { const w = Math.max(...c.map((t) => [...t].length)), top = Math.floor((tall - c.length) / 2); return Array.from({ length: tall }, (_, i) => { const t = c[i - top] ?? ""; return t + " ".repeat(w - [...t].length); }); };
@@ -57,9 +56,10 @@ const scenes = [
   { id: "type-stays", seconds: 20, heading: "The type stays", narration: "A variable keeps the type of its first value. It began as a whole number, so a fraction is refused. To hold fractions, start it as one, with a decimal point.", lines: [], panel: panel([x("a! := 42"), x("a! := 3.2"), err("a! := 42\na! := 3.2"), x("b! := 42.0"), x("b! := 3.2")], [[0], [0, 1, 2], [3, 4]]) },
   // a function reads a global variable when it runs (checked at the pin)
   { id: "hidden-state", seconds: 24, heading: "The same call, two answers", narration: "Here is why variables are discouraged. This function multiplies by a rate, and the rate is a variable. Call it with ten, and you get twenty. Change the rate, and the same call gives thirty. The answer depends on more than the argument.", lines: [], panel: panel([x("rate! := 2"), x("u:c_ost := { _r * rate! }"), x("u:c_ost 10"), r(`${cost}\nu:c_ost 10`), x("rate! := 3"), x("u:c_ost 10"), r(`${cost}\nrate! := 3\nu:c_ost 10`)], [[], [0, 1], [2, 3], [4, 5, 6], [2, 3, 5, 6]]) },
-  // PIN: lang-choices M6 (locals by default, the author 2026-11-28) is not implemented at bcdd3530 nor upstream
-  // (steps 235 to 237): today a plain global n! assigned in a function changes the global. Shown as planned.
-  { id: "globals", seconds: 26, heading: "Globals: marked, and rare", narration: `In ${X_} today, a function that assigns a global variable changes it. The plan is for every name a function binds to be its own. A function would then change a global only through a marked name. The hidden marker shows it belongs to this file. Either way, globals should be rare.`, lines: [], panel: panel([x("n! := 0"), x("u:b_ump := { k -> n! := n! + k; n! }"), x("h:n! := 0", "planned: the marked global"), x("u:b_ump := { k -> h:n! := h:n! + k; h:n! }")], [[0, 1], [2, 3], [2, 3], [2, 3], [0, 1, 2, 3]]) },
+  // lang-choices M6 (the author, 2026-11-28; X_eTaL steps 235 to 237, pinned at 095b39d8): a name a function binds
+  // is its own, a ! one too; a function changes a global only through a prefixed name, h:n! (hidden, this file)
+  { id: "locals", seconds: 22, heading: "A function has its own names", narration: "Inside a function, every name it binds is its own. A variable too. So this function bumps a local copy. Call it, and the global stays zero.", lines: [], panel: panel([x("n! := 0"), x("u:b_ump := { k -> n! := n! + k; n! }"), x("u:b_ump 5"), r("n! := 0\nu:b_ump := { k -> n! := n! + k; n! }\nu:b_ump 5"), x("n!"), last("n! := 0\nu:b_ump := { k -> n! := n! + k; n! }\nu:b_ump 5\nn!")], [[1], [1], [1, 2, 3], [0, 4, 5]]) },
+  { id: "globals", seconds: 22, heading: "Globals: marked, and rare", narration: "To change a global, a function must use a marked name. The hidden marker says the name belongs to this file. Now the call changes it, to five. Even so, a lint warns about every global that changes.", lines: [], panel: panel([x("h:n! := 0"), x("u:b_ump := { k -> h:n! := h:n! + k; h:n! }"), x("u:b_ump 5"), x("h:n!"), last("h:n! := 0\nu:b_ump := { k -> h:n! := h:n! + k; h:n! }\nu:b_ump 5\nh:n!"), o("warning[global-mutable]:", "lint"), o("`h:n!` is a global that changes")], [[0, 1], [0, 1], [2, 3, 4], [5, 6]]) },
   // lang-choices PN4: a library global changes only through the library
   { id: "library-global", seconds: 24, heading: "A library variable", narration: "A library may hold a variable too. Your program can {read|reed} it, through the library name. Only the library can change it, through its own functions. Assign it yourself, and the program is refused.", lines: [], panel: panel([x('"k:" u_se< "Counter"'), x("k:a_dd 3"), x("k:a_dd 4"), r(`"k:" u_se< "Counter"\nk:a_dd 3\nk:a_dd 4`), x("k:count! := 99"), ...((e) => [o(e.code.replace(/ belongs.*/, "")), o(e.code.replace(/^.*?(belongs)/, "$1"))])(err(`"k:" u_se< "Counter"\nk:count! := 99`))], [[0], [0, 1, 2, 3], [0, 1, 2, 3], [4, 5, 6]]) },
   { id: "break-3", seconds: 5, heading: "Tuples", lines: [], slide: { type: "points", items: [{ text: "Values side by side" }, { text: "Taken apart" }, { text: "Built anew" }] } },

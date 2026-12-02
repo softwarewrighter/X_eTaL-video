@@ -557,10 +557,10 @@
       }
     },
     {
-      "id": "globals",
-      "seconds": 26,
-      "heading": "Globals: marked, and rare",
-      "narration": "In {X_eTaL|@xtl} today, a function that assigns a global variable changes it. The plan is for every name a function binds to be its own. A function would then change a global only through a marked name. The hidden marker shows it belongs to this file. Either way, globals should be rare.",
+      "id": "locals",
+      "seconds": 22,
+      "heading": "A function has its own names",
+      "narration": "Inside a function, every name it binds is its own. A variable too. So this function bumps a local copy. Call it, and the global stays zero.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -572,11 +572,71 @@
             "xtl": "u:b_ump := { k -> n! := n! + k; n! }"
           },
           {
-            "xtl": "h:n! := 0",
-            "label": "planned: the marked global"
+            "xtl": "u:b_ump 5"
+          },
+          {
+            "box": "5",
+            "label": ""
+          },
+          {
+            "xtl": "n!"
+          },
+          {
+            "box": "0",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "globals",
+      "seconds": 22,
+      "heading": "Globals: marked, and rare",
+      "narration": "To change a global, a function must use a marked name. The hidden marker says the name belongs to this file. Now the call changes it, to five. Even so, a lint warns about every global that changes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "h:n! := 0"
           },
           {
             "xtl": "u:b_ump := { k -> h:n! := h:n! + k; h:n! }"
+          },
+          {
+            "xtl": "u:b_ump 5"
+          },
+          {
+            "xtl": "h:n!"
+          },
+          {
+            "box": "5",
+            "label": ""
+          },
+          {
+            "code": "warning[global-mutable]:",
+            "label": "lint"
+          },
+          {
+            "code": "`h:n!` is a global that changes"
           }
         ],
         "focus": [
@@ -585,22 +645,17 @@
             1
           ],
           [
-            2,
-            3
-          ],
-          [
-            2,
-            3
-          ],
-          [
-            2,
-            3
-          ],
-          [
             0,
-            1,
+            1
+          ],
+          [
             2,
-            3
+            3,
+            4
+          ],
+          [
+            5,
+            6
           ]
         ]
       }
