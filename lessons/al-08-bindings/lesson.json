@@ -1130,6 +1130,80 @@
       }
     },
     {
+      "id": "next-pass",
+      "seconds": 14,
+      "atLeast": 11,
+      "heading": "Passing a function",
+      "narration": "A quote in front of a function passes it, instead of applying it. Plus, passed to reduce. Tally, passed to a function of our own.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'+ r_/ 1 2 3 4"
+          },
+          {
+            "box": "10",
+            "label": ""
+          },
+          {
+            "xtl": "u:b_oth := { (f_, a, b) -> (f_ a, f_ b) }"
+          },
+          {
+            "xtl": "u:b_oth ('t_ally, \"hello\", \"hi\")"
+          },
+          {
+            "box": "(5, 2)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-own",
+      "seconds": 7,
+      "atLeast": 5,
+      "heading": "Passing your own function",
+      "narration": "And a function of your own, passed to each.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_yFn := { _r * _r }"
+          },
+          {
+            "xtl": "'u:m_yFn e_ach 1 2 3"
+          },
+          {
+            "box": "┌→────┐\n│1 4 9│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "id": "exercise",
       "seconds": 14,
       "heading": "Before the next episode",
