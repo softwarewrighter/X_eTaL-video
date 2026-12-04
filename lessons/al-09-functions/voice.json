@@ -1,0 +1,748 @@
+{
+  "sample": "mike-medium-ref-1.wav",
+  "sampleSha256": "a57fe277f7ce93d5cac4e0e2ed21d770b7d05cab5b20b338dd55aece009d7211",
+  "server": "VoxCPM (Gradio /generate)",
+  "steps": 15,
+  "cfg": 2.0,
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, we looked at names and values. It ended with a quote, passing a function. Today, functions themselves are values.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "Last time, we looked at names and values.",
+          "heard": "Last time, we looked at names and values.",
+          "sent": "Last time, we looked at names and values.",
+          "start": 0.4,
+          "end": 3.279
+        },
+        {
+          "text": "It ended with a quote, passing a function.",
+          "heard": "It ended with a quote \"passing a function.\"",
+          "sent": "It ended with a quote, passing a function.",
+          "start": 3.629,
+          "end": 6.616
+        },
+        {
+          "text": "Today, functions themselves are values.",
+          "heard": "Today, functions themselves are values.",
+          "sent": "Today, functions themselves are values.",
+          "start": 6.966,
+          "end": 10.142
+        }
+      ]
+    },
+    {
+      "id": "call-or-pass",
+      "narration": "In many languages, a function is something you call. You give it arguments, and get a result. Here, a function is also a value. Write it next to a value, and it applies. Put a quote in front, and you pass the function itself.",
+      "seconds": 16.5,
+      "sentences": [
+        {
+          "text": "In many languages, a function is something you call.",
+          "heard": "In many languages, a function is something you call.",
+          "sent": "In many languages, a function is something you call.",
+          "start": 0.4,
+          "end": 3.411
+        },
+        {
+          "text": "You give it arguments, and get a result.",
+          "heard": "You give it arguments and get a result.",
+          "sent": "You give it arguments, and get a result.",
+          "start": 3.761,
+          "end": 6.281
+        },
+        {
+          "text": "Here, a function is also a value.",
+          "heard": "here, a function that's also a value.",
+          "sent": "Here, a function is also a value.",
+          "unverified": true,
+          "start": 6.631,
+          "end": 8.898
+        },
+        {
+          "text": "Write it next to a value, and it applies.",
+          "heard": "Write it next to a value and it applies.",
+          "sent": "Write it next to a value, and it applies.",
+          "start": 9.248,
+          "end": 12.133
+        },
+        {
+          "text": "Put a quote in front, and you pass the function itself.",
+          "heard": "Put a quote in front and you pass the function itself.",
+          "sent": "Put a quote in front, and you pass the function itself.",
+          "start": 12.483,
+          "end": 15.701
+        }
+      ]
+    },
+    {
+      "id": "stored",
+      "narration": "Like any value, a function can be bound to a name. Here, flip names the built in reverse. Our own square is a function too, bound the same way.",
+      "seconds": 11.4,
+      "sentences": [
+        {
+          "text": "Like any value, a function can be bound to a name.",
+          "heard": "Like any value, a function can be bound to a name.",
+          "sent": "Like any value, a function can be bound to a name.",
+          "start": 0.4,
+          "end": 3.462
+        },
+        {
+          "text": "Here, flip names the built in reverse.",
+          "heard": "Here, Flip names the built-in reverse.",
+          "sent": "Here, flip names the built in reverse.",
+          "start": 3.812,
+          "end": 7.017
+        },
+        {
+          "text": "Our own square is a function too, bound the same way.",
+          "heard": "Our own square is a function, too, bound the same way.",
+          "sent": "Our own square is a function too, bound the same way.",
+          "start": 7.367,
+          "end": 10.66
+        }
+      ]
+    },
+    {
+      "id": "variable-fn",
+      "narration": "A plain name can hold a function too. Here, the quote passes reverse, and a plain name holds it. But a plain name is a value, not a function. So writing it next to a list is refused. It sees two values, side by side.",
+      "seconds": 17.6,
+      "sentences": [
+        {
+          "text": "A plain name can hold a function too.",
+          "heard": "A plane name can hold a function, too.",
+          "sent": "A plain name can hold a function too.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.638
+        },
+        {
+          "text": "Here, the quote passes reverse, and a plain name holds it.",
+          "heard": "Here the quote passes reverse and a plain name holds it.",
+          "sent": "Here, the quote passes reverse, and a plain name holds it.",
+          "start": 2.988,
+          "end": 6.962
+        },
+        {
+          "text": "But a plain name is a value, not a function.",
+          "heard": "But a plain name is a value, not a function.",
+          "sent": "But a plain name is a value, not a function.",
+          "start": 7.312,
+          "end": 10.788
+        },
+        {
+          "text": "So writing it next to a list is refused.",
+          "heard": "So writing it next to a list is refused.",
+          "sent": "So writing it next to a list is refused.",
+          "start": 11.138,
+          "end": 13.541
+        },
+        {
+          "text": "It sees two values, side by side.",
+          "heard": "It sees two values side by side.",
+          "sent": "It sees two values, side by side.",
+          "start": 13.891,
+          "end": 16.809
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "narration": "To apply it, wrap it in parentheses, and add an underscore. Drawn, the parentheses are underlined, like the first letter of a function name.",
+      "seconds": 11.5,
+      "sentences": [
+        {
+          "text": "To apply it, wrap it in parentheses, and add an underscore.",
+          "heard": "To apply it, wrap it in parentheses and add an underscore.",
+          "sent": "To apply it, wrap it in parentheses, and add an underscore.",
+          "start": 0.4,
+          "end": 4.686
+        },
+        {
+          "text": "Drawn, the parentheses are underlined, like the first letter of a function name.",
+          "heard": "drawn, but parentheses are underlined, like the first letter of a function name.",
+          "sent": "Drawn, the parentheses are underlined, like the first letter of a function name.",
+          "unverified": true,
+          "start": 5.036,
+          "end": 10.732
+        }
+      ]
+    },
+    {
+      "id": "apply-same",
+      "narration": "Around reverse itself, it works the same way. But that is just a longer way to write reverse.",
+      "seconds": 6.8,
+      "sentences": [
+        {
+          "text": "Around reverse itself, it works the same way.",
+          "heard": "Around reverse itself, it works the same way.",
+          "sent": "Around reverse itself, it works the same way.",
+          "start": 0.4,
+          "end": 2.726
+        },
+        {
+          "text": "But that is just a longer way to write reverse.",
+          "heard": "But that is just a longer way to write reverse.",
+          "sent": "But that is just a longer way to write reverse.",
+          "start": 3.076,
+          "end": 6.051
+        }
+      ]
+    },
+    {
+      "id": "pass-variable",
+      "narration": "And since a plain name is already a value, pass it with no quote. A quote in front of it is refused.",
+      "seconds": 7.3,
+      "sentences": [
+        {
+          "text": "And since a plain name is already a value, pass it with no quote.",
+          "heard": "And since a plane name is already a value, pass it with no quote.",
+          "sent": "And since a plain name is already a value, pass it with no quote.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 3.898
+        },
+        {
+          "text": "A quote in front of it is refused.",
+          "heard": "A quote in front of it is refused.",
+          "sent": "A quote in front of it is refused.",
+          "start": 4.248,
+          "end": 6.533
+        }
+      ]
+    },
+    {
+      "id": "reduce",
+      "narration": "Reduce does not need to know which operation you want. You pass it in. Plus gives the sum. Times gives the product. Max gives the largest, and min the smallest. The same reduce, four functions.",
+      "seconds": 15.3,
+      "sentences": [
+        {
+          "text": "Reduce does not need to know which operation you want.",
+          "heard": "Reduce does not need to know which operation you want.",
+          "sent": "Reduce does not need to know which operation you want.",
+          "start": 0.4,
+          "end": 3.088
+        },
+        {
+          "text": "You pass it in.",
+          "heard": "you pass it in.",
+          "sent": "You pass it in.",
+          "start": 3.438,
+          "end": 4.492
+        },
+        {
+          "text": "Plus gives the sum.",
+          "heard": "plus gives the sum.",
+          "sent": "Plus gives the sum.",
+          "start": 4.842,
+          "end": 6.054
+        },
+        {
+          "text": "Times gives the product.",
+          "heard": "times gives the product.",
+          "sent": "Times gives the product.",
+          "start": 6.404,
+          "end": 7.658
+        },
+        {
+          "text": "Max gives the largest, and min the smallest.",
+          "heard": "Max gives the largest and Min the smallest.",
+          "sent": "Max gives the largest, and min the smallest.",
+          "start": 8.008,
+          "end": 11.69
+        },
+        {
+          "text": "The same reduce, four functions.",
+          "heard": "The same reduce four functions.",
+          "sent": "The same reduce, four functions.",
+          "start": 12.04,
+          "end": 14.506
+        }
+      ]
+    },
+    {
+      "id": "scan",
+      "narration": "Scan is a reduce that keeps every step. With plus, it gives the running sums. With max, the largest so far.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "Scan is a reduce that keeps every step.",
+          "heard": "Scan is a reduce that keeps every step.",
+          "sent": "Scan is a reduce that keeps every step.",
+          "start": 0.4,
+          "end": 3.288
+        },
+        {
+          "text": "With plus, it gives the running sums.",
+          "heard": "With plus, it gives the running sums.",
+          "sent": "With plus, it gives the running sums.",
+          "start": 3.638,
+          "end": 5.789
+        },
+        {
+          "text": "With max, the largest so far.",
+          "heard": "with Max, the largest so far.",
+          "sent": "With max, the largest so far.",
+          "start": 6.139,
+          "end": 8.465
+        }
+      ]
+    },
+    {
+      "id": "each",
+      "narration": "Each applies a function to every item. Pass it a function of your own, like square. Or pass it a lambda, an unnamed function, written in braces, with its quote.",
+      "seconds": 12.5,
+      "sentences": [
+        {
+          "text": "Each applies a function to every item.",
+          "heard": "Each applies a function to every item.",
+          "sent": "Each applies a function to every item.",
+          "start": 0.4,
+          "end": 2.766
+        },
+        {
+          "text": "Pass it a function of your own, like square.",
+          "heard": "Pass it a function of your own, like square.",
+          "sent": "Pass it a function of your own, like square.",
+          "start": 3.116,
+          "end": 5.125
+        },
+        {
+          "text": "Or pass it a lambda, an unnamed function, written in braces, with its quote.",
+          "heard": "or pass it a lambda, an unnamed function, written in braces with its quote.",
+          "sent": "Or pass it a lambda, an unnamed function, written in braces, with its quote.",
+          "start": 5.475,
+          "end": 11.715
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "narration": "Power applies a function again and again, a given number of times. Square, three times over, turns two into two hundred and fifty six.",
+      "seconds": 10.2,
+      "sentences": [
+        {
+          "text": "Power applies a function again and again, a given number of times.",
+          "heard": "Power applies a function again and again a given number of times.",
+          "sent": "Power applies a function again and again, a given number of times.",
+          "start": 0.4,
+          "end": 4.292
+        },
+        {
+          "text": "Square, three times over, turns two into two hundred and fifty six.",
+          "heard": "square. Three times over turns 2 into 256.",
+          "sent": "Square, three times over, turns two into two hundred and fifty six.",
+          "unverified": true,
+          "start": 4.642,
+          "end": 9.41
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "narration": "Table applies a function to every pair. With plus, it builds an addition table. Inner takes two functions. Plus and times together give the dot product.",
+      "seconds": 11.3,
+      "sentences": [
+        {
+          "text": "Table applies a function to every pair.",
+          "heard": "Table applies a function to every pair.",
+          "sent": "Table applies a function to every pair.",
+          "start": 0.4,
+          "end": 2.378
+        },
+        {
+          "text": "With plus, it builds an addition table.",
+          "heard": "With Plus, it builds an addition table.",
+          "sent": "With plus, it builds an addition table.",
+          "start": 2.728,
+          "end": 5.387
+        },
+        {
+          "text": "Inner takes two functions.",
+          "heard": "Inner takes two functions.",
+          "sent": "Inner takes two functions.",
+          "start": 5.737,
+          "end": 7.292
+        },
+        {
+          "text": "Plus and times together give the dot product.",
+          "heard": "Plus and times together give the dot product.",
+          "sent": "Plus and times together give the dot product.",
+          "start": 7.642,
+          "end": 10.571
+        }
+      ]
+    },
+    {
+      "id": "twice",
+      "narration": "Your own functions can take functions too. Twice takes a function, and applies it two times. Pass it double, and five becomes twenty. Inside, the passed function is just a name, used like any other.",
+      "seconds": 15.0,
+      "sentences": [
+        {
+          "text": "Your own functions can take functions too.",
+          "heard": "But your own functions can take functions too.",
+          "sent": "Your own functions can take functions too.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.61
+        },
+        {
+          "text": "Twice takes a function, and applies it two times.",
+          "heard": "twice takes a function and applies it two times.",
+          "sent": "Twice takes a function, and applies it two times.",
+          "start": 2.96,
+          "end": 6.468
+        },
+        {
+          "text": "Pass it double, and five becomes twenty.",
+          "heard": "pass it double and 5 becomes 20.",
+          "sent": "Pass it double, and five becomes twenty.",
+          "start": 6.818,
+          "end": 9.889
+        },
+        {
+          "text": "Inside, the passed function is just a name, used like any other.",
+          "heard": "Inside, the past function is just a name used like any other.",
+          "sent": "Inside, the passed function is just a name, used like any other.",
+          "unverified": true,
+          "start": 10.239,
+          "end": 14.217
+        }
+      ]
+    },
+    {
+      "id": "one-type",
+      "narration": "This one applies a function to two values, and returns a pair. Pass it tally, and two strings, and you get two counts. Pass it reverse, and you get both reversed. But inside, the function has one type. So a string and a list of numbers is refused.",
+      "seconds": 18.5,
+      "sentences": [
+        {
+          "text": "This one applies a function to two values, and returns a pair.",
+          "heard": "This one applies a function to two values and returns a pair.",
+          "sent": "This one applies a function to two values, and returns a pair.",
+          "start": 0.4,
+          "end": 4.218
+        },
+        {
+          "text": "Pass it tally, and two strings, and you get two counts.",
+          "heard": "Pass a tally and two strings and you get two counts.",
+          "sent": "Pass it tally, and two strings, and you get two counts.",
+          "unverified": true,
+          "start": 4.568,
+          "end": 7.883
+        },
+        {
+          "text": "Pass it reverse, and you get both reversed.",
+          "heard": "Pass it reverse and you get both reversed.",
+          "sent": "Pass it reverse, and you get both reversed.",
+          "start": 8.233,
+          "end": 11.177
+        },
+        {
+          "text": "But inside, the function has one type.",
+          "heard": "But inside, the function has one type.",
+          "sent": "But inside, the function has one type.",
+          "start": 11.527,
+          "end": 14.317
+        },
+        {
+          "text": "So a string and a list of numbers is refused.",
+          "heard": "So a string and a list of numbers is refused.",
+          "sent": "So a string and a list of numbers is refused.",
+          "start": 14.667,
+          "end": 17.747
+        }
+      ]
+    },
+    {
+      "id": "returns",
+      "narration": "A function can also return a function. Adder takes a number, and gives back a lambda that adds it. Here, add five is made by adder. Then it is used like any function.",
+      "seconds": 12.8,
+      "sentences": [
+        {
+          "text": "A function can also return a function.",
+          "heard": "A function can also return a function.",
+          "sent": "A function can also return a function.",
+          "start": 0.4,
+          "end": 2.896
+        },
+        {
+          "text": "Adder takes a number, and gives back a lambda that adds it.",
+          "heard": "Adder takes a number and gives back a lambda that adds it.",
+          "sent": "Adder takes a number, and gives back a lambda that adds it.",
+          "start": 3.246,
+          "end": 6.758
+        },
+        {
+          "text": "Here, add five is made by adder.",
+          "heard": "Here, add 5 is made by Adder.",
+          "sent": "Here, add five is made by adder.",
+          "start": 7.108,
+          "end": 9.246
+        },
+        {
+          "text": "Then it is used like any function.",
+          "heard": "then it is used like any function.",
+          "sent": "Then it is used like any function.",
+          "start": 9.596,
+          "end": 12.056
+        }
+      ]
+    },
+    {
+      "id": "curry",
+      "narration": "In fact, every function here takes one argument. Two arguments is a shortcut. The function takes the left one, and returns a function that takes the right one. That is called currying. So giving only the left one is useful. Two to the power is power, with two given.",
+      "seconds": 18.5,
+      "sentences": [
+        {
+          "text": "In fact, every function here takes one argument.",
+          "heard": "In fact, every function here takes one argument.",
+          "sent": "In fact, every function here takes one argument.",
+          "start": 0.4,
+          "end": 3.458
+        },
+        {
+          "text": "Two arguments is a shortcut.",
+          "heard": "two arguments is a shortcut.",
+          "sent": "Two arguments is a shortcut.",
+          "start": 3.808,
+          "end": 5.615
+        },
+        {
+          "text": "The function takes the left one, and returns a function that takes the right one.",
+          "heard": "The function takes the left one and returns a function that takes the right one.",
+          "sent": "The function takes the left one, and returns a function that takes the right one.",
+          "start": 5.965,
+          "end": 10.71
+        },
+        {
+          "text": "That is called currying.",
+          "heard": "That is called currying.",
+          "sent": "That is called currying.",
+          "start": 11.06,
+          "end": 12.364
+        },
+        {
+          "text": "So giving only the left one is useful.",
+          "heard": "So, giving only the left one is useful.",
+          "sent": "So giving only the left one is useful.",
+          "start": 12.714,
+          "end": 15.042
+        },
+        {
+          "text": "Two to the power is power, with two given.",
+          "heard": "Two to the power is power, with two given",
+          "sent": "Two to the power is power, with two given.",
+          "start": 15.392,
+          "end": 17.759
+        }
+      ]
+    },
+    {
+      "id": "partial",
+      "narration": "A symbol like minus needs both sides. Quote it, and give one side, and it becomes a function. Ten minus, applied to three, is seven. Times two, passed to each, doubles every item.",
+      "seconds": 14.5,
+      "sentences": [
+        {
+          "text": "A symbol like minus needs both sides.",
+          "heard": "A symbol like minus needs both sides.",
+          "sent": "A symbol like minus needs both sides.",
+          "start": 0.4,
+          "end": 2.496
+        },
+        {
+          "text": "Quote it, and give one side, and it becomes a function.",
+          "heard": "quote it, and give one side, and it becomes a function.",
+          "sent": "Quote it, and give one side, and it becomes a function.",
+          "start": 2.846,
+          "end": 6.665
+        },
+        {
+          "text": "Ten minus, applied to three, is seven.",
+          "heard": "10 minus, applied to 3, is 7.",
+          "sent": "Ten minus, applied to three, is seven.",
+          "start": 7.015,
+          "end": 10.313
+        },
+        {
+          "text": "Times two, passed to each, doubles every item.",
+          "heard": "Times 2, passed to each, doubles every item.",
+          "sent": "Times two, passed to each, doubles every item.",
+          "start": 10.663,
+          "end": 13.707
+        }
+      ]
+    },
+    {
+      "id": "unit",
+      "narration": "A function with no argument still takes one, the unit value. It is written as an at sign. The name alone is the function, a value. Applied to the at sign, it runs.",
+      "seconds": 13.0,
+      "sentences": [
+        {
+          "text": "A function with no argument still takes one, the unit value.",
+          "heard": "A function with no argument still takes one. The unit value.",
+          "sent": "A function with no argument still takes one, the unit value.",
+          "start": 0.4,
+          "end": 4.106
+        },
+        {
+          "text": "It is written as an at sign.",
+          "heard": "it is written as an @ sign.",
+          "sent": "It is written as an at sign.",
+          "unverified": true,
+          "start": 4.456,
+          "end": 6.506
+        },
+        {
+          "text": "The name alone is the function, a value.",
+          "heard": "The name alone is the function, a value.",
+          "sent": "The name alone is the function, a value.",
+          "start": 6.856,
+          "end": 9.722
+        },
+        {
+          "text": "Applied to the at sign, it runs.",
+          "heard": "Apply to the at sign, it runs.",
+          "sent": "Applied to the at sign, it runs.",
+          "unverified": true,
+          "start": 10.072,
+          "end": 12.246
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "narration": "To sum up. A function is a value. A quote passes it, and a name can hold it. Functions can take functions, and return them. And every function takes one argument.",
+      "seconds": 13.9,
+      "sentences": [
+        {
+          "text": "To sum up.",
+          "heard": "To sum up...",
+          "sent": "To sum up.",
+          "start": 0.4,
+          "end": 1.219
+        },
+        {
+          "text": "A function is a value.",
+          "heard": "A function is a value",
+          "sent": "A function is a value.",
+          "start": 1.569,
+          "end": 3.202
+        },
+        {
+          "text": "A quote passes it, and a name can hold it.",
+          "heard": "A quote passes it and a name can hold it.",
+          "sent": "A quote passes it, and a name can hold it.",
+          "start": 3.552,
+          "end": 6.928
+        },
+        {
+          "text": "Functions can take functions, and return them.",
+          "heard": "Functions can take functions and return them.",
+          "sent": "Functions can take functions, and return them.",
+          "start": 7.278,
+          "end": 10.405
+        },
+        {
+          "text": "And every function takes one argument.",
+          "heard": "and every function takes one argument.",
+          "sent": "And every function takes one argument.",
+          "start": 10.755,
+          "end": 13.2
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, joining functions together. Pipelines, composition, and trains.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Next time, joining functions together.",
+          "heard": "Next time, joining functions together.",
+          "sent": "Next time, joining functions together.",
+          "start": 0.4,
+          "end": 2.856
+        },
+        {
+          "text": "Pipelines, composition, and trains.",
+          "heard": "pipelines, composition, and trains.",
+          "sent": "Pipelines, composition, and trains.",
+          "start": 3.206,
+          "end": 5.201
+        }
+      ]
+    },
+    {
+      "id": "next-compose",
+      "narration": "Two functions, composed into one.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Two functions, composed into one.",
+          "heard": "two functions composed into one.",
+          "sent": "Two functions, composed into one.",
+          "start": 0.4,
+          "end": 2.355
+        }
+      ]
+    },
+    {
+      "id": "next-train",
+      "narration": "The same two, as a train.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "The same two, as a train.",
+          "heard": "the same too as a train.",
+          "sent": "The same two, as a train.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.066
+        }
+      ]
+    },
+    {
+      "id": "next-fork",
+      "narration": "And three, as a fork, giving the mean.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "And three, as a fork, giving the mean.",
+          "heard": "and three, as a fork, giving the mean.",
+          "sent": "And three, as a fork, giving the mean.",
+          "start": 0.4,
+          "end": 3.345
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write a function that takes a function. Pass it a built in, and one of your own. The links are in the description.",
+      "seconds": 8.6,
+      "sentences": [
+        {
+          "text": "Before the next episode, write a function that takes a function.",
+          "heard": "Before the next episode, write a function that takes a function",
+          "sent": "Before the next episode, write a function that takes a function.",
+          "start": 0.4,
+          "end": 3.36
+        },
+        {
+          "text": "Pass it a built in, and one of your own.",
+          "heard": "Pass it a built-in and one of your own.",
+          "sent": "Pass it a built in, and one of your own.",
+          "start": 3.71,
+          "end": 5.869
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 6.219,
+          "end": 7.812
+        }
+      ]
+    }
+  ]
+}

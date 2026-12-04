@@ -37,7 +37,7 @@
     },
     {
       "id": "recap",
-      "seconds": 14,
+      "seconds": 10.9,
       "heading": "Last time",
       "narration": "Last time, we looked at names and values. It ended with a quote, passing a function. Today, functions themselves are values.",
       "lines": [],
@@ -66,7 +66,7 @@
     },
     {
       "id": "call-or-pass",
-      "seconds": 22,
+      "seconds": 16.5,
       "heading": "Call it, or pass it",
       "narration": "In many languages, a function is something you call. You give it arguments, and get a result. Here, a function is also a value. Write it next to a value, and it applies. Put a quote in front, and you pass the function itself.",
       "lines": [],
@@ -110,7 +110,7 @@
     },
     {
       "id": "stored",
-      "seconds": 18,
+      "seconds": 11.4,
       "heading": "A name can hold a function",
       "narration": "Like any value, a function can be bound to a name. Here, flip names the built in reverse. Our own square is a function too, bound the same way.",
       "lines": [],
@@ -153,9 +153,9 @@
     },
     {
       "id": "variable-fn",
-      "seconds": 24,
+      "seconds": 17.6,
       "heading": "A variable holding a function",
-      "narration": "A plain name can hold a function too. Here, the quote passes reverse, and {f|eff} holds it. But a plain name is a value, not a function. So writing it next to a list is refused. It sees two values, side by side.",
+      "narration": "A plain name can hold a function too. Here, the quote passes reverse, and a plain name holds it. But a plain name is a value, not a function. So writing it next to a list is refused. It sees two values, side by side.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -204,7 +204,7 @@
     },
     {
       "id": "apply",
-      "seconds": 18,
+      "seconds": 11.5,
       "heading": "Applying a value",
       "narration": "To apply it, wrap it in parentheses, and add an underscore. Drawn, the parentheses are underlined, like the first letter of a function name.",
       "lines": [],
@@ -237,7 +237,7 @@
     },
     {
       "id": "apply-same",
-      "seconds": 16,
+      "seconds": 6.8,
       "heading": "The long way round",
       "narration": "Around reverse itself, it works the same way. But that is just a longer way to write reverse.",
       "lines": [],
@@ -269,7 +269,7 @@
     },
     {
       "id": "pass-variable",
-      "seconds": 18,
+      "seconds": 7.3,
       "heading": "Passing a variable",
       "narration": "And since a plain name is already a value, pass it with no quote. A quote in front of it is refused.",
       "lines": [],
@@ -331,7 +331,7 @@
     },
     {
       "id": "reduce",
-      "seconds": 26,
+      "seconds": 15.3,
       "heading": "One reduce, many functions",
       "narration": "Reduce does not need to know which operation you want. You pass it in. Plus gives the sum. Times gives the product. Max gives the largest, and min the smallest. The same reduce, four functions.",
       "lines": [],
@@ -390,7 +390,7 @@
     },
     {
       "id": "scan",
-      "seconds": 18,
+      "seconds": 9.2,
       "heading": "Scan keeps the steps",
       "narration": "Scan is a reduce that keeps every step. With plus, it gives the running sums. With max, the largest so far.",
       "lines": [],
@@ -432,7 +432,7 @@
     },
     {
       "id": "each",
-      "seconds": 20,
+      "seconds": 12.5,
       "heading": "Each, with any function",
       "narration": "Each applies a function to every item. Pass it a function of your own, like square. Or pass it a lambda, an unnamed function, written in braces, with its quote.",
       "lines": [],
@@ -473,7 +473,7 @@
     },
     {
       "id": "power",
-      "seconds": 18,
+      "seconds": 10.2,
       "heading": "Power repeats a function",
       "narration": "Power applies a function again and again, a given number of times. Square, three times over, turns two into two hundred and fifty six.",
       "lines": [],
@@ -506,7 +506,7 @@
     },
     {
       "id": "table",
-      "seconds": 20,
+      "seconds": 11.3,
       "heading": "Table and inner",
       "narration": "Table applies a function to every pair. With plus, it builds an addition table. Inner takes two functions. Plus and times together give the dot product.",
       "lines": [],
@@ -570,7 +570,7 @@
     },
     {
       "id": "twice",
-      "seconds": 22,
+      "seconds": 15,
       "heading": "A function that takes a function",
       "narration": "Your own functions can take functions too. Twice takes a function, and applies it two times. Pass it double, and five becomes twenty. Inside, the passed function is just a name, used like any other.",
       "lines": [],
@@ -611,7 +611,7 @@
     },
     {
       "id": "one-type",
-      "seconds": 26,
+      "seconds": 18.5,
       "heading": "One type inside",
       "narration": "This one applies a function to two values, and returns a pair. Pass it tally, and two strings, and you get two counts. Pass it reverse, and you get both reversed. But inside, the function has one type. So a string and a list of numbers is refused.",
       "lines": [],
@@ -662,7 +662,7 @@
     },
     {
       "id": "returns",
-      "seconds": 22,
+      "seconds": 12.8,
       "heading": "A function that returns a function",
       "narration": "A function can also return a function. Adder takes a number, and gives back a lambda that adds it. Here, add five is made by adder. Then it is used like any function.",
       "lines": [],
@@ -723,7 +723,7 @@
     },
     {
       "id": "curry",
-      "seconds": 26,
+      "seconds": 18.5,
       "heading": "Every function takes one argument",
       "narration": "In fact, every function here takes one argument. Two arguments is a shortcut. The function takes the left one, and returns a function that takes the right one. That is called currying. So giving only the left one is useful. Two to the power is power, with two given.",
       "lines": [],
@@ -781,7 +781,7 @@
     },
     {
       "id": "partial",
-      "seconds": 22,
+      "seconds": 14.5,
       "heading": "Partial application",
       "narration": "A symbol like minus needs both sides. Quote it, and give one side, and it becomes a function. Ten minus, applied to three, is seven. Times two, passed to each, doubles every item.",
       "lines": [],
@@ -827,7 +827,7 @@
     },
     {
       "id": "unit",
-      "seconds": 20,
+      "seconds": 13,
       "heading": "No argument at all",
       "narration": "A function with no argument still takes one, the unit value. It is written as an at sign. The name alone is the function, a value. Applied to the at sign, it runs.",
       "lines": [],
@@ -873,7 +873,7 @@
     },
     {
       "id": "summary",
-      "seconds": 20,
+      "seconds": 13.9,
       "heading": "In short",
       "narration": "To sum up. A function is a value. A quote passes it, and a name can hold it. Functions can take functions, and return them. And every function takes one argument.",
       "lines": [],
@@ -907,7 +907,7 @@
     },
     {
       "id": "next",
-      "seconds": 12,
+      "seconds": 6,
       "heading": "Next time: pipelines and composition",
       "narration": "Next time, joining functions together. Pipelines, composition, and trains.",
       "lines": [],
@@ -931,7 +931,7 @@
     },
     {
       "id": "next-compose",
-      "seconds": 8,
+      "seconds": 6,
       "atLeast": 6,
       "heading": "Composed",
       "narration": "Two functions, composed into one.",
@@ -957,7 +957,7 @@
     },
     {
       "id": "next-train",
-      "seconds": 8,
+      "seconds": 6,
       "atLeast": 6,
       "heading": "A train",
       "narration": "The same two, as a train.",
@@ -983,7 +983,7 @@
     },
     {
       "id": "next-fork",
-      "seconds": 8,
+      "seconds": 6,
       "atLeast": 6,
       "heading": "A fork",
       "narration": "And three, as a fork, giving the mean.",
@@ -1009,7 +1009,7 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 8.6,
       "heading": "Before the next episode",
       "narration": "Before the next episode, write a function that takes a function. Pass it a built in, and one of your own. The links are in the description.",
       "lines": [
