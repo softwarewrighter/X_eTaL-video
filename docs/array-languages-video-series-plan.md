@@ -46,13 +46,35 @@ the shorts) stay as they are.
 | 06 | APL, J, K, BQN and X_eTaL (moved up, the author, 2026-11-26) | 6.6 min | published 2026-11-27: https://youtu.be/q1LR7SaIg2g |
 | 07 | Reading and writing X_eTaL | 7.4 min | published 2026-11-29: https://youtu.be/Ffj80qgA6WI |
 | 08 | Bindings, values and immutability | 6.5 min | published 2026-12-03: https://youtu.be/niLIxzX04SM |
-| 09 | Functions as values | 11 min | later |
-| 10 | Pipelines and function composition | 11 min | later |
-| 11 | Your first complete X_eTaL program | 14 min | later |
+| 09 | Functions as values (previewed in 08) | 8 to 11 min | next |
+| 10 | Pipelines and function composition: c_ompose, trains (fork, atop, hook), the explorer's tree view of a train, `xetal expand` of a pipeline macro | 11 min | planned; explore needs a repin |
+| 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 8 min | planned |
+| 12 | Read and understand it: `render`, `--box`, `fmt` (the canonical grouping), `expand`, `explore`, `debug` with Step Back (new, the author, 2026-12-04) | 10 min | planned; explore needs a repin |
+| 13 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
+| 14 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs `[]ARGS` (a repin) and X_eTaL-libraries pinned here |
+| 15 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned; `.xtln` needs a repin |
+| 16 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 10 min | planned |
+| 17 | Errors, assertions, and Never | 10 min | planned |
 
 research2 Video 04, Mapping, filtering and reducing, is dropped: episode
 02 already covers map, filter (a mask and replicate), reduce, counting
 with a mask and the three composed (the author, 2026-11-26).
+
+Episodes 11 to 14 come from the blog post Programming Language Tools #1,
+X_eTaL Tools (2026-12-04): the tools a first complete program needs come
+before it (the author, 2026-12-04). The rest of that post's tools go to a
+separate video series, Programming Language Tools, one tool at a time as
+each lands: Find (the `xetal doc` cross-reference and search by type, the
+idioms catalog, the Idiom Finder), Edit (Emacs `xetal-mode`, Org Babel
+literate programs, `xetal dap` in VS Code and Neovim), Print (LaTeX,
+`xetal diagram`, the Equations library), and the planned tools once they
+exist (`xetal test` and xetalunit, coverage, `xetal bench`, a profiler,
+`xetal new` with an `.xtln` manifest, `xetal lsp`, installers, a package
+manager).
+
+The repin for episodes 10, 12, 14 and 15 (explore, `[]ARGS`, `.xtln`)
+goes at or after X_eTaL c908ffe9, the commit X_eTaL-libraries is pinned
+to; it happens at the start of the saga step that first needs it.
 
 research2's later modules (types and functional programming; idioms,
 macros and language design; libraries and extensions; demos and
@@ -66,7 +88,7 @@ for episode 01).
 
 ## X_eTaL changes coming (the author, 2026-11-19)
 
-X_eTaL is pinned at bcdd3530 (2026-11-29; 49c00785 from saga 11's
+X_eTaL is pinned at 095b39d8 (2026-12-01, M6 locals; bcdd3530 from 2026-11-29; 49c00785 from saga 11's
 start, 2026-11-22; it was 1df48523 for episode 01). Steps 150, 197
 and 198 have landed; the others are still coming:
 

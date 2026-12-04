@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-04
+
+- `plan` the series plan after episode 08 (the author): 09 functions as values, 10 pipelines, then two tools episodes (11 check it, 12 read and understand it) before 13 the first complete program, 14 a command-line tool with the Args library, 15 tuples with .xtln, 16 arrays of arrays, 17 errors; the other tools of the blog's X_eTaL Tools post go to a Programming Language Tools series; saga step 016 (al-09-script) begun.
+
 ## 2026-12-03
 
 - 19:55 `lesson` al-08-bindings published: https://youtu.be/niLIxzX04SM; its card (poster, YouTube id) on the site; the series plan marks episode 8 published.
