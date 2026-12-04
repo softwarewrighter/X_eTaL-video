@@ -279,7 +279,7 @@
       "id": "each",
       "seconds": 20,
       "heading": "Each, with any function",
-      "narration": "Each applies a function to every item. Pass it a function of your own, like square. Or pass it a function with no name, written in braces, with its quote.",
+      "narration": "Each applies a function to every item. Pass it a function of your own, like square. Or pass it a lambda, an unnamed function, written in braces, with its quote.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -509,7 +509,7 @@
       "id": "returns",
       "seconds": 22,
       "heading": "A function that returns a function",
-      "narration": "A function can also return a function. Adder takes a number, and gives back a function that adds it. Here, add five is made by adder. Then it is used like any function.",
+      "narration": "A function can also return a function. Adder takes a number, and gives back a lambda that adds it. Here, add five is made by adder. Then it is used like any function.",
       "lines": [],
       "panel": {
         "type": "code",
