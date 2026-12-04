@@ -1,8 +1,9 @@
 number = 15
 slug = "al-08-script"
-status = "in-progress"
+status = "completed"
 description = "lessons/al-08-bindings/: episode 08 of the array languages series, Bindings, ..."
 role = "legacy"
 context_files = []
 created_at = "2026-11-29T16:05:27"
-commits = []
+completed_at = "2026-12-04T12:10:27"
+commits = ["1b45601703f20ee28429707a5518df816538d608"]

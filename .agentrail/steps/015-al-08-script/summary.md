@@ -1,0 +1,1 @@
+Episode 8 (al-08-bindings, Bindings, values and immutability) scripted, narrated, rendered and published: https://youtu.be/niLIxzX04SM. Results checked at the pin 095b39d8 (M6 locals shown as current); tuple and amend respelled; the author's rewordings; a preview of passing functions; upload folder out/al-08-bindings-youtube/.
