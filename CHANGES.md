@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-04
 
+- `lesson` al-09-functions drafted (episode 9, Functions as values, about 6:50): call or pass, a name holding a function, one reduce with four functions, scan, each, power, table and inner, a function that takes one and one that returns one, one type inside, currying, partial application, the unit value; a preview of episode 10 (compose, an atop train, a fork); every result from the pinned xetal; pre-voice preview.
 - `plan` the series plan after episode 08 (the author): 09 functions as values, 10 pipelines, then two tools episodes (11 check it, 12 read and understand it) before 13 the first complete program, 14 a command-line tool with the Args library, 15 tuples with .xtln, 16 arrays of arrays, 17 errors; the other tools of the blog's X_eTaL Tools post go to a Programming Language Tools series; saga step 016 (al-09-script) begun.
 
 ## 2026-12-03
