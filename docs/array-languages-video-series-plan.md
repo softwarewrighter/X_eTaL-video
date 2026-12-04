@@ -45,7 +45,7 @@ the shorts) stay as they are.
 | 05 | Array idioms: thinking without loops (moved up, the author, 2026-11-25) | 6.2 min | published 2026-11-27: https://youtu.be/YsfU6YFgkYo |
 | 06 | APL, J, K, BQN and X_eTaL (moved up, the author, 2026-11-26) | 6.6 min | published 2026-11-27: https://youtu.be/q1LR7SaIg2g |
 | 07 | Reading and writing X_eTaL | 7.4 min | published 2026-11-29: https://youtu.be/Ffj80qgA6WI |
-| 08 | Bindings, values and immutability | 9 min | later |
+| 08 | Bindings, values and immutability | 6.5 min | published 2026-12-03: https://youtu.be/niLIxzX04SM |
 | 09 | Functions as values | 11 min | later |
 | 10 | Pipelines and function composition | 11 min | later |
 | 11 | Your first complete X_eTaL program | 14 min | later |

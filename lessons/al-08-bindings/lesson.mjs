@@ -86,5 +86,5 @@ const scenes = [
 ];
 const { scenes: _, youtube, poster, ...h } = l;
 h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/sonata-sprint.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
-const lesson = { ...h, slug: "al-08-bindings", title: "Bindings, values and immutability", summary: "Array languages, episode 8: a name and its value in X_eTaL. Bound once, new values from old with amend, scopes, the discard, variables that end in !, hidden state and globals, tuples and patterns, and state passed through a pure function as a tuple; compared with Rust and APL.", order: 107, brand: "Array Languages: episode 8", scenes };
+const lesson = { ...h, slug: "al-08-bindings", title: "Bindings, values and immutability", summary: "Array languages, episode 8: a name and its value in X_eTaL. Bound once, new values from old with amend, scopes, the discard, variables that end in !, hidden state and globals, tuples and patterns, and state passed through a pure function as a tuple; compared with Rust and APL.", order: 107, poster: 900, youtube: "niLIxzX04SM", brand: "Array Languages: episode 8", scenes };
 writeFileSync("lessons/al-08-bindings/lesson.json", JSON.stringify(lesson, null, 2) + "\n");
