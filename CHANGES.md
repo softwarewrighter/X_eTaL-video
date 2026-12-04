@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-03
 
+- 19:45 `lesson` al-08-bindings ready to upload: title, description with 24 chapters, out/al-08-bindings-youtube/ (6:32, 103 captions).
 - 19:03 `lesson` al-08-bindings narrated and rendered (6:33 of narration): tuple said as toople and amend as a mend (tested, docs/voice-words.json); the author's rewordings: verified for checked, Rebind a name there, Impure functions are harder to test, the APL comparison (a name may change type in APL; in X_eTaL only a ! name changes, and only its value), a variable marked as mutable.
 
 ## 2026-12-02

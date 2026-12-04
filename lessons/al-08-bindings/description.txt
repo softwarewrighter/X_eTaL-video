@@ -1,0 +1,46 @@
+Array Languages, episode 8. What a name points to in X_eTaL, and what can change. A binding joins a name to a value; a plain name is bound once, and binding it again is refused before the program runs. Nothing is changed in place: amend makes a new array and the old one is kept. A function body is a new scope, and a function's names are its own; it changes a global only through a marked name, and a lint warns about every global that changes. A name ending in ! is a variable: it may be bound again, but its type stays fixed. A variable makes the same call give two answers, which is why impure functions are harder to test. Then tuples: values of different kinds side by side, taken apart by patterns and built anew, and state passed as a tuple through a pure function. Compared with Rust and APL. Every result and error is what X_eTaL itself prints. It ends with a look at episode 9: functions as values.
+
+Chapters:
+0:00 Bindings, values and immutability
+0:08 Last time
+0:18 A name and a value
+0:37 Bound once
+0:51 Why bind once
+1:00 A new value from an old one
+1:21 A name in a new scope
+1:43 Binding nothing
+1:59 Variables end in !
+2:13 The type stays
+2:25 The same call, two answers
+2:45 A function has its own names
+2:57 Globals: marked, and rare
+3:12 A library variable
+3:30 A tuple
+3:44 Taken apart by a pattern
+3:55 A new tuple
+4:12 Pass the state through
+4:29 Why it pays
+4:47 Compared with Rust
+5:05 Compared with APL
+5:21 In short
+5:37 Next time: functions as values
+6:00 Before the next episode
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+Episode 7, Reading and writing X_eTaL: https://youtu.be/Ffj80qgA6WI
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #Immutability
