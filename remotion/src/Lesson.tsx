@@ -1,7 +1,7 @@
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, OffthreadVideo, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Boards } from "./Boards";
-import { applyPalette, theme } from "./theme";
+import { applyPalette, theme, syntaxRules } from "./theme";
 import { LessonProps, Line } from "./types";
 
 // One lesson, any size. This component decides where things go; when,
@@ -23,7 +23,7 @@ if (typeof document !== "undefined") {
 }
 
 // The classes xetal render --html gives tokens, in X_eTaL's colors.
-const syntaxCss = Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} { color: ${color}; }`).join("\n") + "\n.xtl .c-quote, .xtl .c-macro { font-weight: 700; }\n.xtl .c-doc { font-style: italic; }";
+const syntaxCss = syntaxRules() + "\n.xtl .c-quote, .xtl .c-macro { font-weight: 700; }\n.xtl .c-doc { font-style: italic; }";
 
 // The capture area of each format: scripts/capture.mjs records the
 // page at exactly this size, so a recorded pixel is a pixel here.

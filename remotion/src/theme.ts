@@ -44,6 +44,11 @@ export const theme = {
   xtl: "#d8dbe2", // a name or bracket with no class of its own
 };
 
+// Rendered X_eTaL's CSS: its colors, and the underline of an applied group's
+// parentheses, (f)_ drawn as (f) underlined (X_eTaL's pages, .c-applied).
+export const syntaxRules = () => Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} { color: ${color}; }`).join("\n")
+  + "\n.xtl .c-applied { text-decoration: underline; text-decoration-thickness: 0.14em; text-underline-offset: 0.18em; }";
+
 // Set the theme from a lesson's palette (before its frames are drawn).
 export const applyPalette = (name?: string) => {
   const p = palettes[name ?? "blue"] ?? palettes.blue;

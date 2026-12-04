@@ -152,6 +152,161 @@
       }
     },
     {
+      "id": "variable-fn",
+      "seconds": 24,
+      "heading": "A variable holding a function",
+      "narration": "A plain name can hold a function too. Here, the quote passes reverse, and {f|eff} holds it. But a plain name is a value, not a function. So writing it next to a list is refused. It sees two values, side by side.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "f := 'r_ev"
+          },
+          {
+            "xtl": "f"
+          },
+          {
+            "box": "<function>",
+            "label": ""
+          },
+          {
+            "xtl": "f 1 2 3"
+          },
+          {
+            "code": "error[adjacent-values]: two values side by side"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "seconds": 18,
+      "heading": "Applying a value",
+      "narration": "To apply it, wrap it in parentheses, and add an underscore. Drawn, the parentheses are underlined, like the first letter of a function name.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "(f)_ 1 2 3",
+            "label": "typed"
+          },
+          {
+            "xtl": "(f)_ 1 2 3",
+            "label": "drawn"
+          },
+          {
+            "box": "┌→────┐\n│3 2 1│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "apply-same",
+      "seconds": 16,
+      "heading": "The long way round",
+      "narration": "Around reverse itself, it works the same way. But that is just a longer way to write reverse.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "(r_ev)_ 1 2 3"
+          },
+          {
+            "xtl": "r_ev 1 2 3"
+          },
+          {
+            "box": "┌→────┐    ┌→────┐\n│3 2 1│    │3 2 1│\n└~────┘    └~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pass-variable",
+      "seconds": 18,
+      "heading": "Passing a variable",
+      "narration": "And since a plain name is already a value, pass it with no quote. A quote in front of it is refused.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "g := n_eg"
+          },
+          {
+            "xtl": "g e_ach 1 2 3"
+          },
+          {
+            "box": "┌→───────┐\n│-1 -2 -3│\n└~───────┘",
+            "label": ""
+          },
+          {
+            "xtl": "'g e_ach 1 2 3"
+          },
+          {
+            "code": "error[bad-quote]: only functions can be quoted"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
       "id": "break-1",
       "seconds": 5,
       "heading": "Functions that take functions",

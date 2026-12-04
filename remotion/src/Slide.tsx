@@ -1,5 +1,5 @@
 import { AbsoluteFill } from "remotion";
-import { theme } from "./theme";
+import { theme, syntaxRules } from "./theme";
 import { Scene } from "./types";
 
 // An explainer slide in a story (remotion/src/Story.tsx): a heading and
@@ -19,7 +19,7 @@ type Props = {
 
 
 // X_eTaL's colors for rendered source (as Lesson.tsx).
-const syntaxCss = Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} { color: ${color}; }`).join("\n");
+const syntaxCss = syntaxRules();
 
 export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, progress, rendered }) => {
   const r = (j: number) => reveal[j] ?? 1;

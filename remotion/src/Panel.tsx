@@ -1,5 +1,5 @@
 import { AbsoluteFill } from "remotion";
-import { theme } from "./theme";
+import { theme, syntaxRules } from "./theme";
 import { Panel as PanelData, StoryScene } from "./types";
 
 // A panel in a story (remotion/src/Story.tsx), under the scene's
@@ -28,7 +28,7 @@ type Props = {
 };
 
 
-const syntaxCss = Object.entries(theme.syntax).map(([c, color]) => `.xtl .${c} { color: ${color}; }`).join("\n");
+const syntaxCss = syntaxRules();
 const LEFT = 120;
 const WIDTH = 1920 - 2 * LEFT;
 
