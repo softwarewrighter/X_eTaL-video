@@ -1,0 +1,43 @@
+Array Languages, episode 9. Functions as values in X_eTaL. A function is something you call, and also a value: written next to a value it applies, and with a quote in front it is passed. A name can hold a function; a plain variable holds one as a value, and the parentheses-and-underscore form applies it. One reduce takes many functions: plus, times, max and min. Then scan, each with a function of your own or a lambda (an unnamed function), power, table and inner. Your own functions can take functions and return them; inside, a passed function has one type. Every function takes one argument: currying, partial application, and the unit value for a function with no argument. Every result and error is what X_eTaL itself prints. It ends with a look at episode 10: pipelines and composition.
+
+Chapters:
+0:00 Functions as values
+0:08 Last time
+0:18 Call it, or pass it
+0:35 A name can hold a function
+0:46 A variable holding a function
+1:04 Applying a value
+1:22 Passing a variable
+1:35 One reduce, many functions
+1:50 Scan and each
+2:12 Power repeats a function
+2:22 Table and inner
+2:38 A function that takes a function
+2:53 One type inside
+3:12 A function that returns a function
+3:29 Every function takes one argument
+3:48 Partial application
+4:02 No argument at all
+4:15 In short
+4:29 Next time: pipelines and composition
+4:53 Before the next episode
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+Episode 7, Reading and writing X_eTaL: https://youtu.be/Ffj80qgA6WI
+Episode 8, Bindings, values and immutability: https://youtu.be/niLIxzX04SM
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #FunctionalProgramming
