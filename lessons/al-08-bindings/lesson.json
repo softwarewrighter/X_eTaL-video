@@ -37,7 +37,7 @@
     },
     {
       "id": "recap",
-      "seconds": 14,
+      "seconds": 10.4,
       "heading": "Last time",
       "narration": "Last time, we went through the syntax poster of {X_eTaL|@xtl}. It ended with four bindings, shown but not explained. Today, we explain them.",
       "lines": [],
@@ -66,7 +66,7 @@
     },
     {
       "id": "name-value",
-      "seconds": 20,
+      "seconds": 13.7,
       "heading": "A name and a value",
       "narration": "A binding joins a name to a value. The arrow is typed as a colon and an equals sign. The value is five. The name is just a way to refer to it. Use the name, and you get the value.",
       "lines": [],
@@ -131,9 +131,9 @@
     },
     {
       "id": "bound-once",
-      "seconds": 20,
+      "seconds": 14.1,
       "heading": "Bound once",
-      "narration": "A plain name is bound once. Bind it again, and the program is refused. That happens when the program is checked, before any of it runs. So within its scope, a name means one thing.",
+      "narration": "A plain name is bound once. Bind it again, and the program is refused. That happens when the program is verified, before any of it runs. So within its scope, a name means one thing.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -170,7 +170,7 @@
     },
     {
       "id": "why-once",
-      "seconds": 18,
+      "seconds": 8.9,
       "heading": "Why bind once",
       "narration": "This rule lets you trust a name. Wherever you see it, it has the value it was given. You never search the code above for a later change.",
       "lines": [],
@@ -199,9 +199,9 @@
     },
     {
       "id": "amend",
-      "seconds": 22,
+      "seconds": 14,
       "heading": "A new value from an old one",
-      "narration": "To change something, you make a new value from the old one. Amend puts one hundred at position two. It gives a new array, bound to a new name. The old array is still one, two, three.",
+      "narration": "To change something, you make a new value from the old one. {Amend|A mend} puts one hundred at position two. It gives a new array, bound to a new name. The old array is still one, two, three.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -249,9 +249,9 @@
     },
     {
       "id": "amend-many",
-      "seconds": 14,
+      "seconds": 7,
       "heading": "Several positions at once",
-      "narration": "Amend can take several positions at once. Here, the first and the third become zero.",
+      "narration": "{Amend|A mend} can take several positions at once. Here, the first and the third become zero.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -277,9 +277,9 @@
     },
     {
       "id": "scope",
-      "seconds": 22,
+      "seconds": 14.9,
       "heading": "A name in a new scope",
-      "narration": "A function body is a new scope. Inside it, a name may be bound again, as its own. This function binds its own {x|ex}, and returns twenty. Outside, {x|ex} is still five.",
+      "narration": "A function body is a new scope. Inside it, a name may be bound again, as its own. This function binds the same name as its own, and returns twenty. Outside, the first one is still five.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -327,9 +327,9 @@
     },
     {
       "id": "scope-once",
-      "seconds": 14,
+      "seconds": 7.5,
       "heading": "Bound once inside too",
-      "narration": "Inside the function, the same rule holds. Bind {a|ay} twice there, and the program is refused.",
+      "narration": "Inside the function, the same rule holds. Rebind a name there, and the program is refused.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -354,7 +354,7 @@
     },
     {
       "id": "discard",
-      "seconds": 18,
+      "seconds": 11.2,
       "heading": "Binding nothing",
       "narration": "Sometimes you want an effect, not a value. An underscore on the left binds nothing. It may repeat as often as you like. Here, it prints two lines.",
       "lines": [],
@@ -416,7 +416,7 @@
     },
     {
       "id": "variables",
-      "seconds": 20,
+      "seconds": 13.5,
       "heading": "Variables end in !",
       "narration": "When you do need a name to change, end it with an exclamation mark. Now it is a variable, and it may be bound again. The mark shows wherever the name appears. So a change is never hidden.",
       "lines": [],
@@ -460,9 +460,9 @@
     },
     {
       "id": "type-stays",
-      "seconds": 20,
+      "seconds": 11.9,
       "heading": "The type stays",
-      "narration": "A variable keeps the type of its first value. It began as a whole number, so a fraction is refused. To hold fractions, start it as one, with a decimal point.",
+      "narration": "A variable keeps the type of its first value. It started as a whole number, so a fraction is refused. To hold fractions, start it as one, with a decimal point.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -501,9 +501,9 @@
     },
     {
       "id": "hidden-state",
-      "seconds": 24,
+      "seconds": 19.9,
       "heading": "The same call, two answers",
-      "narration": "Here is why variables are discouraged. This function multiplies by a rate, and the rate is a variable. Call it with ten, and you get twenty. Change the rate, and the same call gives thirty. The answer depends on more than the argument.",
+      "narration": "Here is why variables are discouraged. This function multiplies by a rate, and the rate is a variable. Call it with ten, and you get twenty. Change the rate, and the same call gives thirty. The answer depends on more than the argument. Impure functions are harder to test.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -552,13 +552,19 @@
             3,
             5,
             6
+          ],
+          [
+            2,
+            3,
+            5,
+            6
           ]
         ]
       }
     },
     {
       "id": "locals",
-      "seconds": 22,
+      "seconds": 12.6,
       "heading": "A function has its own names",
       "narration": "Inside a function, every name it binds is its own. A variable too. So this function bumps a local copy. Call it, and the global stays zero.",
       "lines": [],
@@ -608,7 +614,7 @@
     },
     {
       "id": "globals",
-      "seconds": 22,
+      "seconds": 15.1,
       "heading": "Globals: marked, and rare",
       "narration": "To change a global, a function must use a marked name. The hidden marker says the name belongs to this file. Now the call changes it, to five. Even so, a lint warns about every global that changes.",
       "lines": [],
@@ -662,7 +668,7 @@
     },
     {
       "id": "library-global",
-      "seconds": 24,
+      "seconds": 12.4,
       "heading": "A library variable",
       "narration": "A library may hold a variable too. Your program can {read|reed} it, through the library name. Only the library can change it, through its own functions. Assign it yourself, and the program is refused.",
       "lines": [],
@@ -738,9 +744,9 @@
     },
     {
       "id": "tuple",
-      "seconds": 20,
+      "seconds": 14,
       "heading": "A tuple",
-      "narration": "A tuple holds values of different kinds, side by side. Parentheses and commas build it. Each part keeps its own type and shape. Here, a list, a number, and some text.",
+      "narration": "A {tuple|toople} holds values of different kinds, side by side. Parentheses and commas build it. Each part keeps its own type and shape. Here, a list, a number, and some text.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -773,9 +779,9 @@
     },
     {
       "id": "patterns",
-      "seconds": 22,
+      "seconds": 10.9,
       "heading": "Taken apart by a pattern",
-      "narration": "A pattern takes a tuple apart, by position. Each part gets a name of its own. An underscore skips a part. The tuple itself is never changed.",
+      "narration": "A pattern takes a {tuple|toople} apart, by position. Each part gets a name of its own. An underscore skips a part. The {tuple|toople} itself is never changed.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -827,9 +833,9 @@
     },
     {
       "id": "tuple-new",
-      "seconds": 18,
+      "seconds": 12.2,
       "heading": "A new tuple",
-      "narration": "To change one part, build a new tuple. Take the old one apart, and put it back together with the new part. Here, seven becomes eight. The word comes along.",
+      "narration": "To change one part, build a new {tuple|toople}. Take the old one apart, and put it back together with the new part. Here, seven becomes eight. The word comes along.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -889,9 +895,9 @@
     },
     {
       "id": "state",
-      "seconds": 26,
+      "seconds": 17,
       "heading": "Pass the state through",
-      "narration": "So instead of variables, pass the state along. Keep it in a tuple, here a balance and a count of years. One step adds five percent, and counts a year. Applied three times, it gives the balance after three years. No name was changed.",
+      "narration": "So instead of variables, pass the state along. Keep it in a {tuple|toople}, here a balance and a count of years. One step adds five percent, and counts a year. Applied three times, it gives the balance after three years. No name was changed.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -931,7 +937,7 @@
     },
     {
       "id": "state-why",
-      "seconds": 20,
+      "seconds": 12.9,
       "heading": "Why it pays",
       "narration": "The step is a pure function. Its answer depends only on its argument. You can test it with any state, in any order. And nothing else in the program can change what it does.",
       "lines": [],
@@ -978,7 +984,7 @@
     },
     {
       "id": "rust",
-      "seconds": 24,
+      "seconds": 18.2,
       "heading": "Compared with Rust",
       "narration": "Rust is similar. Its names are fixed unless marked mutable, and a variable keeps its type. But Rust lets you bind the same name again, in the same scope. The new one hides the old. {X_eTaL|@xtl} refuses that, and asks for a new name.",
       "lines": [],
@@ -1032,9 +1038,9 @@
     },
     {
       "id": "apl",
-      "seconds": 18,
+      "seconds": 16.4,
       "heading": "Compared with APL",
-      "narration": "In {APL|@apl}, any name may be assigned again, with any kind of value. {X_eTaL|@xtl} keeps arrays as values, as {APL|@apl} does. It just makes change visible, with the exclamation mark.",
+      "narration": "{APL|@apl} lets a name be assigned again, with a value of a different type. {X_eTaL|@xtl} only lets a name change when it ends in an exclamation mark. Even then, only its value can change. Its type cannot.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -1062,7 +1068,9 @@
             1
           ],
           [
-            2,
+            3
+          ],
+          [
             3
           ],
           [
@@ -1073,9 +1081,9 @@
     },
     {
       "id": "summary",
-      "seconds": 20,
+      "seconds": 16.2,
       "heading": "In short",
-      "narration": "To sum up. A plain name is bound once. A new value comes from an old one. A variable ends in an exclamation mark, and keeps its type. And state is best passed through pure functions, as a tuple.",
+      "narration": "To sum up. A plain name is bound once. A new value comes from an old one. A variable marked as mutable ends in an exclamation mark, and keeps its type. And state is best passed as a {tuple|toople}, through pure functions.",
       "lines": [],
       "slide": {
         "type": "points",
@@ -1108,7 +1116,7 @@
     },
     {
       "id": "next",
-      "seconds": 12,
+      "seconds": 6.9,
       "heading": "Next time: functions as values",
       "narration": "Next time, functions as values. Passed, returned, and joined together.",
       "lines": [],
@@ -1131,7 +1139,7 @@
     },
     {
       "id": "next-pass",
-      "seconds": 14,
+      "seconds": 11,
       "atLeast": 11,
       "heading": "Passing a function",
       "narration": "A quote in front of a function passes it, instead of applying it. Plus, passed to reduce. Tally, passed to a function of our own.",
@@ -1175,7 +1183,7 @@
     },
     {
       "id": "next-own",
-      "seconds": 7,
+      "seconds": 5,
       "atLeast": 5,
       "heading": "Passing your own function",
       "narration": "And a function of your own, passed to each.",
@@ -1205,9 +1213,9 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 10.9,
       "heading": "Before the next episode",
-      "narration": "Before the next episode, write a step function of your own. Keep its state in a tuple, and apply it with a power. The links are in the description.",
+      "narration": "Before the next episode, write a step function of your own. Keep its state in a {tuple|toople}, and apply it with a power. The links are in the description.",
       "lines": [
         "write a step function",
         "keep its state in a tuple",

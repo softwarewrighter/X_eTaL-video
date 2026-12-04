@@ -1,0 +1,925 @@
+{
+  "sample": "mike-medium-ref-1.wav",
+  "sampleSha256": "a57fe277f7ce93d5cac4e0e2ed21d770b7d05cab5b20b338dd55aece009d7211",
+  "server": "VoxCPM (Gradio /generate)",
+  "steps": 15,
+  "cfg": 2.0,
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, we went through the syntax poster of {X_eTaL|@xtl}. It ended with four bindings, shown but not explained. Today, we explain them.",
+      "seconds": 10.4,
+      "sentences": [
+        {
+          "text": "Last time, we went through the syntax poster of X_eTaL.",
+          "heard": "Last time we went through the syntax poster of XTL.",
+          "sent": "Last time, we went through the syntax poster of xtl.",
+          "spoken": "Last time, we went through the syntax poster of @xtl.",
+          "start": 0.4,
+          "end": 3.787
+        },
+        {
+          "text": "It ended with four bindings, shown but not explained.",
+          "heard": "It ended with four bindings, shown but not explained.",
+          "sent": "It ended with four bindings, shown but not explained.",
+          "start": 4.137,
+          "end": 7.978
+        },
+        {
+          "text": "Today, we explain them.",
+          "heard": "Today, we explain them.",
+          "sent": "Today, we explain them.",
+          "start": 8.328,
+          "end": 9.611
+        }
+      ]
+    },
+    {
+      "id": "name-value",
+      "narration": "A binding joins a name to a value. The arrow is typed as a colon and an equals sign. The value is five. The name is just a way to refer to it. Use the name, and you get the value.",
+      "seconds": 13.7,
+      "sentences": [
+        {
+          "text": "A binding joins a name to a value.",
+          "heard": "A binding joins a name to a value.",
+          "sent": "A binding joins a name to a value.",
+          "start": 0.4,
+          "end": 2.507
+        },
+        {
+          "text": "The arrow is typed as a colon and an equals sign.",
+          "heard": "The arrow is typed as a colon and an equals sign.",
+          "sent": "The arrow is typed as a colon and an equals sign.",
+          "start": 2.857,
+          "end": 6.122
+        },
+        {
+          "text": "The value is five.",
+          "heard": "The value is 5.",
+          "sent": "The value is five.",
+          "start": 6.472,
+          "end": 7.606
+        },
+        {
+          "text": "The name is just a way to refer to it.",
+          "heard": "The name is just a way to refer to it.",
+          "sent": "The name is just a way to refer to it.",
+          "start": 7.956,
+          "end": 9.929
+        },
+        {
+          "text": "Use the name, and you get the value.",
+          "heard": "Use the name and you get the value.",
+          "sent": "Use the name, and you get the value.",
+          "start": 10.279,
+          "end": 12.928
+        }
+      ]
+    },
+    {
+      "id": "bound-once",
+      "narration": "A plain name is bound once. Bind it again, and the program is refused. That happens when the program is verified, before any of it runs. So within its scope, a name means one thing.",
+      "seconds": 14.1,
+      "sentences": [
+        {
+          "text": "A plain name is bound once.",
+          "heard": "A plane name is bound once.",
+          "sent": "A plain name is bound once.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.376
+        },
+        {
+          "text": "Bind it again, and the program is refused.",
+          "heard": "bind it again, and the program is refused.",
+          "sent": "Bind it again, and the program is refused.",
+          "start": 2.726,
+          "end": 5.666
+        },
+        {
+          "text": "That happens when the program is verified, before any of it runs.",
+          "heard": "That happens when the program is verified before any of it runs.",
+          "sent": "That happens when the program is verified, before any of it runs.",
+          "start": 6.016,
+          "end": 10.093
+        },
+        {
+          "text": "So within its scope, a name means one thing.",
+          "heard": "So within its scope, a name means one thing.",
+          "sent": "So within its scope, a name means one thing.",
+          "start": 10.443,
+          "end": 13.389
+        }
+      ]
+    },
+    {
+      "id": "why-once",
+      "narration": "This rule lets you trust a name. Wherever you see it, it has the value it was given. You never search the code above for a later change.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "This rule lets you trust a name.",
+          "heard": "This rule lets you trust a name.",
+          "sent": "This rule lets you trust a name.",
+          "start": 0.4,
+          "end": 2.407
+        },
+        {
+          "text": "Wherever you see it, it has the value it was given.",
+          "heard": "Wherever you see it, it has the value it was given.",
+          "sent": "Wherever you see it, it has the value it was given.",
+          "start": 2.757,
+          "end": 5.49
+        },
+        {
+          "text": "You never search the code above for a later change.",
+          "heard": "You never search the code above for a later change.",
+          "sent": "You never search the code above for a later change.",
+          "start": 5.84,
+          "end": 8.141
+        }
+      ]
+    },
+    {
+      "id": "amend",
+      "narration": "To change something, you make a new value from the old one. {Amend|A mend} puts one hundred at position two. It gives a new array, bound to a new name. The old array is still one, two, three.",
+      "seconds": 14.0,
+      "sentences": [
+        {
+          "text": "To change something, you make a new value from the old one.",
+          "heard": "To change something, you make a new value from the old one.",
+          "sent": "To change something, you make a new value from the old one.",
+          "start": 0.4,
+          "end": 4.007
+        },
+        {
+          "text": "Amend puts one hundred at position two.",
+          "heard": "Men puts 100 at position 2.",
+          "sent": "A mend puts one hundred at position two.",
+          "spoken": "A mend puts one hundred at position two.",
+          "unverified": true,
+          "start": 4.357,
+          "end": 6.417
+        },
+        {
+          "text": "It gives a new array, bound to a new name.",
+          "heard": "It gives a new array bound to a new name.",
+          "sent": "It gives a new array, bound to a new name.",
+          "start": 6.767,
+          "end": 9.779
+        },
+        {
+          "text": "The old array is still one, two, three.",
+          "heard": "The old array is still 1, 2, 3.",
+          "sent": "The old array is still one, two, three.",
+          "start": 10.129,
+          "end": 13.223
+        }
+      ]
+    },
+    {
+      "id": "amend-many",
+      "narration": "{Amend|A mend} can take several positions at once. Here, the first and the third become zero.",
+      "seconds": 7.0,
+      "sentences": [
+        {
+          "text": "Amend can take several positions at once.",
+          "heard": "A mend can take several positions at once.",
+          "sent": "A mend can take several positions at once.",
+          "spoken": "A mend can take several positions at once.",
+          "start": 0.4,
+          "end": 2.677
+        },
+        {
+          "text": "Here, the first and the third become zero.",
+          "heard": "Here, the first and the third become zero.",
+          "sent": "Here, the first and the third become zero.",
+          "start": 3.027,
+          "end": 6.205
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "narration": "A function body is a new scope. Inside it, a name may be bound again, as its own. This function binds the same name as its own, and returns twenty. Outside, the first one is still five.",
+      "seconds": 14.9,
+      "sentences": [
+        {
+          "text": "A function body is a new scope.",
+          "heard": "The function body is a new scope.",
+          "sent": "A function body is a new scope.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.137
+        },
+        {
+          "text": "Inside it, a name may be bound again, as its own.",
+          "heard": "Inside it, a name may be bound again as its own.",
+          "sent": "Inside it, a name may be bound again, as its own.",
+          "start": 2.487,
+          "end": 6.861
+        },
+        {
+          "text": "This function binds the same name as its own, and returns twenty.",
+          "heard": "This function binds the same name as its own and returns 20.",
+          "sent": "This function binds the same name as its own, and returns twenty.",
+          "start": 7.211,
+          "end": 11.585
+        },
+        {
+          "text": "Outside, the first one is still five.",
+          "heard": "Outside, the first one is still five.",
+          "sent": "Outside, the first one is still five.",
+          "start": 11.935,
+          "end": 14.175
+        }
+      ]
+    },
+    {
+      "id": "scope-once",
+      "narration": "Inside the function, the same rule holds. Rebind a name there, and the program is refused.",
+      "seconds": 7.5,
+      "sentences": [
+        {
+          "text": "Inside the function, the same rule holds.",
+          "heard": "Inside the function, the same rule holds.",
+          "sent": "Inside the function, the same rule holds.",
+          "start": 0.4,
+          "end": 2.65
+        },
+        {
+          "text": "Rebind a name there, and the program is refused.",
+          "heard": "rebind a name there, and the program is fused.",
+          "sent": "Rebind a name there, and the program is refused.",
+          "unverified": true,
+          "start": 3.0,
+          "end": 6.709
+        }
+      ]
+    },
+    {
+      "id": "discard",
+      "narration": "Sometimes you want an effect, not a value. An underscore on the left binds nothing. It may repeat as often as you like. Here, it prints two lines.",
+      "seconds": 11.2,
+      "sentences": [
+        {
+          "text": "Sometimes you want an effect, not a value.",
+          "heard": "Sometimes you want an effect, not a value.",
+          "sent": "Sometimes you want an effect, not a value.",
+          "start": 0.4,
+          "end": 3.422
+        },
+        {
+          "text": "An underscore on the left binds nothing.",
+          "heard": "An underscore on the left binds nothing.",
+          "sent": "An underscore on the left binds nothing.",
+          "start": 3.772,
+          "end": 5.817
+        },
+        {
+          "text": "It may repeat as often as you like.",
+          "heard": "It may repeat as often as you like.",
+          "sent": "It may repeat as often as you like.",
+          "start": 6.167,
+          "end": 8.43
+        },
+        {
+          "text": "Here, it prints two lines.",
+          "heard": "Here it prints two lines.",
+          "sent": "Here, it prints two lines.",
+          "start": 8.78,
+          "end": 10.445
+        }
+      ]
+    },
+    {
+      "id": "variables",
+      "narration": "When you do need a name to change, end it with an exclamation mark. Now it is a variable, and it may be bound again. The mark shows wherever the name appears. So a change is never hidden.",
+      "seconds": 13.5,
+      "sentences": [
+        {
+          "text": "When you do need a name to change, end it with an exclamation mark.",
+          "heard": "When you do need a name to change, end it with an exclamation mark.",
+          "sent": "When you do need a name to change, end it with an exclamation mark.",
+          "start": 0.4,
+          "end": 3.784
+        },
+        {
+          "text": "Now it is a variable, and it may be bound again.",
+          "heard": "Now it is a variable and it may be bound again.",
+          "sent": "Now it is a variable, and it may be bound again.",
+          "start": 4.134,
+          "end": 7.455
+        },
+        {
+          "text": "The mark shows wherever the name appears.",
+          "heard": "The mark shows wherever the name appears.",
+          "sent": "The mark shows wherever the name appears.",
+          "start": 7.805,
+          "end": 9.939
+        },
+        {
+          "text": "So a change is never hidden.",
+          "heard": "So a change is never hidden.",
+          "sent": "So a change is never hidden.",
+          "start": 10.289,
+          "end": 12.725
+        }
+      ]
+    },
+    {
+      "id": "type-stays",
+      "narration": "A variable keeps the type of its first value. It started as a whole number, so a fraction is refused. To hold fractions, start it as one, with a decimal point.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "A variable keeps the type of its first value.",
+          "heard": "A variable keeps the type of its first value.",
+          "sent": "A variable keeps the type of its first value.",
+          "start": 0.4,
+          "end": 2.893
+        },
+        {
+          "text": "It started as a whole number, so a fraction is refused.",
+          "heard": "It started as a whole number, so a fraction is refused.",
+          "sent": "It started as a whole number, so a fraction is refused.",
+          "start": 3.243,
+          "end": 7.105
+        },
+        {
+          "text": "To hold fractions, start it as one, with a decimal point.",
+          "heard": "To hold fractions, start it as 1 with a decimal point.",
+          "sent": "To hold fractions, start it as one, with a decimal point.",
+          "start": 7.455,
+          "end": 11.118
+        }
+      ]
+    },
+    {
+      "id": "hidden-state",
+      "narration": "Here is why variables are discouraged. This function multiplies by a rate, and the rate is a variable. Call it with ten, and you get twenty. Change the rate, and the same call gives thirty. The answer depends on more than the argument. Impure functions are harder to test.",
+      "seconds": 19.9,
+      "sentences": [
+        {
+          "text": "Here is why variables are discouraged.",
+          "heard": "Here's why variables are discouraged.",
+          "sent": "Here is why variables are discouraged.",
+          "start": 0.4,
+          "end": 2.1
+        },
+        {
+          "text": "This function multiplies by a rate, and the rate is a variable.",
+          "heard": "This function multiplies by a rate, and the rate is a variable",
+          "sent": "This function multiplies by a rate, and the rate is a variable.",
+          "start": 2.45,
+          "end": 7.049
+        },
+        {
+          "text": "Call it with ten, and you get twenty.",
+          "heard": "Call it with 10 and you get 20.",
+          "sent": "Call it with ten, and you get twenty.",
+          "start": 7.399,
+          "end": 10.148
+        },
+        {
+          "text": "Change the rate, and the same call gives thirty.",
+          "heard": "change the rate and the same call gives",
+          "sent": "Change the rate, and the same call gives thirty.",
+          "unverified": true,
+          "start": 10.498,
+          "end": 14.012
+        },
+        {
+          "text": "The answer depends on more than the argument.",
+          "heard": "The answer depends on more than the argument.",
+          "sent": "The answer depends on more than the argument.",
+          "start": 14.362,
+          "end": 16.629
+        },
+        {
+          "text": "Impure functions are harder to test.",
+          "heard": "Impure functions are harder to test.",
+          "sent": "Impure functions are harder to test.",
+          "start": 16.979,
+          "end": 19.191
+        }
+      ]
+    },
+    {
+      "id": "locals",
+      "narration": "Inside a function, every name it binds is its own. A variable too. So this function bumps a local copy. Call it, and the global stays zero.",
+      "seconds": 12.6,
+      "sentences": [
+        {
+          "text": "Inside a function, every name it binds is its own.",
+          "heard": "Inside a function, every name it binds is its own.",
+          "sent": "Inside a function, every name it binds is its own.",
+          "start": 0.4,
+          "end": 4.081
+        },
+        {
+          "text": "A variable too.",
+          "heard": "A variable, too.",
+          "sent": "A variable too.",
+          "start": 4.431,
+          "end": 5.185
+        },
+        {
+          "text": "So this function bumps a local copy.",
+          "heard": "So this function bumps a local copy.",
+          "sent": "So this function bumps a local copy.",
+          "start": 5.535,
+          "end": 8.485
+        },
+        {
+          "text": "Call it, and the global stays zero.",
+          "heard": "Call it, and the global stays zero.",
+          "sent": "Call it, and the global stays zero.",
+          "start": 8.835,
+          "end": 11.888
+        }
+      ]
+    },
+    {
+      "id": "globals",
+      "narration": "To change a global, a function must use a marked name. The hidden marker says the name belongs to this file. Now the call changes it, to five. Even so, a lint warns about every global that changes.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "To change a global, a function must use a marked name.",
+          "heard": "To change a global, a function must use a marked name.",
+          "sent": "To change a global, a function must use a marked name.",
+          "start": 0.4,
+          "end": 4.016
+        },
+        {
+          "text": "The hidden marker says the name belongs to this file.",
+          "heard": "The hidden marker says the name belongs to this file.",
+          "sent": "The hidden marker says the name belongs to this file.",
+          "start": 4.366,
+          "end": 7.068
+        },
+        {
+          "text": "Now the call changes it, to five.",
+          "heard": "Now the call changes it to five.",
+          "sent": "Now the call changes it, to five.",
+          "start": 7.418,
+          "end": 10.067
+        },
+        {
+          "text": "Even so, a lint warns about every global that changes.",
+          "heard": "Even so, a lint warns about every global that changes.",
+          "sent": "Even so, a lint warns about every global that changes.",
+          "start": 10.417,
+          "end": 14.304
+        }
+      ]
+    },
+    {
+      "id": "library-global",
+      "narration": "A library may hold a variable too. Your program can {read|reed} it, through the library name. Only the library can change it, through its own functions. Assign it yourself, and the program is refused.",
+      "seconds": 12.4,
+      "sentences": [
+        {
+          "text": "A library may hold a variable too.",
+          "heard": "A library may hold a variable, too.",
+          "sent": "A library may hold a variable too.",
+          "start": 0.4,
+          "end": 1.986
+        },
+        {
+          "text": "Your program can read it, through the library name.",
+          "heard": "Your program can read it through the library name.",
+          "sent": "Your program can reed it, through the library name.",
+          "spoken": "Your program can reed it, through the library name.",
+          "start": 2.336,
+          "end": 5.465
+        },
+        {
+          "text": "Only the library can change it, through its own functions.",
+          "heard": "Only the library can change it through its own functions.",
+          "sent": "Only the library can change it, through its own functions.",
+          "start": 5.815,
+          "end": 9.082
+        },
+        {
+          "text": "Assign it yourself, and the program is refused.",
+          "heard": "Assign it yourself, and the program is refused.",
+          "sent": "Assign it yourself, and the program is refused.",
+          "start": 9.432,
+          "end": 11.635
+        }
+      ]
+    },
+    {
+      "id": "tuple",
+      "narration": "A {tuple|toople} holds values of different kinds, side by side. Parentheses and commas build it. Each part keeps its own type and shape. Here, a list, a number, and some text.",
+      "seconds": 14.0,
+      "sentences": [
+        {
+          "text": "A tuple holds values of different kinds, side by side.",
+          "heard": "A tuple holds values of different kinds, side by side.",
+          "sent": "A toople holds values of different kinds, side by side.",
+          "spoken": "A toople holds values of different kinds, side by side.",
+          "start": 0.4,
+          "end": 4.56
+        },
+        {
+          "text": "Parentheses and commas build it.",
+          "heard": "Parentheses and commas build it.",
+          "sent": "Parentheses and commas build it.",
+          "start": 4.91,
+          "end": 6.995
+        },
+        {
+          "text": "Each part keeps its own type and shape.",
+          "heard": "Each part keeps its own type and shape.",
+          "sent": "Each part keeps its own type and shape.",
+          "start": 7.345,
+          "end": 9.048
+        },
+        {
+          "text": "Here, a list, a number, and some text.",
+          "heard": "Here, a list, a number, and some text.",
+          "sent": "Here, a list, a number, and some text.",
+          "start": 9.398,
+          "end": 13.243
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "narration": "A pattern takes a {tuple|toople} apart, by position. Each part gets a name of its own. An underscore skips a part. The {tuple|toople} itself is never changed.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "A pattern takes a tuple apart, by position.",
+          "heard": "A pattern takes a tuple apart by position.",
+          "sent": "A pattern takes a toople apart, by position.",
+          "spoken": "A pattern takes a toople apart, by position.",
+          "start": 0.4,
+          "end": 3.553
+        },
+        {
+          "text": "Each part gets a name of its own.",
+          "heard": "Each part gets a name of its own.",
+          "sent": "Each part gets a name of its own.",
+          "start": 3.903,
+          "end": 5.592
+        },
+        {
+          "text": "An underscore skips a part.",
+          "heard": "and underscore skips apart.",
+          "sent": "An underscore skips a part.",
+          "unverified": true,
+          "start": 5.942,
+          "end": 7.582
+        },
+        {
+          "text": "The tuple itself is never changed.",
+          "heard": "The tuple itself is never changed.",
+          "sent": "The toople itself is never changed.",
+          "spoken": "The toople itself is never changed.",
+          "start": 7.932,
+          "end": 10.15
+        }
+      ]
+    },
+    {
+      "id": "tuple-new",
+      "narration": "To change one part, build a new {tuple|toople}. Take the old one apart, and put it back together with the new part. Here, seven becomes eight. The word comes along.",
+      "seconds": 12.2,
+      "sentences": [
+        {
+          "text": "To change one part, build a new tuple.",
+          "heard": "To change one part, build a new tuple.",
+          "sent": "To change one part, build a new toople.",
+          "spoken": "To change one part, build a new toople.",
+          "start": 0.4,
+          "end": 2.902
+        },
+        {
+          "text": "Take the old one apart, and put it back together with the new part.",
+          "heard": "Take the old one apart and put it back together with the new part.",
+          "sent": "Take the old one apart, and put it back together with the new part.",
+          "start": 3.252,
+          "end": 6.897
+        },
+        {
+          "text": "Here, seven becomes eight.",
+          "heard": "Here, 7 becomes 8.",
+          "sent": "Here, seven becomes eight.",
+          "start": 7.247,
+          "end": 9.756
+        },
+        {
+          "text": "The word comes along.",
+          "heard": "The word comes along.",
+          "sent": "The word comes along.",
+          "start": 10.106,
+          "end": 11.428
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "narration": "So instead of variables, pass the state along. Keep it in a {tuple|toople}, here a balance and a count of years. One step adds five percent, and counts a year. Applied three times, it gives the balance after three years. No name was changed.",
+      "seconds": 17.0,
+      "sentences": [
+        {
+          "text": "So instead of variables, pass the state along.",
+          "heard": "So instead of variables, pass the state along.",
+          "sent": "So instead of variables, pass the state along.",
+          "start": 0.4,
+          "end": 3.415
+        },
+        {
+          "text": "Keep it in a tuple, here a balance and a count of years.",
+          "heard": "Keep it in a tuple, here a balance and a count of years.",
+          "sent": "Keep it in a toople, here a balance and a count of years.",
+          "spoken": "Keep it in a toople, here a balance and a count of years.",
+          "start": 3.765,
+          "end": 7.373
+        },
+        {
+          "text": "One step adds five percent, and counts a year.",
+          "heard": "One step adds 5% and counts a year.",
+          "sent": "One step adds five percent, and counts a year.",
+          "unverified": true,
+          "start": 7.723,
+          "end": 11.074
+        },
+        {
+          "text": "Applied three times, it gives the balance after three years.",
+          "heard": "Applied three times, it gives the balance after three years.",
+          "sent": "Applied three times, it gives the balance after three years.",
+          "start": 11.424,
+          "end": 14.863
+        },
+        {
+          "text": "No name was changed.",
+          "heard": "No name was changed.",
+          "sent": "No name was changed.",
+          "start": 15.213,
+          "end": 16.297
+        }
+      ]
+    },
+    {
+      "id": "state-why",
+      "narration": "The step is a pure function. Its answer depends only on its argument. You can test it with any state, in any order. And nothing else in the program can change what it does.",
+      "seconds": 12.9,
+      "sentences": [
+        {
+          "text": "The step is a pure function.",
+          "heard": "The step is a pure function.",
+          "sent": "The step is a pure function.",
+          "start": 0.4,
+          "end": 2.284
+        },
+        {
+          "text": "Its answer depends only on its argument.",
+          "heard": "Its answer depends only on its argument.",
+          "sent": "Its answer depends only on its argument.",
+          "start": 2.634,
+          "end": 5.234
+        },
+        {
+          "text": "You can test it with any state, in any order.",
+          "heard": "You can test it with any state, in any order.",
+          "sent": "You can test it with any state, in any order.",
+          "start": 5.584,
+          "end": 9.085
+        },
+        {
+          "text": "And nothing else in the program can change what it does.",
+          "heard": "and nothing else in the program can change what it does.",
+          "sent": "And nothing else in the program can change what it does.",
+          "start": 9.435,
+          "end": 12.16
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "narration": "Rust is similar. Its names are fixed unless marked mutable, and a variable keeps its type. But Rust lets you bind the same name again, in the same scope. The new one hides the old. {X_eTaL|@xtl} refuses that, and asks for a new name.",
+      "seconds": 18.2,
+      "sentences": [
+        {
+          "text": "Rust is similar.",
+          "heard": "Rust is similar.",
+          "sent": "Rust is similar.",
+          "start": 0.4,
+          "end": 1.553
+        },
+        {
+          "text": "Its names are fixed unless marked mutable, and a variable keeps its type.",
+          "heard": "Its names are fixed, unless marked mutable, and a variable keeps its type.",
+          "sent": "Its names are fixed unless marked mutable, and a variable keeps its type.",
+          "start": 1.903,
+          "end": 6.489
+        },
+        {
+          "text": "But Rust lets you bind the same name again, in the same scope.",
+          "heard": "But Rust lets you bind the same name again, in the same scope.",
+          "sent": "But Rust lets you bind the same name again, in the same scope.",
+          "start": 6.839,
+          "end": 11.164
+        },
+        {
+          "text": "The new one hides the old.",
+          "heard": "The new one hides the old.",
+          "sent": "The new one hides the old.",
+          "start": 11.514,
+          "end": 13.182
+        },
+        {
+          "text": "X_eTaL refuses that, and asks for a new name.",
+          "heard": "XTL, refuses that, and asks for a new name.",
+          "sent": "xtl refuses that, and asks for a new name.",
+          "spoken": "@xtl refuses that, and asks for a new name.",
+          "start": 13.532,
+          "end": 17.5
+        }
+      ]
+    },
+    {
+      "id": "apl",
+      "narration": "{APL|@apl} lets a name be assigned again, with a value of a different type. {X_eTaL|@xtl} only lets a name change when it ends in an exclamation mark. Even then, only its value can change. Its type cannot.",
+      "seconds": 16.4,
+      "sentences": [
+        {
+          "text": "APL lets a name be assigned again, with a value of a different type.",
+          "heard": "APL lets a name be assigned again with a value of a different type.",
+          "sent": "apl lets a name be assigned again, with a value of a different type.",
+          "spoken": "@apl lets a name be assigned again, with a value of a different type.",
+          "start": 0.4,
+          "end": 6.292
+        },
+        {
+          "text": "X_eTaL only lets a name change when it ends in an exclamation mark.",
+          "heard": "Only lets a name change when it ends in an exclamation mark.",
+          "sent": "xtl only lets a name change when it ends in an exclamation mark.",
+          "spoken": "@xtl only lets a name change when it ends in an exclamation mark.",
+          "unverified": true,
+          "start": 6.642,
+          "end": 11.16
+        },
+        {
+          "text": "Even then, only its value can change.",
+          "heard": "Even then, only its value can change.",
+          "sent": "Even then, only its value can change.",
+          "start": 11.51,
+          "end": 14.307
+        },
+        {
+          "text": "Its type cannot.",
+          "heard": "Its type cannot.",
+          "sent": "Its type cannot.",
+          "start": 14.657,
+          "end": 15.659
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "narration": "To sum up. A plain name is bound once. A new value comes from an old one. A variable marked as mutable ends in an exclamation mark, and keeps its type. And state is best passed as a {tuple|toople}, through pure functions.",
+      "seconds": 16.2,
+      "sentences": [
+        {
+          "text": "To sum up.",
+          "heard": "To sum up...",
+          "sent": "To sum up.",
+          "start": 0.4,
+          "end": 1.219
+        },
+        {
+          "text": "A plain name is bound once.",
+          "heard": "A plane name is bound once.",
+          "sent": "A plain name is bound once.",
+          "unverified": true,
+          "start": 1.569,
+          "end": 3.545
+        },
+        {
+          "text": "A new value comes from an old one.",
+          "heard": "A new value comes from an old one.",
+          "sent": "A new value comes from an old one.",
+          "start": 3.895,
+          "end": 5.706
+        },
+        {
+          "text": "A variable marked as mutable ends in an exclamation mark, and keeps its type.",
+          "heard": "A variable marked as mutable ends in an exclamation mark and keeps its type.",
+          "sent": "A variable marked as mutable ends in an exclamation mark, and keeps its type.",
+          "start": 6.056,
+          "end": 11.387
+        },
+        {
+          "text": "And state is best passed as a tuple, through pure functions.",
+          "heard": "and state is best passed as a tuple through pure functions.",
+          "sent": "And state is best passed as a toople, through pure functions.",
+          "spoken": "And state is best passed as a toople, through pure functions.",
+          "start": 11.737,
+          "end": 15.418
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, functions as values. Passed, returned, and joined together.",
+      "seconds": 6.9,
+      "sentences": [
+        {
+          "text": "Next time, functions as values.",
+          "heard": "Next time, functions as values.",
+          "sent": "Next time, functions as values.",
+          "start": 0.4,
+          "end": 2.924
+        },
+        {
+          "text": "Passed, returned, and joined together.",
+          "heard": "Past, returned, and joined together.",
+          "sent": "Passed, returned, and joined together.",
+          "unverified": true,
+          "start": 3.274,
+          "end": 6.102
+        }
+      ]
+    },
+    {
+      "id": "next-pass",
+      "narration": "A quote in front of a function passes it, instead of applying it. Plus, passed to reduce. Tally, passed to a function of our own.",
+      "seconds": 11.0,
+      "sentences": [
+        {
+          "text": "A quote in front of a function passes it, instead of applying it.",
+          "heard": "a quote in front of a function passes it instead of applying it.",
+          "sent": "A quote in front of a function passes it, instead of applying it.",
+          "start": 0.4,
+          "end": 3.947
+        },
+        {
+          "text": "Plus, passed to reduce.",
+          "heard": "Plus, passed to reduce.",
+          "sent": "Plus, passed to reduce.",
+          "start": 4.297,
+          "end": 6.446
+        },
+        {
+          "text": "Tally, passed to a function of our own.",
+          "heard": "tally pass to a function of our own.",
+          "sent": "Tally, passed to a function of our own.",
+          "unverified": true,
+          "start": 6.796,
+          "end": 8.366
+        }
+      ]
+    },
+    {
+      "id": "next-own",
+      "narration": "And a function of your own, passed to each.",
+      "seconds": 5.0,
+      "sentences": [
+        {
+          "text": "And a function of your own, passed to each.",
+          "heard": "in a function of your own, passed to each.",
+          "sent": "And a function of your own, passed to each.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 3.294
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write a step function of your own. Keep its state in a {tuple|toople}, and apply it with a power. The links are in the description.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "Before the next episode, write a step function of your own.",
+          "heard": "Before the next episode, write a step function of your own.",
+          "sent": "Before the next episode, write a step function of your own.",
+          "start": 0.4,
+          "end": 4.428
+        },
+        {
+          "text": "Keep its state in a tuple, and apply it with a power.",
+          "heard": "Keep its state in a tuple and apply it with the power.",
+          "sent": "Keep its state in a toople, and apply it with a power.",
+          "spoken": "Keep its state in a toople, and apply it with a power.",
+          "unverified": true,
+          "start": 4.778,
+          "end": 8.254
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 8.604,
+          "end": 10.197
+        }
+      ]
+    }
+  ]
+}

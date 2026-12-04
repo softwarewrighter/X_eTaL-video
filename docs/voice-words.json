@@ -299,6 +299,48 @@
       "ok": true,
       "date": "2026-11-30",
       "note": "the author's spelling; em, see, pee inside a sentence after over was heard as CP"
+    },
+    {
+      "word": "tuple",
+      "use": "toople",
+      "said": "toople",
+      "heard": "tuple",
+      "ok": true,
+      "date": "2026-12-03",
+      "note": "al-08-bindings: said as itself, heard as topo and Drupal; too pull, two pull, tupple failed"
+    },
+    {
+      "word": "tuple",
+      "use": "too pull",
+      "said": "too pull",
+      "heard": "to pull",
+      "ok": false,
+      "date": "2026-12-03"
+    },
+    {
+      "word": "tuples",
+      "use": "tooples",
+      "said": "tooples",
+      "heard": "teeples",
+      "ok": false,
+      "date": "2026-12-03"
+    },
+    {
+      "word": "amend",
+      "use": "a mend",
+      "said": "a mend",
+      "heard": "amend",
+      "ok": true,
+      "date": "2026-12-03",
+      "note": "al-08-bindings: said as itself, heard as Amen; uh mend failed"
+    },
+    {
+      "word": "amend",
+      "use": "uh mend",
+      "said": "uh mend",
+      "heard": "mend",
+      "ok": false,
+      "date": "2026-12-03"
     }
   ]
 }
