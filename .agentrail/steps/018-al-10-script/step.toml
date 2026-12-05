@@ -1,6 +1,6 @@
 number = 18
 slug = "al-10-script"
-status = "pending"
+status = "in-progress"
 description = "lessons/al-10-pipelines/: episode 10 of the array languages series, Pipelines..."
 role = "production"
 context_files = []

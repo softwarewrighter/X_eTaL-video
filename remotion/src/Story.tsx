@@ -92,12 +92,13 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
         </Sequence>
       ) : null}
 
-      {/* The reused closing segment, its own video and audio as they are. */}
+      {/* The reused closing segment, its own video and audio as they are; or the title's
+          moving picture, cropped to fill the frame. */}
       {scene.clip ? (
         media.clip ? (
           <Sequence from={timing.starts[s]} durationInFrames={timing.durations[s]} layout="none">
             <AbsoluteFill>
-              <OffthreadVideo src={staticFile(media.clip)} muted={scene.mute} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+              <OffthreadVideo src={staticFile(media.clip)} muted={scene.mute} style={{ width: "100%", height: "100%", objectFit: title ? "cover" : "contain" }} />
             </AbsoluteFill>
           </Sequence>
         ) : (
@@ -110,7 +111,14 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
 
       {/* The title card. */}
       {title ? (
-        <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: show, fontFamily: theme.text, textAlign: "center" }}>
+        <AbsoluteFill
+          style={
+            scene.clip
+              ? // over the title's moving picture: the upper left, on a shade
+                { alignItems: "flex-start", justifyContent: "flex-start", padding: tall ? "120px 60px" : "90px 110px", opacity: show, fontFamily: theme.text, textAlign: "left", background: "linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 70%)" }
+              : { alignItems: "center", justifyContent: "center", opacity: show, fontFamily: theme.text, textAlign: "center" }
+          }
+        >
           {lesson.brand ? <div style={{ color: theme.accent, fontSize: tall ? 44 : 40, fontWeight: 700, letterSpacing: 2, marginBottom: 26 }}>{lesson.brand}</div> : null}
           <div style={{ color: theme.ink, fontSize: tall ? 84 : 104, fontWeight: 700, lineHeight: 1.1, maxWidth: width - 160 }}>{scene.heading}</div>
           <div style={{ width: 160 * show, height: 6, borderRadius: 3, background: theme.accent, margin: "34px 0" }} />

@@ -7,7 +7,7 @@
   "fps": 30,
   "brand": "Array Languages: episode 10",
   "music": {
-    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/soldiers-reel.wav",
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/game-music/explore-A.wav",
     "intro": {
       "seconds": 5,
       "fadeOut": 0.5
@@ -29,15 +29,17 @@
   "scenes": [
     {
       "id": "title",
-      "seconds": 8,
+      "seconds": 5,
       "heading": "Pipelines and composition",
       "lines": [
         "Joining functions together"
-      ]
+      ],
+      "clip": "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images/train-fork.mp4",
+      "mute": true
     },
     {
       "id": "recap",
-      "seconds": 14,
+      "seconds": 9.1,
       "heading": "Last time",
       "narration": "Last time, functions were values. We passed them, stored them, and returned them. Today, we join them together.",
       "lines": [],
@@ -65,7 +67,7 @@
     },
     {
       "id": "pipeline",
-      "seconds": 22,
+      "seconds": 13,
       "heading": "A line is a pipeline",
       "narration": "A line of array code is already a pipeline. It runs from right to left. Here, the list times itself squares every item. Then plus reduce sums them. The sum of squares is fifty two.",
       "lines": [],
@@ -105,7 +107,7 @@
     },
     {
       "id": "named-steps",
-      "seconds": 16,
+      "seconds": 8.6,
       "heading": "Naming the steps",
       "narration": "The same pipeline, with a name for each step. Each step gets its own line. Both give the same answer.",
       "lines": [],
@@ -145,7 +147,7 @@
     },
     {
       "id": "as-function",
-      "seconds": 16,
+      "seconds": 6.4,
       "heading": "A pipeline as a function",
       "narration": "Put the pipeline in a lambda, and name it. Now it is a function, ready for any list.",
       "lines": [],
@@ -197,7 +199,7 @@
     },
     {
       "id": "compose",
-      "seconds": 22,
+      "seconds": 13.3,
       "heading": "Compose",
       "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Reverse first, then first. That gives the last item.",
       "lines": [],
@@ -241,7 +243,7 @@
     },
     {
       "id": "atop",
-      "seconds": 22,
+      "seconds": 12.9,
       "heading": "An atop train",
       "narration": "In square brackets, functions make a train. Two of them make an atop. The right one applies first, then the left one, on top. It is compose, written shorter.",
       "lines": [],
@@ -287,7 +289,7 @@
     },
     {
       "id": "named-train",
-      "seconds": 18,
+      "seconds": 8,
       "heading": "A train is a function",
       "narration": "A train is a function. Bind it to a name, and call it. Or quote it, and pass it to each.",
       "lines": [],
@@ -327,7 +329,7 @@
     },
     {
       "id": "nested",
-      "seconds": 18,
+      "seconds": 8.9,
       "heading": "Trains inside trains",
       "narration": "For three steps, put a train inside a train. Reverse, then absolute value, then negate.",
       "lines": [],
@@ -376,7 +378,7 @@
     },
     {
       "id": "fork",
-      "seconds": 26,
+      "seconds": 13.7,
       "heading": "A fork",
       "narration": "Three functions make a fork. The outer two each apply to the argument. The middle one joins their results. Here, the sum, divided by the tally. That is the mean.",
       "lines": [],
@@ -414,7 +416,7 @@
     },
     {
       "id": "spread",
-      "seconds": 16,
+      "seconds": 5.3,
       "heading": "Another fork",
       "narration": "The largest, minus the smallest. A fork gives the spread.",
       "lines": [],
@@ -442,7 +444,7 @@
     },
     {
       "id": "dyadic",
-      "seconds": 18,
+      "seconds": 7.3,
       "heading": "A fork between two values",
       "narration": "Between two values, each outer function takes both of them. Here, the sum, times the difference.",
       "lines": [],
@@ -470,7 +472,7 @@
     },
     {
       "id": "hook",
-      "seconds": 24,
+      "seconds": 16.7,
       "heading": "Identity makes a hook",
       "narration": "Identity gives back its argument unchanged. On the left of a fork, it keeps the original. Here, a word matched against its reverse. Level is the same both ways. And a list, joined to its reverse.",
       "lines": [],
@@ -509,7 +511,7 @@
     },
     {
       "id": "tacks",
-      "seconds": 14,
+      "seconds": 5,
       "heading": "Left and right",
       "narration": "Between two values, left and right each pick one side.",
       "lines": [],
@@ -534,7 +536,7 @@
     },
     {
       "id": "functions-only",
-      "seconds": 20,
+      "seconds": 8.2,
       "heading": "Functions only",
       "narration": "A train holds functions only. A number in it is refused. Wrap the comparison in a lambda, and it works.",
       "lines": [],
@@ -590,7 +592,7 @@
     },
     {
       "id": "explore",
-      "seconds": 24,
+      "seconds": 14.1,
       "heading": "The explorer",
       "narration": "The explorer runs a line, and keeps the value of every part. Its tree draws a fork by its shape. Divide is on top, with sum and tally under it. Episode twelve looks closer.",
       "lines": [],
@@ -632,7 +634,7 @@
     },
     {
       "id": "expand",
-      "seconds": 24,
+      "seconds": 10.6,
       "heading": "A macro that composes",
       "narration": "A macro can compose too. The combinators library has one. It writes the lambda for you, before the program runs. Expand shows the code it wrote.",
       "lines": [],
@@ -686,7 +688,7 @@
     },
     {
       "id": "summary",
-      "seconds": 20,
+      "seconds": 13.6,
       "heading": "In short",
       "narration": "To sum up. A line is a pipeline, running right to left. Compose joins two functions. A train does it with brackets. Two make an atop, and three make a fork.",
       "lines": [],
@@ -721,7 +723,7 @@
     },
     {
       "id": "next",
-      "seconds": 12,
+      "seconds": 4.9,
       "heading": "Next time: check it",
       "narration": "Next time, checking a program. Types, and lints.",
       "lines": [],
@@ -744,7 +746,7 @@
     },
     {
       "id": "next-type",
-      "seconds": 8,
+      "seconds": 6,
       "atLeast": 6,
       "heading": "Its type",
       "narration": "The type of the mean, inferred.",
@@ -769,7 +771,7 @@
     },
     {
       "id": "next-lint",
-      "seconds": 8,
+      "seconds": 6,
       "atLeast": 6,
       "heading": "A lint",
       "narration": "And a lint, with a simpler way to write it.",
@@ -806,7 +808,7 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 9.5,
       "heading": "Before the next episode",
       "narration": "Before the next episode, write a fork of your own. Then write it again, as a lambda. The links are in the description.",
       "lines": [

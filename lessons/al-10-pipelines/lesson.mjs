@@ -32,6 +32,7 @@ const rr = (...exprs) => {
 };
 const panel = (lines, focus) => ({ type: "code", lines, focus });
 const X_ = "{X_eTaL|@xtl}";
+const art = "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images", titleClip = `${art}/train-fork.mp4`;
 const v = "v := 3 1 4 1 5", mean = "u:m_ean := ['+ r_/ / t_ally]", last = "u:l_ast := [f_irst r_ev]";
 const sumSq = "u:s_umSq := { '+ r_/ _r * _r }";
 
@@ -57,7 +58,8 @@ const finding = spawnSync(process.cwd() + "/bin/xetal", ["lint", "lam.xtl"], { c
 if (!finding.startsWith("warning[redundant-lambda]")) throw new Error("lint: " + finding);
 
 const scenes = [
-  { id: "title", seconds: 8, heading: "Pipelines and composition", lines: ["Joining functions together"] },
+  // the title over the author's moving picture of a train (2026-12-05), its own sound muted under the music
+  { id: "title", seconds: 5, heading: "Pipelines and composition", lines: ["Joining functions together"], clip: titleClip, mute: true },
   { id: "recap", seconds: 14, heading: "Last time", narration: "Last time, functions were values. We passed them, stored them, and returned them. Today, we join them together.", lines: [], slide: { type: "points", steps: [0, 1, 2], items: [{ text: "Last time", sub: "functions as values" }, { text: "Passed, stored, returned" }, { text: "Today", sub: "joining functions" }] } },
   // research2 Video 11: a line of array code is a pipeline, read right to left
   { id: "pipeline", seconds: 22, heading: "A line is a pipeline", narration: "A line of array code is already a pipeline. It runs from right to left. Here, the list times itself squares every item. Then plus reduce sums them. The sum of squares is fifty two.", lines: [], panel: panel([x(v), x("'+ r_/ v * v"), r(`${v}\n'+ r_/ v * v`)], [[0], [0, 1], [0, 1], [0, 1, 2]]) },
@@ -94,6 +96,6 @@ const scenes = [
   S("cta"), S("close"),
 ];
 const { scenes: _, youtube, poster, ...h } = l;
-h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/soldiers-reel.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
+h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/game-music/explore-A.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
 const lesson = { ...h, slug: "al-10-pipelines", title: "Pipelines and function composition", summary: "Array languages, episode 10: pipelines and function composition in X_eTaL. A line runs right to left as a pipeline; compose joins two functions; trains do it in brackets: atops, chained atops, forks, forks between two values, hooks with identity, left and right. The explorer draws a fork as a tree, and expand shows the lambda a composition macro writes.", order: 109, brand: "Array Languages: episode 10", scenes };
 writeFileSync("lessons/al-10-pipelines/lesson.json", JSON.stringify(lesson, null, 2) + "\n");

@@ -4,5 +4,614 @@
   "server": "VoxCPM (Gradio /generate)",
   "steps": 15,
   "cfg": 2.0,
-  "scenes": []
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, functions were values. We passed them, stored them, and returned them. Today, we join them together.",
+      "seconds": 9.1,
+      "sentences": [
+        {
+          "text": "Last time, functions were values.",
+          "heard": "Last time, functions were values.",
+          "sent": "Last time, functions were values.",
+          "start": 0.4,
+          "end": 2.461
+        },
+        {
+          "text": "We passed them, stored them, and returned them.",
+          "heard": "We passed them, stored them, and returned them.",
+          "sent": "We passed them, stored them, and returned them.",
+          "start": 2.811,
+          "end": 6.41
+        },
+        {
+          "text": "Today, we join them together.",
+          "heard": "Today we join them together.",
+          "sent": "Today, we join them together.",
+          "start": 6.76,
+          "end": 8.317
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "narration": "A line of array code is already a pipeline. It runs from right to left. Here, the list times itself squares every item. Then plus reduce sums them. The sum of squares is fifty two.",
+      "seconds": 13.0,
+      "sentences": [
+        {
+          "text": "A line of array code is already a pipeline.",
+          "heard": "A line of array code is already a pipeline.",
+          "sent": "A line of array code is already a pipeline.",
+          "start": 0.4,
+          "end": 2.638
+        },
+        {
+          "text": "It runs from right to left.",
+          "heard": "It runs from right to left.",
+          "sent": "It runs from right to left.",
+          "start": 2.988,
+          "end": 4.474
+        },
+        {
+          "text": "Here, the list times itself squares every item.",
+          "heard": "Here, the list times itself squares every item.",
+          "sent": "Here, the list times itself squares every item.",
+          "start": 4.824,
+          "end": 8.093
+        },
+        {
+          "text": "Then plus reduce sums them.",
+          "heard": "then plus reduce sums them.",
+          "sent": "Then plus reduce sums them.",
+          "start": 8.443,
+          "end": 10.248
+        },
+        {
+          "text": "The sum of squares is fifty two.",
+          "heard": "And the sum of squares is 52.",
+          "sent": "The sum of squares is fifty two.",
+          "unverified": true,
+          "start": 10.598,
+          "end": 12.21
+        }
+      ]
+    },
+    {
+      "id": "named-steps",
+      "narration": "The same pipeline, with a name for each step. Each step gets its own line. Both give the same answer.",
+      "seconds": 8.6,
+      "sentences": [
+        {
+          "text": "The same pipeline, with a name for each step.",
+          "heard": "The same pipeline with a name for each step.",
+          "sent": "The same pipeline, with a name for each step.",
+          "start": 0.4,
+          "end": 3.938
+        },
+        {
+          "text": "Each step gets its own line.",
+          "heard": "Each step gets its own line.",
+          "sent": "Each step gets its own line.",
+          "start": 4.288,
+          "end": 6.2
+        },
+        {
+          "text": "Both give the same answer.",
+          "heard": "Both give the same answer.",
+          "sent": "Both give the same answer.",
+          "start": 6.55,
+          "end": 7.893
+        }
+      ]
+    },
+    {
+      "id": "as-function",
+      "narration": "Put the pipeline in a lambda, and name it. Now it is a function, ready for any list.",
+      "seconds": 6.4,
+      "sentences": [
+        {
+          "text": "Put the pipeline in a lambda, and name it.",
+          "heard": "Put the pipeline in Lambda and name it.",
+          "sent": "Put the pipeline in a lambda, and name it.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.645
+        },
+        {
+          "text": "Now it is a function, ready for any list.",
+          "heard": "Now it is a function, ready for any list.",
+          "sent": "Now it is a function, ready for any list.",
+          "start": 2.995,
+          "end": 5.638
+        }
+      ]
+    },
+    {
+      "id": "compose",
+      "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Reverse first, then first. That gives the last item.",
+      "seconds": 13.3,
+      "sentences": [
+        {
+          "text": "Compose takes two functions, and makes one.",
+          "heard": "Compose takes two functions and makes one.",
+          "sent": "Compose takes two functions, and makes one.",
+          "start": 0.4,
+          "end": 3.588
+        },
+        {
+          "text": "The nearer one applies first.",
+          "heard": "The nearer one applies first.",
+          "sent": "The nearer one applies first.",
+          "start": 3.938,
+          "end": 5.754
+        },
+        {
+          "text": "Absolute value first, then negate.",
+          "heard": "Absolute value first, then negate.",
+          "sent": "Absolute value first, then negate.",
+          "start": 6.104,
+          "end": 8.723
+        },
+        {
+          "text": "Reverse first, then first.",
+          "heard": "Reverse first, then first.",
+          "sent": "Reverse first, then first.",
+          "start": 9.073,
+          "end": 10.989
+        },
+        {
+          "text": "That gives the last item.",
+          "heard": "That gives the last item.",
+          "sent": "That gives the last item.",
+          "start": 11.339,
+          "end": 12.545
+        }
+      ]
+    },
+    {
+      "id": "atop",
+      "narration": "In square brackets, functions make a train. Two of them make an atop. The right one applies first, then the left one, on top. It is compose, written shorter.",
+      "seconds": 12.9,
+      "sentences": [
+        {
+          "text": "In square brackets, functions make a train.",
+          "heard": "In square brackets, functions make a train.",
+          "sent": "In square brackets, functions make a train.",
+          "start": 0.4,
+          "end": 2.899
+        },
+        {
+          "text": "Two of them make an atop.",
+          "heard": "two of them making a top.",
+          "sent": "Two of them make an atop.",
+          "unverified": true,
+          "start": 3.249,
+          "end": 5.023
+        },
+        {
+          "text": "The right one applies first, then the left one, on top.",
+          "heard": "The right one applies first, then the left one on top.",
+          "sent": "The right one applies first, then the left one, on top.",
+          "start": 5.373,
+          "end": 8.817
+        },
+        {
+          "text": "It is compose, written shorter.",
+          "heard": "It is Compose, written shorter.",
+          "sent": "It is compose, written shorter.",
+          "start": 9.167,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "id": "named-train",
+      "narration": "A train is a function. Bind it to a name, and call it. Or quote it, and pass it to each.",
+      "seconds": 8.0,
+      "sentences": [
+        {
+          "text": "A train is a function.",
+          "heard": "A train is a function.",
+          "sent": "A train is a function.",
+          "start": 0.4,
+          "end": 2.267
+        },
+        {
+          "text": "Bind it to a name, and call it.",
+          "heard": "bind it to a name and call it",
+          "sent": "Bind it to a name, and call it.",
+          "start": 2.617,
+          "end": 4.919
+        },
+        {
+          "text": "Or quote it, and pass it to each.",
+          "heard": "or quote it and pass it to each.",
+          "sent": "Or quote it, and pass it to each.",
+          "start": 5.269,
+          "end": 7.28
+        }
+      ]
+    },
+    {
+      "id": "nested",
+      "narration": "For three steps, put a train inside a train. Reverse, then absolute value, then negate.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "For three steps, put a train inside a train.",
+          "heard": "For three steps, put a train inside a train.",
+          "sent": "For three steps, put a train inside a train.",
+          "start": 0.4,
+          "end": 3.534
+        },
+        {
+          "text": "Reverse, then absolute value, then negate.",
+          "heard": "Reverse, then Absolute Value, then Negate.",
+          "sent": "Reverse, then absolute value, then negate.",
+          "start": 3.884,
+          "end": 8.183
+        }
+      ]
+    },
+    {
+      "id": "fork",
+      "narration": "Three functions make a fork. The outer two each apply to the argument. The middle one joins their results. Here, the sum, divided by the tally. That is the mean.",
+      "seconds": 13.7,
+      "sentences": [
+        {
+          "text": "Three functions make a fork.",
+          "heard": "Three functions make a fork.",
+          "sent": "Three functions make a fork.",
+          "start": 0.4,
+          "end": 2.658
+        },
+        {
+          "text": "The outer two each apply to the argument.",
+          "heard": "the outer two each apply to the argument.",
+          "sent": "The outer two each apply to the argument.",
+          "start": 3.008,
+          "end": 5.06
+        },
+        {
+          "text": "The middle one joins their results.",
+          "heard": "The middle one joins their results.",
+          "sent": "The middle one joins their results.",
+          "start": 5.41,
+          "end": 7.926
+        },
+        {
+          "text": "Here, the sum, divided by the tally.",
+          "heard": "Here, the sum divided by the tally",
+          "sent": "Here, the sum, divided by the tally.",
+          "start": 8.276,
+          "end": 11.599
+        },
+        {
+          "text": "That is the mean.",
+          "heard": "That is the mean.",
+          "sent": "That is the mean.",
+          "start": 11.949,
+          "end": 12.945
+        }
+      ]
+    },
+    {
+      "id": "spread",
+      "narration": "The largest, minus the smallest. A fork gives the spread.",
+      "seconds": 5.3,
+      "sentences": [
+        {
+          "text": "The largest, minus the smallest.",
+          "heard": "The largest minus the smallest.",
+          "sent": "The largest, minus the smallest.",
+          "start": 0.4,
+          "end": 2.943
+        },
+        {
+          "text": "A fork gives the spread.",
+          "heard": "A fork gives the spread.",
+          "sent": "A fork gives the spread.",
+          "start": 3.293,
+          "end": 4.532
+        }
+      ]
+    },
+    {
+      "id": "dyadic",
+      "narration": "Between two values, each outer function takes both of them. Here, the sum, times the difference.",
+      "seconds": 7.3,
+      "sentences": [
+        {
+          "text": "Between two values, each outer function takes both of them.",
+          "heard": "Between two values, each outer function takes both of them.",
+          "sent": "Between two values, each outer function takes both of them.",
+          "start": 0.4,
+          "end": 3.179
+        },
+        {
+          "text": "Here, the sum, times the difference.",
+          "heard": "Here, the sum times the difference.",
+          "sent": "Here, the sum, times the difference.",
+          "start": 3.529,
+          "end": 6.541
+        }
+      ]
+    },
+    {
+      "id": "hook",
+      "narration": "Identity gives back its argument unchanged. On the left of a fork, it keeps the original. Here, a word matched against its reverse. Level is the same both ways. And a list, joined to its reverse.",
+      "seconds": 16.7,
+      "sentences": [
+        {
+          "text": "Identity gives back its argument unchanged.",
+          "heard": "Identity gives back its argument unchanged.",
+          "sent": "Identity gives back its argument unchanged.",
+          "start": 0.4,
+          "end": 3.081
+        },
+        {
+          "text": "On the left of a fork, it keeps the original.",
+          "heard": "On the left of a fork, it keeps the original.",
+          "sent": "On the left of a fork, it keeps the original.",
+          "start": 3.431,
+          "end": 6.182
+        },
+        {
+          "text": "Here, a word matched against its reverse.",
+          "heard": "Here, a word matched against its reverse.",
+          "sent": "Here, a word matched against its reverse.",
+          "start": 6.532,
+          "end": 9.644
+        },
+        {
+          "text": "Level is the same both ways.",
+          "heard": "Level is the same both ways.",
+          "sent": "Level is the same both ways.",
+          "start": 9.994,
+          "end": 12.041
+        },
+        {
+          "text": "And a list, joined to its reverse.",
+          "heard": "And a list joined to its reverse.",
+          "sent": "And a list, joined to its reverse.",
+          "start": 12.391,
+          "end": 15.915
+        }
+      ]
+    },
+    {
+      "id": "tacks",
+      "narration": "Between two values, left and right each pick one side.",
+      "seconds": 5.0,
+      "sentences": [
+        {
+          "text": "Between two values, left and right each pick one side.",
+          "heard": "Between two values, left and right, each pick one side.",
+          "sent": "Between two values, left and right each pick one side.",
+          "start": 0.4,
+          "end": 4.228
+        }
+      ]
+    },
+    {
+      "id": "functions-only",
+      "narration": "A train holds functions only. A number in it is refused. Wrap the comparison in a lambda, and it works.",
+      "seconds": 8.2,
+      "sentences": [
+        {
+          "text": "A train holds functions only.",
+          "heard": "A train holds functions only.",
+          "sent": "A train holds functions only.",
+          "start": 0.4,
+          "end": 1.934
+        },
+        {
+          "text": "A number in it is refused.",
+          "heard": "A number in it is refused.",
+          "sent": "A number in it is refused.",
+          "start": 2.284,
+          "end": 4.205
+        },
+        {
+          "text": "Wrap the comparison in a lambda, and it works.",
+          "heard": "Wrap the comparison in a lambda and it works.",
+          "sent": "Wrap the comparison in a lambda, and it works.",
+          "start": 4.555,
+          "end": 7.41
+        }
+      ]
+    },
+    {
+      "id": "explore",
+      "narration": "The explorer runs a line, and keeps the value of every part. Its tree draws a fork by its shape. Divide is on top, with sum and tally under it. Episode twelve looks closer.",
+      "seconds": 14.1,
+      "sentences": [
+        {
+          "text": "The explorer runs a line, and keeps the value of every part.",
+          "heard": "The Explorer runs a line and keeps the value of every part.",
+          "sent": "The explorer runs a line, and keeps the value of every part.",
+          "start": 0.4,
+          "end": 4.226
+        },
+        {
+          "text": "Its tree draws a fork by its shape.",
+          "heard": "Its tree draws a fork by its shape.",
+          "sent": "Its tree draws a fork by its shape.",
+          "start": 4.576,
+          "end": 6.918
+        },
+        {
+          "text": "Divide is on top, with sum and tally under it.",
+          "heard": "Divide is on top, with sum and tally under it.",
+          "sent": "Divide is on top, with sum and tally under it.",
+          "start": 7.268,
+          "end": 10.829
+        },
+        {
+          "text": "Episode twelve looks closer.",
+          "heard": "Episode 12 looks closer.",
+          "sent": "Episode twelve looks closer.",
+          "start": 11.179,
+          "end": 13.363
+        }
+      ]
+    },
+    {
+      "id": "expand",
+      "narration": "A macro can compose too. The combinators library has one. It writes the lambda for you, before the program runs. Expand shows the code it wrote.",
+      "seconds": 10.6,
+      "sentences": [
+        {
+          "text": "A macro can compose too.",
+          "heard": "A macro can compose too.",
+          "sent": "A macro can compose too.",
+          "start": 0.4,
+          "end": 2.361
+        },
+        {
+          "text": "The combinators library has one.",
+          "heard": "The combinators library has one.",
+          "sent": "The combinators library has one.",
+          "start": 2.711,
+          "end": 4.449
+        },
+        {
+          "text": "It writes the lambda for you, before the program runs.",
+          "heard": "It writes the lambda for you before the program runs.",
+          "sent": "It writes the lambda for you, before the program runs.",
+          "start": 4.799,
+          "end": 7.926
+        },
+        {
+          "text": "Expand shows the code it wrote.",
+          "heard": "Expand shows the code it wrote.",
+          "sent": "Expand shows the code it wrote.",
+          "start": 8.276,
+          "end": 9.81
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "narration": "To sum up. A line is a pipeline, running right to left. Compose joins two functions. A train does it with brackets. Two make an atop, and three make a fork.",
+      "seconds": 13.6,
+      "sentences": [
+        {
+          "text": "To sum up.",
+          "heard": "To sum up...",
+          "sent": "To sum up.",
+          "start": 0.4,
+          "end": 1.219
+        },
+        {
+          "text": "A line is a pipeline, running right to left.",
+          "heard": "A line is a pipeline running right to left.",
+          "sent": "A line is a pipeline, running right to left.",
+          "start": 1.569,
+          "end": 4.057
+        },
+        {
+          "text": "Compose joins two functions.",
+          "heard": "Compose joins two functions.",
+          "sent": "Compose joins two functions.",
+          "start": 4.407,
+          "end": 6.829
+        },
+        {
+          "text": "A train does it with brackets.",
+          "heard": "A train does it with brackets.",
+          "sent": "A train does it with brackets.",
+          "start": 7.179,
+          "end": 8.99
+        },
+        {
+          "text": "Two make an atop, and three make a fork.",
+          "heard": "Two, make a top. And three, make a fork.",
+          "sent": "Two make an atop, and three make a fork.",
+          "unverified": true,
+          "start": 9.34,
+          "end": 12.864
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, checking a program. Types, and lints.",
+      "seconds": 4.9,
+      "sentences": [
+        {
+          "text": "Next time, checking a program.",
+          "heard": "next time, checking a program.",
+          "sent": "Next time, checking a program.",
+          "start": 0.4,
+          "end": 2.484
+        },
+        {
+          "text": "Types, and lints.",
+          "heard": "types and lengths.",
+          "sent": "Types, and lints.",
+          "unverified": true,
+          "start": 2.834,
+          "end": 4.121
+        }
+      ]
+    },
+    {
+      "id": "next-type",
+      "narration": "The type of the mean, inferred.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "The type of the mean, inferred.",
+          "heard": "the type of the mean inferred.",
+          "sent": "The type of the mean, inferred.",
+          "start": 0.4,
+          "end": 2.963
+        }
+      ]
+    },
+    {
+      "id": "next-lint",
+      "narration": "And a lint, with a simpler way to write it.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "And a lint, with a simpler way to write it.",
+          "heard": "in a lint with a simpler way to write it.",
+          "sent": "And a lint, with a simpler way to write it.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 3.146
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write a fork of your own. Then write it again, as a lambda. The links are in the description.",
+      "seconds": 9.5,
+      "sentences": [
+        {
+          "text": "Before the next episode, write a fork of your own.",
+          "heard": "Before the next episode, write a fork of your own.",
+          "sent": "Before the next episode, write a fork of your own.",
+          "start": 0.4,
+          "end": 3.608
+        },
+        {
+          "text": "Then write it again, as a lambda.",
+          "heard": "then write it again as a lambda.",
+          "sent": "Then write it again, as a lambda.",
+          "start": 3.958,
+          "end": 6.778
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 7.128,
+          "end": 8.721
+        }
+      ]
+    }
+  ]
 }

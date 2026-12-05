@@ -13,7 +13,8 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-05
 
-- `lesson` al-10-pipelines: episode 10 draft, Pipelines and function composition (28 scenes): a line as a pipeline, compose, atop trains, forks, hooks, a train holds functions only, the explorer tree of a fork, xetal expand of the composition macro; a preview of episode 11 (types and lints).
+- `lesson` al-10-pipelines narrated and rendered (4:02): the title over the author's moving picture of a train, cropped to fill the frame; a thumbnail from the author's still with the title (lessons/al-10-pipelines/thumbnail.mjs); music game-music explore-A. Story draws a title scene's clip cropped to cover, its text upper left on a shade.
+- `lesson` al-10-pipelines: episode 10 draft, Pipelines and function composition (27 scenes): a line as a pipeline, compose, atop trains, forks, hooks, a train holds functions only, the explorer tree of a fork, xetal expand of the composition macro; a preview of episode 11 (types and lints).
 - `build` X_eTaL pin 095b39d8 -> dec771ee (explore, []ARGS, .xtln, file encodings, a ! lambda never generalized and a ! function generalized again); the gate, every baseline and all 24 lessons pass unchanged; saga steps 017 (pin) and 018 (al-10-script) added.
 
 ## 2026-12-04
