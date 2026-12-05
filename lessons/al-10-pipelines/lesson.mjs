@@ -56,6 +56,16 @@ const typed = xetal(["type", "mean.xtl"]).split("\n").find((s) => s.startsWith("
 writeFileSync(dir + "/lam.xtl", "'{ x -> n_eg x } e_ach 1 2 3\n");
 const finding = spawnSync(process.cwd() + "/bin/xetal", ["lint", "lam.xtl"], { cwd: dir, encoding: "utf8" }).stderr.split("\n")[0].replace(/ at lam\.xtl.*$/, "");
 if (!finding.startsWith("warning[redundant-lambda]")) throw new Error("lint: " + finding);
+const explained = xetal(["lint", "--explain", "redundant-lambda"]).split("\n")[0];
+// --fix refuses a file git cannot restore: fix a committed copy in a scratch repository
+const fixDir = mkdtempSync(tmpdir() + "/al10fix-"), git = (...a) => execFileSync("git", ["-c", "user.name=lesson", "-c", "user.email=lesson@example.invalid", ...a], { cwd: fixDir, stdio: "ignore" });
+writeFileSync(fixDir + "/lam.xtl", "'{ x -> n_eg x } e_ach 1 2 3\n"); git("init", "-q"); git("add", "lam.xtl"); git("commit", "-qm", "lam");
+const fixRun = spawnSync(process.cwd() + "/bin/xetal", ["lint", "--fix", "lam.xtl"], { cwd: fixDir, encoding: "utf8" }), fixedSay = (fixRun.stdout + fixRun.stderr).trim(), fixed = readFileSync(fixDir + "/lam.xtl", "utf8").trim();
+const lintOf = (src) => { writeFileSync(dir + "/g.xtl", src); return spawnSync(process.cwd() + "/bin/xetal", ["lint", "g.xtl"], { cwd: dir, encoding: "utf8" }).stderr.split("\n")[0]; };
+const globalWarn = lintOf("n! := 0\n").replace(/: .*$/, ""), allowed = lintOf("# lint: allow global-mutable\nn! := 0\n");
+if (!globalWarn.startsWith("warning[global-mutable]") || allowed !== "") throw new Error("allow: " + globalWarn + " / " + allowed);
+const half = "u:h_alf := { _r / 2 }";
+const psi = `"hello" 't_ally '= c:P_si "world"`;
 
 const scenes = [
   // the title over the author's moving picture of a train (2026-12-05), its own sound muted under the music
@@ -72,6 +82,8 @@ const scenes = [
   { id: "atop", seconds: 22, heading: "An atop train", narration: "In square brackets, functions make a train. Two of them make an atop. The right one applies first, then the left one, on top. It is compose, written shorter.", lines: [], panel: panel([x("[n_eg a_bs] -5 7"), r("[n_eg a_bs] -5 7"), x("[f_irst r_ev] 1 2 3"), r("[f_irst r_ev] 1 2 3")], [[0, 1], [0, 1], [2, 3], [0, 1, 2, 3]]) },
   { id: "named-train", seconds: 18, heading: "A train is a function", narration: "A train is a function. Bind it to a name, and call it. Or quote it, and pass it to each.", lines: [], panel: panel([x(last), x("u:l_ast 1 2 3"), r(`${last}\nu:l_ast 1 2 3`), x("'[n_eg a_bs] e_ach -1 2 -3"), r("'[n_eg a_bs] e_ach -1 2 -3")], [[0, 1, 2], [3, 4]]) },
   { id: "nested", seconds: 18, heading: "Trains inside trains", narration: "For three steps, put a train inside a train. Reverse, then absolute value, then negate.", lines: [], panel: panel([x("[[n_eg a_bs] r_ev] 1 -2 3"), r("[[n_eg a_bs] r_ev] 1 -2 3")], [[0], [0, 1]]) },
+  // combinators-macros-and-trains.md: the dyadic atop x [f_ g_] y is f (x g y), the Blackbird
+  { id: "dyadic-atop", seconds: 20, heading: "An atop between two values", narration: "Between two values, an atop works too. The right function takes both of them. The left one applies to its result. Here, negate the difference. Or, the tally of the joined list.", lines: [], panel: panel([x("3 [n_eg -] 5"), r("3 [n_eg -] 5"), x("1 2 3 [t_ally c_at] 4 5"), r("1 2 3 [t_ally c_at] 4 5")], [[0], [0], [0], [0, 1], [2, 3]]) },
   { id: "break-2", seconds: 5, heading: "Forks", lines: [], slide: { type: "points", items: [{ text: "Three functions" }, { text: "Between two values" }, { text: "Hooks", sub: "identity, left and right" }] } },
   // learn-xetal: u:m_ean := ['+ r_/ / t_ally], (sum x) / (tally x); APL (+/ div tally)
   { id: "fork", seconds: 26, heading: "A fork", narration: "Three functions make a fork. The outer two each apply to the argument. The middle one joins their results. Here, the sum, divided by the tally. That is the mean.", lines: [], panel: panel([x(mean), x("u:m_ean 1 2 3 4"), r(`${mean}\nu:m_ean 1 2 3 4`)], [[0], [0], [0], [0, 1, 2]]) },
@@ -82,6 +94,12 @@ const scenes = [
   { id: "tacks", seconds: 14, heading: "Left and right", narration: "Between two values, left and right each pick one side.", lines: [], panel: panel([x("3 [l_eft - r_ight] 4"), r("3 [l_eft - r_ight] 4")], [[0, 1]]) },
   // a value in a train is error[bad-train] at dec771ee (a constant in a fork is proposed, X_eTaL step 201); a lambda works
   { id: "functions-only", seconds: 20, heading: "Functions only", narration: "A train holds functions only. A number in it is refused. Wrap the comparison in a lambda, and it works.", lines: [], panel: panel([x("[2 = r_ange] 3"), err("[2 = r_ange] 3"), x("[{ 2 = _r } r_ange] 3"), r("[{ 2 = _r } r_ange] 3")], [[0, 1], [0, 1], [2, 3]]) },
+  { id: "break-birds", seconds: 5, heading: "The same shapes, as birds", lines: [], slide: { type: "points", items: [{ text: "The combinators library" }, { text: "Swap and selfie" }, { text: "Value first" }, { text: "A shape with no train" }] } },
+  // lib/Combinators.xtl: Smullyan's birds, each with its ## example; docs/combinators-macros-and-trains.md maps them to trains
+  { id: "birds", seconds: 22, heading: "The combinators library", narration: "A library of combinators names these shapes after birds. Load it, with a short prefix. The cardinal swaps the two arguments. Swap, a built in, does the same.", lines: [], panel: panel([x(useC), x("10 '- c:C_ 3"), x("10 '- s_wap 3"), rr(`${useC}\n10 '- c:C_ 3`, "10 '- s_wap 3")], [[0], [0], [0, 1, 3], [1, 2, 3]]) },
+  { id: "warbler", seconds: 16, heading: "The warbler", narration: "The warbler gives one value to both sides. A fork with identity on each side does it too.", lines: [], panel: panel([x("'* c:W_ 4"), x("[i_d * i_d] 4"), rr(`${useC}\n'* c:W_ 4`, "[i_d * i_d] 4")], [[0, 2], [1, 2]]) },
+  { id: "thrush", seconds: 14, heading: "The thrush", narration: "The thrush puts the value first, and the function after it.", lines: [], panel: panel([x("3 c:T_ 'n_eg"), r(`${useC}\n3 c:T_ 'n_eg`)], [[0, 1]]) },
+  { id: "psi", seconds: 24, heading: "A shape with no train", narration: "Some shapes have no train. This bird applies one function to both sides, then joins the results. Here, two words, compared by their tally. Trains cover the common shapes. The library covers the rest, and its birds can be passed as values.", lines: [], panel: panel([x(psi), r(`${useC}\n${psi}`)], [[0], [0], [0, 1], [0, 1], [0, 1]]) },
   { id: "break-3", seconds: 5, heading: "Seeing inside", lines: [], slide: { type: "points", items: [{ text: "The explorer" }, { text: "Expand" }] } },
   // docs/exploring.md: the tree draws a train by its shape, a fork's middle function above the two outer ones
   { id: "explore", seconds: 24, heading: "The explorer", narration: `The explorer runs a line, and keeps the value of every part. Its tree draws a fork by its shape. Divide is on top, with sum and tally under it. Episode twelve looks closer.`, lines: [], panel: panel([x(mean), x("u:m_ean 2 4 9 1"), o("xetal explore mean.xtl", "then Ctrl-T"), { box: tree.join("\n"), label: "the tree" }], [[0, 1, 2], [3], [3], [3]]) },
@@ -89,9 +107,13 @@ const scenes = [
   { id: "expand", seconds: 24, heading: "A macro that composes", narration: `A macro can compose too. The combinators library has one. It writes the lambda for you, before the program runs. Expand shows the code it wrote.`, lines: [], panel: panel([x(useC), x(bird), x("u:s_umTo 4"), r(`${useC}\n${bird}\nu:s_umTo 4`), o("xetal expand", "expanded"), x(expanded)], [[0, 1, 2, 3], [0, 1, 2, 3], [4, 5], [4, 5]]) },
   { id: "summary", seconds: 20, heading: "In short", narration: "To sum up. A line is a pipeline, running right to left. Compose joins two functions. A train does it with brackets. Two make an atop, and three make a fork.", lines: [], slide: { type: "points", steps: [0, 1, 2, 3, 4], items: [{ text: "A line is a pipeline", sub: "right to left" }, { text: "Compose", sub: "two functions into one" }, { text: "Atop", sub: "two functions in brackets" }, { text: "Fork", sub: "three, the middle joins" }] } },
   { id: "next", seconds: 12, heading: "Next time: check it", narration: "Next time, checking a program. Types, and lints.", lines: [], slide: { type: "points", steps: [0, 1], items: [{ text: "Episode 11", sub: "check it" }, { text: "Types and lints" }] } },
+  { id: "next-error", seconds: 8, atLeast: 6, heading: "A type error", narration: "A type error, found before the program runs.", lines: [], panel: panel([x(half), x("u:h_alf \"ten\""), err(`${half}\nu:h_alf "ten"`)], [[0, 1, 2]]) },
   // the preview of episode 11: shown and named, not explained; each printed by the pinned xetal
   { id: "next-type", seconds: 8, atLeast: 6, heading: "Its type", narration: "The type of the mean, inferred.", lines: [], panel: panel([o("xetal type mean.xtl"), o(typed)], [[0, 1]]) },
   { id: "next-lint", seconds: 8, atLeast: 6, heading: "A lint", narration: "And a lint, with a simpler way to write it.", lines: [], panel: panel([x("'{ x -> n_eg x } e_ach 1 2 3"), o("xetal lint lam.xtl"), o(finding.replace(/: .*$/, "")), ...finding.replace(/^[^:]*: /, "").split(": ").map((t) => o(t))], [[0, 1, 2, 3, 4]]) },
+  { id: "next-explain", seconds: 8, atLeast: 6, heading: "Why", narration: "Every lint explains itself.", lines: [], panel: panel([o("xetal lint --explain redundant-lambda"), o(explained)], [[0, 1]]) },
+  { id: "next-fix", seconds: 8, atLeast: 6, heading: "A fix", narration: "Many can fix the code for you.", lines: [], panel: panel([o("xetal lint --fix lam.xtl"), o(fixedSay), x(fixed)], [[0, 1, 2]]) },
+  { id: "next-allow", seconds: 8, atLeast: 6, heading: "On purpose", narration: "And a comment allows one, where it is meant.", lines: [], panel: panel([x("n! := 0"), o(globalWarn), x("# lint: allow global-mutable"), x("n! := 0")], [[0, 1, 2, 3]]) },
   { id: "exercise", seconds: 14, heading: "Before the next episode", narration: "Before the next episode, write a fork of your own. Then write it again, as a lambda. The links are in the description.", lines: ["write a fork of your own", "then write it as a lambda", "links in the description"] },
   S("cta"), S("close"),
 ];

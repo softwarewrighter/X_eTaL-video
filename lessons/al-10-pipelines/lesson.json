@@ -356,6 +356,51 @@
       }
     },
     {
+      "id": "dyadic-atop",
+      "seconds": 20,
+      "heading": "An atop between two values",
+      "narration": "Between two values, an atop works too. The right function takes both of them. The left one applies to its result. Here, negate the difference. Or, the tally of the joined list.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "3 [n_eg -] 5"
+          },
+          {
+            "box": "2",
+            "label": ""
+          },
+          {
+            "xtl": "1 2 3 [t_ally c_at] 4 5"
+          },
+          {
+            "box": "5",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
       "id": "break-2",
       "seconds": 5,
       "heading": "Forks",
@@ -574,6 +619,168 @@
       }
     },
     {
+      "id": "break-birds",
+      "seconds": 5,
+      "heading": "The same shapes, as birds",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "The combinators library"
+          },
+          {
+            "text": "Swap and selfie"
+          },
+          {
+            "text": "Value first"
+          },
+          {
+            "text": "A shape with no train"
+          }
+        ]
+      }
+    },
+    {
+      "id": "birds",
+      "seconds": 22,
+      "heading": "The combinators library",
+      "narration": "A library of combinators names these shapes after birds. Load it, with a short prefix. The cardinal swaps the two arguments. Swap, a built in, does the same.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"c:\" u_se< \"Combinators\""
+          },
+          {
+            "xtl": "10 '- c:C_ 3"
+          },
+          {
+            "xtl": "10 '- s_wap 3"
+          },
+          {
+            "box": "-7    -7",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "warbler",
+      "seconds": 16,
+      "heading": "The warbler",
+      "narration": "The warbler gives one value to both sides. A fork with identity on each side does it too.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'* c:W_ 4"
+          },
+          {
+            "xtl": "[i_d * i_d] 4"
+          },
+          {
+            "box": "16    16",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "thrush",
+      "seconds": 14,
+      "heading": "The thrush",
+      "narration": "The thrush puts the value first, and the function after it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "3 c:T_ 'n_eg"
+          },
+          {
+            "box": "-3",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "psi",
+      "seconds": 24,
+      "heading": "A shape with no train",
+      "narration": "Some shapes have no train. This bird applies one function to both sides, then joins the results. Here, two words, compared by their tally. Trains cover the common shapes. The library covers the rest, and its birds can be passed as values.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"hello\" 't_ally '= c:P_si \"world\""
+          },
+          {
+            "box": "1",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
       "id": "break-3",
       "seconds": 5,
       "heading": "Seeing inside",
@@ -745,6 +952,35 @@
       }
     },
     {
+      "id": "next-error",
+      "seconds": 8,
+      "atLeast": 6,
+      "heading": "A type error",
+      "narration": "A type error, found before the program runs.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:h_alf := { _r / 2 }"
+          },
+          {
+            "xtl": "u:h_alf \"ten\""
+          },
+          {
+            "code": "error[type-mismatch]: expected a number, found Char"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
       "id": "next-type",
       "seconds": 6,
       "atLeast": 6,
@@ -802,6 +1038,93 @@
             2,
             3,
             4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-explain",
+      "seconds": 8,
+      "atLeast": 6,
+      "heading": "Why",
+      "narration": "Every lint explains itself.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal lint --explain redundant-lambda"
+          },
+          {
+            "code": "redundant-lambda (complexity, warn by default)"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-fix",
+      "seconds": 8,
+      "atLeast": 6,
+      "heading": "A fix",
+      "narration": "Many can fix the code for you.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal lint --fix lam.xtl"
+          },
+          {
+            "code": "fixed 1 finding(s) in lam.xtl"
+          },
+          {
+            "xtl": "'n_eg e_ach 1 2 3"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-allow",
+      "seconds": 8,
+      "atLeast": 6,
+      "heading": "On purpose",
+      "narration": "And a comment allows one, where it is meant.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "n! := 0"
+          },
+          {
+            "code": "warning[global-mutable]"
+          },
+          {
+            "xtl": "# lint: allow global-mutable"
+          },
+          {
+            "xtl": "n! := 0"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
           ]
         ]
       }
