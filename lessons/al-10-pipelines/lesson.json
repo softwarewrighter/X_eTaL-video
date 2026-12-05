@@ -78,12 +78,16 @@
             "sub": "niladic, monadic, dyadic"
           },
           {
-            "text": "X_eTaL",
-            "sub": "exactly one argument, always"
+            "text": "In X_eTaL",
+            "sub": "a right argument, and sometimes a left"
           },
           {
-            "text": "Partial application",
-            "sub": "a function that waits"
+            "text": "How a line is read",
+            "sub": "from the right"
+          },
+          {
+            "text": "Underneath",
+            "sub": "curried, one argument at a time"
           }
         ]
       }
@@ -129,9 +133,9 @@
     },
     {
       "id": "one-arg",
-      "seconds": 18.8,
-      "heading": "X_eTaL: exactly one argument, always",
-      "narration": "In {X_eTaL|@xtl}, every function takes exactly one argument, even when it does not use it. Negate has its own name. Minus alone, with nothing on its left, is refused. A function that needs nothing still takes one, the unit value. Its type shows it, unit to a number.",
+      "seconds": 26,
+      "heading": "X_eTaL: one or two arguments",
+      "narration": "In {X_eTaL|@xtl}, a function takes one or two arguments. A right one, and sometimes a left one. Each function has a fixed number. Negate takes one. Minus, a symbol, always takes two, so minus alone is refused.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -144,19 +148,21 @@
             "label": ""
           },
           {
+            "xtl": "10 - 3"
+          },
+          {
+            "box": "7",
+            "label": ""
+          },
+          {
             "xtl": "- 5"
           },
           {
             "code": "error[symbol-needs-left]: a symbol function needs a left argument"
-          },
-          {
-            "xtl": "u:a_nswer := { @ -> 42 }"
-          },
-          {
-            "code": "u:a_nswer : Num a => Unit -> a"
           }
         ],
         "focus": [
+          [],
           [],
           [
             0,
@@ -167,9 +173,8 @@
             3
           ],
           [
-            4
-          ],
-          [
+            2,
+            3,
             4,
             5
           ]
@@ -177,15 +182,120 @@
       }
     },
     {
+      "id": "none-or-many",
+      "seconds": 22,
+      "heading": "None, or three or more",
+      "narration": "A function that needs nothing takes the unit value, an at sign. Three or more values go together, in one tuple.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:a_nswer := { @ -> 42 }"
+          },
+          {
+            "xtl": "u:a_nswer @"
+          },
+          {
+            "box": "42",
+            "label": ""
+          },
+          {
+            "xtl": "u:t_ri := { (a, b, c) -> a + b * c }"
+          },
+          {
+            "xtl": "u:t_ri (1, 2, 3)"
+          },
+          {
+            "box": "7",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reading",
+      "seconds": 26,
+      "heading": "How a line is read",
+      "narration": "To work out a line, find a function word. Everything to its right is its right argument. The one value directly to its left is its left argument. There is no precedence. Format shows the grouping, with every parenthesis written.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "10 - 3 - 2"
+          },
+          {
+            "code": "xetal fmt"
+          },
+          {
+            "xtl": "(10 - (3 - 2))"
+          },
+          {
+            "box": "9",
+            "label": ""
+          },
+          {
+            "xtl": "'+ r_/ 2 * r_ange 4"
+          },
+          {
+            "xtl": "('+ r_/ (2 * (r_ange 4)))"
+          },
+          {
+            "box": "20",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
       "id": "curry-flow",
-      "seconds": 15.5,
-      "heading": "Two arguments, one at a time",
-      "narration": "So two arguments is two steps. Power has a slot for each. It takes its left argument first. What comes out is a smaller function, with one slot left. Given ten, it gives one thousand and twenty four.",
+      "seconds": 26,
+      "heading": "Underneath: one argument at a time",
+      "narration": "Underneath, a call with two arguments is two steps. Power has a slot for each. It takes its left argument first. What comes out is a smaller function, waiting for the right one. Given ten, it gives one thousand and twenty four.",
       "lines": [],
       "slide": {
         "type": "curry",
         "steps": [
-          1,
+          0,
           1,
           2,
           2,
@@ -239,13 +349,14 @@
     },
     {
       "id": "partial-flow",
-      "seconds": 12.7,
+      "seconds": 26,
       "heading": "Partial application",
-      "narration": "A symbol works the same way, once quoted. Minus takes ten, and waits for the right side. That is partial application. Given three, it gives seven.",
+      "narration": "Giving a function only its first argument is partial application. A symbol cannot be written with one side, so quote it, and apply it. With nothing on its left, the ten fills the first slot. So this is ten minus, not minus ten. Given three, it gives seven.",
       "lines": [],
       "slide": {
         "type": "curry",
         "steps": [
+          0,
           1,
           2,
           2,
