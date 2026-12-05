@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-05
 
+- `lesson` al-10-pipelines: how a function takes its arguments (the author): APL valence (niladic, monadic, dyadic, ambivalent minus) against one argument always here; flow diagrams of power, a quoted minus and c_ompose taking their arguments one at a time, each step typed by xetal type; the recap and next slides now show all their items (steps count items).
 - `lesson` al-10-pipelines: about a minute more (the author): an atop between two values; the same shapes in the Combinators library (cardinal and s_wap, warbler and a fork of i_d, thrush, Psi with no train); the episode 11 preview widened to a type error, type, lint, --explain, --fix and # lint: allow. Not yet narrated.
 - `lesson` al-10-pipelines narrated and rendered (4:02): the title over the author's moving picture of a train, cropped to fill the frame; a thumbnail from the author's still with the title (lessons/al-10-pipelines/thumbnail.mjs); music game-music explore-A. Story draws a title scene's clip cropped to cover, its text upper left on a shade.
 - `lesson` al-10-pipelines: episode 10 draft, Pipelines and function composition (27 scenes): a line as a pipeline, compose, atop trains, forks, hooks, a train holds functions only, the explorer tree of a fork, xetal expand of the composition macro; a preview of episode 11 (types and lints).

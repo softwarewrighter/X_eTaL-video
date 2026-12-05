@@ -46,9 +46,9 @@
       "slide": {
         "type": "points",
         "steps": [
-          0,
           1,
-          2
+          2,
+          3
         ],
         "items": [
           {
@@ -61,6 +61,182 @@
           {
             "text": "Today",
             "sub": "joining functions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-args",
+      "seconds": 5,
+      "heading": "How a function takes its arguments",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "In APL",
+            "sub": "niladic, monadic, dyadic"
+          },
+          {
+            "text": "Here",
+            "sub": "one argument, always"
+          },
+          {
+            "text": "Partial application",
+            "sub": "a function that waits"
+          }
+        ]
+      }
+    },
+    {
+      "id": "valence",
+      "seconds": 26,
+      "heading": "In APL: valence",
+      "narration": "In {APL|@apl}, a function is niladic, monadic, or dyadic. Niladic takes no argument. Monadic takes one, on its right. Dyadic takes two, one on each side. Minus is both. With one argument it negates, and with two, it subtracts.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          4
+        ],
+        "items": [
+          {
+            "text": "Niladic",
+            "sub": "no argument"
+          },
+          {
+            "text": "Monadic",
+            "sub": "one, on its right",
+            "code": "-5"
+          },
+          {
+            "text": "Dyadic",
+            "sub": "two, one on each side",
+            "code": "10-3"
+          },
+          {
+            "text": "Ambivalent",
+            "sub": "minus: negate with one, subtract with two"
+          }
+        ]
+      }
+    },
+    {
+      "id": "one-arg",
+      "seconds": 26,
+      "heading": "Here: one argument, always",
+      "narration": "Here, every function takes exactly one argument. Negate has its own name. Minus alone, with nothing on its left, is refused. A function with nothing to take, takes the unit value. Its type shows it, unit to a number.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "n_eg 5"
+          },
+          {
+            "box": "-5",
+            "label": ""
+          },
+          {
+            "xtl": "- 5"
+          },
+          {
+            "code": "error[symbol-needs-left]: a symbol function needs a left argument"
+          },
+          {
+            "xtl": "u:a_nswer := { @ -> 42 }"
+          },
+          {
+            "code": "u:a_nswer : Num a => Unit -> a"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "curry-flow",
+      "seconds": 26,
+      "heading": "Two arguments, one at a time",
+      "narration": "So two arguments is two steps. Power takes its left argument first. What comes back is a function, waiting for the right one. Given ten, it gives one thousand and twenty four.",
+      "lines": [],
+      "slide": {
+        "type": "flow",
+        "steps": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "power",
+            "xtl": "u:p_ow",
+            "sub": "Num a => a -> a -> a"
+          },
+          {
+            "text": "takes two",
+            "xtl": "u:p_ow 2",
+            "sub": "Int -> Int, a function"
+          },
+          {
+            "text": "takes ten",
+            "xtl": "2 u:p_ow 10",
+            "sub": "1024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "partial-flow",
+      "seconds": 22,
+      "heading": "Partial application",
+      "narration": "A symbol works the same way, once quoted. Minus takes ten, and waits for the right side. That is partial application. Given three, it gives seven.",
+      "lines": [],
+      "slide": {
+        "type": "flow",
+        "steps": [
+          1,
+          2,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "minus",
+            "xtl": "'-",
+            "sub": "a symbol, quoted"
+          },
+          {
+            "text": "takes ten",
+            "xtl": "('-)_ 10",
+            "sub": "Int -> Int, waiting"
+          },
+          {
+            "text": "takes three",
+            "xtl": "(('-)_ 10)_ 3",
+            "sub": "7"
           }
         ]
       }
@@ -238,6 +414,39 @@
             2,
             3
           ]
+        ]
+      }
+    },
+    {
+      "id": "compose-flow",
+      "seconds": 24,
+      "heading": "Compose, one argument at a time",
+      "narration": "Compose takes three arguments, one at a time. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
+      "lines": [],
+      "slide": {
+        "type": "flow",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "takes abs",
+            "xtl": "'a_bs c_ompose",
+            "sub": "Any a => (Int -> a) -> Int -> a"
+          },
+          {
+            "text": "takes neg",
+            "xtl": "'n_eg 'a_bs c_ompose",
+            "sub": "Int -> Int"
+          },
+          {
+            "text": "takes -5",
+            "xtl": "'n_eg 'a_bs c_ompose -5",
+            "sub": "-5"
+          }
         ]
       }
     },
@@ -937,8 +1146,8 @@
       "slide": {
         "type": "points",
         "steps": [
-          0,
-          1
+          1,
+          2
         ],
         "items": [
           {
