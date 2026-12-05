@@ -1,8 +1,9 @@
 number = 16
 slug = "al-09-script"
-status = "in-progress"
+status = "completed"
 description = "lessons/al-09-functions/: episode 09 of the array languages series, Functions..."
 role = "production"
 context_files = []
 created_at = "2026-12-04T12:19:06"
-commits = []
+completed_at = "2026-12-04T18:16:32"
+commits = ["89d9fb9573711edacc6688ff5f98fa28f48989d1"]

@@ -1,0 +1,1 @@
+Episode 9 (al-09-functions, Functions as values) scripted, narrated, rendered and published: https://youtu.be/YuRpdA3Vl_I. The author's additions: a variable holding a function and applying it ((f)_, the long way round), lambda terminology. Remotion now underlines applied-group parentheses. Ask filed: a lint for (r_ev)_ x.
