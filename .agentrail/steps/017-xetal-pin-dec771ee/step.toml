@@ -1,8 +1,9 @@
 number = 17
 slug = "xetal-pin-dec771ee"
-status = "in-progress"
+status = "completed"
 description = "Move the X_eTaL pin from 095b39d8 to dec771ee (current upstream main: explore..."
 role = "production"
 context_files = []
 created_at = "2026-12-05T08:40:25"
-commits = []
+completed_at = "2026-12-05T08:42:30"
+commits = ["eaf59a54f6e5968336ddea402b211312a899b9b4"]

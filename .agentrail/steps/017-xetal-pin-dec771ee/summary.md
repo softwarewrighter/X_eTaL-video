@@ -1,0 +1,1 @@
+X_eTaL pinned at dec771ee (from 095b39d8); gate, baselines and 24 lessons unchanged; docs pin lines and CHANGES updated.
