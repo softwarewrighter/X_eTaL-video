@@ -95,123 +95,193 @@
     },
     {
       "id": "one-arg",
-      "narration": "In {X_eTaL|@xtl}, every function takes exactly one argument, even when it does not use it. Negate has its own name. Minus alone, with nothing on its left, is refused. A function that needs nothing still takes one, the unit value. Its type shows it, unit to a number.",
-      "seconds": 18.8,
+      "narration": "In {X_eTaL|@xtl}, a function takes one or two arguments. A right one, and sometimes a left one. Each function has a fixed number. Negate takes one. Minus, a symbol, always takes two, so minus alone is refused.",
+      "seconds": 17.6,
       "sentences": [
         {
-          "text": "In X_eTaL, every function takes exactly one argument, even when it does not use it.",
-          "heard": "XTL. Every function takes exactly one argument, even when it does not use it.",
-          "sent": "In xtl, every function takes exactly one argument, even when it does not use it.",
-          "spoken": "In @xtl, every function takes exactly one argument, even when it does not use it.",
+          "text": "In X_eTaL, a function takes one or two arguments.",
+          "heard": "In XTL, a function takes one or two arguments.",
+          "sent": "In xtl, a function takes one or two arguments.",
+          "spoken": "In @xtl, a function takes one or two arguments.",
+          "start": 0.4,
+          "end": 4.014
+        },
+        {
+          "text": "A right one, and sometimes a left one.",
+          "heard": "a right one, and sometimes a left one.",
+          "sent": "A right one, and sometimes a left one.",
+          "start": 4.364,
+          "end": 6.668
+        },
+        {
+          "text": "Each function has a fixed number.",
+          "heard": "Each function has a fixed number.",
+          "sent": "Each function has a fixed number.",
+          "start": 7.018,
+          "end": 8.865
+        },
+        {
+          "text": "Negate takes one.",
+          "heard": "Negate takes one.",
+          "sent": "Negate takes one.",
+          "start": 9.215,
+          "end": 10.506
+        },
+        {
+          "text": "Minus, a symbol, always takes two, so minus alone is refused.",
+          "heard": "Minus, a symbol, always takes two. So minus alone is refused.",
+          "sent": "Minus, a symbol, always takes two, so minus alone is refused.",
+          "start": 10.856,
+          "end": 16.895
+        }
+      ]
+    },
+    {
+      "id": "none-or-many",
+      "narration": "A function that needs nothing takes the unit value, an at sign. Three or more values go together, in one tuple.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "A function that needs nothing takes the unit value, an at sign.",
+          "heard": "A function that needs nothing takes the unit value, an @ sign,",
+          "sent": "A function that needs nothing takes the unit value, an at sign.",
           "unverified": true,
           "start": 0.4,
-          "end": 5.542
+          "end": 4.676
         },
         {
-          "text": "Negate has its own name.",
-          "heard": "Negate has its own name.",
-          "sent": "Negate has its own name.",
-          "start": 5.892,
-          "end": 7.536
+          "text": "Three or more values go together, in one tuple.",
+          "heard": "Three or more values go together in one tuple.",
+          "sent": "Three or more values go together, in one tuple.",
+          "start": 5.026,
+          "end": 8.445
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "narration": "To work out a line, find a function word. Everything to its right is its right argument. The one value directly to its left is its left argument. There is no precedence. Format shows the grouping, with all the brackets written.",
+      "seconds": 15.2,
+      "sentences": [
+        {
+          "text": "To work out a line, find a function word.",
+          "heard": "To work out a line, find a function word.",
+          "sent": "To work out a line, find a function word.",
+          "start": 0.4,
+          "end": 2.957
         },
         {
-          "text": "Minus alone, with nothing on its left, is refused.",
-          "heard": "Minus alone, with nothing on its left, is refused.",
-          "sent": "Minus alone, with nothing on its left, is refused.",
-          "start": 7.886,
-          "end": 10.852
+          "text": "Everything to its right is its right argument.",
+          "heard": "Everything to its right is its right argument.",
+          "sent": "Everything to its right is its right argument.",
+          "start": 3.307,
+          "end": 5.654
         },
         {
-          "text": "A function that needs nothing still takes one, the unit value.",
-          "heard": "A function that needs nothing still takes one, the unit value.",
-          "sent": "A function that needs nothing still takes one, the unit value.",
-          "start": 11.202,
-          "end": 15.185
+          "text": "The one value directly to its left is its left argument.",
+          "heard": "The one value directly to its left is its left argument.",
+          "sent": "The one value directly to its left is its left argument.",
+          "start": 6.004,
+          "end": 8.969
         },
         {
-          "text": "Its type shows it, unit to a number.",
-          "heard": "Its type shows it unit to a number.",
-          "sent": "Its type shows it, unit to a number.",
-          "start": 15.535,
-          "end": 18.024
+          "text": "There is no precedence.",
+          "heard": "there is no precedence.",
+          "sent": "There is no precedence.",
+          "start": 9.319,
+          "end": 10.785
+        },
+        {
+          "text": "Format shows the grouping, with all the brackets written.",
+          "heard": "Format shows the grouping with all the brackets written.",
+          "sent": "Format shows the grouping, with all the brackets written.",
+          "start": 11.135,
+          "end": 14.463
         }
       ]
     },
     {
       "id": "curry-flow",
-      "narration": "So two arguments is two steps. Power has a slot for each. It takes its left argument first. What comes out is a smaller function, with one slot left. Given ten, it gives one thousand and twenty four.",
-      "seconds": 15.5,
+      "narration": "Underneath, a call with two arguments is two steps. Power has a slot for each. It takes its left argument first. What comes out is a smaller function, waiting for the right one. Given ten, it gives one thousand and twenty four.",
+      "seconds": 17.0,
       "sentences": [
         {
-          "text": "So two arguments is two steps.",
-          "heard": "So two arguments is two steps.",
-          "sent": "So two arguments is two steps.",
+          "text": "Underneath, a call with two arguments is two steps.",
+          "heard": "Underneath, a call with two arguments is two steps.",
+          "sent": "Underneath, a call with two arguments is two steps.",
           "start": 0.4,
-          "end": 2.218
+          "end": 4.281
         },
         {
           "text": "Power has a slot for each.",
           "heard": "Power has a slot for each.",
           "sent": "Power has a slot for each.",
-          "start": 2.568,
-          "end": 3.775
+          "start": 4.631,
+          "end": 5.839
         },
         {
           "text": "It takes its left argument first.",
           "heard": "It takes its left argument first.",
           "sent": "It takes its left argument first.",
-          "start": 4.125,
-          "end": 6.13
+          "start": 6.189,
+          "end": 8.194
         },
         {
-          "text": "What comes out is a smaller function, with one slot left.",
-          "heard": "What comes out is a smaller function with one slot left.",
-          "sent": "What comes out is a smaller function, with one slot left.",
-          "start": 6.48,
-          "end": 10.484
+          "text": "What comes out is a smaller function, waiting for the right one.",
+          "heard": "What comes out is a smaller function waiting for the right one.",
+          "sent": "What comes out is a smaller function, waiting for the right one.",
+          "start": 8.544,
+          "end": 11.985
         },
         {
           "text": "Given ten, it gives one thousand and twenty four.",
           "heard": "Given 10, it gives 1,024.",
           "sent": "Given ten, it gives one thousand and twenty four.",
           "unverified": true,
-          "start": 10.834,
-          "end": 14.764
+          "start": 12.335,
+          "end": 16.265
         }
       ]
     },
     {
       "id": "partial-flow",
-      "narration": "A symbol works the same way, once quoted. Minus takes ten, and waits for the right side. That is partial application. Given three, it gives seven.",
-      "seconds": 12.7,
+      "narration": "Giving a function only its first argument is partial application. A symbol cannot be written with one side, so quote it, and apply it. With nothing on its left, the ten fills the first slot. So this is ten minus, not minus ten. Given three, it gives seven.",
+      "seconds": 19.7,
       "sentences": [
         {
-          "text": "A symbol works the same way, once quoted.",
-          "heard": "A symbol works the same way, once quoted.",
-          "sent": "A symbol works the same way, once quoted.",
+          "text": "Giving a function only its first argument is partial application.",
+          "heard": "Giving a function only its first argument is partial application.",
+          "sent": "Giving a function only its first argument is partial application.",
           "start": 0.4,
-          "end": 4.005
+          "end": 3.927
         },
         {
-          "text": "Minus takes ten, and waits for the right side.",
-          "heard": "Minus takes 10 and waits for the right side.",
-          "sent": "Minus takes ten, and waits for the right side.",
-          "start": 4.355,
-          "end": 7.384
+          "text": "A symbol cannot be written with one side, so quote it, and apply it.",
+          "heard": "A symbol cannot be written with one side, so quote it and apply it.",
+          "sent": "A symbol cannot be written with one side, so quote it, and apply it.",
+          "start": 4.277,
+          "end": 8.715
         },
         {
-          "text": "That is partial application.",
-          "heard": "that is partial application.",
-          "sent": "That is partial application.",
-          "start": 7.734,
-          "end": 9.081
+          "text": "With nothing on its left, the ten fills the first slot.",
+          "heard": "With nothing on its left, the 10 fills the first slot.",
+          "sent": "With nothing on its left, the ten fills the first slot.",
+          "start": 9.065,
+          "end": 12.26
+        },
+        {
+          "text": "So this is ten minus, not minus ten.",
+          "heard": "So this is 10 minus, not minus 10.",
+          "sent": "So this is ten minus, not minus ten.",
+          "start": 12.61,
+          "end": 16.087
         },
         {
           "text": "Given three, it gives seven.",
           "heard": "Given three, it gives seven.",
           "sent": "Given three, it gives seven.",
-          "start": 9.431,
-          "end": 11.951
+          "start": 16.437,
+          "end": 18.957
         }
       ]
     },

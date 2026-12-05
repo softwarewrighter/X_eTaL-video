@@ -133,7 +133,7 @@
     },
     {
       "id": "one-arg",
-      "seconds": 26,
+      "seconds": 17.6,
       "heading": "X_eTaL: one or two arguments",
       "narration": "In {X_eTaL|@xtl}, a function takes one or two arguments. A right one, and sometimes a left one. Each function has a fixed number. Negate takes one. Minus, a symbol, always takes two, so minus alone is refused.",
       "lines": [],
@@ -183,7 +183,7 @@
     },
     {
       "id": "none-or-many",
-      "seconds": 22,
+      "seconds": 9.2,
       "heading": "None, or three or more",
       "narration": "A function that needs nothing takes the unit value, an at sign. Three or more values go together, in one tuple.",
       "lines": [],
@@ -227,9 +227,9 @@
     },
     {
       "id": "reading",
-      "seconds": 26,
+      "seconds": 15.2,
       "heading": "How a line is read",
-      "narration": "To work out a line, find a function word. Everything to its right is its right argument. The one value directly to its left is its left argument. There is no precedence. Format shows the grouping, with every parenthesis written.",
+      "narration": "To work out a line, find a function word. Everything to its right is its right argument. The one value directly to its left is its left argument. There is no precedence. Format shows the grouping, with all the brackets written.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -288,7 +288,7 @@
     },
     {
       "id": "curry-flow",
-      "seconds": 26,
+      "seconds": 17,
       "heading": "Underneath: one argument at a time",
       "narration": "Underneath, a call with two arguments is two steps. Power has a slot for each. It takes its left argument first. What comes out is a smaller function, waiting for the right one. Given ten, it gives one thousand and twenty four.",
       "lines": [],
@@ -349,7 +349,7 @@
     },
     {
       "id": "partial-flow",
-      "seconds": 26,
+      "seconds": 19.7,
       "heading": "Partial application",
       "narration": "Giving a function only its first argument is partial application. A symbol cannot be written with one side, so quote it, and apply it. With nothing on its left, the ten fills the first slot. So this is ten minus, not minus ten. Given three, it gives seven.",
       "lines": [],

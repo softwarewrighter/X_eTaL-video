@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-05
 
+- `lesson` al-10-pipelines narrated and rendered with the redone arguments section (7:25); every review clip rebuilt; parenthesis (heard as parentheses) said as brackets.
 - `lesson` al-10-pipelines: the arguments section redone from X_eTaL docs/all-about-functions.md (the author: "always one argument" is wrong): one or two arguments, a right one and sometimes a left; unit for none, a tuple for three or more; how a line is read (xetal fmt); currying shown as what happens underneath; partial application fills the first slot. Slides only; narration next.
 - `lesson` al-10-pipelines narrated again and rendered (6:54): the new scenes; the one argument scene names X_eTaL (the author: "here" was unclear) and says a function takes one argument even when it does not use it; socket said as slot, Niladic and comment reworded (heard wrong).
 - `feat` remotion: a curry slide (the author: a schematic of how a function takes its arguments): a function as a box with a socket for each argument, typed; the argument fills the first, and out comes a smaller box or the value. al-10-pipelines draws power, a quoted minus and c_ompose with it; its valence scene now explains ambivalent.
