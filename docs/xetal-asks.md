@@ -5,7 +5,7 @@ bugs it uncovered. This repository does not change X_eTaL: each ask
 is filed here (and taken to `../X_eTaL`), the library or lesson uses
 the workaround noted below or waits, and the workaround is removed
 when the ask lands in the pinned release (`XETAL_COMMIT`, now X_eTaL
-095b39d8, pinned 2026-12-01).
+dec771ee, pinned 2026-12-05).
 
 Each entry: status (open, filed, partly landed, landed, dropped), kind (feature, bug
 or speed), where it is needed, why, a minimal repro or example, and

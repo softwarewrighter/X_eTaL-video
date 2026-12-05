@@ -88,7 +88,7 @@ for episode 01).
 
 ## X_eTaL changes coming (the author, 2026-11-19)
 
-X_eTaL is pinned at 095b39d8 (2026-12-01, M6 locals; bcdd3530 from 2026-11-29; 49c00785 from saga 11's
+X_eTaL is pinned at dec771ee (2026-12-05: explore, []ARGS, .xtln, file encodings, ! lambdas never generalized; 095b39d8 from 2026-12-01, M6 locals; bcdd3530 from 2026-11-29; 49c00785 from saga 11's
 start, 2026-11-22; it was 1df48523 for episode 01). Steps 150, 197
 and 198 have landed; the others are still coming:
 

@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-05
+
+- `build` X_eTaL pin 095b39d8 -> dec771ee (explore, []ARGS, .xtln, file encodings, a ! lambda never generalized and a ! function generalized again); the gate, every baseline and all 24 lessons pass unchanged; saga steps 017 (pin) and 018 (al-10-script) added.
+
 ## 2026-12-04
 
 - `lesson` al-09-functions published: https://youtu.be/YuRpdA3Vl_I; its card on the site; the series plan marks episode 9 published and 10 next.
