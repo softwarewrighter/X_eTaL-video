@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-05
 
+- `lesson` al-10-pipelines narrated again and rendered (6:54): the new scenes; the one argument scene names X_eTaL (the author: "here" was unclear) and says a function takes one argument even when it does not use it; socket said as slot, Niladic and comment reworded (heard wrong).
 - `feat` remotion: a curry slide (the author: a schematic of how a function takes its arguments): a function as a box with a socket for each argument, typed; the argument fills the first, and out comes a smaller box or the value. al-10-pipelines draws power, a quoted minus and c_ompose with it; its valence scene now explains ambivalent.
 - `lesson` al-10-pipelines: how a function takes its arguments (the author): APL valence (niladic, monadic, dyadic, ambivalent minus) against one argument always here; flow diagrams of power, a quoted minus and c_ompose taking their arguments one at a time, each step typed by xetal type; the recap and next slides now show all their items (steps count items).
 - `lesson` al-10-pipelines: about a minute more (the author): an atop between two values; the same shapes in the Combinators library (cardinal and s_wap, warbler and a fork of i_d, thrush, Psi with no train); the episode 11 preview widened to a type error, type, lint, --explain, --fix and # lint: allow. Not yet narrated.

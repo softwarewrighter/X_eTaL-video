@@ -34,6 +34,188 @@
       ]
     },
     {
+      "id": "valence",
+      "narration": "In {APL|@apl}, a function is niladic, monadic, or dyadic. A niladic function takes no argument. Monadic takes one, on its right. Dyadic takes two, one on each side. A function that can be used both ways is ambivalent. Minus is ambivalent. With one argument it negates, and with two, it subtracts.",
+      "seconds": 24.8,
+      "sentences": [
+        {
+          "text": "In APL, a function is niladic, monadic, or dyadic.",
+          "heard": "N-A-P-L. Our A function is nalatic, monatic, or dyadic.",
+          "sent": "In apl, a function is niladic, monadic, or dyadic.",
+          "spoken": "In @apl, a function is niladic, monadic, or dyadic.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 6.869
+        },
+        {
+          "text": "A niladic function takes no argument.",
+          "heard": "An elastic function takes no argument.",
+          "sent": "A niladic function takes no argument.",
+          "unverified": true,
+          "start": 7.219,
+          "end": 9.26
+        },
+        {
+          "text": "Monadic takes one, on its right.",
+          "heard": "Monadic takes one on its right.",
+          "sent": "Monadic takes one, on its right.",
+          "start": 9.61,
+          "end": 12.015
+        },
+        {
+          "text": "Dyadic takes two, one on each side.",
+          "heard": "Diadic takes two, one on each side.",
+          "sent": "Dyadic takes two, one on each side.",
+          "unverified": true,
+          "start": 12.365,
+          "end": 14.668
+        },
+        {
+          "text": "A function that can be used both ways is ambivalent.",
+          "heard": "A function that can be used both ways is ambivalent.",
+          "sent": "A function that can be used both ways is ambivalent.",
+          "start": 15.018,
+          "end": 17.502
+        },
+        {
+          "text": "Minus is ambivalent.",
+          "heard": "Minus is ambivalent.",
+          "sent": "Minus is ambivalent.",
+          "start": 17.852,
+          "end": 19.49
+        },
+        {
+          "text": "With one argument it negates, and with two, it subtracts.",
+          "heard": "With one argument, it negates, and with two, it subtracts.",
+          "sent": "With one argument it negates, and with two, it subtracts.",
+          "start": 19.84,
+          "end": 24.054
+        }
+      ]
+    },
+    {
+      "id": "one-arg",
+      "narration": "In {X_eTaL|@xtl}, every function takes exactly one argument, even when it does not use it. Negate has its own name. Minus alone, with nothing on its left, is refused. A function that needs nothing still takes one, the unit value. Its type shows it, unit to a number.",
+      "seconds": 18.8,
+      "sentences": [
+        {
+          "text": "In X_eTaL, every function takes exactly one argument, even when it does not use it.",
+          "heard": "XTL. Every function takes exactly one argument, even when it does not use it.",
+          "sent": "In xtl, every function takes exactly one argument, even when it does not use it.",
+          "spoken": "In @xtl, every function takes exactly one argument, even when it does not use it.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 5.542
+        },
+        {
+          "text": "Negate has its own name.",
+          "heard": "Negate has its own name.",
+          "sent": "Negate has its own name.",
+          "start": 5.892,
+          "end": 7.536
+        },
+        {
+          "text": "Minus alone, with nothing on its left, is refused.",
+          "heard": "Minus alone, with nothing on its left, is refused.",
+          "sent": "Minus alone, with nothing on its left, is refused.",
+          "start": 7.886,
+          "end": 10.852
+        },
+        {
+          "text": "A function that needs nothing still takes one, the unit value.",
+          "heard": "A function that needs nothing still takes one, the unit value.",
+          "sent": "A function that needs nothing still takes one, the unit value.",
+          "start": 11.202,
+          "end": 15.185
+        },
+        {
+          "text": "Its type shows it, unit to a number.",
+          "heard": "Its type shows it unit to a number.",
+          "sent": "Its type shows it, unit to a number.",
+          "start": 15.535,
+          "end": 18.024
+        }
+      ]
+    },
+    {
+      "id": "curry-flow",
+      "narration": "So two arguments is two steps. Power has a slot for each. It takes its left argument first. What comes out is a smaller function, with one slot left. Given ten, it gives one thousand and twenty four.",
+      "seconds": 15.5,
+      "sentences": [
+        {
+          "text": "So two arguments is two steps.",
+          "heard": "So two arguments is two steps.",
+          "sent": "So two arguments is two steps.",
+          "start": 0.4,
+          "end": 2.218
+        },
+        {
+          "text": "Power has a slot for each.",
+          "heard": "Power has a slot for each.",
+          "sent": "Power has a slot for each.",
+          "start": 2.568,
+          "end": 3.775
+        },
+        {
+          "text": "It takes its left argument first.",
+          "heard": "It takes its left argument first.",
+          "sent": "It takes its left argument first.",
+          "start": 4.125,
+          "end": 6.13
+        },
+        {
+          "text": "What comes out is a smaller function, with one slot left.",
+          "heard": "What comes out is a smaller function with one slot left.",
+          "sent": "What comes out is a smaller function, with one slot left.",
+          "start": 6.48,
+          "end": 10.484
+        },
+        {
+          "text": "Given ten, it gives one thousand and twenty four.",
+          "heard": "Given 10, it gives 1,024.",
+          "sent": "Given ten, it gives one thousand and twenty four.",
+          "unverified": true,
+          "start": 10.834,
+          "end": 14.764
+        }
+      ]
+    },
+    {
+      "id": "partial-flow",
+      "narration": "A symbol works the same way, once quoted. Minus takes ten, and waits for the right side. That is partial application. Given three, it gives seven.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "A symbol works the same way, once quoted.",
+          "heard": "A symbol works the same way, once quoted.",
+          "sent": "A symbol works the same way, once quoted.",
+          "start": 0.4,
+          "end": 4.005
+        },
+        {
+          "text": "Minus takes ten, and waits for the right side.",
+          "heard": "Minus takes 10 and waits for the right side.",
+          "sent": "Minus takes ten, and waits for the right side.",
+          "start": 4.355,
+          "end": 7.384
+        },
+        {
+          "text": "That is partial application.",
+          "heard": "that is partial application.",
+          "sent": "That is partial application.",
+          "start": 7.734,
+          "end": 9.081
+        },
+        {
+          "text": "Given three, it gives seven.",
+          "heard": "Given three, it gives seven.",
+          "sent": "Given three, it gives seven.",
+          "start": 9.431,
+          "end": 11.951
+        }
+      ]
+    },
+    {
       "id": "pipeline",
       "narration": "A line of array code is already a pipeline. It runs from right to left. Here, the list times itself squares every item. Then plus reduce sums them. The sum of squares is fifty two.",
       "seconds": 13.0,
@@ -169,6 +351,42 @@
       ]
     },
     {
+      "id": "compose-flow",
+      "narration": "Compose has three slots. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
+      "seconds": 11.7,
+      "sentences": [
+        {
+          "text": "Compose has three slots.",
+          "heard": "Compose has three slots.",
+          "sent": "Compose has three slots.",
+          "start": 0.4,
+          "end": 1.771
+        },
+        {
+          "text": "Given absolute value, it waits for a second function.",
+          "heard": "Given absolute value, it waits for a second function.",
+          "sent": "Given absolute value, it waits for a second function.",
+          "start": 2.121,
+          "end": 4.727
+        },
+        {
+          "text": "Given negate, it is a function of one value.",
+          "heard": "Given the gate, it is a function of one value.",
+          "sent": "Given negate, it is a function of one value.",
+          "unverified": true,
+          "start": 5.077,
+          "end": 7.416
+        },
+        {
+          "text": "Given minus five, it gives the answer.",
+          "heard": "Given -5, it gives the answer.",
+          "sent": "Given minus five, it gives the answer.",
+          "start": 7.766,
+          "end": 10.915
+        }
+      ]
+    },
+    {
       "id": "atop",
       "narration": "In square brackets, functions make a train. Two of them make an atop. The right one applies first, then the left one, on top. It is compose, written shorter.",
       "seconds": 12.9,
@@ -250,6 +468,49 @@
           "sent": "Reverse, then absolute value, then negate.",
           "start": 3.884,
           "end": 8.183
+        }
+      ]
+    },
+    {
+      "id": "dyadic-atop",
+      "narration": "Between two values, an atop works too. The right function takes both of them. The left one applies to its result. Here, negate the difference. Or, the tally of the joined list.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "Between two values, an atop works too.",
+          "heard": "between two values in a top works too.",
+          "sent": "Between two values, an atop works too.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.566
+        },
+        {
+          "text": "The right function takes both of them.",
+          "heard": "the right function takes both of them.",
+          "sent": "The right function takes both of them.",
+          "start": 2.916,
+          "end": 4.379
+        },
+        {
+          "text": "The left one applies to its result.",
+          "heard": "The left one applies to its result.",
+          "sent": "The left one applies to its result.",
+          "start": 4.729,
+          "end": 7.111
+        },
+        {
+          "text": "Here, negate the difference.",
+          "heard": "here negate the difference.",
+          "sent": "Here, negate the difference.",
+          "start": 7.461,
+          "end": 9.259
+        },
+        {
+          "text": "Or, the tally of the joined list.",
+          "heard": "or the tally of the joined list.",
+          "sent": "Or, the tally of the joined list.",
+          "start": 9.609,
+          "end": 12.374
         }
       ]
     },
@@ -422,6 +683,118 @@
       ]
     },
     {
+      "id": "birds",
+      "narration": "A library of combinators names these shapes after birds. Load it, with a short prefix. The cardinal swaps the two arguments. Swap, a built in, does the same.",
+      "seconds": 13.5,
+      "sentences": [
+        {
+          "text": "A library of combinators names these shapes after birds.",
+          "heard": "A library of combinators names these shapes after birds.",
+          "sent": "A library of combinators names these shapes after birds.",
+          "start": 0.4,
+          "end": 3.336
+        },
+        {
+          "text": "Load it, with a short prefix.",
+          "heard": "Load it with a short prefix.",
+          "sent": "Load it, with a short prefix.",
+          "start": 3.686,
+          "end": 6.403
+        },
+        {
+          "text": "The cardinal swaps the two arguments.",
+          "heard": "The cardinal swaps the two arguments.",
+          "sent": "The cardinal swaps the two arguments.",
+          "start": 6.753,
+          "end": 9.158
+        },
+        {
+          "text": "Swap, a built in, does the same.",
+          "heard": "Swap, a built-in, does the same.",
+          "sent": "Swap, a built in, does the same.",
+          "start": 9.508,
+          "end": 12.722
+        }
+      ]
+    },
+    {
+      "id": "warbler",
+      "narration": "The warbler gives one value to both sides. A fork with identity on each side does it too.",
+      "seconds": 7.1,
+      "sentences": [
+        {
+          "text": "The warbler gives one value to both sides.",
+          "heard": "The warbler gives one value to both sides.",
+          "sent": "The warbler gives one value to both sides.",
+          "start": 0.4,
+          "end": 3.297
+        },
+        {
+          "text": "A fork with identity on each side does it too.",
+          "heard": "A fork with identity on each side does it too.",
+          "sent": "A fork with identity on each side does it too.",
+          "start": 3.647,
+          "end": 6.314
+        }
+      ]
+    },
+    {
+      "id": "thrush",
+      "narration": "The thrush puts the value first, and the function after it.",
+      "seconds": 4.4,
+      "sentences": [
+        {
+          "text": "The thrush puts the value first, and the function after it.",
+          "heard": "The thrush puts the value first and the function after it.",
+          "sent": "The thrush puts the value first, and the function after it.",
+          "start": 0.4,
+          "end": 3.651
+        }
+      ]
+    },
+    {
+      "id": "psi",
+      "narration": "Some shapes have no train. This bird applies one function to both sides, then joins the results. Here, two words, compared by their tally. Trains cover the common shapes. The library covers the rest, and its birds can be passed as values.",
+      "seconds": 16.1,
+      "sentences": [
+        {
+          "text": "Some shapes have no train.",
+          "heard": "Some shapes have no train.",
+          "sent": "Some shapes have no train.",
+          "start": 0.4,
+          "end": 1.952
+        },
+        {
+          "text": "This bird applies one function to both sides, then joins the results.",
+          "heard": "This bird applies one function to both sides, then joins the results.",
+          "sent": "This bird applies one function to both sides, then joins the results.",
+          "start": 2.302,
+          "end": 5.644
+        },
+        {
+          "text": "Here, two words, compared by their tally.",
+          "heard": "Here, two words, compared by their tally.",
+          "sent": "Here, two words, compared by their tally.",
+          "start": 5.994,
+          "end": 9.088
+        },
+        {
+          "text": "Trains cover the common shapes.",
+          "heard": "Trains cover the common shapes.",
+          "sent": "Trains cover the common shapes.",
+          "start": 9.438,
+          "end": 11.026
+        },
+        {
+          "text": "The library covers the rest, and its birds can be passed as values.",
+          "heard": "The library covers the rest, and its birds can be passed as values.",
+          "sent": "The library covers the rest, and its birds can be passed as values.",
+          "start": 11.376,
+          "end": 15.383
+        }
+      ]
+    },
+    {
       "id": "explore",
       "narration": "The explorer runs a line, and keeps the value of every part. Its tree draws a fork by its shape. Divide is on top, with sum and tally under it. Episode twelve looks closer.",
       "seconds": 14.1,
@@ -557,6 +930,20 @@
       ]
     },
     {
+      "id": "next-error",
+      "narration": "A type error, found before the program runs.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "A type error, found before the program runs.",
+          "heard": "A type error found before the program runs.",
+          "sent": "A type error, found before the program runs.",
+          "start": 0.4,
+          "end": 3.924
+        }
+      ]
+    },
+    {
       "id": "next-type",
       "narration": "The type of the mean, inferred.",
       "seconds": 6.0,
@@ -582,6 +969,48 @@
           "unverified": true,
           "start": 0.4,
           "end": 3.146
+        }
+      ]
+    },
+    {
+      "id": "next-explain",
+      "narration": "Every lint explains itself.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Every lint explains itself.",
+          "heard": "Every lint explains itself.",
+          "sent": "Every lint explains itself.",
+          "start": 0.4,
+          "end": 1.68
+        }
+      ]
+    },
+    {
+      "id": "next-fix",
+      "narration": "Many can fix the code for you.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Many can fix the code for you.",
+          "heard": "Many can fix the code for you.",
+          "sent": "Many can fix the code for you.",
+          "start": 0.4,
+          "end": 2.337
+        }
+      ]
+    },
+    {
+      "id": "next-allow",
+      "narration": "And a note in the code allows one, where it is meant.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "And a note in the code allows one, where it is meant.",
+          "heard": "And a note in the code allows one where it is meant.",
+          "sent": "And a note in the code allows one, where it is meant.",
+          "start": 0.4,
+          "end": 4.458
         }
       ]
     },
