@@ -51,7 +51,7 @@ for (const s of lesson.scenes) for (const b of s.boards || []) {
 // classes each token. A {{name}} is not X_eTaL, so each goes through
 // as a number no lesson would write and comes back as itself, to be
 // filled in frame by frame.
-const sources = [...new Set(lesson.scenes.flatMap((s) => [...s.lines, ...(s.slide ? s.slide.items : []), ...(s.panel && s.panel.lines ? s.panel.lines : [])]).filter((l) => typeof l === "object" && l.xtl !== undefined).map((l) => l.xtl))];
+const sources = [...new Set(lesson.scenes.flatMap((s) => [...s.lines, ...(s.slide ? s.slide.items.flatMap((it) => [it, ...[it.box?.fn, it.arg, it.out?.fn].filter((x) => x !== undefined).map((x) => ({ xtl: x }))]) : []), ...(s.panel && s.panel.lines ? s.panel.lines : [])]).filter((l) => typeof l === "object" && l.xtl !== undefined).map((l) => l.xtl))];
 if (sources.length) {
   const names = [...new Set(sources.flatMap((s) => [...s.matchAll(/\{\{(\w+)\}\}/g)].map((m) => m[1])))];
   const stand = (k) => String(900000001 + k);

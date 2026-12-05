@@ -34,6 +34,25 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
       <div style={{ fontFamily: theme.mono, fontSize: 30, color: theme.code, marginTop: 10, whiteSpace: "pre" }}>{it.code}</div>
     ) : null;
 
+  const xtl = (src: string, size: number) => <span className="xtl" style={{ fontFamily: theme.mono, fontSize: size, whiteSpace: "pre" }} dangerouslySetInnerHTML={{ __html: rendered[src] ?? src }} />;
+  // A function as a box: its name over a socket for each argument it takes; the first
+  // filled with arg (when given), the rest empty, each labeled with the type it takes.
+  const fnBox = (fn: string, slots: string[], arg: string | undefined, type: string | undefined, hot: boolean) => (
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 10 }}>
+      <div style={{ background: theme.panel, borderTop: `6px solid ${theme.accent}`, border: `2px solid ${hot ? theme.hot : theme.rule}`, borderRadius: 14, padding: "16px 22px", display: "flex", alignItems: "center", gap: 18, boxShadow: `0 0 40px ${theme.glow}` }}>
+        <div style={{ color: theme.xtl, paddingRight: 6 }}>{xtl(fn, 40)}</div>
+        {slots.map((t, k) =>
+          k === 0 && arg !== undefined ? (
+            <div key={k} style={{ minWidth: 92, textAlign: "center", border: `3px solid ${theme.hot}`, background: theme.bg, borderRadius: 10, padding: "10px 16px" }}>{xtl(arg, 38)}</div>
+          ) : (
+            <div key={k} style={{ minWidth: 92, textAlign: "center", border: `3px dashed ${theme.rule}`, borderRadius: 10, padding: "12px 16px", color: theme.dim, fontFamily: theme.mono, fontSize: 28 }}>{t}</div>
+          ),
+        )}
+      </div>
+      {type ? <div style={{ color: theme.dim, fontFamily: theme.mono, fontSize: 26, paddingLeft: 8 }}>{type}</div> : null}
+    </div>
+  );
+
   return (
     <AbsoluteFill
       style={{
@@ -107,6 +126,26 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
                 {it.sub ? <div style={{ color: theme.dim, fontSize: 26, marginTop: 10, lineHeight: 1.35 }}>{it.sub}</div> : null}
                 {code(it)}
               </div>
+            </div>
+          ))}
+        </div>
+      ) : null}
+
+      {/* Currying drawn: each row a function taking one argument. The function is a box
+          with a socket for each argument it still takes; the argument fills the first
+          socket, and out comes a smaller box (one socket fewer: a function waiting) or,
+          the last socket filled, a value. */}
+      {slide.type === "curry" ? (
+        <div style={{ position: "absolute", left: 120, right: 120, top: 300, display: "flex", flexDirection: "column", gap: 30 }}>
+          {slide.items.map((it, j) => (
+            <div key={j} style={{ ...enter(j), display: "flex", alignItems: "center", gap: 34 }}>
+              <div style={{ width: 230, color: marked(j) ? theme.ink : theme.dim, fontSize: 34, fontWeight: 700 }}>{it.text}</div>
+              {it.box ? fnBox(it.box.fn, it.box.slots, it.arg, it.type, marked(j)) : null}
+              {it.out ? <div style={{ color: theme.accent, fontSize: 64, fontWeight: 700 }}>{"⇒"}</div> : null}
+              {it.out && it.out.fn !== undefined ? fnBox(it.out.fn, it.out.slots ?? [], undefined, it.out.type, marked(j)) : null}
+              {it.out && it.out.value !== undefined ? (
+                <div style={{ fontFamily: theme.mono, fontSize: 48, color: theme.ink, background: theme.panel, border: `3px solid ${marked(j) ? theme.hot : theme.rule}`, borderRadius: 40, padding: "14px 34px" }}>{it.out.value}</div>
+              ) : null}
             </div>
           ))}
         </div>

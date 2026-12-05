@@ -92,7 +92,7 @@
       "id": "valence",
       "seconds": 26,
       "heading": "In APL: valence",
-      "narration": "In {APL|@apl}, a function is niladic, monadic, or dyadic. Niladic takes no argument. Monadic takes one, on its right. Dyadic takes two, one on each side. Minus is both. With one argument it negates, and with two, it subtracts.",
+      "narration": "In {APL|@apl}, a function is niladic, monadic, or dyadic. Niladic takes no argument. Monadic takes one, on its right. Dyadic takes two, one on each side. A function that can be used both ways is ambivalent. Minus is ambivalent. With one argument it negates, and with two, it subtracts.",
       "lines": [],
       "slide": {
         "type": "points",
@@ -101,6 +101,7 @@
           1,
           2,
           3,
+          4,
           4,
           4
         ],
@@ -179,11 +180,12 @@
       "id": "curry-flow",
       "seconds": 26,
       "heading": "Two arguments, one at a time",
-      "narration": "So two arguments is two steps. Power takes its left argument first. What comes back is a function, waiting for the right one. Given ten, it gives one thousand and twenty four.",
+      "narration": "So two arguments is two steps. Power has a socket for each. It takes its left argument first. What comes out is a smaller function, with one socket left. Given ten, it gives one thousand and twenty four.",
       "lines": [],
       "slide": {
-        "type": "flow",
+        "type": "curry",
         "steps": [
+          1,
           1,
           2,
           2,
@@ -192,18 +194,45 @@
         "items": [
           {
             "text": "power",
-            "xtl": "u:p_ow",
-            "sub": "Num a => a -> a -> a"
+            "box": {
+              "fn": "u:p_ow",
+              "slots": [
+                "a",
+                "a"
+              ]
+            },
+            "type": "Num a => a -> a -> a"
           },
           {
-            "text": "takes two",
-            "xtl": "u:p_ow 2",
-            "sub": "Int -> Int, a function"
+            "text": "takes 2",
+            "box": {
+              "fn": "u:p_ow",
+              "slots": [
+                "a",
+                "a"
+              ]
+            },
+            "arg": "2",
+            "out": {
+              "fn": "u:p_ow 2",
+              "slots": [
+                "Int"
+              ],
+              "type": "Int -> Int"
+            }
           },
           {
-            "text": "takes ten",
-            "xtl": "2 u:p_ow 10",
-            "sub": "1024"
+            "text": "takes 10",
+            "box": {
+              "fn": "u:p_ow 2",
+              "slots": [
+                "Int"
+              ]
+            },
+            "arg": "10",
+            "out": {
+              "value": "1024"
+            }
           }
         ]
       }
@@ -215,7 +244,7 @@
       "narration": "A symbol works the same way, once quoted. Minus takes ten, and waits for the right side. That is partial application. Given three, it gives seven.",
       "lines": [],
       "slide": {
-        "type": "flow",
+        "type": "curry",
         "steps": [
           1,
           2,
@@ -225,18 +254,45 @@
         "items": [
           {
             "text": "minus",
-            "xtl": "'-",
-            "sub": "a symbol, quoted"
+            "box": {
+              "fn": "'-",
+              "slots": [
+                "Int",
+                "Int"
+              ]
+            },
+            "type": "Int -> Int -> Int"
           },
           {
-            "text": "takes ten",
-            "xtl": "('-)_ 10",
-            "sub": "Int -> Int, waiting"
+            "text": "takes 10",
+            "box": {
+              "fn": "'-",
+              "slots": [
+                "Int",
+                "Int"
+              ]
+            },
+            "arg": "10",
+            "out": {
+              "fn": "('-)_ 10",
+              "slots": [
+                "Int"
+              ],
+              "type": "Int -> Int"
+            }
           },
           {
-            "text": "takes three",
-            "xtl": "(('-)_ 10)_ 3",
-            "sub": "7"
+            "text": "takes 3",
+            "box": {
+              "fn": "('-)_ 10",
+              "slots": [
+                "Int"
+              ]
+            },
+            "arg": "3",
+            "out": {
+              "value": "7"
+            }
           }
         ]
       }
@@ -419,33 +475,81 @@
     },
     {
       "id": "compose-flow",
-      "seconds": 24,
+      "seconds": 26,
       "heading": "Compose, one argument at a time",
-      "narration": "Compose takes three arguments, one at a time. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
+      "narration": "Compose has three sockets. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
       "lines": [],
       "slide": {
-        "type": "flow",
+        "type": "curry",
         "steps": [
-          0,
           1,
           2,
-          3
+          3,
+          4
         ],
         "items": [
           {
+            "text": "compose",
+            "box": {
+              "fn": "c_ompose",
+              "slots": [
+                "a -> b",
+                "b -> c",
+                "a"
+              ]
+            },
+            "type": "(Any a, Any b, Any c) => (a -> b) -> (b -> c) -> a -> c"
+          },
+          {
             "text": "takes abs",
-            "xtl": "'a_bs c_ompose",
-            "sub": "Any a => (Int -> a) -> Int -> a"
+            "box": {
+              "fn": "c_ompose",
+              "slots": [
+                "a -> b",
+                "b -> c",
+                "a"
+              ]
+            },
+            "arg": "'a_bs",
+            "out": {
+              "fn": "'a_bs c_ompose",
+              "slots": [
+                "Int -> a",
+                "Int"
+              ],
+              "type": "Any a => (Int -> a) -> Int -> a"
+            }
           },
           {
             "text": "takes neg",
-            "xtl": "'n_eg 'a_bs c_ompose",
-            "sub": "Int -> Int"
+            "box": {
+              "fn": "'a_bs c_ompose",
+              "slots": [
+                "Int -> a",
+                "Int"
+              ]
+            },
+            "arg": "'n_eg",
+            "out": {
+              "fn": "'n_eg 'a_bs c_ompose",
+              "slots": [
+                "Int"
+              ],
+              "type": "Int -> Int"
+            }
           },
           {
             "text": "takes -5",
-            "xtl": "'n_eg 'a_bs c_ompose -5",
-            "sub": "-5"
+            "box": {
+              "fn": "'n_eg 'a_bs c_ompose",
+              "slots": [
+                "Int"
+              ]
+            },
+            "arg": "-5",
+            "out": {
+              "value": "-5"
+            }
           }
         ]
       }
