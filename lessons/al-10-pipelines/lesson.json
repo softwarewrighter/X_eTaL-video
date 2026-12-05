@@ -1,0 +1,851 @@
+{
+  "slug": "al-10-pipelines",
+  "kind": "story",
+  "title": "Pipelines and function composition",
+  "summary": "Array languages, episode 10: pipelines and function composition in X_eTaL. A line runs right to left as a pipeline; compose joins two functions; trains do it in brackets: atops, chained atops, forks, forks between two values, hooks with identity, left and right. The explorer draws a fork as a tree, and expand shows the lambda a composition macro writes.",
+  "order": 109,
+  "fps": 30,
+  "brand": "Array Languages: episode 10",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/soldiers-reel.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Pipelines and composition",
+      "lines": [
+        "Joining functions together"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 14,
+      "heading": "Last time",
+      "narration": "Last time, functions were values. We passed them, stored them, and returned them. Today, we join them together.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "functions as values"
+          },
+          {
+            "text": "Passed, stored, returned"
+          },
+          {
+            "text": "Today",
+            "sub": "joining functions"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pipeline",
+      "seconds": 22,
+      "heading": "A line is a pipeline",
+      "narration": "A line of array code is already a pipeline. It runs from right to left. Here, the list times itself squares every item. Then plus reduce sums them. The sum of squares is fifty two.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "v := 3 1 4 1 5"
+          },
+          {
+            "xtl": "'+ r_/ v * v"
+          },
+          {
+            "box": "52",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "named-steps",
+      "seconds": 16,
+      "heading": "Naming the steps",
+      "narration": "The same pipeline, with a name for each step. Each step gets its own line. Both give the same answer.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "v := 3 1 4 1 5"
+          },
+          {
+            "xtl": "sq := v * v"
+          },
+          {
+            "xtl": "'+ r_/ sq"
+          },
+          {
+            "box": "52",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "as-function",
+      "seconds": 16,
+      "heading": "A pipeline as a function",
+      "narration": "Put the pipeline in a lambda, and name it. Now it is a function, ready for any list.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:s_umSq := { '+ r_/ _r * _r }"
+          },
+          {
+            "xtl": "u:s_umSq 3 1 4 1 5"
+          },
+          {
+            "box": "52",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-1",
+      "seconds": 5,
+      "heading": "Composition",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Compose"
+          },
+          {
+            "text": "Atop trains"
+          },
+          {
+            "text": "Trains inside trains"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compose",
+      "seconds": 22,
+      "heading": "Compose",
+      "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Reverse first, then first. That gives the last item.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'n_eg 'a_bs c_ompose -5"
+          },
+          {
+            "box": "-5",
+            "label": ""
+          },
+          {
+            "xtl": "'f_irst 'r_ev c_ompose 1 2 3"
+          },
+          {
+            "box": "3",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "atop",
+      "seconds": 22,
+      "heading": "An atop train",
+      "narration": "In square brackets, functions make a train. Two of them make an atop. The right one applies first, then the left one, on top. It is compose, written shorter.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[n_eg a_bs] -5 7"
+          },
+          {
+            "box": "┌→────┐\n│-5 -7│\n└~────┘",
+            "label": ""
+          },
+          {
+            "xtl": "[f_irst r_ev] 1 2 3"
+          },
+          {
+            "box": "3",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "named-train",
+      "seconds": 18,
+      "heading": "A train is a function",
+      "narration": "A train is a function. Bind it to a name, and call it. Or quote it, and pass it to each.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:l_ast := [f_irst r_ev]"
+          },
+          {
+            "xtl": "u:l_ast 1 2 3"
+          },
+          {
+            "box": "3",
+            "label": ""
+          },
+          {
+            "xtl": "'[n_eg a_bs] e_ach -1 2 -3"
+          },
+          {
+            "box": "┌→───────┐\n│-1 -2 -3│\n└~───────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nested",
+      "seconds": 18,
+      "heading": "Trains inside trains",
+      "narration": "For three steps, put a train inside a train. Reverse, then absolute value, then negate.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[[n_eg a_bs] r_ev] 1 -2 3"
+          },
+          {
+            "box": "┌→───────┐\n│-3 -2 -1│\n└~───────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-2",
+      "seconds": 5,
+      "heading": "Forks",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Three functions"
+          },
+          {
+            "text": "Between two values"
+          },
+          {
+            "text": "Hooks",
+            "sub": "identity, left and right"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fork",
+      "seconds": 26,
+      "heading": "A fork",
+      "narration": "Three functions make a fork. The outer two each apply to the argument. The middle one joins their results. Here, the sum, divided by the tally. That is the mean.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ean := ['+ r_/ / t_ally]"
+          },
+          {
+            "xtl": "u:m_ean 1 2 3 4"
+          },
+          {
+            "box": "2.5",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "spread",
+      "seconds": 16,
+      "heading": "Another fork",
+      "narration": "The largest, minus the smallest. A fork gives the spread.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "['m_ax r_/ - 'm_in r_/] 3 1 4 1 5"
+          },
+          {
+            "box": "4",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dyadic",
+      "seconds": 18,
+      "heading": "A fork between two values",
+      "narration": "Between two values, each outer function takes both of them. Here, the sum, times the difference.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "1 2 [+ * -] 3 4"
+          },
+          {
+            "box": "┌→─────┐\n│-8 -12│\n└~─────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hook",
+      "seconds": 24,
+      "heading": "Identity makes a hook",
+      "narration": "Identity gives back its argument unchanged. On the left of a fork, it keeps the original. Here, a word matched against its reverse. Level is the same both ways. And a list, joined to its reverse.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[i_d m_atch r_ev] \"level\""
+          },
+          {
+            "box": "1",
+            "label": ""
+          },
+          {
+            "xtl": "[i_d c_at r_ev] 1 2 3"
+          },
+          {
+            "box": "┌→──────────┐\n│1 2 3 3 2 1│\n└~──────────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tacks",
+      "seconds": 14,
+      "heading": "Left and right",
+      "narration": "Between two values, left and right each pick one side.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "3 [l_eft - r_ight] 4"
+          },
+          {
+            "box": "-1",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "functions-only",
+      "seconds": 20,
+      "heading": "Functions only",
+      "narration": "A train holds functions only. A number in it is refused. Wrap the comparison in a lambda, and it works.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[2 = r_ange] 3"
+          },
+          {
+            "code": "error[bad-train]: a train holds functions only"
+          },
+          {
+            "xtl": "[{ 2 = _r } r_ange] 3"
+          },
+          {
+            "box": "┌→────┐\n│0 1 0│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-3",
+      "seconds": 5,
+      "heading": "Seeing inside",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "The explorer"
+          },
+          {
+            "text": "Expand"
+          }
+        ]
+      }
+    },
+    {
+      "id": "explore",
+      "seconds": 24,
+      "heading": "The explorer",
+      "narration": "The explorer runs a line, and keeps the value of every part. Its tree draws a fork by its shape. Divide is on top, with sum and tally under it. Episode twelve looks closer.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ean := ['+ r_/ / t_ally]"
+          },
+          {
+            "xtl": "u:m_ean 2 4 9 1"
+          },
+          {
+            "code": "xetal explore mean.xtl",
+            "label": "then Ctrl-T"
+          },
+          {
+            "box": "ᵘm̲ean ←      4.0             Float\n└─ ÷ (fork)  4.0             Float\n   ├─ '+ r̲/  16              Int\n   └─ t̲ally  4               Int\nᵘm̲ean        4.0             Float\n└─ 2 4 9 1   Int 4: 2 4 9 1  Int",
+            "label": "the tree"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "expand",
+      "seconds": 24,
+      "heading": "A macro that composes",
+      "narration": "A macro can compose too. The combinators library has one. It writes the lambda for you, before the program runs. Expand shows the code it wrote.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"c:\" u_se< \"Combinators\""
+          },
+          {
+            "xtl": "u:s_umTo := \"'+ r_/\" c:B_< \"r_ange\""
+          },
+          {
+            "xtl": "u:s_umTo 4"
+          },
+          {
+            "box": "10",
+            "label": ""
+          },
+          {
+            "code": "xetal expand",
+            "label": "expanded"
+          },
+          {
+            "xtl": "u:s_umTo := ({ '+ r_/ r_ange _r })"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "seconds": 20,
+      "heading": "In short",
+      "narration": "To sum up. A line is a pipeline, running right to left. Compose joins two functions. A train does it with brackets. Two make an atop, and three make a fork.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "A line is a pipeline",
+            "sub": "right to left"
+          },
+          {
+            "text": "Compose",
+            "sub": "two functions into one"
+          },
+          {
+            "text": "Atop",
+            "sub": "two functions in brackets"
+          },
+          {
+            "text": "Fork",
+            "sub": "three, the middle joins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 12,
+      "heading": "Next time: check it",
+      "narration": "Next time, checking a program. Types, and lints.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Episode 11",
+            "sub": "check it"
+          },
+          {
+            "text": "Types and lints"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-type",
+      "seconds": 8,
+      "atLeast": 6,
+      "heading": "Its type",
+      "narration": "The type of the mean, inferred.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal type mean.xtl"
+          },
+          {
+            "code": "u:m_ean : Int -> Float"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-lint",
+      "seconds": 8,
+      "atLeast": 6,
+      "heading": "A lint",
+      "narration": "And a lint, with a simpler way to write it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ x -> n_eg x } e_ach 1 2 3"
+          },
+          {
+            "code": "xetal lint lam.xtl"
+          },
+          {
+            "code": "warning[redundant-lambda]"
+          },
+          {
+            "code": "this lambda only passes its arguments to `n_eg`"
+          },
+          {
+            "code": "write `'n_eg`"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 14,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, write a fork of your own. Then write it again, as a lambda. The links are in the description.",
+      "lines": [
+        "write a fork of your own",
+        "then write it as a lambda",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

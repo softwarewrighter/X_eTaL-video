@@ -1,0 +1,99 @@
+// lessons/al-10-pipelines/lesson.json from this file: node lessons/al-10-pipelines/lesson.mjs (from the repository root).
+// Episode 10, Pipelines and function composition (research2 Video 11): a line already runs right to left as a pipeline;
+// naming its steps; a pipeline in a lambda; c_ompose; trains (atop, chained atops, fork, a fork between two values,
+// i_d for a hook, l_eft and r_ight); a train holds functions only (a value is error[bad-train]: wrap it in a lambda);
+// the explorer's tree of a fork (xetal explore --screen) and xetal expand of the Combinators composition macro c:B_<.
+// Episode 09 previewed it (c_ompose, an atop, the mean fork). Ends with a preview of episode 11, Check it (types and
+// lints), shown and named, not explained. Every X_eTaL line is drawn ({ xtl }); every result is what the pinned
+// bin/xetal --box prints (X_eTaL dec771ee), never typed.
+import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { execFileSync, spawnSync } from "node:child_process";
+import { tmpdir } from "node:os";
+const dir = mkdtempSync(tmpdir() + "/al10-");
+const xetal = (args) => execFileSync(process.cwd() + "/bin/xetal", args, { cwd: dir, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+const run = (expr) => {
+  writeFileSync(dir + "/b.xtl", expr + "\n");
+  try { return { ok: true, text: xetal(["--box", "run", "b.xtl"]).replace(/\n+$/, "") }; }
+  catch (e) { return { ok: false, text: String(e.stderr).split("\n")[0] }; }
+};
+const out = (expr) => { const r = run(expr); if (!r.ok) throw new Error(`${expr}: ${r.text}`); return r.text; };
+// an error the program must give, its first line as the pinned xetal prints it (the long help after a colon or semicolon dropped)
+const err = (expr, label) => { const r = run(expr); if (r.ok) throw new Error(`${expr}: expected an error, got ${r.text}`); return { code: r.text.replace(/^(error\[[a-z-]+\]: .*?)(: |; | \().*$/, "$1"), ...(label ? { label } : {}) }; };
+const l = JSON.parse(readFileSync("lessons/al-02-loops/lesson.json", "utf8"));
+const S = (id) => l.scenes.find((s) => s.id === id);
+const x = (s, label) => ({ xtl: s, ...(label ? { label } : {}) }), o = (s, label) => ({ code: s, ...(label ? { label } : {}) });
+const r = (expr) => ({ box: out(expr), label: "" });                // a result, as the pinned xetal prints it
+// several results side by side, each centered on the tallest
+const rr = (...exprs) => {
+  const cols = exprs.map((e) => out(e).split("\n")), tall = Math.max(...cols.map((c) => c.length));
+  const pad = (c) => { const w = Math.max(...c.map((t) => [...t].length)), top = Math.floor((tall - c.length) / 2); return Array.from({ length: tall }, (_, i) => { const t = c[i - top] ?? ""; return t + " ".repeat(w - [...t].length); }); };
+  const p = cols.map(pad);
+  return { box: Array.from({ length: tall }, (_, i) => p.map((c) => c[i]).join("    ").replace(/\s+$/, "")).join("\n"), label: "" };
+};
+const panel = (lines, focus) => ({ type: "code", lines, focus });
+const X_ = "{X_eTaL|@xtl}";
+const v = "v := 3 1 4 1 5", mean = "u:m_ean := ['+ r_/ / t_ally]", last = "u:l_ast := [f_irst r_ev]";
+const sumSq = "u:s_umSq := { '+ r_/ _r * _r }";
+
+// the explorer's tree of the mean fork: xetal explore --screen, the Tree pane's rows (its frame dropped)
+writeFileSync(dir + "/mean.xtl", `${mean}\nu:m_ean 2 4 9 1\n`);
+const screen = xetal(["explore", "mean.xtl", "--screen", "--size", "100x34", "--keys", "<Down><End><C-t>"]).split("\n");
+const treeTop = screen.findIndex((s) => s.includes("Tree (Ctrl-T"));
+if (treeTop < 0) throw new Error("explore: no tree pane");
+const row = [...screen[treeTop]], col = row.findIndex((c, i) => c === "┌" && row[i + 2] === "T");   // in characters: the panes hold combining marks
+const tree = screen.slice(treeTop + 1).map((s) => [...s].slice(col).join("")).filter((s) => s.startsWith("│")).map((s) => s.slice(1).replace(/│\s*$/, "").replace(/\s+$/, "")).filter((s) => s.length);
+if (!tree.some((s) => s.includes("(fork)"))) throw new Error("explore: no fork in the tree: " + tree.join("\n"));
+
+// xetal expand of the Combinators composition macro (its own ## example)
+const useC = `"c:" u_se< "Combinators"`, bird = `u:s_umTo := "'+ r_/" c:B_< "r_ange"`;
+writeFileSync(dir + "/bird.xtl", `${useC}\n${bird}\nu:s_umTo 4\n`);
+const expanded = xetal(["expand", "bird.xtl"]).split("\n").find((s) => s.startsWith("u:s_umTo :="));
+if (!expanded) throw new Error("expand: no u:s_umTo line");
+
+// the preview of episode 11: xetal type and xetal lint, as they print
+const typed = xetal(["type", "mean.xtl"]).split("\n").find((s) => s.startsWith("u:m_ean"));
+writeFileSync(dir + "/lam.xtl", "'{ x -> n_eg x } e_ach 1 2 3\n");
+const finding = spawnSync(process.cwd() + "/bin/xetal", ["lint", "lam.xtl"], { cwd: dir, encoding: "utf8" }).stderr.split("\n")[0].replace(/ at lam\.xtl.*$/, "");
+if (!finding.startsWith("warning[redundant-lambda]")) throw new Error("lint: " + finding);
+
+const scenes = [
+  { id: "title", seconds: 8, heading: "Pipelines and composition", lines: ["Joining functions together"] },
+  { id: "recap", seconds: 14, heading: "Last time", narration: "Last time, functions were values. We passed them, stored them, and returned them. Today, we join them together.", lines: [], slide: { type: "points", steps: [0, 1, 2], items: [{ text: "Last time", sub: "functions as values" }, { text: "Passed, stored, returned" }, { text: "Today", sub: "joining functions" }] } },
+  // research2 Video 11: a line of array code is a pipeline, read right to left
+  { id: "pipeline", seconds: 22, heading: "A line is a pipeline", narration: "A line of array code is already a pipeline. It runs from right to left. Here, the list times itself squares every item. Then plus reduce sums them. The sum of squares is fifty two.", lines: [], panel: panel([x(v), x("'+ r_/ v * v"), r(`${v}\n'+ r_/ v * v`)], [[0], [0, 1], [0, 1], [0, 1, 2]]) },
+  { id: "named-steps", seconds: 16, heading: "Naming the steps", narration: "The same pipeline, with a name for each step. Each step gets its own line. Both give the same answer.", lines: [], panel: panel([x(v), x("sq := v * v"), x("'+ r_/ sq"), r(`${v}\nsq := v * v\n'+ r_/ sq`)], [[0], [0, 1], [0, 1, 2, 3]]) },
+  { id: "as-function", seconds: 16, heading: "A pipeline as a function", narration: "Put the pipeline in a lambda, and name it. Now it is a function, ready for any list.", lines: [], panel: panel([x(sumSq), x("u:s_umSq 3 1 4 1 5"), r(`${sumSq}\nu:s_umSq 3 1 4 1 5`)], [[0], [0, 1, 2]]) },
+  { id: "break-1", seconds: 5, heading: "Composition", lines: [], slide: { type: "points", items: [{ text: "Compose" }, { text: "Atop trains" }, { text: "Trains inside trains" }] } },
+  // reference.md c_ompose: 'f 'g c_ompose x is f applied to g applied to x
+  { id: "compose", seconds: 22, heading: "Compose", narration: "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Reverse first, then first. That gives the last item.", lines: [], panel: panel([x("'n_eg 'a_bs c_ompose -5"), r("'n_eg 'a_bs c_ompose -5"), x("'f_irst 'r_ev c_ompose 1 2 3"), r("'f_irst 'r_ev c_ompose 1 2 3")], [[0, 1], [0, 1], [2, 3], [2, 3]]) },
+  // reference.md: the atop train [f g] x is the same as 'f 'g c_ompose x
+  { id: "atop", seconds: 22, heading: "An atop train", narration: "In square brackets, functions make a train. Two of them make an atop. The right one applies first, then the left one, on top. It is compose, written shorter.", lines: [], panel: panel([x("[n_eg a_bs] -5 7"), r("[n_eg a_bs] -5 7"), x("[f_irst r_ev] 1 2 3"), r("[f_irst r_ev] 1 2 3")], [[0, 1], [0, 1], [2, 3], [0, 1, 2, 3]]) },
+  { id: "named-train", seconds: 18, heading: "A train is a function", narration: "A train is a function. Bind it to a name, and call it. Or quote it, and pass it to each.", lines: [], panel: panel([x(last), x("u:l_ast 1 2 3"), r(`${last}\nu:l_ast 1 2 3`), x("'[n_eg a_bs] e_ach -1 2 -3"), r("'[n_eg a_bs] e_ach -1 2 -3")], [[0, 1, 2], [3, 4]]) },
+  { id: "nested", seconds: 18, heading: "Trains inside trains", narration: "For three steps, put a train inside a train. Reverse, then absolute value, then negate.", lines: [], panel: panel([x("[[n_eg a_bs] r_ev] 1 -2 3"), r("[[n_eg a_bs] r_ev] 1 -2 3")], [[0], [0, 1]]) },
+  { id: "break-2", seconds: 5, heading: "Forks", lines: [], slide: { type: "points", items: [{ text: "Three functions" }, { text: "Between two values" }, { text: "Hooks", sub: "identity, left and right" }] } },
+  // learn-xetal: u:m_ean := ['+ r_/ / t_ally], (sum x) / (tally x); APL (+/ div tally)
+  { id: "fork", seconds: 26, heading: "A fork", narration: "Three functions make a fork. The outer two each apply to the argument. The middle one joins their results. Here, the sum, divided by the tally. That is the mean.", lines: [], panel: panel([x(mean), x("u:m_ean 1 2 3 4"), r(`${mean}\nu:m_ean 1 2 3 4`)], [[0], [0], [0], [0, 1, 2]]) },
+  { id: "spread", seconds: 16, heading: "Another fork", narration: "The largest, minus the smallest. A fork gives the spread.", lines: [], panel: panel([x("['m_ax r_/ - 'm_in r_/] 3 1 4 1 5"), r("['m_ax r_/ - 'm_in r_/] 3 1 4 1 5")], [[0], [0, 1]]) },
+  { id: "dyadic", seconds: 18, heading: "A fork between two values", narration: "Between two values, each outer function takes both of them. Here, the sum, times the difference.", lines: [], panel: panel([x("1 2 [+ * -] 3 4"), r("1 2 [+ * -] 3 4")], [[0], [0, 1]]) },
+  // reference.md i_d: [i_d F G] x is x F (G x), a hook; l_eft and r_ight pick an argument for each side
+  { id: "hook", seconds: 24, heading: "Identity makes a hook", narration: "Identity gives back its argument unchanged. On the left of a fork, it keeps the original. Here, a word matched against its reverse. Level is the same both ways. And a list, joined to its reverse.", lines: [], panel: panel([x("[i_d m_atch r_ev] \"level\""), r("[i_d m_atch r_ev] \"level\""), x("[i_d c_at r_ev] 1 2 3"), r("[i_d c_at r_ev] 1 2 3")], [[0], [0, 1], [2, 3]]) },
+  { id: "tacks", seconds: 14, heading: "Left and right", narration: "Between two values, left and right each pick one side.", lines: [], panel: panel([x("3 [l_eft - r_ight] 4"), r("3 [l_eft - r_ight] 4")], [[0, 1]]) },
+  // a value in a train is error[bad-train] at dec771ee (a constant in a fork is proposed, X_eTaL step 201); a lambda works
+  { id: "functions-only", seconds: 20, heading: "Functions only", narration: "A train holds functions only. A number in it is refused. Wrap the comparison in a lambda, and it works.", lines: [], panel: panel([x("[2 = r_ange] 3"), err("[2 = r_ange] 3"), x("[{ 2 = _r } r_ange] 3"), r("[{ 2 = _r } r_ange] 3")], [[0, 1], [0, 1], [2, 3]]) },
+  { id: "break-3", seconds: 5, heading: "Seeing inside", lines: [], slide: { type: "points", items: [{ text: "The explorer" }, { text: "Expand" }] } },
+  // docs/exploring.md: the tree draws a train by its shape, a fork's middle function above the two outer ones
+  { id: "explore", seconds: 24, heading: "The explorer", narration: `The explorer runs a line, and keeps the value of every part. Its tree draws a fork by its shape. Divide is on top, with sum and tally under it. Episode twelve looks closer.`, lines: [], panel: panel([x(mean), x("u:m_ean 2 4 9 1"), o("xetal explore mean.xtl", "then Ctrl-T"), { box: tree.join("\n"), label: "the tree" }], [[0, 1, 2], [3], [3], [3]]) },
+  // lib/Combinators.xtlm m:B_< (its own ## example): the Bluebird, written in place as a lambda
+  { id: "expand", seconds: 24, heading: "A macro that composes", narration: `A macro can compose too. The combinators library has one. It writes the lambda for you, before the program runs. Expand shows the code it wrote.`, lines: [], panel: panel([x(useC), x(bird), x("u:s_umTo 4"), r(`${useC}\n${bird}\nu:s_umTo 4`), o("xetal expand", "expanded"), x(expanded)], [[0, 1, 2, 3], [0, 1, 2, 3], [4, 5], [4, 5]]) },
+  { id: "summary", seconds: 20, heading: "In short", narration: "To sum up. A line is a pipeline, running right to left. Compose joins two functions. A train does it with brackets. Two make an atop, and three make a fork.", lines: [], slide: { type: "points", steps: [0, 1, 2, 3, 4], items: [{ text: "A line is a pipeline", sub: "right to left" }, { text: "Compose", sub: "two functions into one" }, { text: "Atop", sub: "two functions in brackets" }, { text: "Fork", sub: "three, the middle joins" }] } },
+  { id: "next", seconds: 12, heading: "Next time: check it", narration: "Next time, checking a program. Types, and lints.", lines: [], slide: { type: "points", steps: [0, 1], items: [{ text: "Episode 11", sub: "check it" }, { text: "Types and lints" }] } },
+  // the preview of episode 11: shown and named, not explained; each printed by the pinned xetal
+  { id: "next-type", seconds: 8, atLeast: 6, heading: "Its type", narration: "The type of the mean, inferred.", lines: [], panel: panel([o("xetal type mean.xtl"), o(typed)], [[0, 1]]) },
+  { id: "next-lint", seconds: 8, atLeast: 6, heading: "A lint", narration: "And a lint, with a simpler way to write it.", lines: [], panel: panel([x("'{ x -> n_eg x } e_ach 1 2 3"), o("xetal lint lam.xtl"), o(finding.replace(/: .*$/, "")), ...finding.replace(/^[^:]*: /, "").split(": ").map((t) => o(t))], [[0, 1, 2, 3, 4]]) },
+  { id: "exercise", seconds: 14, heading: "Before the next episode", narration: "Before the next episode, write a fork of your own. Then write it again, as a lambda. The links are in the description.", lines: ["write a fork of your own", "then write it as a lambda", "links in the description"] },
+  S("cta"), S("close"),
+];
+const { scenes: _, youtube, poster, ...h } = l;
+h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/soldiers-reel.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
+const lesson = { ...h, slug: "al-10-pipelines", title: "Pipelines and function composition", summary: "Array languages, episode 10: pipelines and function composition in X_eTaL. A line runs right to left as a pipeline; compose joins two functions; trains do it in brackets: atops, chained atops, forks, forks between two values, hooks with identity, left and right. The explorer draws a fork as a tree, and expand shows the lambda a composition macro writes.", order: 109, brand: "Array Languages: episode 10", scenes };
+writeFileSync("lessons/al-10-pipelines/lesson.json", JSON.stringify(lesson, null, 2) + "\n");

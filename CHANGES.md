@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-05
 
+- `lesson` al-10-pipelines: episode 10 draft, Pipelines and function composition (28 scenes): a line as a pipeline, compose, atop trains, forks, hooks, a train holds functions only, the explorer tree of a fork, xetal expand of the composition macro; a preview of episode 11 (types and lints).
 - `build` X_eTaL pin 095b39d8 -> dec771ee (explore, []ARGS, .xtln, file encodings, a ! lambda never generalized and a ! function generalized again); the gate, every baseline and all 24 lessons pass unchanged; saga steps 017 (pin) and 018 (al-10-script) added.
 
 ## 2026-12-04
