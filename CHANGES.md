@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-04
 
+- `lesson` al-09-functions published: https://youtu.be/YuRpdA3Vl_I; its card on the site; the series plan marks episode 9 published and 10 next.
 - `lesson` al-09-functions ready to upload: title, description with 20 chapters, out/al-09-functions-youtube/ (5:23, 83 captions).
 - `lesson` al-09-functions narrated and rendered (5:23 of narration, 20 words spell-tested first; the lone letter f reworded away).
 - `lesson` al-09-functions: a variable holding a function and applying it (the author): f := 'r_ev, f 1 2 3 refused (adjacent values), (f)_ 1 2 3 applies it, (r_ev)_ is the long way round, a variable passed with no quote ('g is bad-quote). `feat` Remotion underlines an applied group's parentheses (.c-applied, as X_eTaL's pages do). `docs` ask: a lint for (r_ev)_ x.

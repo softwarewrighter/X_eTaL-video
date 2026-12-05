@@ -73,5 +73,5 @@ const scenes = [
 ];
 const { scenes: _, youtube, poster, ...h } = l;
 h.music = { file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/ode-arcade.wav", intro: { seconds: 5, fadeOut: 0.5 }, outro: { seconds: 5, fadeIn: 0.5 }, slides: { volume: 0.3, fade: 0.4, starts: [5, 10, 15] } };
-const lesson = { ...h, slug: "al-09-functions", title: "Functions as values", summary: "Array languages, episode 9: functions as values in X_eTaL. Call a function or pass it with a quote, bind it to a name, give one reduce many functions, scan, each, power, table and inner, write functions that take and return functions, and see why every function takes one argument: currying and partial application.", order: 108, brand: "Array Languages: episode 9", scenes };
+const lesson = { ...h, slug: "al-09-functions", title: "Functions as values", summary: "Array languages, episode 9: functions as values in X_eTaL. Call a function or pass it with a quote, bind it to a name, give one reduce many functions, scan, each, power, table and inner, write functions that take and return functions, and see why every function takes one argument: currying and partial application.", order: 108, poster: 1500, youtube: "YuRpdA3Vl_I", brand: "Array Languages: episode 9", scenes };
 writeFileSync("lessons/al-09-functions/lesson.json", JSON.stringify(lesson, null, 2) + "\n");

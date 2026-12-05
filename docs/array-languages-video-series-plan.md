@@ -46,8 +46,8 @@ the shorts) stay as they are.
 | 06 | APL, J, K, BQN and X_eTaL (moved up, the author, 2026-11-26) | 6.6 min | published 2026-11-27: https://youtu.be/q1LR7SaIg2g |
 | 07 | Reading and writing X_eTaL | 7.4 min | published 2026-11-29: https://youtu.be/Ffj80qgA6WI |
 | 08 | Bindings, values and immutability | 6.5 min | published 2026-12-03: https://youtu.be/niLIxzX04SM |
-| 09 | Functions as values (previewed in 08) | 8 to 11 min | next |
-| 10 | Pipelines and function composition: c_ompose, trains (fork, atop, hook), the explorer's tree view of a train, `xetal expand` of a pipeline macro | 11 min | planned; explore needs a repin |
+| 09 | Functions as values (previewed in 08) | 5.4 min | published 2026-12-04: https://youtu.be/YuRpdA3Vl_I |
+| 10 | Pipelines and function composition: c_ompose, trains (fork, atop, hook), the explorer's tree view of a train, `xetal expand` of a pipeline macro | 11 min | next; explore needs a repin |
 | 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 8 min | planned |
 | 12 | Read and understand it: `render`, `--box`, `fmt` (the canonical grouping), `expand`, `explore`, `debug` with Step Back (new, the author, 2026-12-04) | 10 min | planned; explore needs a repin |
 | 13 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
