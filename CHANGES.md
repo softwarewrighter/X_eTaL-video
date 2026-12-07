@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-07
 
+- `docs` xetal-asks.md: a new section, At the next pin move, with X_eTaL's breaking change to the Combinators birds (step 270: Smullyan's order at the use site) and the one line it changes here, al-10-pipelines' psi scene, written for the new order and checked at X_eTaL 777a1e71.
 - `plan` a new episode 12, Eager by default, lazy on request, and macros that say it (the author, from the blog draft Rabbit-hole #10), after episode 11, whose preview it becomes; episodes 12 to 17 become 13 to 18; stale repin notes cleared (dec771ee has explore, []ARGS, .xtln); saga steps al-11-script and al-12-script.
 - `lesson` al-10-pipelines published (https://youtu.be/K4utz6nCSI0): its YouTube id and poster (the fork, frame 7350); the series plan marks episode 10 published and 11 next.
 - `lesson` al-10-pipelines: the compose slide draws each socket where its argument is written (two functions on the left, the nearer first; the value on the right), the narration says so, and the compose scene shows the two functions swapped; the left-and-right scene adds the swapped tacks and the two lambdas; narrated and rendered (7:42); title and description with chapters for YouTube. Remotion: a curry box takes `left`, how many sockets are written on its left.
