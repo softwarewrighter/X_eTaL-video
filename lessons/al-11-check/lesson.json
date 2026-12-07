@@ -1,0 +1,944 @@
+{
+  "slug": "al-11-check",
+  "kind": "story",
+  "title": "Check it: types and lints",
+  "summary": "Array languages, episode 11: checking an X_eTaL program before it runs. xetal type infers every type, and a type names the item, not the shape; a type error stops the program before anything runs, with its place, what was expected and found, and a hint; shapes are checked when it runs, and a lint finds a sure mismatch first. xetal lint: thirty-five lints in six groups, each explained, many fixed for you, a level for each, and a comment that allows one where it is meant.",
+  "order": 110,
+  "fps": 30,
+  "brand": "Array Languages: episode 11",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/game-music/puzzle-A.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Check it",
+      "lines": [
+        "Types and lints, before it runs"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9.5,
+      "heading": "Last time",
+      "narration": "Last time, we joined functions together. Pipelines, compose, and trains. Today, we check a program, before it runs.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "pipelines, compose, trains"
+          },
+          {
+            "text": "Joined functions together"
+          },
+          {
+            "text": "Today",
+            "sub": "check it, before it runs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-types",
+      "seconds": 5,
+      "heading": "Types",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Types, inferred",
+            "sub": "xetal type"
+          },
+          {
+            "text": "A type error",
+            "sub": "before it runs"
+          },
+          {
+            "text": "Shapes",
+            "sub": "when it runs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "seconds": 14.5,
+      "heading": "Types, inferred",
+      "narration": "{X_eTaL|@xtl} has static types, but you never write one. Type works out the type of every function, from how it is used. The mean takes integers, and gives a float, because dividing does.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ean := ['+ r_/ / t_ally]"
+          },
+          {
+            "xtl": "u:d_ouble := { _r * 2 }"
+          },
+          {
+            "xtl": "u:l_ast := [f_irst r_ev]"
+          },
+          {
+            "code": "xetal type t.xtl"
+          },
+          {
+            "code": "u:m_ean : Int -> Float"
+          },
+          {
+            "code": "u:d_ouble : Num a => a -> a"
+          },
+          {
+            "code": "u:l_ast : a -> a"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "type-vars",
+      "seconds": 18.5,
+      "heading": "A type variable",
+      "narration": "The letter a is a type variable. It stands for any type, so one function works on many. The rule before the double arrow says a must be a number. So double takes an integer, or a float. Last has no such rule. It takes numbers, or text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "u:d_ouble : Num a => a -> a"
+          },
+          {
+            "xtl": "u:d_ouble 3"
+          },
+          {
+            "xtl": "u:d_ouble 1.5"
+          },
+          {
+            "box": "6    3.0",
+            "label": ""
+          },
+          {
+            "code": "u:l_ast : a -> a"
+          },
+          {
+            "xtl": "u:l_ast 3 1 4"
+          },
+          {
+            "xtl": "u:l_ast \"hello\""
+          },
+          {
+            "box": "4    o",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "type-shape",
+      "seconds": 8.6,
+      "heading": "A type names the item",
+      "narration": "A type names the kind of item, not the shape. A list of numbers, and one number, are both integers.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "v := 3 1 4 1 5"
+          },
+          {
+            "code": "v : Int"
+          },
+          {
+            "xtl": "n := 7"
+          },
+          {
+            "code": "n : Int"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "type-error",
+      "seconds": 6.2,
+      "heading": "A type error, before it runs",
+      "narration": "But give half some text, and the program is refused. Start is never printed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:h_alf := { _r / 2 }"
+          },
+          {
+            "xtl": "p_rint! \"start\""
+          },
+          {
+            "xtl": "u:h_alf \"ten\""
+          },
+          {
+            "code": "xetal run half.xtl"
+          },
+          {
+            "code": "error[type-mismatch]: expected a number, found Char"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "read-error",
+      "seconds": 8.6,
+      "heading": "Reading the error",
+      "narration": "The error says where, what was expected, and what was found. And a hint says what to write instead.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal run half.xtl"
+          },
+          {
+            "box": "error[type-mismatch]: expected a number, found\n    Char\n --> half.xtl:3:1\n  |\n3 | u:h_alf \"ten\"\n  | ^^^^^^^^^^^^^\n  |         ----- a string: a vector of Char\n  = help: a string is text, not a number: write a\n      number without quotes",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "type-quote",
+      "seconds": 10.3,
+      "heading": "A missing quote",
+      "narration": "Forget the quote on a function, and each gets a number, where it wants a function. The note shows the type of each. The hint asks the right question.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:d_ouble := { _r * 2 }"
+          },
+          {
+            "xtl": "u:d_ouble e_ach 1 2 3"
+          },
+          {
+            "code": "xetal run quote.xtl"
+          },
+          {
+            "box": "error[type-mismatch]: expected a -> b, found a\n    number\n --> quote.xtl:2:11\n  |\n2 | u:d_ouble e_ach 1 2 3\n  |           ^^^^^^^^^^^\n  = note: `e_ach` has type (a -> b) -> a -> b\n  = help: a value is applied as if it were a\n      function: is there an argument too many, or\n      a function passed without its quote?",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shape-run",
+      "seconds": 7.5,
+      "heading": "Shapes, when it runs",
+      "narration": "Shapes are not in the type. So two numbers plus three numbers passes the type check. It fails when it runs.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "1 2 + 1 2 3"
+          },
+          {
+            "code": "xetal type"
+          },
+          {
+            "code": "Int"
+          },
+          {
+            "code": "xetal run"
+          },
+          {
+            "code": "error[shape-mismatch]: shapes differ: 2 and 3"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-lints",
+      "seconds": 5,
+      "heading": "Lints",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Code that works",
+            "sub": "but could be better"
+          },
+          {
+            "text": "Explain",
+            "sub": "why"
+          },
+          {
+            "text": "Fix",
+            "sub": "rewrite it for you"
+          },
+          {
+            "text": "Allow",
+            "sub": "where it is meant"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lint-groups",
+      "seconds": 17,
+      "heading": "Thirty-five checks, six groups",
+      "narration": "A type error stops a program. A lint does not. It finds code that works, but could be better. There are thirty five checks, in six groups. Correctness, suspicious, style, complexity, pedantic, and deprecated.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          0,
+          6
+        ],
+        "items": [
+          {
+            "text": "Correctness",
+            "sub": "5 lints"
+          },
+          {
+            "text": "Suspicious",
+            "sub": "10 lints"
+          },
+          {
+            "text": "Style",
+            "sub": "7 lints"
+          },
+          {
+            "text": "Complexity",
+            "sub": "1 lint"
+          },
+          {
+            "text": "Pedantic",
+            "sub": "11 lints"
+          },
+          {
+            "text": "Deprecated",
+            "sub": "1 lint"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lint-shape",
+      "seconds": 6.5,
+      "heading": "A shape, found first",
+      "narration": "One lint follows shapes. It finds the same mistake, before the program runs.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "1 2 + 1 2 3"
+          },
+          {
+            "code": "xetal lint shape.xtl"
+          },
+          {
+            "code": "warning[shape-mismatch]"
+          },
+          {
+            "box": "these shapes differ: 2 and 3, so this fails at run\n    time (item by item, only a single value\n    extends)",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lint-unused",
+      "seconds": 6.8,
+      "heading": "Never used",
+      "narration": "This parameter is never used. Lint says so, and how to mark one on purpose.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:f_irstOf := { x y -> x }"
+          },
+          {
+            "code": "xetal lint pick.xtl"
+          },
+          {
+            "code": "warning[unused-binding]"
+          },
+          {
+            "box": "parameter `y` is never used; write `_u` for a\n    parameter nothing reads",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lint-bang",
+      "seconds": 8.6,
+      "heading": "An effect, unmarked",
+      "narration": "A function that prints has an effect. Its name should end in a bang, and lint gives the name to use.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:s_ay := { x -> p_rint! x }"
+          },
+          {
+            "code": "xetal lint say.xtl"
+          },
+          {
+            "code": "warning[missing-bang]"
+          },
+          {
+            "box": "function `u:s_ay` calls `p_rint!`, an effect, but\n    its name has no `!`: write `u:s_ay!`",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lint-lambda",
+      "seconds": 6,
+      "heading": "A lambda it does not need",
+      "narration": "This lambda only passes its argument to negate. The quoted name says the same thing.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ x -> n_eg x } e_ach 1 2 3"
+          },
+          {
+            "code": "xetal lint lam.xtl"
+          },
+          {
+            "code": "warning[redundant-lambda]"
+          },
+          {
+            "box": "this lambda only passes its arguments to `n_eg`:\n    write `'n_eg`",
+            "label": ""
+          },
+          {
+            "code": "note: `redundant-lambda` is in group `complexity`; xetal lint --explain redundant-lambda"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "explain",
+      "seconds": 4.8,
+      "heading": "Every lint explains itself",
+      "narration": "Every lint explains itself. What it does, and why.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal lint --explain redundant-lambda"
+          },
+          {
+            "code": "redundant-lambda (complexity, warn by default)"
+          },
+          {
+            "box": "What it does: warns on a lambda whose body only\n    applies a built-in or a named function to its\n    parameters, in order (`{ x -> n_eg x }`, `{ a\n    b -> a + b }`), or returns its one parameter\n    (`{ x -> x }`).",
+            "label": ""
+          },
+          {
+            "box": "Why: the quoted name says the same thing in fewer\n    tokens, and a reader does not have to check\n    what the lambda adds.",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fix",
+      "seconds": 5.4,
+      "heading": "A fix",
+      "narration": "Many can fix the code for you. The lambda becomes the quoted name.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ x -> n_eg x } e_ach 1 2 3"
+          },
+          {
+            "code": "xetal lint --fix lam.xtl"
+          },
+          {
+            "code": "fixed 1 finding(s) in lam.xtl"
+          },
+          {
+            "xtl": "'n_eg e_ach 1 2 3"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "levels",
+      "seconds": 11.3,
+      "heading": "Warn, allow, deny",
+      "narration": "Each lint has a level. Most give a warning. Pedantic ones are allowed, until you ask for them. Deny makes a finding an error, and the command fails.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal lint -D style say.xtl"
+          },
+          {
+            "box": "error[missing-bang]: function `u:s_ay` calls\n    `p_rint!`, an effect, but its name has no `!`:\n    write `u:s_ay!`",
+            "label": ""
+          },
+          {
+            "code": "error[lint-denied]: 1 denied lint finding(s)"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "allow",
+      "seconds": 7.9,
+      "heading": "On purpose",
+      "narration": "Sometimes, the code is written that way on purpose. A note in the code allows one lint, on the line below it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "n! := 0"
+          },
+          {
+            "code": "warning[global-mutable]"
+          },
+          {
+            "xtl": "# lint: allow global-mutable"
+          },
+          {
+            "xtl": "n! := 0"
+          },
+          {
+            "code": "xetal lint g.xtl",
+            "label": "nothing reported"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "seconds": 15,
+      "heading": "In short",
+      "narration": "To sum up. Type works out every type, so you never write one. A type error stops the program before it runs. Shapes are checked when it runs. And lint finds code that could be better, explains it, and often fixes it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Types, inferred",
+            "sub": "xetal type"
+          },
+          {
+            "text": "A type error",
+            "sub": "before it runs"
+          },
+          {
+            "text": "Shapes",
+            "sub": "when it runs"
+          },
+          {
+            "text": "Lints",
+            "sub": "explain, fix, allow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 5.7,
+      "heading": "Next time: eager and lazy",
+      "narration": "Next time, when arguments are worked out. Eager, and lazy.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Episode 12",
+            "sub": "eager by default, lazy on request"
+          },
+          {
+            "text": "And macros that say it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-eager",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "Eager",
+      "narration": "An argument is worked out before the call. Both branches print.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:e_ager := { c a b -> c ? a ; b }"
+          },
+          {
+            "xtl": "(1 u:e_ager p_rint! \"then\")_ p_rint! \"else\""
+          },
+          {
+            "box": "then\nelse\nthen",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-lazy",
+      "seconds": 6.1,
+      "atLeast": 6,
+      "heading": "Lazy, on request",
+      "narration": "A tilde makes an argument lazy. This time, only the chosen branch prints.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:l_azy := { c ~a ~b -> c ? a ; b }"
+          },
+          {
+            "xtl": "(1 u:l_azy p_rint! \"then\")_ p_rint! \"else\""
+          },
+          {
+            "box": "then\nthen",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-it",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "A macro that says it",
+      "narration": "And a macro that gives a name to your code.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"x:\" u_se< \"Macros\""
+          },
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it * it\""
+          },
+          {
+            "box": "49",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 9.9,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, run lint on a program of your own. Then ask one lint to explain itself. The links are in the description.",
+      "lines": [
+        "lint a program of your own",
+        "ask one lint to explain itself",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "sample": "mike-medium-ref-1.wav",
+  "sampleSha256": "a57fe277f7ce93d5cac4e0e2ed21d770b7d05cab5b20b338dd55aece009d7211",
+  "server": "VoxCPM (Gradio /generate)",
+  "steps": 15,
+  "cfg": 2.0,
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, we joined functions together. Pipelines, compose, and trains. Today, we check a program, before it runs.",
+      "seconds": 9.5,
+      "sentences": [
+        {
+          "text": "Last time, we joined functions together.",
+          "heard": "Last time, we joined functions together.",
+          "sent": "Last time, we joined functions together.",
+          "start": 0.4,
+          "end": 2.559
+        },
+        {
+          "text": "Pipelines, compose, and trains.",
+          "heard": "Pipelines, Compose, and Trains.",
+          "sent": "Pipelines, compose, and trains.",
+          "start": 2.909,
+          "end": 5.339
+        },
+        {
+          "text": "Today, we check a program, before it runs.",
+          "heard": "Today we check a program before it runs.",
+          "sent": "Today, we check a program, before it runs.",
+          "start": 5.689,
+          "end": 8.792
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "narration": "{X_eTaL|@xtl} has static types, but you never write one. Type works out the type of every function, from how it is used. The mean takes integers, and gives a float, because dividing does.",
+      "seconds": 14.5,
+      "sentences": [
+        {
+          "text": "X_eTaL has static types, but you never write one.",
+          "heard": "XTL. It has static types, but you never write one.",
+          "sent": "xtl has static types, but you never write one.",
+          "spoken": "@xtl has static types, but you never write one.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 3.609
+        },
+        {
+          "text": "Type works out the type of every function, from how it is used.",
+          "heard": "Type works out the type of every function from how it is used.",
+          "sent": "Type works out the type of every function, from how it is used.",
+          "start": 3.959,
+          "end": 8.133
+        },
+        {
+          "text": "The mean takes integers, and gives a float, because dividing does.",
+          "heard": "The mean takes integers and gives a float, because dividing does.",
+          "sent": "The mean takes integers, and gives a float, because dividing does.",
+          "start": 8.483,
+          "end": 13.741
+        }
+      ]
+    },
+    {
+      "id": "type-vars",
+      "narration": "The letter a is a type variable. It stands for any type, so one function works on many. The rule before the double arrow says a must be a number. So double takes an integer, or a float. Last has no such rule. It takes numbers, or text.",
+      "seconds": 18.5,
+      "sentences": [
+        {
+          "text": "The letter a is a type variable.",
+          "heard": "The letter A is a type variable.",
+          "sent": "The letter a is a type variable.",
+          "start": 0.4,
+          "end": 2.81
+        },
+        {
+          "text": "It stands for any type, so one function works on many.",
+          "heard": "It stands for any type, so one function works on many.",
+          "sent": "It stands for any type, so one function works on many.",
+          "start": 3.16,
+          "end": 6.026
+        },
+        {
+          "text": "The rule before the double arrow says a must be a number.",
+          "heard": "The rule before the double arrow says a must be a number.",
+          "sent": "The rule before the double arrow says a must be a number.",
+          "start": 6.376,
+          "end": 9.195
+        },
+        {
+          "text": "So double takes an integer, or a float.",
+          "heard": "So double takes an integer or a float",
+          "sent": "So double takes an integer, or a float.",
+          "start": 9.545,
+          "end": 12.813
+        },
+        {
+          "text": "Last has no such rule.",
+          "heard": "Last has no such rule.",
+          "sent": "Last has no such rule.",
+          "start": 13.163,
+          "end": 14.647
+        },
+        {
+          "text": "It takes numbers, or text.",
+          "heard": "It takes numbers or text.",
+          "sent": "It takes numbers, or text.",
+          "start": 14.997,
+          "end": 17.726
+        }
+      ]
+    },
+    {
+      "id": "type-shape",
+      "narration": "A type names the kind of item, not the shape. A list of numbers, and one number, are both integers.",
+      "seconds": 8.6,
+      "sentences": [
+        {
+          "text": "A type names the kind of item, not the shape.",
+          "heard": "A type names, the kind of item, not the shape.",
+          "sent": "A type names the kind of item, not the shape.",
+          "start": 0.4,
+          "end": 3.41
+        },
+        {
+          "text": "A list of numbers, and one number, are both integers.",
+          "heard": "A list of numbers and one number are both integers.",
+          "sent": "A list of numbers, and one number, are both integers.",
+          "start": 3.76,
+          "end": 7.867
+        }
+      ]
+    },
+    {
+      "id": "type-error",
+      "narration": "But give half some text, and the program is refused. Start is never printed.",
+      "seconds": 6.2,
+      "sentences": [
+        {
+          "text": "But give half some text, and the program is refused.",
+          "heard": "but give half some text and the program is refused.",
+          "sent": "But give half some text, and the program is refused.",
+          "start": 0.4,
+          "end": 3.867
+        },
+        {
+          "text": "Start is never printed.",
+          "heard": "Start is never printed.",
+          "sent": "Start is never printed.",
+          "start": 4.217,
+          "end": 5.498
+        }
+      ]
+    },
+    {
+      "id": "read-error",
+      "narration": "The error says where, what was expected, and what was found. And a hint says what to write instead.",
+      "seconds": 8.6,
+      "sentences": [
+        {
+          "text": "The error says where, what was expected, and what was found.",
+          "heard": "The error says where, what was expected, and what was found.",
+          "sent": "The error says where, what was expected, and what was found.",
+          "start": 0.4,
+          "end": 5.345
+        },
+        {
+          "text": "And a hint says what to write instead.",
+          "heard": "and a hint says what to write instead.",
+          "sent": "And a hint says what to write instead.",
+          "start": 5.695,
+          "end": 7.892
+        }
+      ]
+    },
+    {
+      "id": "type-quote",
+      "narration": "Forget the quote on a function, and each gets a number, where it wants a function. The note shows the type of each. The hint asks the right question.",
+      "seconds": 10.3,
+      "sentences": [
+        {
+          "text": "Forget the quote on a function, and each gets a number, where it wants a function.",
+          "heard": "Forget the quote on a function, and each gets a number where it wants a function.",
+          "sent": "Forget the quote on a function, and each gets a number, where it wants a function.",
+          "start": 0.4,
+          "end": 5.104
+        },
+        {
+          "text": "The note shows the type of each.",
+          "heard": "The note shows the type of each.",
+          "sent": "The note shows the type of each.",
+          "start": 5.454,
+          "end": 7.505
+        },
+        {
+          "text": "The hint asks the right question.",
+          "heard": "The hint asks the right question.",
+          "sent": "The hint asks the right question.",
+          "start": 7.855,
+          "end": 9.585
+        }
+      ]
+    },
+    {
+      "id": "shape-run",
+      "narration": "Shapes are not in the type. So two numbers plus three numbers passes the type check. It fails when it runs.",
+      "seconds": 7.5,
+      "sentences": [
+        {
+          "text": "Shapes are not in the type.",
+          "heard": "shapes are not in the type.",
+          "sent": "Shapes are not in the type.",
+          "start": 0.4,
+          "end": 1.874
+        },
+        {
+          "text": "So two numbers plus three numbers passes the type check.",
+          "heard": "So two numbers plus three numbers passes the type check.",
+          "sent": "So two numbers plus three numbers passes the type check.",
+          "start": 2.224,
+          "end": 5.181
+        },
+        {
+          "text": "It fails when it runs.",
+          "heard": "It fails when it runs.",
+          "sent": "It fails when it runs.",
+          "start": 5.531,
+          "end": 6.739
+        }
+      ]
+    },
+    {
+      "id": "lint-groups",
+      "narration": "A type error stops a program. A lint does not. It finds code that works, but could be better. There are thirty five checks, in six groups. Correctness, suspicious, style, complexity, pedantic, and deprecated.",
+      "seconds": 17.0,
+      "sentences": [
+        {
+          "text": "A type error stops a program.",
+          "heard": "A type error stops the program.",
+          "sent": "A type error stops a program.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 1.836
+        },
+        {
+          "text": "A lint does not.",
+          "heard": "A lint does not.",
+          "sent": "A lint does not.",
+          "start": 2.186,
+          "end": 3.447
+        },
+        {
+          "text": "It finds code that works, but could be better.",
+          "heard": "It finds code that works, but could be better.",
+          "sent": "It finds code that works, but could be better.",
+          "start": 3.797,
+          "end": 6.458
+        },
+        {
+          "text": "There are thirty five checks, in six groups.",
+          "heard": "There are 35 checks in six groups.",
+          "sent": "There are thirty five checks, in six groups.",
+          "start": 6.808,
+          "end": 9.939
+        },
+        {
+          "text": "Correctness, suspicious, style, complexity, pedantic, and deprecated.",
+          "heard": "correctness, suspicious, style, complexity, pedantic, and deprecated.",
+          "sent": "Correctness, suspicious, style, complexity, pedantic, and deprecated.",
+          "start": 10.289,
+          "end": 16.292
+        }
+      ]
+    },
+    {
+      "id": "lint-shape",
+      "narration": "One lint follows shapes. It finds the same mistake, before the program runs.",
+      "seconds": 6.5,
+      "sentences": [
+        {
+          "text": "One lint follows shapes.",
+          "heard": "One lint follows shapes.",
+          "sent": "One lint follows shapes.",
+          "start": 0.4,
+          "end": 2.019
+        },
+        {
+          "text": "It finds the same mistake, before the program runs.",
+          "heard": "It finds the same mistake before the program runs.",
+          "sent": "It finds the same mistake, before the program runs.",
+          "start": 2.369,
+          "end": 5.757
+        }
+      ]
+    },
+    {
+      "id": "lint-unused",
+      "narration": "This parameter is never used. Lint says so, and how to mark one on purpose.",
+      "seconds": 6.8,
+      "sentences": [
+        {
+          "text": "This parameter is never used.",
+          "heard": "This parameter is never used.",
+          "sent": "This parameter is never used.",
+          "start": 0.4,
+          "end": 2.211
+        },
+        {
+          "text": "Lint says so, and how to mark one on purpose.",
+          "heard": "Lint says so, and how to mark one on purpose.",
+          "sent": "Lint says so, and how to mark one on purpose.",
+          "start": 2.561,
+          "end": 6.053
+        }
+      ]
+    },
+    {
+      "id": "lint-bang",
+      "narration": "A function that prints has an effect. Its name should end in a bang, and lint gives the name to use.",
+      "seconds": 8.6,
+      "sentences": [
+        {
+          "text": "A function that prints has an effect.",
+          "heard": "A function that prints has an effect.",
+          "sent": "A function that prints has an effect.",
+          "start": 0.4,
+          "end": 3.093
+        },
+        {
+          "text": "Its name should end in a bang, and lint gives the name to use.",
+          "heard": "Its name should end in a bang, and lint gives the name to use.",
+          "sent": "Its name should end in a bang, and lint gives the name to use.",
+          "start": 3.443,
+          "end": 7.88
+        }
+      ]
+    },
+    {
+      "id": "lint-lambda",
+      "narration": "This lambda only passes its argument to negate. The quoted name says the same thing.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "This lambda only passes its argument to negate.",
+          "heard": "This lambda only passes its argument to negate.",
+          "sent": "This lambda only passes its argument to negate.",
+          "start": 0.4,
+          "end": 3.078
+        },
+        {
+          "text": "The quoted name says the same thing.",
+          "heard": "The quoted name says the same thing.",
+          "sent": "The quoted name says the same thing.",
+          "start": 3.428,
+          "end": 5.256
+        }
+      ]
+    },
+    {
+      "id": "explain",
+      "narration": "Every lint explains itself. What it does, and why.",
+      "seconds": 4.8,
+      "sentences": [
+        {
+          "text": "Every lint explains itself.",
+          "heard": "Every lint explains itself.",
+          "sent": "Every lint explains itself.",
+          "start": 0.4,
+          "end": 1.68
+        },
+        {
+          "text": "What it does, and why.",
+          "heard": "what it does and why.",
+          "sent": "What it does, and why.",
+          "start": 2.03,
+          "end": 4.042
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "narration": "Many can fix the code for you. The lambda becomes the quoted name.",
+      "seconds": 5.4,
+      "sentences": [
+        {
+          "text": "Many can fix the code for you.",
+          "heard": "Many can fix the code for you.",
+          "sent": "Many can fix the code for you.",
+          "start": 0.4,
+          "end": 2.337
+        },
+        {
+          "text": "The lambda becomes the quoted name.",
+          "heard": "The lambda becomes the quoted name.",
+          "sent": "The lambda becomes the quoted name.",
+          "start": 2.687,
+          "end": 4.622
+        }
+      ]
+    },
+    {
+      "id": "levels",
+      "narration": "Each lint has a level. Most give a warning. Pedantic ones are allowed, until you ask for them. Deny makes a finding an error, and the command fails.",
+      "seconds": 11.3,
+      "sentences": [
+        {
+          "text": "Each lint has a level.",
+          "heard": "Each lint has a level.",
+          "sent": "Each lint has a level.",
+          "start": 0.4,
+          "end": 2.003
+        },
+        {
+          "text": "Most give a warning.",
+          "heard": "Most give a warning.",
+          "sent": "Most give a warning.",
+          "start": 2.353,
+          "end": 3.658
+        },
+        {
+          "text": "Pedantic ones are allowed, until you ask for them.",
+          "heard": "Pedantic ones are allowed until you ask for them.",
+          "sent": "Pedantic ones are allowed, until you ask for them.",
+          "start": 4.008,
+          "end": 6.631
+        },
+        {
+          "text": "Deny makes a finding an error, and the command fails.",
+          "heard": "Deny makes a finding an error, and the command fails.",
+          "sent": "Deny makes a finding an error, and the command fails.",
+          "start": 6.981,
+          "end": 10.511
+        }
+      ]
+    },
+    {
+      "id": "allow",
+      "narration": "Sometimes, the code is written that way on purpose. A note in the code allows one lint, on the line below it.",
+      "seconds": 7.9,
+      "sentences": [
+        {
+          "text": "Sometimes, the code is written that way on purpose.",
+          "heard": "Sometimes, the code is written that way on purpose.",
+          "sent": "Sometimes, the code is written that way on purpose.",
+          "start": 0.4,
+          "end": 3.034
+        },
+        {
+          "text": "A note in the code allows one lint, on the line below it.",
+          "heard": "A note in the code allows one lint on the line below it.",
+          "sent": "A note in the code allows one lint, on the line below it.",
+          "start": 3.384,
+          "end": 7.174
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "narration": "To sum up. Type works out every type, so you never write one. A type error stops the program before it runs. Shapes are checked when it runs. And lint finds code that could be better, explains it, and often fixes it.",
+      "seconds": 15.0,
+      "sentences": [
+        {
+          "text": "To sum up.",
+          "heard": "To sum up...",
+          "sent": "To sum up.",
+          "start": 0.4,
+          "end": 1.219
+        },
+        {
+          "text": "Type works out every type, so you never write one.",
+          "heard": "Type works out every type, so you never write one.",
+          "sent": "Type works out every type, so you never write one.",
+          "start": 1.569,
+          "end": 4.561
+        },
+        {
+          "text": "A type error stops the program before it runs.",
+          "heard": "A type error stops the program before it runs.",
+          "sent": "A type error stops the program before it runs.",
+          "start": 4.911,
+          "end": 7.149
+        },
+        {
+          "text": "Shapes are checked when it runs.",
+          "heard": "Shapes are checked when it runs.",
+          "sent": "Shapes are checked when it runs.",
+          "start": 7.499,
+          "end": 9.15
+        },
+        {
+          "text": "And lint finds code that could be better, explains it, and often fixes it.",
+          "heard": "And Lint finds code that could be better, explains it, and often fixes it.",
+          "sent": "And lint finds code that could be better, explains it, and often fixes it.",
+          "start": 9.5,
+          "end": 14.271
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, when arguments are worked out. Eager, and lazy.",
+      "seconds": 5.7,
+      "sentences": [
+        {
+          "text": "Next time, when arguments are worked out.",
+          "heard": "next time when arguments are worked out.",
+          "sent": "Next time, when arguments are worked out.",
+          "start": 0.4,
+          "end": 2.528
+        },
+        {
+          "text": "Eager, and lazy.",
+          "heard": "eager and lazy.",
+          "sent": "Eager, and lazy.",
+          "start": 2.878,
+          "end": 4.983
+        }
+      ]
+    },
+    {
+      "id": "next-eager",
+      "narration": "An argument is worked out before the call. Both branches print.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "An argument is worked out before the call.",
+          "heard": "An argument is worked out before the call.",
+          "sent": "An argument is worked out before the call.",
+          "start": 0.4,
+          "end": 2.524
+        },
+        {
+          "text": "Both branches print.",
+          "heard": "Both branches print.",
+          "sent": "Both branches print.",
+          "start": 2.874,
+          "end": 4.249
+        }
+      ]
+    },
+    {
+      "id": "next-lazy",
+      "narration": "A tilde makes an argument lazy. This time, only the chosen branch prints.",
+      "seconds": 6.1,
+      "sentences": [
+        {
+          "text": "A tilde makes an argument lazy.",
+          "heard": "Atilda makes an argument lazy.",
+          "sent": "A tilde makes an argument lazy.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.293
+        },
+        {
+          "text": "This time, only the chosen branch prints.",
+          "heard": "This time, only the chosen branch prints.",
+          "sent": "This time, only the chosen branch prints.",
+          "start": 2.643,
+          "end": 5.381
+        }
+      ]
+    },
+    {
+      "id": "next-it",
+      "narration": "And a macro that gives a name to your code.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "And a macro that gives a name to your code.",
+          "heard": "and a macro that gives a name to your code.",
+          "sent": "And a macro that gives a name to your code.",
+          "start": 0.4,
+          "end": 2.988
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, run lint on a program of your own. Then ask one lint to explain itself. The links are in the description.",
+      "seconds": 9.9,
+      "sentences": [
+        {
+          "text": "Before the next episode, run lint on a program of your own.",
+          "heard": "Before the next episode, run Lint on a program of your own.",
+          "sent": "Before the next episode, run lint on a program of your own.",
+          "start": 0.4,
+          "end": 3.926
+        },
+        {
+          "text": "Then ask one lint to explain itself.",
+          "heard": "Then ask one lint to explain itself.",
+          "sent": "Then ask one lint to explain itself.",
+          "start": 4.276,
+          "end": 7.252
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 7.602,
+          "end": 9.194
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+Array Languages, episode 11. Checking an X_eTaL program before it runs. xetal type infers every type: you never write one. A type variable lets one function work at many types, and its rule is what the checker enforces; a type names the kind of item, not the shape. A type error stops the program before anything runs, and says where, what was expected, what was found, and what to write instead. Shapes are checked when it runs, and the shape lint finds a sure mismatch first. xetal lint has thirty-five checks in six groups: correctness, suspicious, style, complexity, pedantic and deprecated. Every lint explains itself, many fix the code for you, each has a level (warn, allow, deny), and a comment allows one where it is meant. Every type, error and finding is what X_eTaL itself prints. It ends with a look at episode 12: eager by default, lazy on request, and macros that say "it".
+
+Chapters:
+0:00 Check it
+0:08 Last time
+0:17 Types
+0:22 Types, inferred
+0:37 A type variable
+0:55 A type names the item
+1:04 A type error, before it runs
+1:18 A missing quote
+1:29 Shapes, when it runs
+1:36 Lints
+1:41 Thirty-five checks, six groups
+1:58 Findings: a shape, unused, an effect, a lambda
+2:26 Every lint explains itself
+2:31 A fix
+2:36 Warn, allow, deny
+2:48 On purpose
+2:56 In short
+3:11 Next time: eager and lazy
+3:34 Before the next episode
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+Episode 7, Reading and writing X_eTaL: https://youtu.be/Ffj80qgA6WI
+Episode 8, Bindings, values and immutability: https://youtu.be/niLIxzX04SM
+Episode 9, Functions as values: https://youtu.be/YuRpdA3Vl_I
+Episode 10, Pipelines and function composition: https://youtu.be/K4utz6nCSI0
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #TypeInference
