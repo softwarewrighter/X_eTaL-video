@@ -1,0 +1,45 @@
+Array Languages, episode 10. Pipelines and function composition in X_eTaL. First, how a function takes its arguments: valence in APL (niladic, monadic, dyadic, ambivalent), and in X_eTaL a right argument and sometimes a left one, a line read from the right with no precedence, and underneath, currying and partial application drawn as slots being filled. Then a line as a pipeline, its steps named, and the pipeline made a function. Compose joins two functions; an atop train does the same, and trains nest. A fork applies two functions and joins the results, between one value or two; identity makes a hook, and left and right pick a side. The same shapes as combinators, named after birds, and the explorer and a macro that composes. Every result and error is what X_eTaL itself prints. It ends with a look at episode 11: check it, with types and lints.
+
+Chapters:
+0:00 Pipelines and composition
+0:05 Last time
+0:14 How a function takes its arguments
+0:19 In APL: valence
+0:43 X_eTaL: one or two arguments
+1:10 How a line is read
+1:25 Currying: one argument at a time
+1:42 Partial application
+2:02 A line is a pipeline
+2:24 A pipeline as a function
+2:30 Compose
+3:12 Atop trains
+3:54 Forks
+4:26 Identity makes a hook
+4:42 Left and right
+4:53 Functions only
+5:01 Combinators, as birds
+5:47 The explorer and expand
+6:17 In short
+6:31 Next time: check it
+7:11 Before the next episode
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+Episode 7, Reading and writing X_eTaL: https://youtu.be/Ffj80qgA6WI
+Episode 8, Bindings, values and immutability: https://youtu.be/niLIxzX04SM
+Episode 9, Functions as values: https://youtu.be/YuRpdA3Vl_I
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #FunctionalProgramming

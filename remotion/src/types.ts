@@ -34,8 +34,8 @@ export type Scene = {
 // A slide's item. A curry slide's item is one step of a function taking an argument: the function
 // as a box with a socket for each argument (arg fills the first), and what comes out of it, a
 // smaller box with the sockets still empty, or a value; fn, arg and out.fn are X_eTaL, rendered.
-export type CurryBox = { fn: string; slots: string[] };
-export type SlideItem = { text: string; sub?: string; year?: string; mark?: boolean; xtl?: string; code?: string; not?: string; box?: CurryBox; arg?: string; type?: string; out?: { fn?: string; slots?: string[]; value?: string; type?: string } };
+export type CurryBox = { fn: string; slots: string[]; left?: number };
+export type SlideItem = { text: string; sub?: string; year?: string; mark?: boolean; xtl?: string; code?: string; not?: string; box?: CurryBox; arg?: string; type?: string; out?: { fn?: string; slots?: string[]; left?: number; value?: string; type?: string } };
 
 // A story's panel (remotion/src/Panel.tsx): code lines, or an array's cells.
 export type PanelLine = ({ xtl: string } | { code: string } | { box: string }) & { label?: string };

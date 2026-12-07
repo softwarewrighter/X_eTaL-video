@@ -35,17 +35,20 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
     ) : null;
 
   const xtl = (src: string, size: number) => <span className="xtl" style={{ fontFamily: theme.mono, fontSize: size, whiteSpace: "pre" }} dangerouslySetInnerHTML={{ __html: rendered[src] ?? src }} />;
-  // A function as a box: its name over a socket for each argument it takes; the first
+  // A function as a box: its name and a socket for each argument it takes; the first
   // filled with arg (when given), the rest empty, each labeled with the type it takes.
-  const fnBox = (fn: string, slots: string[], arg: string | undefined, type: string | undefined, hot: boolean) => (
+  // The sockets sit where the arguments are written: the first `left` of them on the
+  // name's left (the first nearest it), the rest on its right.
+  const fnBox = (fn: string, slots: string[], arg: string | undefined, type: string | undefined, hot: boolean, left = 0) => (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 10 }}>
       <div style={{ background: theme.panel, borderTop: `6px solid ${theme.accent}`, border: `2px solid ${hot ? theme.hot : theme.rule}`, borderRadius: 14, padding: "16px 22px", display: "flex", alignItems: "center", gap: 18, boxShadow: `0 0 40px ${theme.glow}` }}>
-        <div style={{ color: theme.xtl, paddingRight: 6 }}>{xtl(fn, 40)}</div>
-        {slots.map((t, k) =>
-          k === 0 && arg !== undefined ? (
+        {[...slots.keys()].slice(0, left).reverse().concat([-1], [...slots.keys()].slice(left)).map((k) =>
+          k === -1 ? (
+            <div key="fn" style={{ color: theme.xtl, padding: "0 6px" }}>{xtl(fn, 40)}</div>
+          ) : k === 0 && arg !== undefined ? (
             <div key={k} style={{ minWidth: 92, textAlign: "center", border: `3px solid ${theme.hot}`, background: theme.bg, borderRadius: 10, padding: "10px 16px" }}>{xtl(arg, 38)}</div>
           ) : (
-            <div key={k} style={{ minWidth: 92, textAlign: "center", border: `3px dashed ${theme.rule}`, borderRadius: 10, padding: "12px 16px", color: theme.dim, fontFamily: theme.mono, fontSize: 28 }}>{t}</div>
+            <div key={k} style={{ minWidth: 92, textAlign: "center", border: `3px dashed ${theme.rule}`, borderRadius: 10, padding: "12px 16px", color: theme.dim, fontFamily: theme.mono, fontSize: 28 }}>{slots[k]}</div>
           ),
         )}
       </div>
@@ -140,9 +143,9 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
           {slide.items.map((it, j) => (
             <div key={j} style={{ ...enter(j), display: "flex", alignItems: "center", gap: 34 }}>
               <div style={{ width: 230, color: marked(j) ? theme.ink : theme.dim, fontSize: 34, fontWeight: 700 }}>{it.text}</div>
-              {it.box ? fnBox(it.box.fn, it.box.slots, it.arg, it.type, marked(j)) : null}
+              {it.box ? fnBox(it.box.fn, it.box.slots, it.arg, it.type, marked(j), it.box.left) : null}
               {it.out ? <div style={{ color: theme.accent, fontSize: 64, fontWeight: 700 }}>{"⇒"}</div> : null}
-              {it.out && it.out.fn !== undefined ? fnBox(it.out.fn, it.out.slots ?? [], undefined, it.out.type, marked(j)) : null}
+              {it.out && it.out.fn !== undefined ? fnBox(it.out.fn, it.out.slots ?? [], undefined, it.out.type, marked(j), it.out.left) : null}
               {it.out && it.out.value !== undefined ? (
                 <div style={{ fontFamily: theme.mono, fontSize: 48, color: theme.ink, background: theme.panel, border: `3px solid ${marked(j) ? theme.hot : theme.rule}`, borderRadius: 40, padding: "14px 34px" }}>{it.out.value}</div>
               ) : null}

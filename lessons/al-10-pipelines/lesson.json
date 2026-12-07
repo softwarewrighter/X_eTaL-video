@@ -542,9 +542,9 @@
     },
     {
       "id": "compose",
-      "seconds": 13.3,
+      "seconds": 16.6,
       "heading": "Compose",
-      "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Reverse first, then first. That gives the last item.",
+      "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Swap them, and negate comes first. Reverse first, then first. That gives the last item.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -554,6 +554,13 @@
           },
           {
             "box": "-5",
+            "label": ""
+          },
+          {
+            "xtl": "'a_bs 'n_eg c_ompose -5"
+          },
+          {
+            "box": "5",
             "label": ""
           },
           {
@@ -574,25 +581,35 @@
             1
           ],
           [
-            2,
-            3
+            0,
+            1
           ],
           [
             2,
             3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            5
           ]
         ]
       }
     },
     {
       "id": "compose-flow",
-      "seconds": 11.7,
+      "seconds": 19.8,
       "heading": "Compose, one argument at a time",
-      "narration": "Compose has three slots. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
+      "narration": "Compose has three slots. Two functions, written on its left, and a value, on its right. The nearer function goes in first. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
       "lines": [],
       "slide": {
         "type": "curry",
         "steps": [
+          1,
+          1,
           1,
           2,
           3,
@@ -607,7 +624,8 @@
                 "a -> b",
                 "b -> c",
                 "a"
-              ]
+              ],
+              "left": 2
             },
             "type": "(Any a, Any b, Any c) => (a -> b) -> (b -> c) -> a -> c"
           },
@@ -619,7 +637,8 @@
                 "a -> b",
                 "b -> c",
                 "a"
-              ]
+              ],
+              "left": 2
             },
             "arg": "'a_bs",
             "out": {
@@ -628,6 +647,7 @@
                 "Int -> a",
                 "Int"
               ],
+              "left": 1,
               "type": "Any a => (Int -> a) -> Int -> a"
             }
           },
@@ -638,7 +658,8 @@
               "slots": [
                 "Int -> a",
                 "Int"
-              ]
+              ],
+              "left": 1
             },
             "arg": "'n_eg",
             "out": {
@@ -980,9 +1001,9 @@
     },
     {
       "id": "tacks",
-      "seconds": 5,
+      "seconds": 10.5,
       "heading": "Left and right",
-      "narration": "Between two values, left and right each pick one side.",
+      "narration": "Between two values, left and right each pick one side. Swap them, and it is four minus three. A lambda can do the same.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -993,12 +1014,45 @@
           {
             "box": "-1",
             "label": ""
+          },
+          {
+            "xtl": "3 [r_ight - l_eft] 4"
+          },
+          {
+            "box": "1",
+            "label": ""
+          },
+          {
+            "xtl": "3 { _l - _r } 4"
+          },
+          {
+            "box": "-1",
+            "label": ""
+          },
+          {
+            "xtl": "3 { _r - _l } 4"
+          },
+          {
+            "box": "1",
+            "label": ""
           }
         ],
         "focus": [
           [
             0,
             1
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
           ]
         ]
       }

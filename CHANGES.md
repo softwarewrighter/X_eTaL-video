@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-07
+
+- `lesson` al-10-pipelines: the compose slide draws each socket where its argument is written (two functions on the left, the nearer first; the value on the right), the narration says so, and the compose scene shows the two functions swapped; the left-and-right scene adds the swapped tacks and the two lambdas; narrated and rendered (7:42); title and description with chapters for YouTube. Remotion: a curry box takes `left`, how many sockets are written on its left.
+
 ## 2026-12-05
 
 - `lesson` al-10-pipelines narrated and rendered with the redone arguments section (7:25); every review clip rebuilt; parenthesis (heard as parentheses) said as brackets.

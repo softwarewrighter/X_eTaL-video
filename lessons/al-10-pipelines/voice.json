@@ -380,8 +380,8 @@
     },
     {
       "id": "compose",
-      "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Reverse first, then first. That gives the last item.",
-      "seconds": 13.3,
+      "narration": "Compose takes two functions, and makes one. The nearer one applies first. Absolute value first, then negate. Swap them, and negate comes first. Reverse first, then first. That gives the last item.",
+      "seconds": 16.6,
       "sentences": [
         {
           "text": "Compose takes two functions, and makes one.",
@@ -405,25 +405,32 @@
           "end": 8.723
         },
         {
+          "text": "Swap them, and negate comes first.",
+          "heard": "Swap them and negate comes first.",
+          "sent": "Swap them, and negate comes first.",
+          "start": 9.073,
+          "end": 11.994
+        },
+        {
           "text": "Reverse first, then first.",
           "heard": "Reverse first, then first.",
           "sent": "Reverse first, then first.",
-          "start": 9.073,
-          "end": 10.989
+          "start": 12.344,
+          "end": 14.26
         },
         {
           "text": "That gives the last item.",
           "heard": "That gives the last item.",
           "sent": "That gives the last item.",
-          "start": 11.339,
-          "end": 12.545
+          "start": 14.61,
+          "end": 15.816
         }
       ]
     },
     {
       "id": "compose-flow",
-      "narration": "Compose has three slots. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
-      "seconds": 11.7,
+      "narration": "Compose has three slots. Two functions, written on its left, and a value, on its right. The nearer function goes in first. Given absolute value, it waits for a second function. Given negate, it is a function of one value. Given minus five, it gives the answer.",
+      "seconds": 19.8,
       "sentences": [
         {
           "text": "Compose has three slots.",
@@ -433,26 +440,41 @@
           "end": 1.771
         },
         {
+          "text": "Two functions, written on its left, and a value, on its right.",
+          "heard": "two functions written on its left and a value on its right.",
+          "sent": "Two functions, written on its left, and a value, on its right.",
+          "start": 2.121,
+          "end": 6.855
+        },
+        {
+          "text": "The nearer function goes in first.",
+          "heard": "But the nearer function goes in first.",
+          "sent": "The nearer function goes in first.",
+          "unverified": true,
+          "start": 7.205,
+          "end": 9.861
+        },
+        {
           "text": "Given absolute value, it waits for a second function.",
           "heard": "Given absolute value, it waits for a second function.",
           "sent": "Given absolute value, it waits for a second function.",
-          "start": 2.121,
-          "end": 4.727
+          "start": 10.211,
+          "end": 12.818
         },
         {
           "text": "Given negate, it is a function of one value.",
           "heard": "Given the gate, it is a function of one value.",
           "sent": "Given negate, it is a function of one value.",
           "unverified": true,
-          "start": 5.077,
-          "end": 7.416
+          "start": 13.168,
+          "end": 15.507
         },
         {
           "text": "Given minus five, it gives the answer.",
           "heard": "Given -5, it gives the answer.",
           "sent": "Given minus five, it gives the answer.",
-          "start": 7.766,
-          "end": 10.915
+          "start": 15.857,
+          "end": 19.006
         }
       ]
     },
@@ -712,8 +734,8 @@
     },
     {
       "id": "tacks",
-      "narration": "Between two values, left and right each pick one side.",
-      "seconds": 5.0,
+      "narration": "Between two values, left and right each pick one side. Swap them, and it is four minus three. A lambda can do the same.",
+      "seconds": 10.5,
       "sentences": [
         {
           "text": "Between two values, left and right each pick one side.",
@@ -721,6 +743,20 @@
           "sent": "Between two values, left and right each pick one side.",
           "start": 0.4,
           "end": 4.228
+        },
+        {
+          "text": "Swap them, and it is four minus three.",
+          "heard": "Swap them, and it is 4 minus 3.",
+          "sent": "Swap them, and it is four minus three.",
+          "start": 4.578,
+          "end": 7.905
+        },
+        {
+          "text": "A lambda can do the same.",
+          "heard": "A lambda can do the same.",
+          "sent": "A lambda can do the same.",
+          "start": 8.255,
+          "end": 9.741
         }
       ]
     },

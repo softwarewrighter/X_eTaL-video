@@ -85,10 +85,10 @@
                     "xtl": { "description": "A line of X_eTaL, shown as the pinned xetal renders it.", "type": "string" },
                     "code": { "description": "Other code (APL), shown as it is.", "type": "string" },
                     "not": { "description": "For a table: the third column (what was not taken).", "type": "string" },
-                    "box": { "description": "For a curry slide: the function as a box, fn (X_eTaL, rendered) and a socket for each argument it takes, labeled with its type.", "type": "object", "required": ["fn", "slots"], "additionalProperties": false, "properties": { "fn": { "type": "string" }, "slots": { "type": "array", "items": { "type": "string" } } } },
+                    "box": { "description": "For a curry slide: the function as a box, fn (X_eTaL, rendered) and a socket for each argument it takes, labeled with its type; left: how many of the first sockets are written on its left (drawn there, the first nearest), the rest on its right.", "type": "object", "required": ["fn", "slots"], "additionalProperties": false, "properties": { "fn": { "type": "string" }, "slots": { "type": "array", "items": { "type": "string" } }, "left": { "type": "integer", "minimum": 0 } } },
                     "arg": { "description": "For a curry slide: the argument filling the box's first socket (X_eTaL, rendered).", "type": "string" },
                     "type": { "description": "For a curry slide: the box's type, under it.", "type": "string" },
-                    "out": { "description": "For a curry slide: what comes out, a smaller box (fn, its empty slots, its type) or a value.", "type": "object", "additionalProperties": false, "properties": { "fn": { "type": "string" }, "slots": { "type": "array", "items": { "type": "string" } }, "value": { "type": "string" }, "type": { "type": "string" } } }
+                    "out": { "description": "For a curry slide: what comes out, a smaller box (fn, its empty slots, its type) or a value.", "type": "object", "additionalProperties": false, "properties": { "fn": { "type": "string" }, "slots": { "type": "array", "items": { "type": "string" } }, "left": { "type": "integer", "minimum": 0 }, "value": { "type": "string" }, "type": { "type": "string" } } }
                   }
                 }
               }
