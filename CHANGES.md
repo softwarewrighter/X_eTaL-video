@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-07
 
+- `lesson` al-10-pipelines published (https://youtu.be/K4utz6nCSI0): its YouTube id and poster (the fork, frame 7350); the series plan marks episode 10 published and 11 next.
 - `lesson` al-10-pipelines: the compose slide draws each socket where its argument is written (two functions on the left, the nearer first; the value on the right), the narration says so, and the compose scene shows the two functions swapped; the left-and-right scene adds the swapped tacks and the two lambdas; narrated and rendered (7:42); title and description with chapters for YouTube. Remotion: a curry box takes `left`, how many sockets are written on its left.
 
 ## 2026-12-05
