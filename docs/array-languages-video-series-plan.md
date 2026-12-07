@@ -48,19 +48,20 @@ the shorts) stay as they are.
 | 08 | Bindings, values and immutability | 6.5 min | published 2026-12-03: https://youtu.be/niLIxzX04SM |
 | 09 | Functions as values (previewed in 08) | 5.4 min | published 2026-12-04: https://youtu.be/YuRpdA3Vl_I |
 | 10 | Pipelines and function composition: c_ompose, trains (fork, atop, hook), the explorer's tree view of a train, `xetal expand` of a pipeline macro | 7.7 min | published 2026-12-07: https://youtu.be/K4utz6nCSI0 |
-| 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 8 min | next |
-| 12 | Read and understand it: `render`, `--box`, `fmt` (the canonical grouping), `expand`, `explore`, `debug` with Step Back (new, the author, 2026-12-04) | 10 min | planned; explore needs a repin |
-| 13 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
-| 14 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs `[]ARGS` (a repin) and X_eTaL-libraries pinned here |
-| 15 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned; `.xtln` needs a repin |
-| 16 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 10 min | planned |
-| 17 | Errors, assertions, and Never | 10 min | planned |
+| 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 8 min | next; its preview is episode 12 |
+| 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 8 min | planned |
+| 13 | Read and understand it: `render`, `--box`, `fmt` (the canonical grouping), `expand`, `explore`, `debug` with Step Back (new, the author, 2026-12-04) | 10 min | planned |
+| 14 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
+| 15 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs X_eTaL-libraries pinned here |
+| 16 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned |
+| 17 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 10 min | planned |
+| 18 | Errors, assertions, and Never | 10 min | planned |
 
 research2 Video 04, Mapping, filtering and reducing, is dropped: episode
 02 already covers map, filter (a mask and replicate), reduce, counting
 with a mask and the three composed (the author, 2026-11-26).
 
-Episodes 11 to 14 come from the blog post Programming Language Tools #1,
+Episodes 11 and 13 to 15 come from the blog post Programming Language Tools #1,
 X_eTaL Tools (2026-12-04): the tools a first complete program needs come
 before it (the author, 2026-12-04). The rest of that post's tools go to a
 separate video series, Programming Language Tools, one tool at a time as
@@ -72,9 +73,14 @@ exist (`xetal test` and xetalunit, coverage, `xetal bench`, a profiler,
 `xetal new` with an `.xtln` manifest, `xetal lsp`, installers, a package
 manager).
 
-The repin for episodes 10, 12, 14 and 15 (explore, `[]ARGS`, `.xtln`)
-goes at or after X_eTaL c908ffe9, the commit X_eTaL-libraries is pinned
-to; it happens at the start of the saga step that first needs it.
+The repin for episodes 10, 13, 15 and 16 (explore, `[]ARGS`, `.xtln`)
+landed at dec771ee (2026-12-05, saga step 017).
+
+Episode 12 is new (the author, 2026-12-07): episode 10 previewed 11, so
+11 stays next, and 12, from the blog draft Rabbit-hole #10 (Eager by
+Default, Lazy on Request, and Macros That Say "it"), follows it; the
+next-time section of episode 11 previews it. Its examples were run on
+this repository's pinned xetal (dec771ee).
 
 research2's later modules (types and functional programming; idioms,
 macros and language design; libraries and extensions; demos and
@@ -96,10 +102,10 @@ and 198 have landed; the others are still coming:
 | ---- | ------ | ---------- |
 | 150 | numbers on a grid (`[]N_GRID`); landed | arrays drawn with their values: episodes 03 to 06 |
 | 171 | a macro naming its own library by the importer's alias | the macro episodes |
-| 196 | data paths relative to the program file (breaking) | episode 12 and any example that reads a file |
+| 196 | data paths relative to the program file (breaking) | any example that reads a file |
 | 197 | a comparison's result defaulting to Int (breaking); landed | filtering, masks, counting: episodes 02, 04, 06 |
-| 198 | `c_heck<` and the stopping `a_ssert<` (breaking); landed | episode 15, errors and assertions |
-| 199 | the Never type | episode 15 |
+| 198 | `c_heck<` and the stopping `a_ssert<` (breaking); landed | episode 18, errors and assertions |
+| 199 | the Never type | episode 18 |
 | (coming) | `g_lyphs`: a string's glyphs (grapheme clusters), so cafe with a precomposed or a combining accent counts the same (the author, 2026-11-29); today a Char is one Unicode code point, never a byte, and `t_ally` counts code points | a future strings episode, not episode 07 (whose narration stays as it is) |
 
 An episode that shows one of these waits for it, or is pinned and
