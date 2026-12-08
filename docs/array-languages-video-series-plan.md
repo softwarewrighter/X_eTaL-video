@@ -141,9 +141,10 @@ plan.
 - **14a, why X_eTaL: to study machine learning** (12-15 min). Why the
   language was made, in the author's words (2026-12-08): "I
   wanted an array language for machine learning study and
-  visualization. X_eTaL is my second attempt at one." (That the first
-  attempt is sw-MLPL, the language of moe-microscope, is to be
-  confirmed with the author.) Then the
+  visualization. X_eTaL is my second attempt at one." The first attempt was sw-MLPL (the
+  language of moe-microscope); in the author's words: "The ML part
+  was bundled and that doesn't scale. X_eTaL is inherently
+  extensible." (The narration says it without the contraction.) Then the
   research, each with its live page:
   - X_eTaL-ML: 21 demos that train or run in the browser (micro-gpt,
     moe-router: tokens routed to their top 2 of 16 experts, type your
