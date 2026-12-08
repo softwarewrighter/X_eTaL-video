@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-08
 
+- `docs` series plan: episodes 14a-14e inserted after 13 (the author): why X_eTaL, to study machine learning (the ML research repositories, GPU, FPGA); what else (demos, games, extensions); math; FBP and microservices; graphics (X_eTaL-graphics, Forma, Blender). Later episodes renumbered 15-19.
 - `docs` series plan: episode 13 widened to every reading tool (the author): sections for render, pp, fmt, --box, repl, eval, notebook and Step, type and lint, expand, explore, debug, edit and the Terminal page, doc; episode 12 rendered.
 - `lesson` al-12-eager-lazy: upload files: title.txt, description.txt (chapters, links, episode 11 added to the list), thumbnail.mjs (the author's beaver and sloth photo, block-eager-lazy.jpg, full height on the right; a photo, so no green-screen keying).
 

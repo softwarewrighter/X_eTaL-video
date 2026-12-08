@@ -51,11 +51,16 @@ the shorts) stay as they are.
 | 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 4.1 min | uploaded 2026-12-07, public 2026-12-08: https://youtu.be/VHs4elhPJB4 (the site is published once it is public) |
 | 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 4.5 min | rendered 2026-12-08, upload files in out/al-12-eager-lazy-youtube/ |
 | 13 | Read and understand it: every tool for reading a program, at the command line (`xetal` and the X_eTaL repository's `just` recipes) and in the live demo (sections below; widened by the author, 2026-12-08, from `render`, `--box`, `fmt`, `expand`, `explore`, `debug` with Step Back) | 10 min | next; episode 12 previews only format, box and the debugger |
-| 14 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
-| 15 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs X_eTaL-libraries pinned here |
-| 16 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned |
-| 17 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 10 min | planned |
-| 18 | Errors, assertions, and Never | 10 min | planned |
+| 14a | Why X_eTaL: to study machine learning. X_eTaL-ML (models that train in the browser), fine-tuning, manifolds, circuits, recursive self-improvement, plans (RET, train-xetal), and ML on a GPU (X_eTaL-gpu) and as hardware (X_eTaL-fpga, hardwarewrighter) (new, the author, 2026-12-08) | 12-15 min | planned |
+| 14b | What else can you do with X_eTaL: demos, games, extensions (graphics first seen here: three, cell, scene, blender), the idiom finder, algorithms and data structures (new, the author, 2026-12-08) | 10-12 min | planned |
+| 14c | Math: the math libraries of X_eTaL-libraries (Matrix, Polynomials and Equations notation, Geometry, Trig, RayTrace, Glass, Graphs) (new, the author, 2026-12-08) | 8-10 min | planned |
+| 14d | Flow-based programming and microservices (X_eTaL-FBP, X_eTaL-microservices) (new, the author, 2026-12-08) | 8-10 min | planned |
+| 14e | Graphics: X_eTaL-graphics (wgpu: Metal, Vulkan, Direct3D 12, WebGPU in the browser), 3D modeling with Forma (try-forma, once folded in), the Blender models (new, the author, 2026-12-08) | 10-12 min | planned |
+| 15 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
+| 16 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs X_eTaL-libraries pinned here |
+| 17 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned |
+| 18 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 10 min | planned |
+| 19 | Errors, assertions, and Never | 10 min | planned |
 
 research2 Video 04, Mapping, filtering and reducing, is dropped: episode
 02 already covers map, filter (a mask and replicate), reduce, counting
@@ -116,13 +121,76 @@ justfile and the live demo's toolbar):
   back); `xetal dap` for an editor's debugger, a mention.
 - Editing: `xetal edit` (`just edit FILE`: ASCII left, decorated right,
   types below), and the live demo's Terminal page, the same editor.
-- Documentation: `xetal doc` and its site, a mention (episode 14 uses
+- Documentation: `xetal doc` and its site, a mention (episode 15 uses
   it).
 
 Left out unless the author wants them: `lex`, `parse`, `core` (the
-compiler's stages), `diagram`, `migrate`, `data` (episode 16), the
-live demo's Library view (episode 15). Still to check: whether the
+compiler's stages), `diagram`, `migrate`, `data` (episode 17), the
+live demo's Library view (episode 16). Still to check: whether the
 live demo shows an expansion anywhere but its Terminal page.
+
+## Episodes 14a-14e: what you can do with X_eTaL (the author, 2026-12-08)
+
+The author inserted a run of episodes after episode 13, whose preview
+covers 14a; each part previews the next, and 14e previews episode 15.
+Five minutes each is the low end, under fifteen is fine (the author).
+Every repository named was read for this outline (2026-12-08); each
+part shows live pages where they exist, and says plainly what is a
+plan.
+
+- **14a, why X_eTaL: to study machine learning** (12-15 min). Why the
+  language was made (to facilitate machine learning study; the
+  author's reasons in the author's words, to be confirmed). Then the
+  research, each with its live page:
+  - X_eTaL-ML: 21 demos that train or run in the browser (micro-gpt,
+    moe-router: tokens routed to their top 2 of 16 experts, type your
+    own sentence; cnn-digits, diffusion, train-live).
+    sw-ml-study/moe-microscope is the earlier work on tiny mixtures of
+    experts, in sw-MLPL, the language before X_eTaL: named and linked.
+  - X_eTaL-fine-tuning (13 lessons: lora-lab, lora-vs-fa, sinkhorn),
+    X_eTaL-manifolds (manifold-tour, platos-key), X_eTaL-circuits (GPT-2
+    Small induction heads, the circuit drawn on the model map).
+  - X_eTaL-RSI (9 experiments: tools beat hints, a recursive optimizer,
+    small models, self-improving memory).
+  - Plans, said to be plans: X_eTaL-RET (Representational Effective
+    Theory, arXiv 2605.09294) and sw-ml-study/train-xetal (an X_eTaL
+    coding agent).
+  - Faster and smaller: X_eTaL-gpu (OpenCL and Metal; 512 by 512
+    matmul 31x on an M1 Max, 25x on an RTX 5060 Ti; X_eTaL-ML programs
+    run on both) and hardwarewrighter/X_eTaL-fpga (X_eTaL as Verilog:
+    the HEX1000 calculator on a Tang Nano 9K, in the browser, its
+    Blender mockup; a small mixture-of-experts vision transformer
+    planned with X_eTaL-ML).
+- **14b, what else can you do with X_eTaL** (10-12 min). X_eTaL-demos
+  (mandelbrot, reaction-diffusion, wave tank, Fourier epicycles,
+  n-body, sandpile), X_eTaL-games (raycaster, asteroids, racer),
+  X_eTaL-extensions (14 native Rust extensions; graphics first appears
+  here: three, the neon city in the browser; cell, a robot assembly
+  cell; scene and canvas; blender; also audio, image, sqlite, http),
+  the idiom finder, X_eTaL-algorithms (three ways side by side) and
+  X_eTaL-data-structures.
+- **14c, math** (8-10 min). The math libraries of X_eTaL-libraries:
+  Numbers, Combinatorics, Matrix, Polynomials and Equations (macros
+  that read `3x^2 - 2x + 1`, typeset in the live demo), Geometry,
+  Vector3, Trig, Graphs, Bits, Random; RayTrace and Glass as pictures.
+- **14d, flow-based programming and microservices** (8-10 min).
+  X_eTaL-FBP (J. Paul Morrison's FBP in X_eTaL: processes, packets,
+  bounded connections, a deterministic scheduler; the explorer's
+  occupancy chart) and X_eTaL-microservices (a system described as data
+  and policies: topology, balancing, rollout, health; the progressive
+  deployment simulator).
+- **14e, graphics** (10-12 min, the last part). X_eTaL-graphics (a Rust
+  renderer on wgpu: an X_eTaL program describes a scene as arrays,
+  drawn on Metal, Vulkan, Direct3D 12 or WebGPU; the live triangle and
+  turning cube). 3D modeling with Forma (github.com/wrong-nebula/forma;
+  try-forma's Forma.xtl writes Forma-Pipe: the geodesic dome, truss
+  bridge, staircase), once the author has folded try-forma in from the
+  other system. The Blender models (console-3D, s1130-3D, s5100-3D,
+  lucy-3D), briefly.
+
+To check with the author: the words for why X_eTaL was made (14a);
+whether 14a fits in 15 minutes or the GPU and FPGA move to their own
+part; where try-forma will live once folded in.
 
 ## X_eTaL changes coming (the author, 2026-11-19)
 
@@ -136,8 +204,8 @@ and 198 have landed; the others are still coming:
 | 171 | a macro naming its own library by the importer's alias | the macro episodes |
 | 196 | data paths relative to the program file (breaking) | any example that reads a file |
 | 197 | a comparison's result defaulting to Int (breaking); landed | filtering, masks, counting: episodes 02, 04, 06 |
-| 198 | `c_heck<` and the stopping `a_ssert<` (breaking); landed | episode 18, errors and assertions |
-| 199 | the Never type | episode 18 |
+| 198 | `c_heck<` and the stopping `a_ssert<` (breaking); landed | episode 19, errors and assertions |
+| 199 | the Never type | episode 19 |
 | (coming) | `g_lyphs`: a string's glyphs (grapheme clusters), so cafe with a precomposed or a combining accent counts the same (the author, 2026-11-29); today a Char is one Unicode code point, never a byte, and `t_ally` counts code points | a future strings episode, not episode 07 (whose narration stays as it is) |
 
 An episode that shows one of these waits for it, or is pinned and
