@@ -1,0 +1,850 @@
+{
+  "slug": "al-12-eager-lazy",
+  "kind": "story",
+  "title": "Eager by default, lazy on request",
+  "summary": "Array languages, episode 12: when X_eTaL works out the arguments of a function. Eager by default, right to left; a tilde makes a parameter lazy, worked out on first use and only once, enough for your own if and the textbook Y combinator; laziness is not in the type. How other languages choose: most are eager, the array languages choose a function to call, a Lisp macro gets code, Haskell is lazy. And macros that say it: an anaphor, declared, and a fresh name of a macro's own.",
+  "order": 111,
+  "fps": 30,
+  "brand": "Array Languages: episode 12",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/game-music/calm-A.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Eager and lazy",
+      "lines": [
+        "And macros that say it"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9.4,
+      "heading": "Last time",
+      "narration": "Last time, we checked a program before it runs. Types, and lint checks. Today, when the arguments of a function are worked out.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "check it before it runs"
+          },
+          {
+            "text": "Types and lints"
+          },
+          {
+            "text": "Today",
+            "sub": "when are arguments worked out?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-1",
+      "seconds": 5,
+      "heading": "Eager and lazy",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Eager",
+            "sub": "by default"
+          },
+          {
+            "text": "Lazy",
+            "sub": "on request, with a tilde"
+          },
+          {
+            "text": "Other languages",
+            "sub": "how each one chooses"
+          },
+          {
+            "text": "Macros that say it",
+            "sub": "anaphora"
+          }
+        ]
+      }
+    },
+    {
+      "id": "order",
+      "seconds": 12.5,
+      "heading": "Eager, right to left",
+      "narration": "{X_eTaL|@xtl} is eager. Before a call, its arguments are worked out. Right to left, as in {APL|@apl}. So two prints first, then one.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "_ := (p_rint! 1) + p_rint! 2"
+          },
+          {
+            "box": "2\n1",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eager-if",
+      "seconds": 14.1,
+      "heading": "An if, as a function",
+      "narration": "Here is an if, written as a function. It takes a condition, and two branches. Both branches are worked out, before it chooses. So then and else both print.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:e_ager := { c a b -> c ? a ; b }"
+          },
+          {
+            "xtl": "(1 u:e_ager p_rint! \"then\")_ p_rint! \"else\""
+          },
+          {
+            "box": "then\nelse\nthen",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lazy-if",
+      "seconds": 10.4,
+      "heading": "Lazy, with a tilde",
+      "narration": "A tilde before a parameter makes it lazy. Its argument waits, until the body uses it. This time, only the chosen branch prints.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:l_azy := { c ~a ~b -> c ? a ; b }"
+          },
+          {
+            "xtl": "(1 u:l_azy p_rint! \"then\")_ p_rint! \"else\""
+          },
+          {
+            "box": "then\nthen",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "never-once",
+      "seconds": 13.2,
+      "heading": "Never, or once",
+      "narration": "An argument that is never used, is never worked out. So never is not printed. One that is used twice, is worked out once, and remembered. So twenty one prints once.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:k_eep := { a ~_u -> a }"
+          },
+          {
+            "xtl": "7 u:k_eep p_rint! \"never\""
+          },
+          {
+            "box": "7",
+            "label": ""
+          },
+          {
+            "xtl": "u:t_wice := { ~x -> x + x }"
+          },
+          {
+            "xtl": "u:t_wice p_rint! 21"
+          },
+          {
+            "box": "21\n42",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "same-type",
+      "seconds": 10.9,
+      "heading": "Not in the type",
+      "narration": "The two functions have the same type. The tilde is not part of it. The tilde belongs to the function, when it runs. That is why the function is worked out first.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal type"
+          },
+          {
+            "code": "u:e_ager : (Truthy a, Any b) => a -> b -> b -> b"
+          },
+          {
+            "code": "u:l_azy : (Truthy a, Any b) => a -> b -> b -> b"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "y",
+      "seconds": 11.6,
+      "heading": "The Y combinator",
+      "narration": "The tilde also makes a textbook combinator work. It is called {Y|@y}. With a lazy self, factorial of five is one hundred twenty. Without the tilde, it never stops.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:Y_ := { f_ -> f_ u:Y_ 'f_ }"
+          },
+          {
+            "xtl": "u:F_ := { ~s_elf n -> n <= 1 ? 1 ; n * s_elf n - 1 }"
+          },
+          {
+            "xtl": "(u:Y_ 'u:F_)_ 5"
+          },
+          {
+            "box": "120",
+            "label": ""
+          },
+          {
+            "xtl": "u:F_ := { s_elf n -> n <= 1 ? 1 ; n * s_elf n - 1 }"
+          },
+          {
+            "code": "error[stack-overflow]: recursion is too deep"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "guard",
+      "seconds": 10.7,
+      "heading": "A guard, and a macro",
+      "narration": "A guard already works this way. Only the result it returns is worked out. A system macro writes such a guard for you, before the program runs.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"1 > 0\" i_f< \"p_rint! \\\"then\\\"; p_rint! \\\"else\\\"\""
+          },
+          {
+            "box": "then\nthen",
+            "label": ""
+          },
+          {
+            "code": "xetal expand",
+            "label": "expanded"
+          },
+          {
+            "xtl": "{ @ -> (1 > 0) ? p_rint! \"then\"; p_rint! \"else\" } @"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-2",
+      "seconds": 5,
+      "heading": "Other languages",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Eager",
+            "sub": "almost every language"
+          },
+          {
+            "text": "The array languages",
+            "sub": "choose a function, then call it"
+          },
+          {
+            "text": "The Lisps",
+            "sub": "a macro gets the code"
+          },
+          {
+            "text": "Haskell",
+            "sub": "lazy by default"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eager-langs",
+      "seconds": 17.6,
+      "heading": "Most languages are eager",
+      "narration": "Most languages are eager. {APL|@apl}, {J|Jay}, {K|Kay}, {BQN|@bqn}, Rust, and {JavaScript|@javascript} all work out every argument first. Each still has a few forms that do not. A conditional, at least.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Eager",
+            "sub": "APL, J, K, BQN, Rust, JavaScript, X_eTaL"
+          },
+          {
+            "text": "Built-in forms that wait",
+            "sub": "a conditional, and, or"
+          }
+        ]
+      }
+    },
+    {
+      "id": "families",
+      "seconds": 15.7,
+      "heading": "Two ways around it",
+      "narration": "The array languages choose a function, and then call only that one. The Lisps use macros. A Lisp macro gets the code of its arguments, not their values. Haskell starts from the other end. It is lazy by default, with ways back to eager.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "items": [
+          {
+            "text": "The array languages",
+            "sub": "choose a function, call only it"
+          },
+          {
+            "text": "The Lisps",
+            "sub": "a macro gets the code, not the value"
+          },
+          {
+            "text": "Haskell",
+            "sub": "lazy by default, ways back to eager"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-3",
+      "seconds": 5,
+      "heading": "Macros that say it",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "An anaphor",
+            "sub": "a word that refers back"
+          },
+          {
+            "text": "With",
+            "sub": "binds it for your text"
+          },
+          {
+            "text": "Declared",
+            "sub": "binds: it"
+          },
+          {
+            "text": "Your own names",
+            "sub": "kept apart"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aif",
+      "seconds": 14.4,
+      "heading": "An anaphor",
+      "narration": "An anaphor is a word that refers back, as it does in English. In Common Lisp, a classic macro is an if. It binds the word it, to the value of its test. The branches can then use it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "(defmacro aif (test then &optional else)",
+            "label": "Common Lisp"
+          },
+          {
+            "code": "  `(let ((it ,test))"
+          },
+          {
+            "code": "     (if it ,then ,else)))"
+          },
+          {
+            "code": "(setf (gethash 'answer table) 42)",
+            "label": "use"
+          },
+          {
+            "code": "(aif (gethash 'answer table)"
+          },
+          {
+            "code": "     (format t \"found ~a\" it)"
+          },
+          {
+            "code": "     (format t \"missing\"))"
+          },
+          {
+            "box": "found 42",
+            "label": "SBCL 2.6.11"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "with",
+      "seconds": 9.5,
+      "heading": "With, in X_eTaL",
+      "narration": "{X_eTaL|@xtl} has one too, in its macros library. This macro binds it, to the value on its left. Expand shows the code it wrote.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"x:\" u_se< \"Macros\""
+          },
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it * it\""
+          },
+          {
+            "box": "49",
+            "label": ""
+          },
+          {
+            "code": "xetal expand",
+            "label": "expanded"
+          },
+          {
+            "xtl": "{ @ -> it := (3 + 4); it * it } @"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "binds",
+      "seconds": 12,
+      "heading": "Declared",
+      "narration": "The macro says so, in its documentation. Binds, it. So your text cannot use it as a name of its own. It is refused, instead of quietly meaning something else.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "box": "## The text on the right with it bound to the\n    value of the expression on the left (an\n    anaphoric macro: it is meant for your text,\n    declared below, so your text cannot bind an it\n    of its own).\n## binds: it\n## takes: code code",
+            "label": ""
+          },
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it := 1; it\""
+          },
+          {
+            "box": "error[shadows-anaphor]: it is bound by x:w_ith<\n    for this text; the text cannot bind it again:\n    use another name",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gensym",
+      "seconds": 13.6,
+      "heading": "A name of its own",
+      "narration": "A macro that wants a private name asks for a fresh one. Twice uses a {t|@t} of its own. Expand shows it renamed, so your {t|@t} is untouched.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"x:\" u_se< \"Macros\""
+          },
+          {
+            "xtl": "t := 5"
+          },
+          {
+            "xtl": "@ x:t_wice< c\"t + 1\""
+          },
+          {
+            "box": "12",
+            "label": ""
+          },
+          {
+            "code": "xetal expand",
+            "label": "expanded"
+          },
+          {
+            "xtl": "{ @ -> g1:t := 2; g1:t * (t + 1) } @"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "seconds": 15,
+      "heading": "In short",
+      "narration": "To sum up. Arguments are worked out first, right to left. A tilde makes a parameter lazy. It is worked out on first use, and only once. And a macro may bind it for your code, as long as it says so.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Eager",
+            "sub": "right to left, before the call"
+          },
+          {
+            "text": "Lazy",
+            "sub": "a tilde: on first use, once"
+          },
+          {
+            "text": "Anaphora",
+            "sub": "a macro binds it, and says so"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 3.5,
+      "heading": "Next time: read and understand it",
+      "narration": "Next time, the tools for reading a program.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Episode 13",
+            "sub": "read and understand it"
+          },
+          {
+            "text": "fmt, box, expand, explore, debug"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-fmt",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "The grouping",
+      "narration": "Format writes every bracket out.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "2 3 r_eshape r_ange 6 c_at 7"
+          },
+          {
+            "code": "xetal fmt"
+          },
+          {
+            "xtl": "(2 3 r_eshape (r_ange (6 c_at 7)))"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-box",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "The shape",
+      "narration": "Box draws an array with its shape.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "2 3 r_eshape r_ange 6"
+          },
+          {
+            "code": "xetal --box run"
+          },
+          {
+            "box": "┌→────┐\n↓1 2 3│\n│4 5 6│\n└~────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-debug",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "Step back",
+      "narration": "And a debugger that can step back.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "xetal debug",
+            "sub": "step in, over, out, and back"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 11,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, write an if of your own, with tildes. Then take one tilde away, and see what prints. The links are in the description.",
+      "lines": [
+        "write an if of your own, with tildes",
+        "take one tilde away, and see what prints",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

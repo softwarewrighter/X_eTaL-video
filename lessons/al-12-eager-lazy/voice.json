@@ -1,0 +1,610 @@
+{
+  "sample": "mike-medium-ref-1.wav",
+  "sampleSha256": "a57fe277f7ce93d5cac4e0e2ed21d770b7d05cab5b20b338dd55aece009d7211",
+  "server": "VoxCPM (Gradio /generate)",
+  "steps": 15,
+  "cfg": 2.0,
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, we checked a program before it runs. Types, and lint checks. Today, when the arguments of a function are worked out.",
+      "seconds": 9.4,
+      "sentences": [
+        {
+          "text": "Last time, we checked a program before it runs.",
+          "heard": "Last time, we checked the program before it runs.",
+          "sent": "Last time, we checked a program before it runs.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.661
+        },
+        {
+          "text": "Types, and lint checks.",
+          "heard": "types and lint checks.",
+          "sent": "Types, and lint checks.",
+          "start": 3.011,
+          "end": 5.326
+        },
+        {
+          "text": "Today, when the arguments of a function are worked out.",
+          "heard": "Today, when the arguments of a function are worked out...",
+          "sent": "Today, when the arguments of a function are worked out.",
+          "start": 5.676,
+          "end": 8.618
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "narration": "{X_eTaL|@xtl} is eager. Before a call, its arguments are worked out. Right to left, as in {APL|@apl}. So two prints first, then one.",
+      "seconds": 12.5,
+      "sentences": [
+        {
+          "text": "X_eTaL is eager.",
+          "heard": "XTL is eager.",
+          "sent": "xtl is eager.",
+          "spoken": "@xtl is eager.",
+          "start": 0.4,
+          "end": 2.531
+        },
+        {
+          "text": "Before a call, its arguments are worked out.",
+          "heard": "Before a call, its arguments are worked out.",
+          "sent": "Before a call, its arguments are worked out.",
+          "start": 2.881,
+          "end": 5.844
+        },
+        {
+          "text": "Right to left, as in APL.",
+          "heard": "right to left, as in APL.",
+          "sent": "Right to left, as in apl.",
+          "spoken": "Right to left, as in @apl.",
+          "start": 6.194,
+          "end": 8.928
+        },
+        {
+          "text": "So two prints first, then one.",
+          "heard": "So, two prints first, then one.",
+          "sent": "So two prints first, then one.",
+          "start": 9.278,
+          "end": 11.727
+        }
+      ]
+    },
+    {
+      "id": "eager-if",
+      "narration": "Here is an if, written as a function. It takes a condition, and two branches. Both branches are worked out, before it chooses. So then and else both print.",
+      "seconds": 14.1,
+      "sentences": [
+        {
+          "text": "Here is an if, written as a function.",
+          "heard": "Here is an \"if\" written as a function.",
+          "sent": "Here is an if, written as a function.",
+          "start": 0.4,
+          "end": 3.129
+        },
+        {
+          "text": "It takes a condition, and two branches.",
+          "heard": "It takes a condition and two branches.",
+          "sent": "It takes a condition, and two branches.",
+          "start": 3.479,
+          "end": 6.935
+        },
+        {
+          "text": "Both branches are worked out, before it chooses.",
+          "heard": "Both branches are worked out before it chooses.",
+          "sent": "Both branches are worked out, before it chooses.",
+          "start": 7.285,
+          "end": 10.222
+        },
+        {
+          "text": "So then and else both print.",
+          "heard": "So then and else both print.",
+          "sent": "So then and else both print.",
+          "start": 10.572,
+          "end": 13.393
+        }
+      ]
+    },
+    {
+      "id": "lazy-if",
+      "narration": "A tilde before a parameter makes it lazy. Its argument waits, until the body uses it. This time, only the chosen branch prints.",
+      "seconds": 10.4,
+      "sentences": [
+        {
+          "text": "A tilde before a parameter makes it lazy.",
+          "heard": "A tilde before a parameter makes it lazy.",
+          "sent": "A tilde before a parameter makes it lazy.",
+          "start": 0.4,
+          "end": 3.016
+        },
+        {
+          "text": "Its argument waits, until the body uses it.",
+          "heard": "Its argument waits until the body uses it.",
+          "sent": "Its argument waits, until the body uses it.",
+          "start": 3.366,
+          "end": 6.529
+        },
+        {
+          "text": "This time, only the chosen branch prints.",
+          "heard": "This time, only the chosen branch prints.",
+          "sent": "This time, only the chosen branch prints.",
+          "start": 6.879,
+          "end": 9.617
+        }
+      ]
+    },
+    {
+      "id": "never-once",
+      "narration": "An argument that is never used, is never worked out. So never is not printed. One that is used twice, is worked out once, and remembered. So twenty one prints once.",
+      "seconds": 13.2,
+      "sentences": [
+        {
+          "text": "An argument that is never used, is never worked out.",
+          "heard": "An argument that is never used is never worked out.",
+          "sent": "An argument that is never used, is never worked out.",
+          "start": 0.4,
+          "end": 3.649
+        },
+        {
+          "text": "So never is not printed.",
+          "heard": "so never is not printed.",
+          "sent": "So never is not printed.",
+          "start": 3.999,
+          "end": 5.646
+        },
+        {
+          "text": "One that is used twice, is worked out once, and remembered.",
+          "heard": "One that is used twice is worked out once and remembered.",
+          "sent": "One that is used twice, is worked out once, and remembered.",
+          "start": 5.996,
+          "end": 10.13
+        },
+        {
+          "text": "So twenty one prints once.",
+          "heard": "So 21 prints once.",
+          "sent": "So twenty one prints once.",
+          "start": 10.48,
+          "end": 12.486
+        }
+      ]
+    },
+    {
+      "id": "same-type",
+      "narration": "The two functions have the same type. The tilde is not part of it. The tilde belongs to the function, when it runs. That is why the function is worked out first.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "The two functions have the same type.",
+          "heard": "The two functions have the same type.",
+          "sent": "The two functions have the same type.",
+          "start": 0.4,
+          "end": 1.972
+        },
+        {
+          "text": "The tilde is not part of it.",
+          "heard": "The tilde is not part of it.",
+          "sent": "The tilde is not part of it.",
+          "start": 2.322,
+          "end": 4.43
+        },
+        {
+          "text": "The tilde belongs to the function, when it runs.",
+          "heard": "The tilde belongs to the function when it runs.",
+          "sent": "The tilde belongs to the function, when it runs.",
+          "start": 4.78,
+          "end": 7.705
+        },
+        {
+          "text": "That is why the function is worked out first.",
+          "heard": "That is why the function is worked out first.",
+          "sent": "That is why the function is worked out first.",
+          "start": 8.055,
+          "end": 10.162
+        }
+      ]
+    },
+    {
+      "id": "y",
+      "narration": "The tilde also makes a textbook combinator work. It is called {Y|@y}. With a lazy self, factorial of five is one hundred twenty. Without the tilde, it never stops.",
+      "seconds": 11.6,
+      "sentences": [
+        {
+          "text": "The tilde also makes a textbook combinator work.",
+          "heard": "The tilde also makes a textbook combinator work.",
+          "sent": "The tilde also makes a textbook combinator work.",
+          "start": 0.4,
+          "end": 2.67
+        },
+        {
+          "text": "It is called Y.",
+          "heard": "It is called Y.",
+          "sent": "It is called y.",
+          "spoken": "It is called @y.",
+          "start": 3.02,
+          "end": 4.567
+        },
+        {
+          "text": "With a lazy self, factorial of five is one hundred twenty.",
+          "heard": "With a lazy self, factorial of 5 is 120.",
+          "sent": "With a lazy self, factorial of five is one hundred twenty.",
+          "start": 4.917,
+          "end": 8.041
+        },
+        {
+          "text": "Without the tilde, it never stops.",
+          "heard": "Without the tilde, it never stops.",
+          "sent": "Without the tilde, it never stops.",
+          "start": 8.391,
+          "end": 10.879
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "narration": "A guard already works this way. Only the result it returns is worked out. A system macro writes such a guard for you, before the program runs.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "A guard already works this way.",
+          "heard": "A guard already works this way.",
+          "sent": "A guard already works this way.",
+          "start": 0.4,
+          "end": 2.081
+        },
+        {
+          "text": "Only the result it returns is worked out.",
+          "heard": "Only the result it returns is worked out.",
+          "sent": "Only the result it returns is worked out.",
+          "start": 2.431,
+          "end": 5.336
+        },
+        {
+          "text": "A system macro writes such a guard for you, before the program runs.",
+          "heard": "A system macro writes such a guard for you before the program runs.",
+          "sent": "A system macro writes such a guard for you, before the program runs.",
+          "start": 5.686,
+          "end": 9.908
+        }
+      ]
+    },
+    {
+      "id": "eager-langs",
+      "narration": "Most languages are eager. {APL|@apl}, {J|Jay}, {K|Kay}, {BQN|@bqn}, Rust, and {JavaScript|@javascript} all work out every argument first. Each still has a few forms that do not. A conditional, at least.",
+      "seconds": 17.6,
+      "sentences": [
+        {
+          "text": "Most languages are eager.",
+          "heard": "Most languages are eager.",
+          "sent": "Most languages are eager.",
+          "start": 0.4,
+          "end": 2.373
+        },
+        {
+          "text": "APL, J, K, BQN, Rust, and JavaScript all work out every argument first.",
+          "heard": "APL, JK, B, Q, N, Rust, and JavaScript all work out every argument first.",
+          "sent": "apl, Jay, Kay, bqn, Rust, and javascript all work out every argument first.",
+          "spoken": "@apl, Jay, Kay, @bqn, Rust, and @javascript all work out every argument first.",
+          "start": 2.723,
+          "end": 11.327
+        },
+        {
+          "text": "Each still has a few forms that do not.",
+          "heard": "Each still has a few forms that do not.",
+          "sent": "Each still has a few forms that do not.",
+          "start": 11.677,
+          "end": 14.382
+        },
+        {
+          "text": "A conditional, at least.",
+          "heard": "A conditional, at least.",
+          "sent": "A conditional, at least.",
+          "start": 14.732,
+          "end": 16.809
+        }
+      ]
+    },
+    {
+      "id": "families",
+      "narration": "The array languages choose a function, and then call only that one. The Lisps use macros. A Lisp macro gets the code of its arguments, not their values. Haskell starts from the other end. It is lazy by default, with ways back to eager.",
+      "seconds": 15.7,
+      "sentences": [
+        {
+          "text": "The array languages choose a function, and then call only that one.",
+          "heard": "The array languages choose a function and then call only that one.",
+          "sent": "The array languages choose a function, and then call only that one.",
+          "start": 0.4,
+          "end": 4.065
+        },
+        {
+          "text": "The Lisps use macros.",
+          "heard": "The lisps use macros.",
+          "sent": "The Lisps use macros.",
+          "start": 4.415,
+          "end": 6.065
+        },
+        {
+          "text": "A Lisp macro gets the code of its arguments, not their values.",
+          "heard": "A list macro gets the code of its arguments, not their values.",
+          "sent": "A Lisp macro gets the code of its arguments, not their values.",
+          "unverified": true,
+          "start": 6.415,
+          "end": 10.127
+        },
+        {
+          "text": "Haskell starts from the other end.",
+          "heard": "Haskell starts from the other end.",
+          "sent": "Haskell starts from the other end.",
+          "start": 10.477,
+          "end": 11.776
+        },
+        {
+          "text": "It is lazy by default, with ways back to eager.",
+          "heard": "It is lazy by default, with ways back to eager.",
+          "sent": "It is lazy by default, with ways back to eager.",
+          "start": 12.126,
+          "end": 14.98
+        }
+      ]
+    },
+    {
+      "id": "aif",
+      "narration": "An anaphor is a word that refers back, as it does in English. In Common Lisp, a classic macro is an if. It binds the word it, to the value of its test. The branches can then use it.",
+      "seconds": 14.4,
+      "sentences": [
+        {
+          "text": "An anaphor is a word that refers back, as it does in English.",
+          "heard": "An anaphor is a word that refers back, as it does in English.",
+          "sent": "An anaphor is a word that refers back, as it does in English.",
+          "start": 0.4,
+          "end": 4.85
+        },
+        {
+          "text": "In Common Lisp, a classic macro is an if.",
+          "heard": "In Common Lisp, a classic macro is an if.",
+          "sent": "In Common Lisp, a classic macro is an if.",
+          "start": 5.2,
+          "end": 8.002
+        },
+        {
+          "text": "It binds the word it, to the value of its test.",
+          "heard": "It binds the word \"it\" to the value of its test.",
+          "sent": "It binds the word it, to the value of its test.",
+          "start": 8.352,
+          "end": 12.197
+        },
+        {
+          "text": "The branches can then use it.",
+          "heard": "The branches can then use it.",
+          "sent": "The branches can then use it.",
+          "start": 12.547,
+          "end": 13.66
+        }
+      ]
+    },
+    {
+      "id": "with",
+      "narration": "{X_eTaL|@xtl} has one too, in its macros library. This macro binds it, to the value on its left. Expand shows the code it wrote.",
+      "seconds": 9.5,
+      "sentences": [
+        {
+          "text": "X_eTaL has one too, in its macros library.",
+          "heard": "XTL has one too, in its Macros library.",
+          "sent": "xtl has one too, in its macros library.",
+          "spoken": "@xtl has one too, in its macros library.",
+          "start": 0.4,
+          "end": 3.603
+        },
+        {
+          "text": "This macro binds it, to the value on its left.",
+          "heard": "this macro binds it to the value on its left.",
+          "sent": "This macro binds it, to the value on its left.",
+          "start": 3.953,
+          "end": 6.909
+        },
+        {
+          "text": "Expand shows the code it wrote.",
+          "heard": "Expand shows the code it wrote.",
+          "sent": "Expand shows the code it wrote.",
+          "start": 7.259,
+          "end": 8.793
+        }
+      ]
+    },
+    {
+      "id": "binds",
+      "narration": "The macro says so, in its documentation. Binds, it. So your text cannot use it as a name of its own. It is refused, instead of quietly meaning something else.",
+      "seconds": 12.0,
+      "sentences": [
+        {
+          "text": "The macro says so, in its documentation.",
+          "heard": "The macro says so in its documentation.",
+          "sent": "The macro says so, in its documentation.",
+          "start": 0.4,
+          "end": 3.375
+        },
+        {
+          "text": "Binds, it.",
+          "heard": "binds it?",
+          "sent": "Binds, it.",
+          "start": 3.725,
+          "end": 4.182
+        },
+        {
+          "text": "So your text cannot use it as a name of its own.",
+          "heard": "so your text cannot use it as a name of its own.",
+          "sent": "So your text cannot use it as a name of its own.",
+          "start": 4.532,
+          "end": 7.064
+        },
+        {
+          "text": "It is refused, instead of quietly meaning something else.",
+          "heard": "It is refused instead of quietly meaning something else.",
+          "sent": "It is refused, instead of quietly meaning something else.",
+          "start": 7.414,
+          "end": 11.258
+        }
+      ]
+    },
+    {
+      "id": "gensym",
+      "narration": "A macro that wants a private name asks for a fresh one. Twice uses a {t|@t} of its own. Expand shows it renamed, so your {t|@t} is untouched.",
+      "seconds": 13.6,
+      "sentences": [
+        {
+          "text": "A macro that wants a private name asks for a fresh one.",
+          "heard": "A macro that wants a private name asks for a fresh one.",
+          "sent": "A macro that wants a private name asks for a fresh one.",
+          "start": 0.4,
+          "end": 4.033
+        },
+        {
+          "text": "Twice uses a t of its own.",
+          "heard": "Twice uses a tea of its own.",
+          "sent": "Twice uses a t of its own.",
+          "spoken": "Twice uses a @t of its own.",
+          "unverified": true,
+          "start": 4.383,
+          "end": 7.005
+        },
+        {
+          "text": "Expand shows it renamed, so your t is untouched.",
+          "heard": "Expand shows it renamed, so your T is untouched.",
+          "sent": "Expand shows it renamed, so your t is untouched.",
+          "spoken": "Expand shows it renamed, so your @t is untouched.",
+          "start": 7.355,
+          "end": 12.877
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "narration": "To sum up. Arguments are worked out first, right to left. A tilde makes a parameter lazy. It is worked out on first use, and only once. And a macro may bind it for your code, as long as it says so.",
+      "seconds": 15.0,
+      "sentences": [
+        {
+          "text": "To sum up.",
+          "heard": "To sum up...",
+          "sent": "To sum up.",
+          "start": 0.4,
+          "end": 1.219
+        },
+        {
+          "text": "Arguments are worked out first, right to left.",
+          "heard": "Arguments are worked out first, right to left.",
+          "sent": "Arguments are worked out first, right to left.",
+          "start": 1.569,
+          "end": 4.494
+        },
+        {
+          "text": "A tilde makes a parameter lazy.",
+          "heard": "A tilde makes a parameter lazy.",
+          "sent": "A tilde makes a parameter lazy.",
+          "start": 4.844,
+          "end": 6.712
+        },
+        {
+          "text": "It is worked out on first use, and only once.",
+          "heard": "It has worked out on first use. And only once.",
+          "sent": "It is worked out on first use, and only once.",
+          "unverified": true,
+          "start": 7.062,
+          "end": 10.283
+        },
+        {
+          "text": "And a macro may bind it for your code, as long as it says so.",
+          "heard": "and a macro may bind it for your code as long as it says so.",
+          "sent": "And a macro may bind it for your code, as long as it says so.",
+          "start": 10.633,
+          "end": 14.222
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, the tools for reading a program.",
+      "seconds": 3.5,
+      "sentences": [
+        {
+          "text": "Next time, the tools for reading a program.",
+          "heard": "Next time, the tools for reading a program.",
+          "sent": "Next time, the tools for reading a program.",
+          "start": 0.4,
+          "end": 2.735
+        }
+      ]
+    },
+    {
+      "id": "next-fmt",
+      "narration": "Format writes every bracket out.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Format writes every bracket out.",
+          "heard": "Format writes every bracket out.",
+          "sent": "Format writes every bracket out.",
+          "start": 0.4,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "id": "next-box",
+      "narration": "Box draws an array with its shape.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "Box draws an array with its shape.",
+          "heard": "The box draws an array with its shape.",
+          "sent": "Box draws an array with its shape.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 2.553
+        }
+      ]
+    },
+    {
+      "id": "next-debug",
+      "narration": "And a debugger that can step back.",
+      "seconds": 6.0,
+      "sentences": [
+        {
+          "text": "And a debugger that can step back.",
+          "heard": "and a debugger that can step back.",
+          "sent": "And a debugger that can step back.",
+          "start": 0.4,
+          "end": 2.284
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write an if of your own, with tildes. Then take one tilde away, and see what prints. The links are in the description.",
+      "seconds": 11.0,
+      "sentences": [
+        {
+          "text": "Before the next episode, write an if of your own, with tildes.",
+          "heard": "And before the next episode, write an \"if\" of your own, with tildes.",
+          "sent": "Before the next episode, write an if of your own, with tildes.",
+          "unverified": true,
+          "start": 0.4,
+          "end": 5.112
+        },
+        {
+          "text": "Then take one tilde away, and see what prints.",
+          "heard": "Then take one tilde away and see what prints.",
+          "sent": "Then take one tilde away, and see what prints.",
+          "start": 5.462,
+          "end": 8.334
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 8.684,
+          "end": 10.277
+        }
+      ]
+    }
+  ]
+}

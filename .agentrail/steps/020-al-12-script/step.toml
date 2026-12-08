@@ -1,6 +1,6 @@
 number = 20
 slug = "al-12-script"
-status = "pending"
+status = "in-progress"
 description = "lessons/al-12-eager-lazy/: episode 12 of the array languages series, Eager by..."
 role = "production"
 context_files = []
