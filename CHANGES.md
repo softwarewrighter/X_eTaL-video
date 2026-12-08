@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-08
 
+- `docs` series plan, 14a: why X_eTaL was made, in the author's words; if 14a runs past 15 minutes the GPU and FPGA become their own part.
 - `docs` series plan, 14a-14e (the author): train-xetal and the idiom finder left out (future tools), math short, ray tracing moved to graphics (14e), Forma in 14b and/or 14e.
 - `docs` series plan: episodes 14a-14e inserted after 13 (the author): why X_eTaL, to study machine learning (the ML research repositories, GPU, FPGA); what else (demos, games, extensions); math; FBP and microservices; graphics (X_eTaL-graphics, Forma, Blender). Later episodes renumbered 15-19.
 - `docs` series plan: episode 13 widened to every reading tool (the author): sections for render, pp, fmt, --box, repl, eval, notebook and Step, type and lint, expand, explore, debug, edit and the Terminal page, doc; episode 12 rendered.

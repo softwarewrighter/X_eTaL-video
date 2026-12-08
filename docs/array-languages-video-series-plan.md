@@ -139,8 +139,11 @@ part shows live pages where they exist, and says plainly what is a
 plan.
 
 - **14a, why X_eTaL: to study machine learning** (12-15 min). Why the
-  language was made (to facilitate machine learning study; the
-  author's reasons in the author's words, to be confirmed). Then the
+  language was made, in the author's words (2026-12-08): "I
+  wanted an array language for machine learning study and
+  visualization. X_eTaL is my second attempt at one." (That the first
+  attempt is sw-MLPL, the language of moe-microscope, is to be
+  confirmed with the author.) Then the
   research, each with its live page:
   - X_eTaL-ML: 21 demos that train or run in the browser (micro-gpt,
     moe-router: tokens routed to their top 2 of 16 experts, type your
@@ -191,9 +194,9 @@ plan.
   it appears in 14b, 14e or both. The Blender models (console-3D, s1130-3D, s5100-3D,
   lucy-3D), briefly.
 
-To check with the author: the words for why X_eTaL was made (14a);
-whether 14a fits in 15 minutes or the GPU and FPGA move to their own
-part. X_eTaL-graphics is cloned and being built by the author
+If 14a runs past 15 minutes, the GPU and FPGA become their own part,
+after it, and the later parts move along by one (the author,
+2026-12-08). X_eTaL-graphics is cloned and being built by the author
 (2026-12-08).
 
 ## X_eTaL changes coming (the author, 2026-11-19)
