@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-08
+
+- `lesson` al-12-eager-lazy: upload files: title.txt, description.txt (chapters, links, episode 11 added to the list), thumbnail.mjs (the author's beaver and sloth photo, block-eager-lazy.jpg, full height on the right; a photo, so no green-screen keying).
+
 ## 2026-12-07
 
 - `lesson` al-12-eager-lazy: music is the author's new bed, music-pipe-rs video-beds/abercairney-drift.wav; rendered again and every review clip rebuilt.
