@@ -49,8 +49,8 @@ the shorts) stay as they are.
 | 09 | Functions as values (previewed in 08) | 5.4 min | published 2026-12-04: https://youtu.be/YuRpdA3Vl_I |
 | 10 | Pipelines and function composition: c_ompose, trains (fork, atop, hook), the explorer's tree view of a train, `xetal expand` of a pipeline macro | 7.7 min | published 2026-12-07: https://youtu.be/K4utz6nCSI0 |
 | 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 4.1 min | uploaded 2026-12-07, public 2026-12-08: https://youtu.be/VHs4elhPJB4 (the site is published once it is public) |
-| 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 8 min | next |
-| 13 | Read and understand it: `render`, `--box`, `fmt` (the canonical grouping), `expand`, `explore`, `debug` with Step Back (new, the author, 2026-12-04) | 10 min | planned |
+| 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 4.5 min | rendered 2026-12-08, upload files in out/al-12-eager-lazy-youtube/ |
+| 13 | Read and understand it: every tool for reading a program, at the command line (`xetal` and the X_eTaL repository's `just` recipes) and in the live demo (sections below; widened by the author, 2026-12-08, from `render`, `--box`, `fmt`, `expand`, `explore`, `debug` with Step Back) | 10 min | next; episode 12 previews only format, box and the debugger |
 | 14 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
 | 15 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs X_eTaL-libraries pinned here |
 | 16 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned |
@@ -91,6 +91,38 @@ accuracy are accepted). FPGA goes to the hardwarewrighter channel.
 
 Each episode runs 5 to 15 minutes (the author, 2026-11-19; 8 is good
 for episode 01).
+
+## Episode 13 sections (the author, 2026-12-08)
+
+The author asked for a section for each of the `just` commands and the
+browser apps (repl, lint, the expression explorer, expand, and others).
+What the pinned X_eTaL has (checked against `xetal --help`, its
+justfile and the live demo's toolbar):
+
+- Seeing it: `xetal render` (decorated), `just pp FILE` (a file
+  pretty-printed, errors in red), `xetal fmt` (the canonical grouping),
+  `--box` and `--ascii` (every array result drawn with its shape).
+- Trying it: `xetal repl` (`just repl`), `xetal eval` and `just eval
+  --echo`, `just run --echo`.
+- Statement by statement: `just show FILE` and `just slow-show` (a
+  notebook run); the live demo's Notebook and Step.
+- Checking it: `xetal type` and `xetal lint` (episode 11, briefly);
+  the live demo's Lint and Fix buttons.
+- Macros: `xetal expand` (the program after macro expansion).
+- Every part of an expression: `xetal explore` in a terminal, and the
+  live demo's Explore (hover a part for its value and type, Tree).
+- Stepping: `xetal debug` in a terminal (F11 in, Shift-F5 back), and
+  the live demo's Debug page (breakpoints, variables, watches, Step
+  back); `xetal dap` for an editor's debugger, a mention.
+- Editing: `xetal edit` (`just edit FILE`: ASCII left, decorated right,
+  types below), and the live demo's Terminal page, the same editor.
+- Documentation: `xetal doc` and its site, a mention (episode 14 uses
+  it).
+
+Left out unless the author wants them: `lex`, `parse`, `core` (the
+compiler's stages), `diagram`, `migrate`, `data` (episode 16), the
+live demo's Library view (episode 15). Still to check: whether the
+live demo shows an expansion anywhere but its Terminal page.
 
 ## X_eTaL changes coming (the author, 2026-11-19)
 
