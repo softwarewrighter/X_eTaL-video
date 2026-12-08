@@ -51,11 +51,11 @@ the shorts) stay as they are.
 | 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 4.1 min | uploaded 2026-12-07, public 2026-12-08: https://youtu.be/VHs4elhPJB4 (the site is published once it is public) |
 | 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 4.5 min | rendered 2026-12-08, upload files in out/al-12-eager-lazy-youtube/ |
 | 13 | Read and understand it: every tool for reading a program, at the command line (`xetal` and the X_eTaL repository's `just` recipes) and in the live demo (sections below; widened by the author, 2026-12-08, from `render`, `--box`, `fmt`, `expand`, `explore`, `debug` with Step Back) | 10 min | next; episode 12 previews only format, box and the debugger |
-| 14a | Why X_eTaL: to study machine learning. X_eTaL-ML (models that train in the browser), fine-tuning, manifolds, circuits, recursive self-improvement, plans (RET, train-xetal), and ML on a GPU (X_eTaL-gpu) and as hardware (X_eTaL-fpga, hardwarewrighter) (new, the author, 2026-12-08) | 12-15 min | planned |
-| 14b | What else can you do with X_eTaL: demos, games, extensions (graphics first seen here: three, cell, scene, blender), the idiom finder, algorithms and data structures (new, the author, 2026-12-08) | 10-12 min | planned |
-| 14c | Math: the math libraries of X_eTaL-libraries (Matrix, Polynomials and Equations notation, Geometry, Trig, RayTrace, Glass, Graphs) (new, the author, 2026-12-08) | 8-10 min | planned |
+| 14a | Why X_eTaL: to study machine learning. X_eTaL-ML (models that train in the browser), fine-tuning, manifolds, circuits, recursive self-improvement, a plan (RET), and ML on a GPU (X_eTaL-gpu) and as hardware (X_eTaL-fpga, hardwarewrighter) (new, the author, 2026-12-08) | 12-15 min | planned |
+| 14b | What else can you do with X_eTaL: demos, games, extensions (graphics first seen here: three, cell, scene, blender; Forma from try-forma), algorithms and data structures (new, the author, 2026-12-08) | 10-12 min | planned |
+| 14c | Math: the math libraries of X_eTaL-libraries (Matrix, Polynomials and Equations notation, Geometry, Trig, Graphs) (new, the author, 2026-12-08) | 5 min | planned |
 | 14d | Flow-based programming and microservices (X_eTaL-FBP, X_eTaL-microservices) (new, the author, 2026-12-08) | 8-10 min | planned |
-| 14e | Graphics: X_eTaL-graphics (wgpu: Metal, Vulkan, Direct3D 12, WebGPU in the browser), 3D modeling with Forma (try-forma, once folded in), the Blender models (new, the author, 2026-12-08) | 10-12 min | planned |
+| 14e | Graphics: X_eTaL-graphics (wgpu: Metal, Vulkan, Direct3D 12, WebGPU in the browser), ray tracing (RayTrace, Glass, the GPU ray tracer), 3D modeling with Forma (try-forma), the Blender models (new, the author, 2026-12-08) | 10-12 min | planned |
 | 15 | Your first complete X_eTaL program: written in `xetal edit` or the live demo, types and lints as you go, doc tests (`## >>`, `xetal doc --test`), Check library assertions, `xetal doc --out` | 14 min | planned |
 | 16 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), its options and help, `[]ARGS`, `[]N_GET`, `[]P_ANIC`, run from the shell; how to use a library (new, the author, 2026-12-04) | 10 min | planned; needs X_eTaL-libraries pinned here |
 | 17 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 10 min | planned |
@@ -152,9 +152,9 @@ plan.
     Small induction heads, the circuit drawn on the model map).
   - X_eTaL-RSI (9 experiments: tools beat hints, a recursive optimizer,
     small models, self-improving memory).
-  - Plans, said to be plans: X_eTaL-RET (Representational Effective
-    Theory, arXiv 2605.09294) and sw-ml-study/train-xetal (an X_eTaL
-    coding agent).
+  - A plan, said to be one: X_eTaL-RET (Representational Effective
+    Theory, arXiv 2605.09294). sw-ml-study/train-xetal is a future
+    tool, left out (the author, 2026-12-08).
   - Faster and smaller: X_eTaL-gpu (OpenCL and Metal; 512 by 512
     matmul 31x on an M1 Max, 25x on an RTX 5060 Ti; X_eTaL-ML programs
     run on both) and hardwarewrighter/X_eTaL-fpga (X_eTaL as Verilog:
@@ -167,12 +167,14 @@ plan.
   X_eTaL-extensions (14 native Rust extensions; graphics first appears
   here: three, the neon city in the browser; cell, a robot assembly
   cell; scene and canvas; blender; also audio, image, sqlite, http),
-  the idiom finder, X_eTaL-algorithms (three ways side by side) and
-  X_eTaL-data-structures.
-- **14c, math** (8-10 min). The math libraries of X_eTaL-libraries:
+  3D modeling with Forma (try-forma: Forma.xtl writes Forma-Pipe),
+  X_eTaL-algorithms (three ways side by side) and
+  X_eTaL-data-structures. The idiom finder is a later tool, left out
+  (the author, 2026-12-08).
+- **14c, math** (short, about 5 min). The math libraries of X_eTaL-libraries:
   Numbers, Combinatorics, Matrix, Polynomials and Equations (macros
   that read `3x^2 - 2x + 1`, typeset in the live demo), Geometry,
-  Vector3, Trig, Graphs, Bits, Random; RayTrace and Glass as pictures.
+  Vector3, Trig, Graphs, Bits, Random. Ray tracing moves to 14e.
 - **14d, flow-based programming and microservices** (8-10 min).
   X_eTaL-FBP (J. Paul Morrison's FBP in X_eTaL: processes, packets,
   bounded connections, a deterministic scheduler; the explorer's
@@ -182,15 +184,17 @@ plan.
 - **14e, graphics** (10-12 min, the last part). X_eTaL-graphics (a Rust
   renderer on wgpu: an X_eTaL program describes a scene as arrays,
   drawn on Metal, Vulkan, Direct3D 12 or WebGPU; the live triangle and
-  turning cube). 3D modeling with Forma (github.com/wrong-nebula/forma;
+  turning cube). Ray tracing: the RayTrace and Glass libraries and
+  X_eTaL-gpu's ray tracer (CPU and GPU pictures). 3D modeling with Forma (github.com/wrong-nebula/forma;
   try-forma's Forma.xtl writes Forma-Pipe: the geodesic dome, truss
-  bridge, staircase), once the author has folded try-forma in from the
-  other system. The Blender models (console-3D, s1130-3D, s5100-3D,
+  bridge, staircase), folded in by the author from another system;
+  it appears in 14b, 14e or both. The Blender models (console-3D, s1130-3D, s5100-3D,
   lucy-3D), briefly.
 
 To check with the author: the words for why X_eTaL was made (14a);
 whether 14a fits in 15 minutes or the GPU and FPGA move to their own
-part; where try-forma will live once folded in.
+part. X_eTaL-graphics is cloned and being built by the author
+(2026-12-08).
 
 ## X_eTaL changes coming (the author, 2026-11-19)
 
