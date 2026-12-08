@@ -1,6 +1,7 @@
 // The thumbnail for al-12-eager-lazy: the author's picture of a busy beaver and a sloth on a log
-// (block-eager-lazy.jpg, 2026-12-08; a photo, no green screen), full height on the right, faded into
-// the series' dark background, with the title on the left, as the video's title card has it.
+// (block-eager-lazy.jpg, 2026-12-08; a photo, no green screen) on the right, and on a solid dark
+// panel a large, heavy title: YouTube's player often shows a 480-pixel copy stretched to the screen,
+// so the words must read at that size (the author, 2026-12-08: "the title is fuzzy").
 //   node lessons/al-12-eager-lazy/thumbnail.mjs   (from the repository root; writes work/al-12-eager-lazy/thumbnail.jpg)
 import { createRequire } from "node:module";
 import { execFileSync } from "node:child_process";
@@ -10,14 +11,12 @@ mkdirSync(out, { recursive: true });
 const art = "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images/block-eager-lazy.jpg";
 const lesson = JSON.parse(readFileSync(`${root}/lessons/${slug}/lesson.json`, "utf8"));
 const img = "data:image/jpeg;base64," + readFileSync(art).toString("base64");
-const html = `<!doctype html><html><body style="margin:0;width:1280px;height:720px;overflow:hidden;background:radial-gradient(circle at 25% 20%, #1b2a44, #0d1117 70%)">
-<img id="c" src="${img}" style="position:absolute;right:0;top:0;width:720px;height:720px">
-<div style="position:absolute;left:560px;top:0;width:220px;height:720px;background:linear-gradient(90deg,#111a2b,rgba(17,26,43,0))"></div>
-<div style="position:absolute;left:70px;top:70px;font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:700">
-  <div style="color:rgb(88,166,255);font-size:34px;letter-spacing:2px">${lesson.brand}</div>
-  <div style="color:rgb(230,237,243);font-size:96px;line-height:1.05;margin-top:14px;max-width:480px">Eager and lazy</div>
-  <div style="color:rgb(170,182,196);font-size:44px;line-height:1.15;margin-top:16px;max-width:480px">Lazy on request,<br>macros that say it</div>
-  <div style="width:150px;height:7px;border-radius:4px;background:rgb(88,166,255);margin-top:28px"></div>
+const html = `<!doctype html><html><body style="margin:0;width:1280px;height:720px;overflow:hidden;background:#0d1117">
+<img id="c" src="${img}" style="position:absolute;right:-40px;top:0;width:720px;height:720px">
+<div style="position:absolute;left:84px;top:0;height:720px;display:flex;flex-direction:column;justify-content:center;font-family:-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:800">
+  <div style="color:rgb(88,166,255);font-size:44px">Array Languages #12</div>
+  <div style="color:#ffffff;font-size:128px;line-height:1.0;margin-top:18px;letter-spacing:-2px">Eager<br>and lazy</div>
+  <div style="color:rgb(201,209,217);font-size:52px;line-height:1.12;margin-top:26px">Lazy on request,<br>macros that say it</div>
 </div>
 <script>
 const im = document.getElementById("c");

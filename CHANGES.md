@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-08
 
+- `lesson` al-12-eager-lazy: a bolder thumbnail design (solid panel, larger and heavier title) that still reads in the 480-pixel copy YouTube player shows full screen; out/ keeps the uploaded one as thumbnail.jpg.
 - `lesson` al-12-eager-lazy: the thumbnail is drawn at 2560 by 1440 (the photo as an image, not a canvas the browser scaled softly), for large screens.
 - `docs` series plan, 14a: sw-MLPL was the first attempt; its ML part was bundled and did not scale, X_eTaL is extensible (the author).
 - `docs` series plan, 14a: why X_eTaL was made, in the author's words; if 14a runs past 15 minutes the GPU and FPGA become their own part.
