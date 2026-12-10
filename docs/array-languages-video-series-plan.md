@@ -50,7 +50,7 @@ the shorts) stay as they are.
 | 10 | Pipelines and function composition: c_ompose, trains (fork, atop, hook), the explorer's tree view of a train, `xetal expand` of a pipeline macro | 7.7 min | published 2026-12-07: https://youtu.be/K4utz6nCSI0 |
 | 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 4.1 min | uploaded 2026-12-07, public 2026-12-08: https://youtu.be/VHs4elhPJB4 (the site is published once it is public) |
 | 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 4.5 min | rendered 2026-12-08, upload files in out/al-12-eager-lazy-youtube/ |
-| 13 | Read and understand it: every tool for reading a program, at the command line (`xetal` and the X_eTaL repository's `just` recipes) and in the live demo (sections below; widened by the author, 2026-12-08, from `render`, `--box`, `fmt`, `expand`, `explore`, `debug` with Step Back) | 10 min | next; episode 12 previews only format, box and the debugger |
+| 13 | Read and understand it: every tool for reading a program, at the command line (`xetal` and the X_eTaL repository's `just` recipes) and in the live demo (sections below; widened by the author, 2026-12-08, from `render`, `--box`, `fmt`, `expand`, `explore`, `debug` with Step Back) | 10 min | started 2026-12-10, outline below; episode 12 previews only format, box and the debugger |
 | 14a | Why X_eTaL: to study machine learning. X_eTaL-ML (models that train in the browser), fine-tuning, manifolds, circuits, recursive self-improvement, a plan (RET), and ML on a GPU (X_eTaL-gpu) and as hardware (X_eTaL-fpga, hardwarewrighter) (new, the author, 2026-12-08) | 12-15 min | planned |
 | 14b | What else can you do with X_eTaL: demos, games, extensions (graphics first seen here: three, cell, scene, blender; Forma from try-forma), algorithms and data structures (new, the author, 2026-12-08) | 10-12 min | planned |
 | 14c | Math: the math libraries of X_eTaL-libraries (Matrix, Polynomials and Equations notation, Geometry, Trig, Graphs) (new, the author, 2026-12-08) | 5 min | planned |
@@ -126,8 +126,28 @@ justfile and the live demo's toolbar):
 
 Left out unless the author wants them: `lex`, `parse`, `core` (the
 compiler's stages), `diagram`, `migrate`, `data` (episode 17), the
-live demo's Library view (episode 16). Still to check: whether the
-live demo shows an expansion anywhere but its Terminal page.
+live demo's Library view (episode 16).
+
+Checked (2026-12-10): the live demo does show an expansion, as the
+Expanded tab of its Debug page, for a file with macro calls.
+
+Outline (2026-12-10), about 10 min. One seven-line program goes through
+every tool, so the tools differ and the code does not: an import, a 3
+by 4 table, a mean function, a comparison, a sum by row, a macro call
+(`x:w_ith<`), a call of the mean. Run at the pin, it prints `2 2 1 0`,
+`49` and `4.0`.
+
+| Part | Min | Covers |
+| ---- | --- | ------ |
+| 1. Open | 0.7 | the program, and what you need to know to read it |
+| 2. See it | 1.6 | `just pp`/`xetal render`, `xetal fmt`, `--box` |
+| 3. Try it | 1.5 | `xetal repl`, `just eval --echo`, `just show`; the live demo's Notebook, Step and Boxed |
+| 4. Check it | 0.8 | `xetal type`, `xetal lint`; the live demo's Lint and Fix |
+| 5. Macros | 0.9 | `xetal expand`; the Debug page's Expanded tab |
+| 6. Every part | 1.5 | `xetal explore` (focus, values, tree); the live demo's Explore |
+| 7. Stepping | 1.7 | `xetal debug` (over, in, back, watch); the live demo's Debug page |
+| 8. Editing | 0.6 | `xetal edit`; the live demo's Terminal page |
+| 9. Which tool when, next (14a), exercise, close | 1.3 | a question-to-tool slide; `doc` and `dap` named |
 
 ## Episodes 14a-14e: what you can do with X_eTaL (the author, 2026-12-08)
 

@@ -11,6 +11,11 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-10
+
+- `docs` series plan: episode 13 started, its outline: one small program taken through every reading tool, at the command line and in the live demo; the live demo shows an expansion in its Debug page (checked).
+
+
 ## 2026-12-08
 
 - `lesson` al-12-eager-lazy: a bolder thumbnail design (solid panel, larger and heavier title) that still reads in the 480-pixel copy YouTube player shows full screen; out/ keeps the uploaded one as thumbnail.jpg.
