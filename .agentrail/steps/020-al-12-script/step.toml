@@ -1,8 +1,9 @@
 number = 20
 slug = "al-12-script"
-status = "in-progress"
+status = "completed"
 description = "lessons/al-12-eager-lazy/: episode 12 of the array languages series, Eager by..."
 role = "production"
 context_files = []
 created_at = "2026-12-07T11:12:18"
-commits = []
+completed_at = "2026-12-10T15:23:06"
+commits = ["70d8e374c246858c08b1f80eb796455a996b94fd"]
