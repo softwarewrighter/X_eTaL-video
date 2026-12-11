@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-11
 
+- `fix` Captions: YouTube refused al-14a-ml.srt (a cue ending before it started, line 633). velvet.mjs took the silence after the last word for a pause between sentences, and whisper had put a word past the end of the take; both ruled out, ret-2 timed again. youtube.mjs makes every cue end after it starts and before the next, or stops.
 - `lesson` al-14a-ml uploaded, unlisted, public soon (https://youtu.be/eS9DqAVtQYE): its YouTube id and poster; the site is published once it is public.
 - `lesson` al-14a-ml: episode 14, Why X_eTaL: machine learning (9:58), narrated by velvetvoice: the author on why; a layer, softmax and attention run; 21 live pages recorded (X_eTaL-ML, among them the arena and pipelines of equations; fine-tuning, manifolds, circuits, RSI, RET); the machine learning repositories as a table; WSP, just begun; upload files. Music canon-garden; the title and thumbnail carry the author's picture on the right.
 - `build` velvetvoice says X_eTaL as Ex-tee-ell, take 6 of ten the author heard (out/review/xtl-test/); table slides take their own columns; a story title shows its picture on the right; a lesson names its thumbnail frame; the review page shows the thumbnail.

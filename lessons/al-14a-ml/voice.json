@@ -1338,16 +1338,16 @@
         },
         {
           "text": "But on a simulated gas, it did not find the temperature.",
-          "heard": "but on a simulated gas it did not find the temperature. That",
+          "heard": "but on a simulated gas it did not find the",
           "sent": "But on a simulated gas, it did not find the temperature.",
           "start": 13.573,
-          "end": 16.932
+          "end": 15.821
         },
         {
           "text": "That is kept too.",
-          "heard": "is kept two.",
+          "heard": "temperature. That is kept two.",
           "sent": "That is kept too.",
-          "start": 17.632,
+          "start": 16.285,
           "end": 17
         }
       ]

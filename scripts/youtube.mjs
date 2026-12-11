@@ -45,6 +45,8 @@ lesson.scenes.forEach((s, i) => {
     cues.push({ from: start + t.start, to: start + t.end, text: t.text });
   }
 });
+// A cue ends after it starts and before the next one starts (YouTube refuses the file otherwise).
+cues.forEach((c, k) => { const next = cues[k + 1]?.from ?? Infinity; c.to = Math.min(Math.max(c.to, c.from + 0.8), next - 0.001); if (!(c.to > c.from)) fail(`caption ${k + 1} (${c.text}): it ends at ${c.to.toFixed(3)} s, before it starts at ${c.from.toFixed(3)} s`); });
 const srt = cues.map((c, k) => `${k + 1}\n${stamp(c.from)} --> ${stamp(c.to)}\n${c.text}\n`).join("\n");
 
 const out = join(root, "out", `${slug}-youtube`);

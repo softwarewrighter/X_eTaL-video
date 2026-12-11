@@ -65,8 +65,10 @@ if (cmd === "use") {
       n += counts[k]; const i = Math.min(heard.length - 1, Math.round((n / total) * heard.length) - 1);
       // prefer whisper's own full stop nearest
       const near = heard.map((h, j) => [h, j]).filter(([h, j]) => /[.?!]$/.test(h.w) && Math.abs(j - i) <= 4).sort((a, b) => Math.abs(a[1] - i) - Math.abs(b[1] - i))[0];
-      const t = near ? near[0].to : heard[i].to;
-      const p = ps.filter(([a, b]) => a > start + 0.3 && Math.abs((a + b) / 2 - t) < 0.9).sort((a, b) => Math.abs((a[0] + a[1]) / 2 - t) - Math.abs((b[0] + b[1]) / 2 - t))[0];
+      // whisper can place a word past the end of the take: the boundary is within what is spoken
+      const t = Math.min(near ? near[0].to : heard[i].to, len - 1.2);
+      // never the silence after the last word (the 0.7 s pad): that is no pause between sentences
+      const p = ps.filter(([a, b]) => a > start + 0.3 && a < len - 1.0 && Math.abs((a + b) / 2 - t) < 0.9).sort((a, b) => Math.abs((a[0] + a[1]) / 2 - t) - Math.abs((b[0] + b[1]) / 2 - t))[0];
       const e = p ? p : [t, t]; ends.push(e); start = e[1];
     }
     let at = 0.4;
