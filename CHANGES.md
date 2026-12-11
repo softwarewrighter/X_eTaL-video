@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-11
 
+- `build` docs/music.json, every music track with the videos that use it and the ones it is planned for, and scripts/check-music.mjs in the gate: a track is used in one video only (the author). `plan` The machine learning episode: weight space programming, the recent work, its links and its music.
 - `plan` The machine learning episode's outline, for the author's review; RET is live, no longer a plan; narration says demonstrations, not demos.
 
 ## 2026-12-10

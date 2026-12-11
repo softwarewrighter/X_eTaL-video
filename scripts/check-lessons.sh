@@ -35,6 +35,7 @@ for d in lessons/*/; do
     exit 1
   fi
 done
+scripts/check-music.mjs
 node --check scripts/frames.mjs
 node --check scripts/capture.mjs
 node --check scripts/props.mjs

@@ -51,7 +51,7 @@ the shorts) stay as they are.
 | 11 | Check it: types and lints (`xetal type`, `xetal lint`, `--explain`, `--fix`, `# lint: allow`) (new, the author, 2026-12-04) | 4.1 min | uploaded 2026-12-07, public 2026-12-08: https://youtu.be/VHs4elhPJB4 (the site is published once it is public) |
 | 12 | Eager by default, lazy on request, and macros that say it: arguments evaluated before a call, the `~` lazy parameter (call-by-need: your own if, the Y combinator), guards and text macros, how other languages choose (APL, BQN, J, K, Uiua, Rust, the Lisps, Haskell, JavaScript), anaphora (`w_ith<` binding `it`, `## binds:`, `shadows-anaphor`) (new, the author, 2026-12-07, from the blog draft Rabbit-hole #10) | 4.5 min | rendered 2026-12-08, upload files in out/al-12-eager-lazy-youtube/ |
 | 13 | Read and understand it: every tool for reading a program, at the command line (`xetal` and the X_eTaL repository's `just` recipes) and in the live demo (sections below; widened by the author, 2026-12-08, from `render`, `--box`, `fmt`, `expand`, `explore`, `debug` with Step Back) | 4.4 min | uploaded 2026-12-10, unlisted, public soon: https://youtu.be/NRn5s3FZ0VA (the site is published once it is public) |
-| 14a | (next; previewed in 13 as machine learning) Why X_eTaL: to study machine learning. X_eTaL-ML (models that train in the browser), fine-tuning, manifolds, circuits, recursive self-improvement, a plan (RET), and ML on a GPU (X_eTaL-gpu) and as hardware (X_eTaL-fpga, hardwarewrighter) (new, the author, 2026-12-08) | 12-15 min | planned |
+| 14a | (next; previewed in 13 as machine learning) Why X_eTaL: to study machine learning. X_eTaL-ML (models that train in the browser), fine-tuning, manifolds, circuits, recursive self-improvement, RET, weight space programming (begun 2026-12-11), and ML on a GPU (X_eTaL-gpu) and as hardware (X_eTaL-fpga, hardwarewrighter) (new, the author, 2026-12-08) | 12-15 min | planned |
 | 14b | What else can you do with X_eTaL: demos, games, extensions (graphics first seen here: three, cell, scene, blender; Forma from try-forma), algorithms and data structures (new, the author, 2026-12-08) | 10-12 min | planned |
 | 14c | Math: the math libraries of X_eTaL-libraries (Matrix, Polynomials and Equations notation, Geometry, Trig, Graphs) (new, the author, 2026-12-08) | 5 min | planned |
 | 14d | Flow-based programming and microservices (X_eTaL-FBP, X_eTaL-microservices) (new, the author, 2026-12-08) | 8-10 min | planned |
@@ -195,15 +195,22 @@ plan.
   | 2. Why X_eTaL, in the author's words | 0.8 | sw-MLPL, then X_eTaL: bundled, then extensible |
   | 3. Machine learning is array algebra | 1.6 | a dense layer, softmax and attention, a line each, run |
   | 4. A network reads your digit | 1.0 | cnn-digits, recorded |
-  | 5. A model trains in front of you | 1.4 | micro-gpt and train-live, recorded |
+  | 5. A model trains in front of you | 1.4 | micro-gpt and muon-vs-adamw (two optimizers, live since 2026-12-09), recorded |
   | 6. A mixture of experts | 1.0 | moe-router, recorded; moe-microscope named |
   | 7. Fine-tuning: change a few numbers | 1.2 | lora-lab, recorded |
-  | 8. Manifolds: the shape of the space | 1.0 | manifold-tour, recorded |
+  | 8. Manifolds: the shape of the space | 1.0 | manifold-tour, then platos-key (memory carried between two networks), recorded |
   | 9. Circuits: what the model needs | 1.2 | the GPT-2 Small model map, recorded |
-  | 10. Self-improvement: tools beat hints | 1.1 | tool synthesis, recorded; simulated, and said so |
+  | 10. Self-improvement: tools beat hints | 1.1 | tool synthesis, recorded; simulated, and said so; Recursa's experiments named |
   | 11. RET: a few numbers for a whole model | 1.0 | the explorer, recorded |
+  | - Weight space programming | 0.3 | X_eTaL-WSP, begun 2026-12-11: said to be a plan |
   | 12. Faster and smaller: GPU and FPGA | 1.0 | one program, three machines |
   | 13. Next time, exercise, close | 1.2 | demonstrations, games and extensions |
+
+  Its music is canon-garden (docs/music.json). Its description links
+  X_eTaL, X_eTaL-ML, X_eTaL-fine-tuning, X_eTaL-manifolds,
+  X_eTaL-circuits, X_eTaL-RSI, X_eTaL-RET, X_eTaL-WSP, X_eTaL-gpu,
+  hardwarewrighter/X_eTaL-fpga, and sw-ml-study's sw-mlpl and
+  moe-microscope, with the live pages shown.
 
 - **14b, what else can you do with X_eTaL** (10-12 min). X_eTaL-demos
   (mandelbrot, reaction-diffusion, wave tank, Fourier epicycles,
