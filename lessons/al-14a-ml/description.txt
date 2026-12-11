@@ -1,0 +1,59 @@
+Array Languages, episode 14. Why X_eTaL was made: to study machine learning, and to see it. A layer, softmax and attention as array algebra, a line each. Then small models you can watch in your browser: a network that recognizes digits, a tiny GPT that invents names, training live, a mixture of experts, word embeddings, pictures from noise, a model that dreams, and the arena, where two networks race. Then the research: fine-tuning with LoRA, manifolds, circuits inside GPT-2 Small, self-improving systems, RET, and weight space programming, just started. Every page shown runs X_eTaL in your browser. Next time: demonstrations, games and extensions.
+
+Chapters:
+0:00 Why X_eTaL: machine learning
+0:17 Why X_eTaL
+0:47 Machine learning is array algebra
+1:35 What does it mean?
+1:47 Pipelines of equations
+2:19 A network in a line
+2:35 A network sees a seven
+2:59 A tiny language model
+3:27 Training, live
+3:56 A mixture of experts
+4:13 Words as points
+4:47 The arena
+5:20 Fine-tuning
+6:06 Manifolds
+6:46 Circuits
+7:16 Self-improvement
+7:44 A few numbers for a whole model
+8:33 One language, three machines
+8:54 Machine learning with X_eTaL
+9:16 Next time: what else you can do
+
+The pages shown:
+X_eTaL-ML, models that run and train in your browser: https://softwarewrighter.github.io/X_eTaL-ML/
+The arena: https://softwarewrighter.github.io/X_eTaL-ML/arena/
+Pipelines: https://softwarewrighter.github.io/X_eTaL-ML/pipelines/
+Tiny GPT: https://softwarewrighter.github.io/X_eTaL-ML/micro-gpt/
+LoRA lab: https://softwarewrighter.github.io/X_eTaL-fine-tuning/lora-lab/
+Manifold tour: https://softwarewrighter.github.io/X_eTaL-manifolds/manifold-tour/
+Plato's Key: https://softwarewrighter.github.io/X_eTaL-manifolds/platos-key/?part=2
+GPT-2 Small, the model map: https://softwarewrighter.github.io/X_eTaL-circuits/map.html
+Tool synthesis: https://softwarewrighter.github.io/X_eTaL-RSI/01-tool-synthesis/
+RET, the live explorer: https://softwarewrighter.github.io/X_eTaL-RET/explore/
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-ML: https://github.com/softwarewrighter/X_eTaL-ML
+X_eTaL-tensors: https://github.com/softwarewrighter/X_eTaL-tensors
+X_eTaL-fine-tuning: https://github.com/softwarewrighter/X_eTaL-fine-tuning
+X_eTaL-manifolds: https://github.com/softwarewrighter/X_eTaL-manifolds
+X_eTaL-circuits: https://github.com/softwarewrighter/X_eTaL-circuits
+X_eTaL-RSI: https://github.com/softwarewrighter/X_eTaL-RSI
+X_eTaL-RET: https://github.com/softwarewrighter/X_eTaL-RET
+X_eTaL-WSP: https://github.com/softwarewrighter/X_eTaL-WSP
+X_eTaL-gpu: https://github.com/softwarewrighter/X_eTaL-gpu
+X_eTaL-fpga: https://github.com/hardwarewrighter/X_eTaL-fpga
+sw-MLPL, the first attempt: https://github.com/sw-ml-study/sw-mlpl
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 13, Read and understand it: https://youtu.be/NRn5s3FZ0VA
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+The Deep Learning blog series: https://blog.softwarewrighter.com/series/#deep-learning
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #MachineLearning #XeTaL #DeepLearning #Programming

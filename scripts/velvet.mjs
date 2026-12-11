@@ -16,7 +16,9 @@ const J = (f) => JSON.parse(readFileSync(f, "utf8"));
 const file = `lessons/${slug}/lesson.json`, lesson = J(file), dir = `work/${slug}/velvet`, vox = `work/${slug}/voxcpm`;
 mkdirSync(dir, { recursive: true });
 // What is sent: a word clip (VoxCPM's) has no place here, so the name is spelled; other marks as marked.
-const SAID = { xtl: "Ex, tee, el" };
+// X_eTaL: "Ex, tee, el" until 2026-12-11 (a long pause before the last letter), then "XTL" (heard STO), then the
+// author picked "Ex-tee-ell" from ten spellings (out/review/xtl-test/, whisper: XTL).
+const SAID = { xtl: "Ex-tee-ell" };
 const sent = (t) => t.replace(/\{([^{}|]+)\|([^{}|]*)\}/g, (_, w, s) => s.startsWith("@") ? (SAID[s.slice(1)] ?? w) : s);
 const written = (t) => t.replace(/\{([^{}|]+)\|([^{}|]*)\}/g, "$1");
 const sentences = (t) => t.match(/[^.?!]+[.?!]/g).map((s) => s.trim());

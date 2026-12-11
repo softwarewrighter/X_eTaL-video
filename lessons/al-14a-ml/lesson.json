@@ -1,0 +1,1133 @@
+{
+  "slug": "al-14a-ml",
+  "kind": "story",
+  "title": "Why X_eTaL: machine learning",
+  "summary": "Array languages: why X_eTaL was made, to study machine learning and see it. A layer, softmax and attention as array algebra; small models to watch in the browser (a digit reader, a tiny GPT, training live, a mixture of experts, the arena); and the research: fine-tuning, manifolds, circuits, self-improvement, RET, and the GPU and FPGA.",
+  "order": 113,
+  "fps": 30,
+  "brand": "Array Languages: episode 14",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/canon-garden.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Why X_eTaL: machine learning",
+      "lines": [
+        "Models you can watch,",
+        "in an array language"
+      ],
+      "images": [
+        "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images/block-machine-learning.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9.1,
+      "heading": "Last time",
+      "narration": "Last time, we used many tools for understanding a program. Today, why {X_eTaL|@xtl} was made. The reason is machine learning.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "tools for understanding a program"
+          },
+          {
+            "text": "Today",
+            "sub": "why X_eTaL: machine learning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "why",
+      "seconds": 17,
+      "heading": "Why X_eTaL",
+      "narration": "I wanted an array language, for machine learning study, and visualization. {X_eTaL|@xtl} is my second attempt at one. The first was {MLPL|MLPL}. There, the machine learning part was bundled in, and that does not scale. {X_eTaL|@xtl} is inherently extensible.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "sw-MLPL, the first",
+            "sub": "machine learning bundled in"
+          },
+          {
+            "text": "X_eTaL, the second",
+            "sub": "inherently extensible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 13.8,
+      "heading": "Three ways to extend it",
+      "narration": "Extensible means three things. Libraries add functions, and the machine learning is in libraries. Macros add notation, so a whole network can be one short line. And extensions add fast code, written in Rust.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Libraries",
+            "sub": "new functions: softmax, attention"
+          },
+          {
+            "text": "Macros",
+            "sub": "new notation: a network in a line"
+          },
+          {
+            "text": "Extensions",
+            "sub": "fast code, in Rust"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dense",
+      "seconds": 15.1,
+      "heading": "Machine learning is array algebra",
+      "narration": "Most of machine learning is array algebra. Take one layer of a network. It has a table of weights, and an input of three numbers. Multiply each row by the input, and add it up. Then add ten, and twenty. That is a whole layer, in one line.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "W := 2 3 r_eshape 1 0 1 0 1 1"
+          },
+          {
+            "xtl": "x := 2 3 4"
+          },
+          {
+            "xtl": "(W '+ '* i_nner x) + 10 20"
+          },
+          {
+            "box": "16 27",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "softmax",
+      "seconds": 14,
+      "heading": "Scores into shares",
+      "narration": "Next, turn scores into shares. Take the exponential of each score, then divide by the total. As percentages, that is nine, twenty four, and sixty seven. This is called softmax, and it is everywhere.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "s := 1.0 2.0 3.0"
+          },
+          {
+            "xtl": "p := (e_xp s) / '+ r_/ e_xp s"
+          },
+          {
+            "xtl": "f_loor 0.5 + 100 * p"
+          },
+          {
+            "box": "9 24 67",
+            "label": "percent"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "attention",
+      "seconds": 18.6,
+      "heading": "Attention",
+      "narration": "Now attention, the heart of a language model. Each word has a query, a key, and a value. The first product scores each query against each key. Softmax turns the scores into shares. And the second product mixes the values, by those shares. Two products, and a softmax.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "scores := Q '+ '* i_nner o_\\ K"
+          },
+          {
+            "xtl": "shares := u:s_oftmax scores"
+          },
+          {
+            "xtl": "shares '+ '* i_nner V"
+          },
+          {
+            "xtl": "(u:s_oftmax Q '+ '* i_nner o_\\ K) '+ '* i_nner V",
+            "label": "or, in one line"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "attention-web",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "What does it mean?",
+      "narration": "Watch it work. The animal did not cross the street, because it was tired. What was tired? Attention points to the animal. Change the last word to wide, and it points to the street.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/attention/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          },
+          {
+            "click": "button:has-text('wide')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pipes",
+      "seconds": 12.6,
+      "atLeast": 12,
+      "heading": "Pipelines of equations",
+      "narration": "You can also write it as a paper does, in equations. This page draws attention as a pipeline. Each row is one equation, and its result flows into the next. The math you see is the program that runs.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/pipelines/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "click": "button:has-text('Attention as equations')"
+          },
+          {
+            "wait": 18
+          }
+        ],
+        "actions": [
+          {
+            "scroll": "p:has-text('A pipeline whose stages are equations')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pipes-2",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "What a stage gives",
+      "narration": "Pick a row, and see what it makes, as numbers, and as blocks you can turn. The same page has a picture network, an image maker, and a whole {BERT|Bert} layer.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/pipelines/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "button:has-text('stage 5')"
+          },
+          {
+            "scroll": "p:has-text('A pipeline whose stages are equations')"
+          },
+          {
+            "wait": 6
+          },
+          {
+            "scroll": "top"
+          }
+        ]
+      }
+    },
+    {
+      "id": "visible",
+      "seconds": 7,
+      "heading": "Nothing is hidden",
+      "narration": "In most frameworks, all of that is hidden inside layers. Here, you can see each step, and every array it makes.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "A framework",
+            "sub": "hidden inside layers"
+          },
+          {
+            "text": "An array language",
+            "sub": "each step, and every array"
+          }
+        ]
+      }
+    },
+    {
+      "id": "net",
+      "seconds": 11.4,
+      "atLeast": 11,
+      "heading": "A network in a line",
+      "narration": "Remember that macros add notation? Here is a network, written in one line. The macro turns it into ordinary code, and below, you can see all of it. Then train it, right on the page.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/net-macro/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 5
+          },
+          {
+            "scroll": "h2:has-text('2. What the macro wrote')"
+          },
+          {
+            "wait": 5
+          },
+          {
+            "scroll": "h2:has-text('4. Train it here')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-1",
+      "seconds": 5,
+      "heading": "Small models, to watch",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Recognize",
+            "sub": "a handwritten digit"
+          },
+          {
+            "text": "Invent",
+            "sub": "new names"
+          },
+          {
+            "text": "Train",
+            "sub": "in your browser"
+          },
+          {
+            "text": "Route",
+            "sub": "words to experts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "digits",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "A network sees a seven",
+      "narration": "Here is a tiny network that recognizes handwritten digits. It runs in your browser. This is a seven. Eight small filters look over the whole picture, and each one finds something different, like an edge.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/cnn-digits/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 5
+          },
+          {
+            "click": "button.stage >> nth=0"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button.stage >> nth=1"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "hover": "canvas.clickable >> nth=0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "digits-2",
+      "seconds": 12.2,
+      "atLeast": 11,
+      "heading": "Ten shares",
+      "narration": "Pick a three, and every stage runs again. Pooling makes the pictures smaller. Then comes a layer, and softmax, the two lines we just saw. The longest bar is the answer, a three.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/cnn-digits/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "button:text-is('3')"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "scroll": "h2:has-text('4. Dense')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt",
+      "seconds": 14.2,
+      "atLeast": 13,
+      "heading": "A tiny language model",
+      "narration": "Next, a tiny language model, with about four thousand weights. The big ones have billions. It was trained on thirty two thousand baby names, and it invents new ones. Give it two letters to start with, and it makes up ten names.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/micro-gpt/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 9
+          },
+          {
+            "fill": [
+              "input.sentence",
+              "ma"
+            ]
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('Invent names')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt-2",
+      "seconds": 13.8,
+      "atLeast": 13,
+      "heading": "What it thought",
+      "narration": "Below that, you can see what it thought. After each letter, the likeliest next letters, and the one it picked. And these four pictures show where it looked. Each one is an attention head, and the bright squares are what it pays attention to.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/micro-gpt/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": "h2:has-text('What it thought')"
+          },
+          {
+            "wait": 6
+          },
+          {
+            "scroll": "h2:has-text('Where each head looks')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "train",
+      "seconds": 16,
+      "atLeast": 16,
+      "heading": "Training, live",
+      "narration": "Those two were trained already. This one trains while you watch. It is a digit network, trained three ways, from the same start. The question is which way learns fastest. Watch the loss, which is how wrong the network is.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/muon-vs-adamw/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 4
+          },
+          {
+            "click": "button:has-text('Train')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "train-2",
+      "seconds": 12.7,
+      "atLeast": 12,
+      "heading": "And the winner is",
+      "narration": "All three get the loss down to almost nothing. So which one is best, on digits it has never seen? Over several runs, none of them. The differences are too small to count. And the page tells you that.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/muon-vs-adamw/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          },
+          {
+            "scroll": "h2:has-text('What it finds')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "moe",
+      "seconds": 16.8,
+      "atLeast": 14,
+      "heading": "A mixture of experts",
+      "narration": "A big model does not need every part of itself for every word. So some are split into experts. Here are sixteen, and each word is sent to two of them. Red goes to the color experts. Park goes to the place experts. Type your own sentence, and watch where it goes.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/moe-router/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          },
+          {
+            "click": "button.stage >> nth=3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "embed",
+      "seconds": 10.9,
+      "atLeast": 9,
+      "heading": "Words as points",
+      "narration": "Here are seventy words, as points in space. They were placed only by which words they appear near. And the animals gather together, and so do the foods, the colors, and the places.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/embedding-explorer/",
+        "scale": 1.5,
+        "actions": []
+      }
+    },
+    {
+      "id": "noise",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Pictures from noise",
+      "narration": "This one makes pictures from noise. Each row starts as random dots. In ten steps, it becomes a shape. Big image makers work in much the same way.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/diffusion/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 5
+          },
+          {
+            "click": "button:has-text('Draw eight more')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "world",
+      "seconds": 12.8,
+      "atLeast": 12,
+      "heading": "A model that dreams",
+      "narration": "This network watched a ball bounce around a box. Now it predicts the next picture from its own last guess, over and over. It is dreaming. In gray is the real ball, and in orange, the dream.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/world-model/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('Dream')"
+          },
+          {
+            "scroll": "h2:has-text('Dreaming')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arena",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "The arena",
+      "narration": "And the newest one is the arena. Two networks fight, side by side. Pick how each one is trained. Here, the style of an older language model, {BERT|Bert}, against a newer one, {LLaMA|Lama}. Now press fight.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/arena/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 10
+          },
+          {
+            "click": "button:has-text('Fight')"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "h2:has-text('The decision regions')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arena-2",
+      "seconds": 15.1,
+      "atLeast": 12,
+      "heading": "A race, not a verdict",
+      "narration": "Each has to tell three spiral arms apart. The colors are their answers, changing as they learn. Below is the scoreboard. It shows who is ahead, and on what. It is a race, not a verdict, so change the rules, and go again.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/arena/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 6
+          },
+          {
+            "scroll": "h2:has-text('The scoreboard')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-2",
+      "seconds": 5,
+      "heading": "Research, made visible",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Change",
+            "sub": "a trained model"
+          },
+          {
+            "text": "Map",
+            "sub": "the space it works in"
+          },
+          {
+            "text": "Trace",
+            "sub": "which parts do what"
+          },
+          {
+            "text": "Improve",
+            "sub": "the system around it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lora",
+      "seconds": 14.9,
+      "heading": "Fine-tuning",
+      "narration": "Now, research. First, fine tuning, which is changing a model that is already trained. One popular way is called {LoRA|Lora}. The big table of weights stays as it is. Beside it go two thin tables, and only those are trained.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "W '+ '* i_nner x",
+            "label": "the layer"
+          },
+          {
+            "xtl": "s * B '+ '* i_nner A '+ '* i_nner x",
+            "label": "the correction, from two thin tables"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lora-2",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "One number at a time",
+      "narration": "This lesson works it out, one stage at a time. The input goes through the first thin table, then the second, and comes out as a correction. The last stage adds that to what the big table gives.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-fine-tuning/lora-lab/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": "h2:has-text('The calculation')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button.play"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lora-3",
+      "seconds": 18.3,
+      "atLeast": 12,
+      "heading": "What it costs",
+      "narration": "How thin is called the rank. At rank two, the thin tables hold thirty two numbers, beside sixty four in the big one. At rank four, they hold just as many. So on a layer this small, there is nothing to save. On a large one, it can be under one percent.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-fine-tuning/lora-lab/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": "h2:has-text('Change the rank')"
+          },
+          {
+            "wait": 9
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "manifold",
+      "seconds": 21.4,
+      "atLeast": 12,
+      "heading": "Manifolds",
+      "narration": "Next, geometry. To a model, a word or a picture is a list of numbers, a point in space. Often, those points lie on something curved, called a manifold. Take a sphere. For two far points, the straight line cuts through the inside. Going along the surface is almost seventy percent longer. So which distance should a model use?",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-manifolds/manifold-tour/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": ":is(h2,h3):text-is('The sphere')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plato",
+      "seconds": 18.9,
+      "atLeast": 12,
+      "heading": "Can a memory be shared?",
+      "narration": "And here is an experiment. Two small networks learn the same facts, apart. Then one is damaged, and forgets some. Can the other one lend its memory? In orange, the facts that came back. But a harder test said no. It only worked when the answers had been seen already. A negative result is kept too.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-manifolds/platos-key/?part=2",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 0.5
+          },
+          {
+            "scroll": "h2:has-text('Which facts came back')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "circuit",
+      "seconds": 18.6,
+      "atLeast": 12,
+      "heading": "Circuits",
+      "narration": "Now a real language model, {GPT|gee, pee, tee} two small. It has twelve layers, with twelve attention heads in each. Which of them do which job? Take one job, copying a pattern. Give it a list of words, then the same list again. Some heads look back, and copy what came next the last time.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-circuits/map.html",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": "p:has-text('GPT-2 Small in one picture')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "circuit-2",
+      "seconds": 11.6,
+      "atLeast": 10,
+      "heading": "What the model needs",
+      "narration": "Heads that do one job together are called a circuit. To find them, switch a head off, or swap its input, and see what breaks. Attention shows where a model looks. A circuit shows what the model needs.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-circuits/map.html",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "h2:has-text('The circuit as a graph')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rsi",
+      "seconds": 14.7,
+      "atLeast": 12,
+      "heading": "Self-improvement",
+      "narration": "Next, a system that improves itself. An agent does a job, and keeps a history. It sees that it keeps doing the same steps. So it builds itself a tool. The model inside never changes. This page is a simulation of that, and it tells you so.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-RSI/01-tool-synthesis/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          },
+          {
+            "scroll": "h2:has-text('Learned from')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rsi-2",
+      "seconds": 12.7,
+      "atLeast": 12,
+      "heading": "Tools beat hints",
+      "narration": "With tools, the same kind of work costs half as much. Hints in the prompt help less. Then the work changes, and the old tools no longer fit. Now both cost more than doing nothing.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-RSI/01-tool-synthesis/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": "h2:has-text('Held-out tasks, same')"
+          },
+          {
+            "wait": 6
+          },
+          {
+            "scroll": "h2:has-text('Held-out tasks, shifted')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ret",
+      "seconds": 18.6,
+      "atLeast": 13,
+      "heading": "A few numbers for a whole model",
+      "narration": "A gas is billions of molecules. Yet a few numbers describe it, like temperature and pressure. Does a language model have numbers like that? A theory called {RET|ar, ee, tee} says it may. Here, a model goes through a story, a word at a time. The story has three scenes.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-RET/explore/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 9
+          },
+          {
+            "click": "button:has-text('Play')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ret-2",
+      "seconds": 17.7,
+      "atLeast": 12,
+      "heading": "Three scenes, three blocks",
+      "narration": "On the left, all the numbers the model holds for each word, seven hundred sixty eight. The scenes are a blur. On the right, boiled down to one hundred twenty eight. Now the three scenes stand out. It repeats what the paper found. But on a simulated gas, it did not find the temperature. That is kept too.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-RET/explore/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "scroll": "h2:has-text('Views')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wsp",
+      "seconds": 12.9,
+      "heading": "Just starting",
+      "narration": "And one more project is just starting. It is called weight space programming. It repairs a network by working out new weights directly, instead of training it again. There is nothing to show yet, so watch for it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "items": [
+          {
+            "text": "X_eTaL-WSP",
+            "sub": "weight space programming"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faster",
+      "seconds": 21.4,
+      "heading": "One language, three machines",
+      "narration": "Last, where it runs. {X_eTaL|@xtl} runs on an ordinary computer. Another project turns the same program into code for a graphics card. On one laptop chip, a large matrix product ran thirty one times faster. And a third project turns it into hardware, on a small programmable chip. Its first machine is a calculator.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "items": [
+          {
+            "text": "Computer",
+            "sub": "X_eTaL"
+          },
+          {
+            "text": "Graphics card",
+            "sub": "X_eTaL-gpu"
+          },
+          {
+            "text": "Hardware",
+            "sub": "X_eTaL-fpga"
+          }
+        ]
+      }
+    },
+    {
+      "id": "repos",
+      "seconds": 10.4,
+      "heading": "Machine learning with X_eTaL",
+      "narration": "So far, {X_eTaL|@xtl} has made many kinds of demonstrations possible. Small models that run and train in your browser, lessons, experiments, and research papers, tried out.",
+      "lines": [],
+      "slide": {
+        "type": "table",
+        "columns": [
+          "Repository",
+          "What it explores"
+        ],
+        "items": [
+          {
+            "text": "X_eTaL-ML",
+            "sub": "models that run and train in your browser"
+          },
+          {
+            "text": "X_eTaL-tensors",
+            "sub": "tensors, the arrays of machine learning"
+          },
+          {
+            "text": "X_eTaL-fine-tuning",
+            "sub": "changing a trained model"
+          },
+          {
+            "text": "X_eTaL-manifolds",
+            "sub": "the geometry of learning"
+          },
+          {
+            "text": "X_eTaL-circuits",
+            "sub": "which parts of GPT-2 do what"
+          },
+          {
+            "text": "X_eTaL-RSI",
+            "sub": "systems that improve themselves"
+          },
+          {
+            "text": "X_eTaL-RET",
+            "sub": "a few numbers for a whole model"
+          },
+          {
+            "text": "X_eTaL-WSP",
+            "sub": "new weights, worked out directly (just starting)"
+          },
+          {
+            "text": "X_eTaL-gpu",
+            "sub": "the same programs on a graphics card"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 11.1,
+      "heading": "So, why X_eTaL",
+      "narration": "So, why {X_eTaL|@xtl}. To study machine learning, by seeing every array. And to show it to you, in pages you can run yourself. And when it needs something new, we add a library.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Study",
+            "sub": "see every array"
+          },
+          {
+            "text": "Visualize",
+            "sub": "pages you can run"
+          },
+          {
+            "text": "Extend",
+            "sub": "add a library"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 9.2,
+      "heading": "Next time: what else you can do",
+      "narration": "Next time, demonstrations, games, and extensions. In future episodes, math, flow based programming, microservices, and graphics.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "demonstrations, games and extensions"
+          },
+          {
+            "text": "Future episodes",
+            "sub": "math, flow-based programming, microservices, graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 11.2,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the tiny language model, and turn the temperature up, then down. See what happens to the names. The links are in the description.",
+      "lines": [
+        "open the Tiny GPT page",
+        "turn the temperature up, then down",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

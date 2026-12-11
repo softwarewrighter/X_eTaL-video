@@ -25,7 +25,7 @@ export type Scene = {
   images?: string[];
   clip?: string;
   mute?: boolean;
-  slide?: { type: "points" | "timeline" | "flow" | "table" | "curry"; steps?: number[]; items: SlideItem[] };
+  slide?: { type: "points" | "timeline" | "flow" | "table" | "curry"; steps?: number[]; columns?: SlideColumns; items: SlideItem[] };
   panel?: Panel;
   transcript?: { start: number; end: number; text: string }[];
   narration?: string;
@@ -35,6 +35,7 @@ export type Scene = {
 // as a box with a socket for each argument (arg fills the first), and what comes out of it, a
 // smaller box with the sockets still empty, or a value; fn, arg and out.fn are X_eTaL, rendered.
 export type CurryBox = { fn: string; slots: string[]; left?: number };
+export type SlideColumns = string[];
 export type SlideItem = { text: string; sub?: string; year?: string; mark?: boolean; xtl?: string; code?: string; not?: string; box?: CurryBox; arg?: string; type?: string; out?: { fn?: string; slots?: string[]; left?: number; value?: string; type?: string } };
 
 // A story's panel (remotion/src/Panel.tsx): code lines, or an array's cells.

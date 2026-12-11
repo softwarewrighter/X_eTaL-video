@@ -64,7 +64,13 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
 
       {/* A picture, contained, over a blurred, darkened copy of itself that fills the
           frame; it drifts closer over the scene by X_eTaL's linear progress. */}
-      {picture ? (
+      {/* The title's picture (the thumbnail's too): square, on the right of the title. */}
+      {picture && title ? (
+        <AbsoluteFill>
+          <Img src={staticFile(picture)} style={{ position: "absolute", right: tall ? (width - 760) / 2 : 110, top: tall ? 140 : (height - 760) / 2, width: 760, height: 760, objectFit: "cover", borderRadius: 24, opacity: show, boxShadow: `0 0 60px ${theme.glow}` }} />
+        </AbsoluteFill>
+      ) : null}
+      {picture && !title ? (
         <AbsoluteFill>
           <Img src={staticFile(picture)} style={{ position: "absolute", inset: -80, width: width + 160, height: height + 160, objectFit: "cover", filter: "blur(40px) brightness(0.35)" }} />
           <Img
@@ -116,11 +122,14 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
             scene.clip
               ? // over the title's moving picture: the upper left, on a shade
                 { alignItems: "flex-start", justifyContent: "flex-start", padding: tall ? "120px 60px" : "90px 110px", opacity: show, fontFamily: theme.text, textAlign: "left", background: "linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 70%)" }
-              : { alignItems: "center", justifyContent: "center", opacity: show, fontFamily: theme.text, textAlign: "center" }
+              : picture
+                ? // beside the title's picture: the left, centered on it
+                  { alignItems: "flex-start", justifyContent: tall ? "flex-end" : "center", padding: tall ? "0 60px 260px" : "0 0 0 110px", opacity: show, fontFamily: theme.text, textAlign: "left" }
+                : { alignItems: "center", justifyContent: "center", opacity: show, fontFamily: theme.text, textAlign: "center" }
           }
         >
           {lesson.brand ? <div style={{ color: theme.accent, fontSize: tall ? 44 : 40, fontWeight: 700, letterSpacing: 2, marginBottom: 26 }}>{lesson.brand}</div> : null}
-          <div style={{ color: theme.ink, fontSize: tall ? 84 : 104, fontWeight: 700, lineHeight: 1.1, maxWidth: width - 160 }}>{scene.heading}</div>
+          <div style={{ color: theme.ink, fontSize: tall ? 84 : 104, fontWeight: 700, lineHeight: 1.1, maxWidth: picture && !tall ? width - 1060 : width - 160 }}>{scene.heading}</div>
           <div style={{ width: 160 * show, height: 6, borderRadius: 3, background: theme.accent, margin: "34px 0" }} />
           {scene.lines.map((l, j) => (
             <div key={j} style={{ color: theme.dim, fontSize: tall ? 40 : 42, lineHeight: 1.5 }}>

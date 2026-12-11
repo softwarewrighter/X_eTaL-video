@@ -1,0 +1,1545 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, we used many tools for understanding a program. Today, why {X_eTaL|@xtl} was made. The reason is machine learning.",
+      "seconds": 9.1,
+      "sentences": [
+        {
+          "text": "Last time, we used many tools for understanding a program.",
+          "heard": "Last time we used many tools for understanding a program.",
+          "sent": "Last time, we used many tools for understanding a program.",
+          "start": 0.4,
+          "end": 4.464
+        },
+        {
+          "text": "Today, why X_eTaL was made.",
+          "heard": "Today why XTL was made. The",
+          "sent": "Today, why Ex-tee-ell was made.",
+          "start": 4.594,
+          "end": 7.04
+        },
+        {
+          "text": "The reason is machine learning.",
+          "heard": "reason is machine learning.",
+          "sent": "The reason is machine learning.",
+          "start": 7.239,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "narration": "I wanted an array language, for machine learning study, and visualization. {X_eTaL|@xtl} is my second attempt at one. The first was {MLPL|MLPL}. There, the machine learning part was bundled in, and that does not scale. {X_eTaL|@xtl} is inherently extensible.",
+      "seconds": 17,
+      "sentences": [
+        {
+          "text": "I wanted an array language, for machine learning study, and visualization.",
+          "heard": "wanted an array language for machine learning study and visualization. XTL",
+          "sent": "I wanted an array language, for machine learning study, and visualization.",
+          "start": 0.4,
+          "end": 4.032
+        },
+        {
+          "text": "X_eTaL is my second attempt at one.",
+          "heard": "is my second attempt at one. The",
+          "sent": "Ex-tee-ell is my second attempt at one.",
+          "start": 4.954,
+          "end": 7.044
+        },
+        {
+          "text": "The first was MLPL.",
+          "heard": "first was MELPL.",
+          "sent": "The first was MLPL.",
+          "start": 7.845,
+          "end": 9.055
+        },
+        {
+          "text": "There, the machine learning part was bundled in, and that does not scale.",
+          "heard": "There, the machine learning part was bundled in, and that does not scale. XTL",
+          "sent": "There, the machine learning part was bundled in, and that does not scale.",
+          "start": 9.438,
+          "end": 13.826
+        },
+        {
+          "text": "X_eTaL is inherently extensible.",
+          "heard": "is inherently extensible.",
+          "sent": "Ex-tee-ell is inherently extensible.",
+          "start": 14.371,
+          "end": 16.3
+        }
+      ]
+    },
+    {
+      "id": "extend",
+      "narration": "Extensible means three things. Libraries add functions, and the machine learning is in libraries. Macros add notation, so a whole network can be one short line. And extensions add fast code, written in Rust.",
+      "seconds": 13.8,
+      "sentences": [
+        {
+          "text": "Extensible means three things.",
+          "heard": "Extensible means three things.",
+          "sent": "Extensible means three things.",
+          "start": 0.4,
+          "end": 2.108
+        },
+        {
+          "text": "Libraries add functions, and the machine learning is in libraries.",
+          "heard": "Libraries add functions and machine learning is in libraries.",
+          "sent": "Libraries add functions, and the machine learning is in libraries.",
+          "start": 2.73,
+          "end": 6.244
+        },
+        {
+          "text": "Macros add notation, so a whole network can be one short line.",
+          "heard": "Macros add notation so a whole network can be one short line.",
+          "sent": "Macros add notation, so a whole network can be one short line.",
+          "start": 6.513,
+          "end": 9.557
+        },
+        {
+          "text": "And extensions add fast code, written in Rust.",
+          "heard": "And extensions add fast code written in Rust.",
+          "sent": "And extensions add fast code, written in Rust.",
+          "start": 10.003,
+          "end": 13.1
+        }
+      ]
+    },
+    {
+      "id": "dense",
+      "narration": "Most of machine learning is array algebra. Take one layer of a network. It has a table of weights, and an input of three numbers. Multiply each row by the input, and add it up. Then add ten, and twenty. That is a whole layer, in one line.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "Most of machine learning is array algebra.",
+          "heard": "of machine learning is array algebra.",
+          "sent": "Most of machine learning is array algebra.",
+          "start": 0.4,
+          "end": 2.148
+        },
+        {
+          "text": "Take one layer of a network.",
+          "heard": "Take one layer of a network.",
+          "sent": "Take one layer of a network.",
+          "start": 2.413,
+          "end": 3.452
+        },
+        {
+          "text": "It has a table of weights, and an input of three numbers.",
+          "heard": "It has a table of weights and an input of three numbers.",
+          "sent": "It has a table of weights, and an input of three numbers.",
+          "start": 4.146,
+          "end": 7.056
+        },
+        {
+          "text": "Multiply each row by the input, and add it up.",
+          "heard": "Multiply each row by the input and add it up. Then",
+          "sent": "Multiply each row by the input, and add it up.",
+          "start": 7.38,
+          "end": 9.804
+        },
+        {
+          "text": "Then add ten, and twenty.",
+          "heard": "add 10 and 20. That is a",
+          "sent": "Then add ten, and twenty.",
+          "start": 10.638,
+          "end": 11.992
+        },
+        {
+          "text": "That is a whole layer, in one line.",
+          "heard": "whole layer in one line.",
+          "sent": "That is a whole layer, in one line.",
+          "start": 12.795,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "softmax",
+      "narration": "Next, turn scores into shares. Take the exponential of each score, then divide by the total. As percentages, that is nine, twenty four, and sixty seven. This is called softmax, and it is everywhere.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Next, turn scores into shares.",
+          "heard": "Next, turn scores into shares.",
+          "sent": "Next, turn scores into shares.",
+          "start": 0.4,
+          "end": 3.28
+        },
+        {
+          "text": "Take the exponential of each score, then divide by the total.",
+          "heard": "Take the exponential of each score, then divide by the total.",
+          "sent": "Take the exponential of each score, then divide by the total.",
+          "start": 3.28,
+          "end": 6.825
+        },
+        {
+          "text": "As percentages, that is nine, twenty four, and sixty seven.",
+          "heard": "As percentages, that is 9, 24, and 67.",
+          "sent": "As percentages, that is nine, twenty four, and sixty seven.",
+          "start": 7.022,
+          "end": 10.801
+        },
+        {
+          "text": "This is called softmax, and it is everywhere.",
+          "heard": "This is called softmax, and it is everywhere.",
+          "sent": "This is called softmax, and it is everywhere.",
+          "start": 10.936,
+          "end": 13.3
+        }
+      ]
+    },
+    {
+      "id": "attention",
+      "narration": "Now attention, the heart of a language model. Each word has a query, a key, and a value. The first product scores each query against each key. Softmax turns the scores into shares. And the second product mixes the values, by those shares. Two products, and a softmax.",
+      "seconds": 18.6,
+      "sentences": [
+        {
+          "text": "Now attention, the heart of a language model.",
+          "heard": "attention the heart of a language model.",
+          "sent": "Now attention, the heart of a language model.",
+          "start": 0.4,
+          "end": 2.633
+        },
+        {
+          "text": "Each word has a query, a key, and a value.",
+          "heard": "Each word has a query, a key, and a value. The first",
+          "sent": "Each word has a query, a key, and a value.",
+          "start": 3.213,
+          "end": 6.285
+        },
+        {
+          "text": "The first product scores each query against each key.",
+          "heard": "first product scores each query against each key.",
+          "sent": "The first product scores each query against each key.",
+          "start": 7.173,
+          "end": 9.722
+        },
+        {
+          "text": "Softmax turns the scores into shares.",
+          "heard": "Softmax turns the scores into shares and the second",
+          "sent": "Softmax turns the scores into shares.",
+          "start": 10.128,
+          "end": 12.104
+        },
+        {
+          "text": "And the second product mixes the values, by those shares.",
+          "heard": "product mixes the values by those shares. Two",
+          "sent": "And the second product mixes the values, by those shares.",
+          "start": 12.83,
+          "end": 15.426
+        },
+        {
+          "text": "Two products, and a softmax.",
+          "heard": "products and a Softmax.",
+          "sent": "Two products, and a softmax.",
+          "start": 16.084,
+          "end": 17.9
+        }
+      ]
+    },
+    {
+      "id": "attention-web",
+      "narration": "Watch it work. The animal did not cross the street, because it was tired. What was tired? Attention points to the animal. Change the last word to wide, and it points to the street.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Watch it work.",
+          "heard": "Watch it work.",
+          "sent": "Watch it work.",
+          "start": 0.4,
+          "end": 2.14
+        },
+        {
+          "text": "The animal did not cross the street, because it was tired.",
+          "heard": "The animal did not cross the street because it was tired.",
+          "sent": "The animal did not cross the street, because it was tired.",
+          "start": 2.14,
+          "end": 4.724
+        },
+        {
+          "text": "What was tired?",
+          "heard": "What was tired?",
+          "sent": "What was tired?",
+          "start": 4.853,
+          "end": 6.188
+        },
+        {
+          "text": "Attention points to the animal.",
+          "heard": "Attention points to the animal.",
+          "sent": "Attention points to the animal.",
+          "start": 6.372,
+          "end": 8.036
+        },
+        {
+          "text": "Change the last word to wide, and it points to the street.",
+          "heard": "Change the last word to wide and it points to the street.",
+          "sent": "Change the last word to wide, and it points to the street.",
+          "start": 8.173,
+          "end": 10.9
+        }
+      ]
+    },
+    {
+      "id": "pipes",
+      "narration": "You can also write it as a paper does, in equations. This page draws attention as a pipeline. Each row is one equation, and its result flows into the next. The math you see is the program that runs.",
+      "seconds": 12.6,
+      "sentences": [
+        {
+          "text": "You can also write it as a paper does, in equations.",
+          "heard": "can also write it as a paper does, in equations. This",
+          "sent": "You can also write it as a paper does, in equations.",
+          "start": 0.4,
+          "end": 2.75
+        },
+        {
+          "text": "This page draws attention as a pipeline.",
+          "heard": "page draws attention as a pipeline.",
+          "sent": "This page draws attention as a pipeline.",
+          "start": 3.303,
+          "end": 5.078
+        },
+        {
+          "text": "Each row is one equation, and its result flows into the next.",
+          "heard": "Each row is one equation, and its result flows into the next.",
+          "sent": "Each row is one equation, and its result flows into the next.",
+          "start": 5.625,
+          "end": 8.988
+        },
+        {
+          "text": "The math you see is the program that runs.",
+          "heard": "The math you see is the program that runs.",
+          "sent": "The math you see is the program that runs.",
+          "start": 9.321,
+          "end": 11.9
+        }
+      ]
+    },
+    {
+      "id": "pipes-2",
+      "narration": "Pick a row, and see what it makes, as numbers, and as blocks you can turn. The same page has a picture network, an image maker, and a whole {BERT|Bert} layer.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Pick a row, and see what it makes, as numbers, and as blocks you can turn.",
+          "heard": "a row and see what it makes as numbers and as blocks you can turn.",
+          "sent": "Pick a row, and see what it makes, as numbers, and as blocks you can turn.",
+          "start": 0.4,
+          "end": 4.405
+        },
+        {
+          "text": "The same page has a picture network, an image maker, and a whole BERT layer.",
+          "heard": "The same page has a picture network, an image maker, and a whole Burt layer.",
+          "sent": "The same page has a picture network, an image maker, and a whole Bert layer.",
+          "start": 5.041,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "visible",
+      "narration": "In most frameworks, all of that is hidden inside layers. Here, you can see each step, and every array it makes.",
+      "seconds": 7,
+      "sentences": [
+        {
+          "text": "In most frameworks, all of that is hidden inside layers.",
+          "heard": "most frameworks all of that is hidden inside layers.",
+          "sent": "In most frameworks, all of that is hidden inside layers.",
+          "start": 0.4,
+          "end": 3.052
+        },
+        {
+          "text": "Here, you can see each step, and every array it makes.",
+          "heard": "Here you can see each step and every array it makes.",
+          "sent": "Here, you can see each step, and every array it makes.",
+          "start": 3.323,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "narration": "Remember that macros add notation? Here is a network, written in one line. The macro turns it into ordinary code, and below, you can see all of it. Then train it, right on the page.",
+      "seconds": 11.4,
+      "sentences": [
+        {
+          "text": "Remember that macros add notation?",
+          "heard": "Remember that macro's add notation? Here's",
+          "sent": "Remember that macros add notation?",
+          "start": 0.4,
+          "end": 2.185
+        },
+        {
+          "text": "Here is a network, written in one line.",
+          "heard": "Here's a network written in one line. The",
+          "sent": "Here is a network, written in one line.",
+          "start": 2.726,
+          "end": 4.416
+        },
+        {
+          "text": "The macro turns it into ordinary code, and below, you can see all of it.",
+          "heard": "The macro turns it into ordinary code and below, you can see all of it.",
+          "sent": "The macro turns it into ordinary code, and below, you can see all of it.",
+          "start": 4.933,
+          "end": 8.022
+        },
+        {
+          "text": "Then train it, right on the page.",
+          "heard": "Then train it right on the page.",
+          "sent": "Then train it, right on the page.",
+          "start": 8.718,
+          "end": 10.7
+        }
+      ]
+    },
+    {
+      "id": "digits",
+      "narration": "Here is a tiny network that recognizes handwritten digits. It runs in your browser. This is a seven. Eight small filters look over the whole picture, and each one finds something different, like an edge.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Here is a tiny network that recognizes handwritten digits.",
+          "heard": "is a tiny network that recognizes handwritten digits. It runs",
+          "sent": "Here is a tiny network that recognizes handwritten digits.",
+          "start": 0.4,
+          "end": 3.203
+        },
+        {
+          "text": "It runs in your browser.",
+          "heard": "in your browser.",
+          "sent": "It runs in your browser.",
+          "start": 3.654,
+          "end": 4.615
+        },
+        {
+          "text": "This is a seven.",
+          "heard": "This is a 7.",
+          "sent": "This is a seven.",
+          "start": 5.127,
+          "end": 5.771
+        },
+        {
+          "text": "Eight small filters look over the whole picture, and each one finds something different, like an edge.",
+          "heard": "8 small filters look over the whole picture, and each one finds something different, like an edge.",
+          "sent": "Eight small filters look over the whole picture, and each one finds something different, like an edge.",
+          "start": 6.162,
+          "end": 10.8
+        }
+      ]
+    },
+    {
+      "id": "digits-2",
+      "narration": "Pick a three, and every stage runs again. Pooling makes the pictures smaller. Then comes a layer, and softmax, the two lines we just saw. The longest bar is the answer, a three.",
+      "seconds": 12.2,
+      "sentences": [
+        {
+          "text": "Pick a three, and every stage runs again.",
+          "heard": "a three and every stage runs again.",
+          "sent": "Pick a three, and every stage runs again.",
+          "start": 0.4,
+          "end": 3.068
+        },
+        {
+          "text": "Pooling makes the pictures smaller.",
+          "heard": "Pooling makes the pictures smaller.",
+          "sent": "Pooling makes the pictures smaller.",
+          "start": 3.282,
+          "end": 5.76
+        },
+        {
+          "text": "Then comes a layer, and softmax, the two lines we just saw.",
+          "heard": "Then comes a layer and Softmax, the two lines we just saw.",
+          "sent": "Then comes a layer, and softmax, the two lines we just saw.",
+          "start": 5.76,
+          "end": 8.472
+        },
+        {
+          "text": "The longest bar is the answer, a three.",
+          "heard": "The longest bar is the answer, a three.",
+          "sent": "The longest bar is the answer, a three.",
+          "start": 8.795,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "gpt",
+      "narration": "Next, a tiny language model, with about four thousand weights. The big ones have billions. It was trained on thirty two thousand baby names, and it invents new ones. Give it two letters to start with, and it makes up ten names.",
+      "seconds": 14.2,
+      "sentences": [
+        {
+          "text": "Next, a tiny language model, with about four thousand weights.",
+          "heard": "a tiny language model with about four thousand weights. The big",
+          "sent": "Next, a tiny language model, with about four thousand weights.",
+          "start": 0.4,
+          "end": 3.264
+        },
+        {
+          "text": "The big ones have billions.",
+          "heard": "ones have billions.",
+          "sent": "The big ones have billions.",
+          "start": 4.083,
+          "end": 5.264
+        },
+        {
+          "text": "It was trained on thirty two thousand baby names, and it invents new ones.",
+          "heard": "It was trained on 32,000 baby names and it invents new ones.",
+          "sent": "It was trained on thirty two thousand baby names, and it invents new ones.",
+          "start": 5.822,
+          "end": 10.332
+        },
+        {
+          "text": "Give it two letters to start with, and it makes up ten names.",
+          "heard": "Give it two letters to start with and it makes up ten names.",
+          "sent": "Give it two letters to start with, and it makes up ten names.",
+          "start": 10.68,
+          "end": 13.5
+        }
+      ]
+    },
+    {
+      "id": "gpt-2",
+      "narration": "Below that, you can see what it thought. After each letter, the likeliest next letters, and the one it picked. And these four pictures show where it looked. Each one is an attention head, and the bright squares are what it pays attention to.",
+      "seconds": 13.8,
+      "sentences": [
+        {
+          "text": "Below that, you can see what it thought.",
+          "heard": "Below that you can see what it thought. After",
+          "sent": "Below that, you can see what it thought.",
+          "start": 0.4,
+          "end": 1.91
+        },
+        {
+          "text": "After each letter, the likeliest next letters, and the one it picked.",
+          "heard": "each letter, the likeliest next letters and the one it picked. And",
+          "sent": "After each letter, the likeliest next letters, and the one it picked.",
+          "start": 2.751,
+          "end": 5.424
+        },
+        {
+          "text": "And these four pictures show where it looked.",
+          "heard": "And these four pictures show where it looked.",
+          "sent": "And these four pictures show where it looked.",
+          "start": 6.45,
+          "end": 8.654
+        },
+        {
+          "text": "Each one is an attention head, and the bright squares are what it pays attention to.",
+          "heard": "Each one is an attention head and the bright squares are what it pays attention to.",
+          "sent": "Each one is an attention head, and the bright squares are what it pays attention to.",
+          "start": 9.409,
+          "end": 13.1
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "narration": "Those two were trained already. This one trains while you watch. It is a digit network, trained three ways, from the same start. The question is which way learns fastest. Watch the loss, which is how wrong the network is.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "Those two were trained already.",
+          "heard": "Those two were trained already.",
+          "sent": "Those two were trained already.",
+          "start": 0.4,
+          "end": 2.29
+        },
+        {
+          "text": "This one trains while you watch.",
+          "heard": "This one trains while you watch.",
+          "sent": "This one trains while you watch.",
+          "start": 2.29,
+          "end": 4.26
+        },
+        {
+          "text": "It is a digit network, trained three ways, from the same start.",
+          "heard": "It is a digit network, trained three ways from the same start.",
+          "sent": "It is a digit network, trained three ways, from the same start.",
+          "start": 4.26,
+          "end": 7.74
+        },
+        {
+          "text": "The question is which way learns fastest.",
+          "heard": "The question is which way learns fastest.",
+          "sent": "The question is which way learns fastest.",
+          "start": 7.74,
+          "end": 10.51
+        },
+        {
+          "text": "Watch the loss, which is how wrong the network is.",
+          "heard": "Watch the loss, which is how wrong the network is.",
+          "sent": "Watch the loss, which is how wrong the network is.",
+          "start": 10.51,
+          "end": 13.2
+        }
+      ]
+    },
+    {
+      "id": "train-2",
+      "narration": "All three get the loss down to almost nothing. So which one is best, on digits it has never seen? Over several runs, none of them. The differences are too small to count. And the page tells you that.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "All three get the loss down to almost nothing.",
+          "heard": "three get the loss down to almost nothing, so",
+          "sent": "All three get the loss down to almost nothing.",
+          "start": 0.4,
+          "end": 2.347
+        },
+        {
+          "text": "So which one is best, on digits it has never seen?",
+          "heard": "which one is best on digits it has never seen? Over",
+          "sent": "So which one is best, on digits it has never seen?",
+          "start": 2.628,
+          "end": 4.951
+        },
+        {
+          "text": "Over several runs, none of them.",
+          "heard": "several runs, none of them. The",
+          "sent": "Over several runs, none of them.",
+          "start": 5.603,
+          "end": 7.474
+        },
+        {
+          "text": "The differences are too small to count.",
+          "heard": "differences are too small to count.",
+          "sent": "The differences are too small to count.",
+          "start": 8.266,
+          "end": 9.872
+        },
+        {
+          "text": "And the page tells you that.",
+          "heard": "And the page tells you that.",
+          "sent": "And the page tells you that.",
+          "start": 10.068,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "moe",
+      "narration": "A big model does not need every part of itself for every word. So some are split into experts. Here are sixteen, and each word is sent to two of them. Red goes to the color experts. Park goes to the place experts. Type your own sentence, and watch where it goes.",
+      "seconds": 16.8,
+      "sentences": [
+        {
+          "text": "A big model does not need every part of itself for every word.",
+          "heard": "model does not need every part of itself for every word, so some",
+          "sent": "A big model does not need every part of itself for every word.",
+          "start": 0.4,
+          "end": 3
+        },
+        {
+          "text": "So some are split into experts.",
+          "heard": "are split into experts.",
+          "sent": "So some are split into experts.",
+          "start": 3.88,
+          "end": 5.394
+        },
+        {
+          "text": "Here are sixteen, and each word is sent to two of them.",
+          "heard": "Here are 16, and each word is sent to two of them.",
+          "sent": "Here are sixteen, and each word is sent to two of them.",
+          "start": 6.071,
+          "end": 8.882
+        },
+        {
+          "text": "Red goes to the color experts.",
+          "heard": "Red goes to the color experts.",
+          "sent": "Red goes to the color experts.",
+          "start": 10.183,
+          "end": 11.648
+        },
+        {
+          "text": "Park goes to the place experts.",
+          "heard": "Park goes to the place experts.",
+          "sent": "Park goes to the place experts.",
+          "start": 11.962,
+          "end": 13.52
+        },
+        {
+          "text": "Type your own sentence, and watch where it goes.",
+          "heard": "Type your own sentence and watch where it goes.",
+          "sent": "Type your own sentence, and watch where it goes.",
+          "start": 13.88,
+          "end": 16.1
+        }
+      ]
+    },
+    {
+      "id": "embed",
+      "narration": "Here are seventy words, as points in space. They were placed only by which words they appear near. And the animals gather together, and so do the foods, the colors, and the places.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "Here are seventy words, as points in space.",
+          "heard": "are 70 words as points in space. They",
+          "sent": "Here are seventy words, as points in space.",
+          "start": 0.4,
+          "end": 2.654
+        },
+        {
+          "text": "They were placed only by which words they appear near.",
+          "heard": "They were placed only by which words they appear near. And",
+          "sent": "They were placed only by which words they appear near.",
+          "start": 3.236,
+          "end": 5.467
+        },
+        {
+          "text": "And the animals gather together, and so do the foods, the colors, and the places.",
+          "heard": "the animals gather together, and so do the foods, the colors, and the places.",
+          "sent": "And the animals gather together, and so do the foods, the colors, and the places.",
+          "start": 6.268,
+          "end": 10.2
+        }
+      ]
+    },
+    {
+      "id": "noise",
+      "narration": "This one makes pictures from noise. Each row starts as random dots. In ten steps, it becomes a shape. Big image makers work in much the same way.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "This one makes pictures from noise.",
+          "heard": "This one makes pictures from noise.",
+          "sent": "This one makes pictures from noise.",
+          "start": 0.4,
+          "end": 2.611
+        },
+        {
+          "text": "Each row starts as random dots.",
+          "heard": "Each row starts as random dots.",
+          "sent": "Each row starts as random dots.",
+          "start": 3.066,
+          "end": 4.689
+        },
+        {
+          "text": "In ten steps, it becomes a shape.",
+          "heard": "In 10 steps it becomes a shape.",
+          "sent": "In ten steps, it becomes a shape.",
+          "start": 4.945,
+          "end": 7.054
+        },
+        {
+          "text": "Big image makers work in much the same way.",
+          "heard": "Big image makers work in much the same way.",
+          "sent": "Big image makers work in much the same way.",
+          "start": 7.263,
+          "end": 9.2
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "narration": "This network watched a ball bounce around a box. Now it predicts the next picture from its own last guess, over and over. It is dreaming. In gray is the real ball, and in orange, the dream.",
+      "seconds": 12.8,
+      "sentences": [
+        {
+          "text": "This network watched a ball bounce around a box.",
+          "heard": "network watched a ball bounce around a box. Now it",
+          "sent": "This network watched a ball bounce around a box.",
+          "start": 0.4,
+          "end": 2.563
+        },
+        {
+          "text": "Now it predicts the next picture from its own last guess, over and over.",
+          "heard": "predicts the next picture from its own last guess, over and over. It",
+          "sent": "Now it predicts the next picture from its own last guess, over and over.",
+          "start": 3.397,
+          "end": 6.753
+        },
+        {
+          "text": "It is dreaming.",
+          "heard": "is dreaming.",
+          "sent": "It is dreaming.",
+          "start": 7.357,
+          "end": 8.622
+        },
+        {
+          "text": "In gray is the real ball, and in orange, the dream.",
+          "heard": "In gray is the real ball, and in orange, the dream.",
+          "sent": "In gray is the real ball, and in orange, the dream.",
+          "start": 8.971,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "id": "arena",
+      "narration": "And the newest one is the arena. Two networks fight, side by side. Pick how each one is trained. Here, the style of an older language model, {BERT|Bert}, against a newer one, {LLaMA|Lama}. Now press fight.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "And the newest one is the arena.",
+          "heard": "the newest one is the arena.",
+          "sent": "And the newest one is the arena.",
+          "start": 0.4,
+          "end": 1.847
+        },
+        {
+          "text": "Two networks fight, side by side.",
+          "heard": "Two networks fight, side by side.",
+          "sent": "Two networks fight, side by side.",
+          "start": 2.247,
+          "end": 3.874
+        },
+        {
+          "text": "Pick how each one is trained.",
+          "heard": "Pick how each one is trained.",
+          "sent": "Pick how each one is trained.",
+          "start": 4.258,
+          "end": 5.607
+        },
+        {
+          "text": "Here, the style of an older language model, BERT, against a newer one, LLaMA.",
+          "heard": "Here, the style of an older language model, BERT, against a newer one, llama. Now",
+          "sent": "Here, the style of an older language model, Bert, against a newer one, Lama.",
+          "start": 5.94,
+          "end": 10.144
+        },
+        {
+          "text": "Now press fight.",
+          "heard": "press fight.",
+          "sent": "Now press fight.",
+          "start": 10.472,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "arena-2",
+      "narration": "Each has to tell three spiral arms apart. The colors are their answers, changing as they learn. Below is the scoreboard. It shows who is ahead, and on what. It is a race, not a verdict, so change the rules, and go again.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "Each has to tell three spiral arms apart.",
+          "heard": "has to tell three spiral arms apart. The",
+          "sent": "Each has to tell three spiral arms apart.",
+          "start": 0.4,
+          "end": 3.148
+        },
+        {
+          "text": "The colors are their answers, changing as they learn.",
+          "heard": "colors are their answers changing as they learn. Below",
+          "sent": "The colors are their answers, changing as they learn.",
+          "start": 3.298,
+          "end": 5.924
+        },
+        {
+          "text": "Below is the scoreboard.",
+          "heard": "is the scoreboard.",
+          "sent": "Below is the scoreboard.",
+          "start": 6.437,
+          "end": 7.403
+        },
+        {
+          "text": "It shows who is ahead, and on what.",
+          "heard": "It shows who is ahead and on what.",
+          "sent": "It shows who is ahead, and on what.",
+          "start": 8.036,
+          "end": 10.647
+        },
+        {
+          "text": "It is a race, not a verdict, so change the rules, and go again.",
+          "heard": "It is a race, not a verdict, so change the rules and go again.",
+          "sent": "It is a race, not a verdict, so change the rules, and go again.",
+          "start": 11.015,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "lora",
+      "narration": "Now, research. First, fine tuning, which is changing a model that is already trained. One popular way is called {LoRA|Lora}. The big table of weights stays as it is. Beside it go two thin tables, and only those are trained.",
+      "seconds": 14.9,
+      "sentences": [
+        {
+          "text": "Now, research.",
+          "heard": "research first",
+          "sent": "Now, research.",
+          "start": 0.4,
+          "end": 1.192
+        },
+        {
+          "text": "First, fine tuning, which is changing a model that is already trained.",
+          "heard": "fine-tuning which is changing a model that is already trained one",
+          "sent": "First, fine tuning, which is changing a model that is already trained.",
+          "start": 1.375,
+          "end": 4.76
+        },
+        {
+          "text": "One popular way is called LoRA.",
+          "heard": "popular way is called, Laura The big",
+          "sent": "One popular way is called Lora.",
+          "start": 4.988,
+          "end": 6.455
+        },
+        {
+          "text": "The big table of weights stays as it is.",
+          "heard": "big table of weight stays as it is",
+          "sent": "The big table of weights stays as it is.",
+          "start": 6.895,
+          "end": 8.949
+        },
+        {
+          "text": "Beside it go two thin tables, and only those are trained.",
+          "heard": "Beside it go to thin tables and only those are trained",
+          "sent": "Beside it go two thin tables, and only those are trained.",
+          "start": 9.135,
+          "end": 14.2
+        }
+      ]
+    },
+    {
+      "id": "lora-2",
+      "narration": "This lesson works it out, one stage at a time. The input goes through the first thin table, then the second, and comes out as a correction. The last stage adds that to what the big table gives.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "This lesson works it out, one stage at a time.",
+          "heard": "lesson works it out, one stage",
+          "sent": "This lesson works it out, one stage at a time.",
+          "start": 0.4,
+          "end": 1.348
+        },
+        {
+          "text": "The input goes through the first thin table, then the second, and comes out as a correction.",
+          "heard": "at a time. The input goes through the first thin table, then the second, and comes out as a",
+          "sent": "The input goes through the first thin table, then the second, and comes out as a correction.",
+          "start": 1.495,
+          "end": 6.295
+        },
+        {
+          "text": "The last stage adds that to what the big table gives.",
+          "heard": "a correction. The last stage adds that to what the big table gives.",
+          "sent": "The last stage adds that to what the big table gives.",
+          "start": 6.56,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "lora-3",
+      "narration": "How thin is called the rank. At rank two, the thin tables hold thirty two numbers, beside sixty four in the big one. At rank four, they hold just as many. So on a layer this small, there is nothing to save. On a large one, it can be under one percent.",
+      "seconds": 18.3,
+      "sentences": [
+        {
+          "text": "How thin is called the rank.",
+          "heard": "How thin is called the rank?",
+          "sent": "How thin is called the rank.",
+          "start": 0.4,
+          "end": 2.506
+        },
+        {
+          "text": "At rank two, the thin tables hold thirty two numbers, beside sixty four in the big one.",
+          "heard": "At rank 2, thin tables hold 32 numbers, besides 64 and the big one. At rank",
+          "sent": "At rank two, the thin tables hold thirty two numbers, beside sixty four in the big one.",
+          "start": 3.096,
+          "end": 8.737
+        },
+        {
+          "text": "At rank four, they hold just as many.",
+          "heard": "rank 4, they hold just as many.",
+          "sent": "At rank four, they hold just as many.",
+          "start": 9.27,
+          "end": 11.536
+        },
+        {
+          "text": "So on a layer this small, there is nothing to save.",
+          "heard": "So on a layer this small, there is nothing to save. On a",
+          "sent": "So on a layer this small, there is nothing to save.",
+          "start": 11.929,
+          "end": 16.328
+        },
+        {
+          "text": "On a large one, it can be under one percent.",
+          "heard": "large one, it can be under 1%.",
+          "sent": "On a large one, it can be under one percent.",
+          "start": 16.452,
+          "end": 17.6
+        }
+      ]
+    },
+    {
+      "id": "manifold",
+      "narration": "Next, geometry. To a model, a word or a picture is a list of numbers, a point in space. Often, those points lie on something curved, called a manifold. Take a sphere. For two far points, the straight line cuts through the inside. Going along the surface is almost seventy percent longer. So which distance should a model use?",
+      "seconds": 21.4,
+      "sentences": [
+        {
+          "text": "Next, geometry.",
+          "heard": "Next, geometry.",
+          "sent": "Next, geometry.",
+          "start": 0.4,
+          "end": 2.543
+        },
+        {
+          "text": "To a model, a word or a picture is a list of numbers, a point in space.",
+          "heard": "To a model, a word or a picture is a list of numbers. A point in space. Often,",
+          "sent": "To a model, a word or a picture is a list of numbers, a point in space.",
+          "start": 2.748,
+          "end": 7.319
+        },
+        {
+          "text": "Often, those points lie on something curved, called a manifold.",
+          "heard": "those points lie on something curved, called a manifold. Take",
+          "sent": "Often, those points lie on something curved, called a manifold.",
+          "start": 7.591,
+          "end": 11.152
+        },
+        {
+          "text": "Take a sphere.",
+          "heard": "Take a sphere. For too far",
+          "sent": "Take a sphere.",
+          "start": 11.28,
+          "end": 12.223
+        },
+        {
+          "text": "For two far points, the straight line cuts through the inside.",
+          "heard": "points, the straight line cuts through the inside. Going",
+          "sent": "For two far points, the straight line cuts through the inside.",
+          "start": 12.54,
+          "end": 15.184
+        },
+        {
+          "text": "Going along the surface is almost seventy percent longer.",
+          "heard": "along the surface is almost 70% longer, so which distance",
+          "sent": "Going along the surface is almost seventy percent longer.",
+          "start": 15.384,
+          "end": 18.697
+        },
+        {
+          "text": "So which distance should a model use?",
+          "heard": "should a model use?",
+          "sent": "So which distance should a model use?",
+          "start": 18.874,
+          "end": 20.7
+        }
+      ]
+    },
+    {
+      "id": "plato",
+      "narration": "And here is an experiment. Two small networks learn the same facts, apart. Then one is damaged, and forgets some. Can the other one lend its memory? In orange, the facts that came back. But a harder test said no. It only worked when the answers had been seen already. A negative result is kept too.",
+      "seconds": 18.9,
+      "sentences": [
+        {
+          "text": "And here is an experiment.",
+          "heard": "here is an experiment.",
+          "sent": "And here is an experiment.",
+          "start": 0.4,
+          "end": 1.614
+        },
+        {
+          "text": "Two small networks learn the same facts, apart.",
+          "heard": "Two small networks learn the same facts apart. Then",
+          "sent": "Two small networks learn the same facts, apart.",
+          "start": 1.737,
+          "end": 4.016
+        },
+        {
+          "text": "Then one is damaged, and forgets some.",
+          "heard": "one is damaged and forgets some. Can",
+          "sent": "Then one is damaged, and forgets some.",
+          "start": 4.456,
+          "end": 6.912
+        },
+        {
+          "text": "Can the other one lend its memory?",
+          "heard": "the other one lend its memory? In",
+          "sent": "Can the other one lend its memory?",
+          "start": 7.228,
+          "end": 9.132
+        },
+        {
+          "text": "In orange, the facts that came back.",
+          "heard": "orange, the facts that came back. But a harder",
+          "sent": "In orange, the facts that came back.",
+          "start": 9.46,
+          "end": 11.637
+        },
+        {
+          "text": "But a harder test said no.",
+          "heard": "test said no. It only",
+          "sent": "But a harder test said no.",
+          "start": 11.772,
+          "end": 13.3
+        },
+        {
+          "text": "It only worked when the answers had been seen already.",
+          "heard": "only worked when the answers had been seen already. A negative",
+          "sent": "It only worked when the answers had been seen already.",
+          "start": 13.424,
+          "end": 16.198
+        },
+        {
+          "text": "A negative result is kept too.",
+          "heard": "result is kept too.",
+          "sent": "A negative result is kept too.",
+          "start": 16.721,
+          "end": 18.2
+        }
+      ]
+    },
+    {
+      "id": "circuit",
+      "narration": "Now a real language model, {GPT|gee, pee, tee} two small. It has twelve layers, with twelve attention heads in each. Which of them do which job? Take one job, copying a pattern. Give it a list of words, then the same list again. Some heads look back, and copy what came next the last time.",
+      "seconds": 18.6,
+      "sentences": [
+        {
+          "text": "Now a real language model, GPT two small.",
+          "heard": "a real language model, GPT2small.",
+          "sent": "Now a real language model, gee, pee, tee two small.",
+          "start": 0.4,
+          "end": 4.147
+        },
+        {
+          "text": "It has twelve layers, with twelve attention heads in each.",
+          "heard": "It has 12 layers with 12 attention heads in each.",
+          "sent": "It has twelve layers, with twelve attention heads in each.",
+          "start": 4.284,
+          "end": 6.693
+        },
+        {
+          "text": "Which of them do which job?",
+          "heard": "Which of them do which job?",
+          "sent": "Which of them do which job?",
+          "start": 7.281,
+          "end": 9.183
+        },
+        {
+          "text": "Take one job, copying a pattern.",
+          "heard": "Take one job, copying a pattern.",
+          "sent": "Take one job, copying a pattern.",
+          "start": 9.444,
+          "end": 11.625
+        },
+        {
+          "text": "Give it a list of words, then the same list again.",
+          "heard": "Give it a list of words, then the same list again.",
+          "sent": "Give it a list of words, then the same list again.",
+          "start": 11.847,
+          "end": 14.606
+        },
+        {
+          "text": "Some heads look back, and copy what came next the last time.",
+          "heard": "Some heads look back, and copy what came next the last time.",
+          "sent": "Some heads look back, and copy what came next the last time.",
+          "start": 14.814,
+          "end": 17.9
+        }
+      ]
+    },
+    {
+      "id": "circuit-2",
+      "narration": "Heads that do one job together are called a circuit. To find them, switch a head off, or swap its input, and see what breaks. Attention shows where a model looks. A circuit shows what the model needs.",
+      "seconds": 11.6,
+      "sentences": [
+        {
+          "text": "Heads that do one job together are called a circuit.",
+          "heard": "Heads that do one job together are called a circuit. To",
+          "sent": "Heads that do one job together are called a circuit.",
+          "start": 0.4,
+          "end": 3.045
+        },
+        {
+          "text": "To find them, switch a head off, or swap its input, and see what breaks.",
+          "heard": "find them, switch a head off or swap its input and see what breaks.",
+          "sent": "To find them, switch a head off, or swap its input, and see what breaks.",
+          "start": 3.175,
+          "end": 6.641
+        },
+        {
+          "text": "Attention shows where a model looks.",
+          "heard": "Attention shows where a model looks. A",
+          "sent": "Attention shows where a model looks.",
+          "start": 6.923,
+          "end": 8.885
+        },
+        {
+          "text": "A circuit shows what the model needs.",
+          "heard": "circuit shows what the model needs.",
+          "sent": "A circuit shows what the model needs.",
+          "start": 9.125,
+          "end": 10.9
+        }
+      ]
+    },
+    {
+      "id": "rsi",
+      "narration": "Next, a system that improves itself. An agent does a job, and keeps a history. It sees that it keeps doing the same steps. So it builds itself a tool. The model inside never changes. This page is a simulation of that, and it tells you so.",
+      "seconds": 14.7,
+      "sentences": [
+        {
+          "text": "Next, a system that improves itself.",
+          "heard": "a system that improves itself.",
+          "sent": "Next, a system that improves itself.",
+          "start": 0.4,
+          "end": 2.282
+        },
+        {
+          "text": "An agent does a job, and keeps a history.",
+          "heard": "An agent does a job and keeps a history. It",
+          "sent": "An agent does a job, and keeps a history.",
+          "start": 2.526,
+          "end": 4.877
+        },
+        {
+          "text": "It sees that it keeps doing the same steps.",
+          "heard": "It sees that it keeps doing the same",
+          "sent": "It sees that it keeps doing the same steps.",
+          "start": 5.103,
+          "end": 6.981
+        },
+        {
+          "text": "So it builds itself a tool.",
+          "heard": "steps, so it builds itself a tool.",
+          "sent": "So it builds itself a tool.",
+          "start": 7.256,
+          "end": 9.262
+        },
+        {
+          "text": "The model inside never changes.",
+          "heard": "The model inside never changes.",
+          "sent": "The model inside never changes.",
+          "start": 9.507,
+          "end": 11.061
+        },
+        {
+          "text": "This page is a simulation of that, and it tells you so.",
+          "heard": "This page is a simulation of that and it tells you so.",
+          "sent": "This page is a simulation of that, and it tells you so.",
+          "start": 11.567,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "rsi-2",
+      "narration": "With tools, the same kind of work costs half as much. Hints in the prompt help less. Then the work changes, and the old tools no longer fit. Now both cost more than doing nothing.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "With tools, the same kind of work costs half as much.",
+          "heard": "With tools, the same kind of work costs half as much.",
+          "sent": "With tools, the same kind of work costs half as much.",
+          "start": 0.4,
+          "end": 3.827
+        },
+        {
+          "text": "Hints in the prompt help less.",
+          "heard": "Hints in the prompt help less.",
+          "sent": "Hints in the prompt help less.",
+          "start": 4.001,
+          "end": 6
+        },
+        {
+          "text": "Then the work changes, and the old tools no longer fit.",
+          "heard": "Then the work changes, and the old tools no longer fit.",
+          "sent": "Then the work changes, and the old tools no longer fit.",
+          "start": 6,
+          "end": 10
+        },
+        {
+          "text": "Now both cost more than doing nothing.",
+          "heard": "Now both cost more than doing nothing.",
+          "sent": "Now both cost more than doing nothing.",
+          "start": 10,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "ret",
+      "narration": "A gas is billions of molecules. Yet a few numbers describe it, like temperature and pressure. Does a language model have numbers like that? A theory called {RET|ar, ee, tee} says it may. Here, a model goes through a story, a word at a time. The story has three scenes.",
+      "seconds": 18.6,
+      "sentences": [
+        {
+          "text": "A gas is billions of molecules.",
+          "heard": "gas is billions of molecules,",
+          "sent": "A gas is billions of molecules.",
+          "start": 0.4,
+          "end": 4.172
+        },
+        {
+          "text": "Yet a few numbers describe it, like temperature and pressure.",
+          "heard": "yet a few numbers describe it, like temperature and pressure. Does",
+          "sent": "Yet a few numbers describe it, like temperature and pressure.",
+          "start": 4.324,
+          "end": 7.628
+        },
+        {
+          "text": "Does a language model have numbers like that?",
+          "heard": "Does a language model have numbers like that?",
+          "sent": "Does a language model have numbers like that?",
+          "start": 7.837,
+          "end": 9.483
+        },
+        {
+          "text": "A theory called RET says it may.",
+          "heard": "A theory called R-E-T says it",
+          "sent": "A theory called ar, ee, tee says it may.",
+          "start": 9.683,
+          "end": 12.676
+        },
+        {
+          "text": "Here, a model goes through a story, a word at a time.",
+          "heard": "may. Here a model goes through a story, a word at a time.",
+          "sent": "Here, a model goes through a story, a word at a time.",
+          "start": 12.84,
+          "end": 16.324
+        },
+        {
+          "text": "The story has three scenes.",
+          "heard": "The story has three scenes.",
+          "sent": "The story has three scenes.",
+          "start": 16.557,
+          "end": 17.9
+        }
+      ]
+    },
+    {
+      "id": "ret-2",
+      "narration": "On the left, all the numbers the model holds for each word, seven hundred sixty eight. The scenes are a blur. On the right, boiled down to one hundred twenty eight. Now the three scenes stand out. It repeats what the paper found. But on a simulated gas, it did not find the temperature. That is kept too.",
+      "seconds": 17.7,
+      "sentences": [
+        {
+          "text": "On the left, all the numbers the model holds for each word, seven hundred sixty eight.",
+          "heard": "the left, all the numbers the model holds for each word 768.",
+          "sent": "On the left, all the numbers the model holds for each word, seven hundred sixty eight.",
+          "start": 0.4,
+          "end": 4.803
+        },
+        {
+          "text": "The scenes are a blur.",
+          "heard": "The scenes are a blur. On the",
+          "sent": "The scenes are a blur.",
+          "start": 5.043,
+          "end": 6.147
+        },
+        {
+          "text": "On the right, boiled down to one hundred twenty eight.",
+          "heard": "the right, boiled down to 128. Now",
+          "sent": "On the right, boiled down to one hundred twenty eight.",
+          "start": 6.667,
+          "end": 8.976
+        },
+        {
+          "text": "Now the three scenes stand out.",
+          "heard": "the three scenes stand out.",
+          "sent": "Now the three scenes stand out.",
+          "start": 9.354,
+          "end": 11.276
+        },
+        {
+          "text": "It repeats what the paper found.",
+          "heard": "It repeats what the paper found, but",
+          "sent": "It repeats what the paper found.",
+          "start": 11.599,
+          "end": 13.358
+        },
+        {
+          "text": "But on a simulated gas, it did not find the temperature.",
+          "heard": "but on a simulated gas it did not find the temperature. That",
+          "sent": "But on a simulated gas, it did not find the temperature.",
+          "start": 13.573,
+          "end": 16.932
+        },
+        {
+          "text": "That is kept too.",
+          "heard": "is kept two.",
+          "sent": "That is kept too.",
+          "start": 17.632,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "id": "wsp",
+      "narration": "And one more project is just starting. It is called weight space programming. It repairs a network by working out new weights directly, instead of training it again. There is nothing to show yet, so watch for it.",
+      "seconds": 12.9,
+      "sentences": [
+        {
+          "text": "And one more project is just starting.",
+          "heard": "one more project is just starting. It is",
+          "sent": "And one more project is just starting.",
+          "start": 0.4,
+          "end": 2.107
+        },
+        {
+          "text": "It is called weight space programming.",
+          "heard": "called Wait Space Programming. It",
+          "sent": "It is called weight space programming.",
+          "start": 2.543,
+          "end": 4.898
+        },
+        {
+          "text": "It repairs a network by working out new weights directly, instead of training it again.",
+          "heard": "It repairs a network by working out new waits directly, instead of training it again. There",
+          "sent": "It repairs a network by working out new weights directly, instead of training it again.",
+          "start": 5.2,
+          "end": 10.121
+        },
+        {
+          "text": "There is nothing to show yet, so watch for it.",
+          "heard": "is nothing to show yet, so watch for it.",
+          "sent": "There is nothing to show yet, so watch for it.",
+          "start": 10.32,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "id": "faster",
+      "narration": "Last, where it runs. {X_eTaL|@xtl} runs on an ordinary computer. Another project turns the same program into code for a graphics card. On one laptop chip, a large matrix product ran thirty one times faster. And a third project turns it into hardware, on a small programmable chip. Its first machine is a calculator.",
+      "seconds": 21.4,
+      "sentences": [
+        {
+          "text": "Last, where it runs.",
+          "heard": "Last, where it runs.",
+          "sent": "Last, where it runs.",
+          "start": 0.4,
+          "end": 1.594
+        },
+        {
+          "text": "X_eTaL runs on an ordinary computer.",
+          "heard": "XTL runs on an ordinary computer.",
+          "sent": "Ex-tee-ell runs on an ordinary computer.",
+          "start": 2.605,
+          "end": 5.059
+        },
+        {
+          "text": "Another project turns the same program into code for a graphics card.",
+          "heard": "Another project turns the same program into code for a graphics card.",
+          "sent": "Another project turns the same program into code for a graphics card.",
+          "start": 5.258,
+          "end": 8.899
+        },
+        {
+          "text": "On one laptop chip, a large matrix product ran thirty one times faster.",
+          "heard": "On one laptop chip, a large matrix product ran 31 times faster and a third",
+          "sent": "On one laptop chip, a large matrix product ran thirty one times faster.",
+          "start": 9.452,
+          "end": 13.508
+        },
+        {
+          "text": "And a third project turns it into hardware, on a small programmable chip.",
+          "heard": "third project turns it into hardware on a small programmable chip.",
+          "sent": "And a third project turns it into hardware, on a small programmable chip.",
+          "start": 14.198,
+          "end": 18.561
+        },
+        {
+          "text": "Its first machine is a calculator.",
+          "heard": "Its first machine is a calculator.",
+          "sent": "Its first machine is a calculator.",
+          "start": 19.053,
+          "end": 20.7
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "narration": "So far, {X_eTaL|@xtl} has made many kinds of demonstrations possible. Small models that run and train in your browser, lessons, experiments, and research papers, tried out.",
+      "seconds": 10.4,
+      "sentences": [
+        {
+          "text": "So far, X_eTaL has made many kinds of demonstrations possible.",
+          "heard": "far XTL has made many kinds of demonstrations possible.",
+          "sent": "So far, Ex-tee-ell has made many kinds of demonstrations possible.",
+          "start": 0.4,
+          "end": 4.293
+        },
+        {
+          "text": "Small models that run and train in your browser, lessons, experiments, and research papers, tried out.",
+          "heard": "Small models that run and train in your browser, lessons, experiments, and research papers tried out.",
+          "sent": "Small models that run and train in your browser, lessons, experiments, and research papers, tried out.",
+          "start": 4.631,
+          "end": 9.7
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, why {X_eTaL|@xtl}. To study machine learning, by seeing every array. And to show it to you, in pages you can run yourself. And when it needs something new, we add a library.",
+      "seconds": 11.1,
+      "sentences": [
+        {
+          "text": "So, why X_eTaL.",
+          "heard": "YXTL to",
+          "sent": "So, why Ex-tee-ell.",
+          "start": 0.4,
+          "end": 1.02
+        },
+        {
+          "text": "To study machine learning, by seeing every array.",
+          "heard": "study machine learning by seeing every array and",
+          "sent": "To study machine learning, by seeing every array.",
+          "start": 1.02,
+          "end": 4.314
+        },
+        {
+          "text": "And to show it to you, in pages you can run yourself.",
+          "heard": "to show it to you in pages you can run yourself.",
+          "sent": "And to show it to you, in pages you can run yourself.",
+          "start": 4.532,
+          "end": 7.698
+        },
+        {
+          "text": "And when it needs something new, we add a library.",
+          "heard": "And when it needs something new, we add a library.",
+          "sent": "And when it needs something new, we add a library.",
+          "start": 8.093,
+          "end": 10.4
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, demonstrations, games, and extensions. In future episodes, math, flow based programming, microservices, and graphics.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "Next time, demonstrations, games, and extensions.",
+          "heard": "time, demonstrations, games and extensions.",
+          "sent": "Next time, demonstrations, games, and extensions.",
+          "start": 0.4,
+          "end": 3.21
+        },
+        {
+          "text": "In future episodes, math, flow based programming, microservices, and graphics.",
+          "heard": "In future episodes, math, flow-based programming, microservices and graphics.",
+          "sent": "In future episodes, math, flow based programming, microservices, and graphics.",
+          "start": 3.98,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the tiny language model, and turn the temperature up, then down. See what happens to the names. The links are in the description.",
+      "seconds": 11.2,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the tiny language model, and turn the temperature up, then down.",
+          "heard": "Before the next episode, open the tiny language model and turn the temperature up, then down.",
+          "sent": "Before the next episode, open the tiny language model, and turn the temperature up, then down.",
+          "start": 0.4,
+          "end": 6.938
+        },
+        {
+          "text": "See what happens to the names.",
+          "heard": "See what happens to the names.",
+          "sent": "See what happens to the names.",
+          "start": 7.157,
+          "end": 8.858
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 9.258,
+          "end": 10.5
+        }
+      ]
+    }
+  ]
+}

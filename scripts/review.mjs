@@ -159,7 +159,7 @@ audio { width: 100%; } video { width: 100%; max-width: 640px; margin-top: 10px; 
 table { border-collapse: collapse; font-size: .85rem; margin: 8px 0; } td { border-top: 1px solid #30363d; padding: 3px 8px; vertical-align: top; }
 .heard, .clipheard { color: #a5d6ff; } .sent { color: #d2a8ff; } .part { margin: 0 0 10px; } .part p { margin: 4px 0 0; } td { vertical-align: top; padding: 2px 8px 2px 0; } .warn { color: #ffa657; }
 </style></head><body>
-<h1>${esc(lesson.title)}</h1>
+<h1>${esc(lesson.title)}</h1>${existsSync(join(out, "thumbnail.jpg")) ? `<p class="dim">the thumbnail (1280 by 720, the title frame the video opens on)</p><img src="thumbnail.jpg?${statSync(join(out, "thumbnail.jpg")).mtimeMs}" style="width:640px;border-radius:8px">` : ""}
 <p class="dim">${esc(slug)} | ${lesson.scenes.length} scenes | ${timing ? fmt(timing.total / timing.fps) + " long" : "not yet scheduled"} | page built ${new Date().toLocaleString("en-US")}${video ? ` | video rendered ${videoAge.toLocaleString("en-US")}` : videoFile ? " | the video is being rendered again for the new schedule: players return when it is done" : " | no video yet"}</p>
 ${video ? `<p><a href="video.mp4">The whole video</a></p>` : ""}
 ${video ? `<section><h2>The whole video <span class="dim">${esc(videoFile.split("/").pop())}, rendered ${new Date(statSync(videoFile).mtime).toLocaleString()}</span></h2><video controls preload="metadata" src="video.mp4?${statSync(videoFile).mtime.getTime()}" style="width:960px;max-width:100%;border-radius:6px"></video></section>` : `<p class="warn">No current full render (older than the schedule); it appears here after the next render.</p>`}
