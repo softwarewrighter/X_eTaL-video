@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-11
 
+- `lesson` al-14a-ml uploaded, unlisted, public soon (https://youtu.be/eS9DqAVtQYE): its YouTube id and poster; the site is published once it is public.
 - `lesson` al-14a-ml: episode 14, Why X_eTaL: machine learning (9:58), narrated by velvetvoice: the author on why; a layer, softmax and attention run; 21 live pages recorded (X_eTaL-ML, among them the arena and pipelines of equations; fine-tuning, manifolds, circuits, RSI, RET); the machine learning repositories as a table; WSP, just begun; upload files. Music canon-garden; the title and thumbnail carry the author's picture on the right.
 - `build` velvetvoice says X_eTaL as Ex-tee-ell, take 6 of ten the author heard (out/review/xtl-test/); table slides take their own columns; a story title shows its picture on the right; a lesson names its thumbnail frame; the review page shows the thumbnail.
 - `build` docs/music.json, every music track with the videos that use it and the ones it is planned for, and scripts/check-music.mjs in the gate: a track is used in one video only (the author). `plan` The machine learning episode: weight space programming, the recent work, its links and its music.
