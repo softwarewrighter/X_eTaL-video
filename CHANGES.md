@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-11
+
+- `plan` The machine learning episode's outline, for the author's review; RET is live, no longer a plan; narration says demonstrations, not demos.
+
 ## 2026-12-10
 
 - `lesson` al-13-read uploaded, unlisted, public soon (https://youtu.be/NRn5s3FZ0VA): its YouTube id and poster; the site is published once it is public.

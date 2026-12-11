@@ -176,15 +176,35 @@ plan.
     Small induction heads, the circuit drawn on the model map).
   - X_eTaL-RSI (9 experiments: tools beat hints, a recursive optimizer,
     small models, self-improving memory).
-  - A plan, said to be one: X_eTaL-RET (Representational Effective
-    Theory, arXiv 2605.09294). sw-ml-study/train-xetal is a future
-    tool, left out (the author, 2026-12-08).
+  - X_eTaL-RET (Representational Effective Theory, arXiv 2605.09294):
+    no longer a plan (checked 2026-12-11), its explorer is live, with
+    measured results. sw-ml-study/train-xetal is a future tool, left
+    out (the author, 2026-12-08).
   - Faster and smaller: X_eTaL-gpu (OpenCL and Metal; 512 by 512
     matmul 31x on an M1 Max, 25x on an RTX 5060 Ti; X_eTaL-ML programs
     run on both) and hardwarewrighter/X_eTaL-fpga (X_eTaL as Verilog:
     the HEX1000 calculator on a Tang Nano 9K, in the browser, its
     Blender mockup; a small mixture-of-experts vision transformer
     planned with X_eTaL-ML).
+
+  The outline (2026-12-11, for the author's review; about 14 min):
+
+  | Scene | Min | Picture |
+  | ----- | --- | ------- |
+  | 1. Last time, and today | 0.5 | title, two points |
+  | 2. Why X_eTaL, in the author's words | 0.8 | sw-MLPL, then X_eTaL: bundled, then extensible |
+  | 3. Machine learning is array algebra | 1.6 | a dense layer, softmax and attention, a line each, run |
+  | 4. A network reads your digit | 1.0 | cnn-digits, recorded |
+  | 5. A model trains in front of you | 1.4 | micro-gpt and train-live, recorded |
+  | 6. A mixture of experts | 1.0 | moe-router, recorded; moe-microscope named |
+  | 7. Fine-tuning: change a few numbers | 1.2 | lora-lab, recorded |
+  | 8. Manifolds: the shape of the space | 1.0 | manifold-tour, recorded |
+  | 9. Circuits: what the model needs | 1.2 | the GPT-2 Small model map, recorded |
+  | 10. Self-improvement: tools beat hints | 1.1 | tool synthesis, recorded; simulated, and said so |
+  | 11. RET: a few numbers for a whole model | 1.0 | the explorer, recorded |
+  | 12. Faster and smaller: GPU and FPGA | 1.0 | one program, three machines |
+  | 13. Next time, exercise, close | 1.2 | demonstrations, games and extensions |
+
 - **14b, what else can you do with X_eTaL** (10-12 min). X_eTaL-demos
   (mandelbrot, reaction-diffusion, wave tank, Fourier epicycles,
   n-body, sandpile), X_eTaL-games (raycaster, asteroids, racer),
