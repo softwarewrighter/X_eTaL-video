@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-10
 
+- `fix` velvetvoice says demos wrong (DEE-moze): recorded in docs/voice-words.json, and velvet.mjs refuses to send a word recorded there as wrong (the author, for future videos; episode 13 is uploaded as it is).
 - `lesson` al-13-read: episode 13, Read and understand it (4:22), narrated by velvetvoice and rendered: one program through pp, fmt, --box, repl, show, Notebook and Step, type, lint and Fix, expand, explore, debug with Back, edit; five browser recordings; upload files. Ends with machine learning next.
 - `build` velvetvoice: scripts/velvetq.sh (its queue, one request at a time on large12.local, started by the author), velvet.mjs (a lesson narrated by it, beside VoxCPM) and velvet-follow.sh (the review page kept current as clips arrive); one whisper at a time; the review page plays both voices.
 - `build` capture.mjs: fill, hover and keys actions, a setup before the recording, and a scale (a page laid out smaller and recorded sharp at full size); a heading over a recorded page is on the right, off its output.

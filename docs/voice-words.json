@@ -341,6 +341,16 @@
       "heard": "mend",
       "ok": false,
       "date": "2026-12-03"
+    },
+    {
+      "word": "demos",
+      "use": "demos",
+      "said": "demos",
+      "heard": "demos",
+      "ok": false,
+      "voice": "velvetvoice",
+      "date": "2026-12-10",
+      "note": "al-13-read: said DEE-moze, like the moon; it is DEM-ohs (the author, after upload); whisper hears either as demos, so only a listen decides"
     }
   ]
 }

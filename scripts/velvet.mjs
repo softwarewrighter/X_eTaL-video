@@ -27,6 +27,10 @@ const lev = (f) => Number(execFileSync("soxi", ["-D", f], { encoding: "utf8" }))
 const norm = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
 
 if (cmd === "add") {
+  // a word docs/voice-words.json says velvetvoice gets wrong as written is never sent so: mark it {word|respelling}, or reword
+  const bad = J("docs/voice-words.json").words.filter((w) => w.voice === "velvetvoice" && !w.ok).map((w) => w.use.toLowerCase());
+  const hit = scenes.flatMap((s) => bad.filter((w) => new RegExp(`\\b${w}\\b`, "i").test(sent(s.narration))).map((w) => `${s.id}: ${w}`));
+  if (hit.length) { console.error(`velvet: said wrong by velvetvoice (docs/voice-words.json), mark {word|respelling} or reword:\n  ${hit.join("\n  ")}`); process.exit(1); }
   for (const s of scenes) { const f = `${dir}/${s.id}.txt`; writeFileSync(f, sent(s.narration) + "\n"); execFileSync("scripts/velvetq.sh", ["add", `${slug}-${keyOf(s)}`, f]); }
   console.log(`velvet: ${scenes.length} scenes`); execFileSync("scripts/velvetq.sh", ["status"], { stdio: "inherit" });
 }
