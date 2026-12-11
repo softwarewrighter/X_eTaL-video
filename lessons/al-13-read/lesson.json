@@ -1,0 +1,1003 @@
+{
+  "slug": "al-13-read",
+  "kind": "story",
+  "title": "Read and understand it",
+  "summary": "Array languages, episode 13: every tool for reading an X_eTaL program, at the command line and in the browser, on one small program. Pretty print, format and box to see it; a session, show, the notebook and Step to try it; type and lint to check it; expand for what a macro wrote; explore for the value of every part; the debugger, which steps back; and the editor, which draws a line as you type it.",
+  "order": 112,
+  "fps": 30,
+  "brand": "Array Languages: episode 13",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/abercairney-drift.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Read and understand it",
+      "lines": [
+        "Every tool for reading a program"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 7,
+      "heading": "Last time",
+      "narration": "Last time, eager and lazy, and macros that say it. Today, the tools that help you understand a program.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "eager, lazy, and it"
+          },
+          {
+            "text": "Today",
+            "sub": "tools for understanding a program"
+          }
+        ]
+      }
+    },
+    {
+      "id": "program",
+      "seconds": 15.1,
+      "heading": "One small program",
+      "narration": "Here is a small program. First, scores. Two students, and three quizzes. Next, a function for the mean. Then, which scores are high, and how many on each quiz. Last, a macro, and a call of the mean.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"x:\" u_se< \"Macros\""
+          },
+          {
+            "xtl": "scores := 2 3 r_eshape 80 92 75 60 88 90"
+          },
+          {
+            "xtl": "u:m_ean := { ('+ r_/ _r) / t_ally _r }"
+          },
+          {
+            "xtl": "high := scores > 85"
+          },
+          {
+            "xtl": "'+ r_/_1 high"
+          },
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it * it\""
+          },
+          {
+            "xtl": "u:m_ean 2 4 9 1"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "run",
+      "seconds": 8.5,
+      "heading": "What it prints",
+      "narration": "Run it, and it prints three results. But not which line printed each one, or why. So we will take it through every tool.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal run quiz.xtl"
+          },
+          {
+            "box": "0 2 1\n49\n4.0",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "break-1",
+      "seconds": 5,
+      "heading": "The tools",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "See it",
+            "sub": "pp, fmt, box"
+          },
+          {
+            "text": "Try it",
+            "sub": "repl, show, notebook"
+          },
+          {
+            "text": "Check it",
+            "sub": "type, lint"
+          },
+          {
+            "text": "Look inside",
+            "sub": "expand, explore, debug"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pp",
+      "seconds": 8.8,
+      "heading": "See it: pretty print",
+      "narration": "Pretty print draws a file, decorated and in color. Functions, numbers, and strings each have a color. An error is shown in red.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "just pp quiz.xtl"
+          },
+          {
+            "xtl": "\"x:\" u_se< \"Macros\""
+          },
+          {
+            "xtl": "scores := 2 3 r_eshape 80 92 75 60 88 90"
+          },
+          {
+            "xtl": "u:m_ean := { ('+ r_/ _r) / t_ally _r }"
+          },
+          {
+            "xtl": "high := scores > 85"
+          },
+          {
+            "xtl": "'+ r_/_1 high"
+          },
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it * it\""
+          },
+          {
+            "xtl": "u:m_ean 2 4 9 1"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "fmt",
+      "seconds": 6.9,
+      "heading": "See it: the grouping",
+      "narration": "Format writes every bracket out. So you can see what each function takes. The sum, divided by the tally.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ean := { ('+ r_/ _r) / t_ally _r }"
+          },
+          {
+            "code": "xetal fmt quiz.xtl"
+          },
+          {
+            "xtl": "u:m_ean := { (('+ r_/ _r) / (t_ally _r)) }"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "box",
+      "seconds": 8.9,
+      "heading": "See it: the shape",
+      "narration": "Box draws an array in a frame. Two rows, and three columns. An arrow marks each axis. So you see the shape, not only the numbers.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "scores"
+          },
+          {
+            "code": "xetal --box"
+          },
+          {
+            "box": "┌→───────┐\n↓80 92 75│\n│60 88 90│\n└~───────┘",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "repl",
+      "seconds": 8.8,
+      "heading": "Try it: a session",
+      "narration": "In a session, you type a line, and see its result. Names stay, so each line can build on the last. A mistake loses only that line.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal repl"
+          },
+          {
+            "xtl": "x := 3"
+          },
+          {
+            "xtl": "x * 1 2 3"
+          },
+          {
+            "box": "3 6 9",
+            "label": ""
+          },
+          {
+            "xtl": "y + 1"
+          },
+          {
+            "code": "error[undefined-name]: y is not defined"
+          },
+          {
+            "xtl": "x * x"
+          },
+          {
+            "box": "9",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "show",
+      "seconds": 7.2,
+      "heading": "Try it: show",
+      "narration": "Show runs a whole file, as a notebook. Each line is drawn, with what it printed under it. Now you know which line printed what.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "just show quiz.xtl"
+          },
+          {
+            "xtl": "high := scores > 85"
+          },
+          {
+            "xtl": "'+ r_/_1 high"
+          },
+          {
+            "box": "0 2 1",
+            "label": ""
+          },
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it * it\""
+          },
+          {
+            "box": "49",
+            "label": ""
+          },
+          {
+            "xtl": "u:m_ean 2 4 9 1"
+          },
+          {
+            "box": "4.0",
+            "label": ""
+          }
+        ],
+        "focus": [
+          [],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "notebook",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "In the browser: Notebook and Step",
+      "narration": "The browser editor has a notebook too. One button runs the whole program. Step runs one line at a time. And boxed draws every array in its frame.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "textarea",
+              "\"x:\" u_se< \"Macros\"\nscores := 2 3 r_eshape 80 92 75 60 88 90\nu:m_ean := { ('+ r_/ _r) / t_ally _r }\nhigh := scores > 85\n'+ r_/_1 high\nc\"3 + 4\" x:w_ith< c\"it * it\"\nu:m_ean 2 4 9 1"
+            ]
+          },
+          {
+            "wait": 1.5
+          }
+        ],
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:has-text('Notebook')"
+          },
+          {
+            "wait": 2.6
+          },
+          {
+            "click": "button:has-text('Step')"
+          },
+          {
+            "wait": 0.6
+          },
+          {
+            "click": "button:has-text('Step')"
+          },
+          {
+            "wait": 0.6
+          },
+          {
+            "click": "button:has-text('Step')"
+          },
+          {
+            "wait": 0.6
+          },
+          {
+            "click": "button:has-text('Step')"
+          },
+          {
+            "wait": 1.2
+          },
+          {
+            "click": "button:has-text('Boxed')"
+          },
+          {
+            "wait": 0.6
+          },
+          {
+            "click": "button:has-text('Notebook')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "check",
+      "seconds": 11,
+      "heading": "Check it: type and lint",
+      "narration": "Type says what each name is. The mean takes whole numbers, and gives a decimal. Lint looks for mistakes, and finds none here. We saw both in an earlier video.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetal type quiz.xtl"
+          },
+          {
+            "code": "scores : Int"
+          },
+          {
+            "code": "u:m_ean : Int -> Float"
+          },
+          {
+            "code": "high : Bool"
+          },
+          {
+            "code": "xetal lint quiz.xtl"
+          },
+          {
+            "code": "(no findings)"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "lint-web",
+      "seconds": 11,
+      "atLeast": 11,
+      "heading": "In the browser: Lint and Fix",
+      "narration": "The browser has a lint button. When it can fix what it found, the button says fix. Press it again, and the code is changed.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "textarea",
+              "{ n_eg _r } e_ach 1 2 3"
+            ]
+          },
+          {
+            "wait": 1.5
+          }
+        ],
+        "actions": [
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button:has-text('Lint')"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "click": "button:has-text('Fix')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-2",
+      "seconds": 5,
+      "heading": "Look inside",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Expand",
+            "sub": "what a macro wrote"
+          },
+          {
+            "text": "Explore",
+            "sub": "the value of every part"
+          },
+          {
+            "text": "Debug",
+            "sub": "a step at a time, and back"
+          }
+        ]
+      }
+    },
+    {
+      "id": "expand",
+      "seconds": 10.7,
+      "heading": "Expand: what a macro wrote",
+      "narration": "A macro writes code for you. Expand shows what it wrote. Here, a name called it, for three plus four. Then, it times it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "c\"3 + 4\" x:w_ith< c\"it * it\""
+          },
+          {
+            "code": "xetal expand quiz.xtl",
+            "label": "expanded"
+          },
+          {
+            "xtl": "{ @ -> it := (3 + 4); it * it } @"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "explore",
+      "seconds": 9,
+      "heading": "Explore: every part",
+      "narration": "Explore runs a program, and keeps the value of every part. Put the cursor on a part, and it shows the type and the value. Or draw the parts as a tree.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ean := { ('+ r_/ _r) / t_ally _r }"
+          },
+          {
+            "xtl": "u:m_ean 2 4 9 1"
+          },
+          {
+            "code": "xetal explore mean.xtl",
+            "label": "then Ctrl-T"
+          },
+          {
+            "box": "ᵘm̲ean ←         <function>      Int -> Float\n└─ {            <function>      Int -> Float\n   └─ ÷\n      ├─ '+ r̲/\n      │  └─ ⍵   Int 4: 2 4 9 1  Int\n      └─ t̲ally  4               Int\n         └─ ⍵   Int 4: 2 4 9 1  Int\nᵘm̲ean           4.0             Float\n└─ 2 4 9 1      Int 4: 2 4 9 1  Int",
+            "label": "the tree"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "explore-web",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "In the browser: Explore",
+      "narration": "The browser has an explore button. Point at the tally, and it is four. Point at the last line, and the mean is four. Tree draws the parts, each with the value it had.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "textarea",
+              "u:m_ean := { ('+ r_/ _r) / t_ally _r }\nu:m_ean 2 4 9 1"
+            ]
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button:has-text('Explore')"
+          },
+          {
+            "wait": 1.5
+          }
+        ],
+        "actions": [
+          {
+            "wait": 2.2
+          },
+          {
+            "hover": ".ex-rendered span.c-builtin:text-is(\"t̲ally\")"
+          },
+          {
+            "wait": 2.8
+          },
+          {
+            "hover": ".ex-rendered span.c-userfunc >> nth=1"
+          },
+          {
+            "wait": 3.2
+          },
+          {
+            "click": "button:has-text('Tree')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "debug",
+      "seconds": 7.9,
+      "heading": "Debug: step, and step back",
+      "narration": "The debugger runs a program one step at a time. Step over runs a line. Step in goes inside a call. And back goes to the line before.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "xetal debug quiz.xtl"
+          },
+          {
+            "text": "Over",
+            "sub": "F10: run this line"
+          },
+          {
+            "text": "In",
+            "sub": "F11: inside a call"
+          },
+          {
+            "text": "Back",
+            "sub": "Shift-F5: the line before"
+          }
+        ]
+      }
+    },
+    {
+      "id": "debug-web",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "In the browser: Debug",
+      "narration": "In the browser, it is the debug button. Step over, and each variable appears as it is made. Type a watch, and it follows along. Go back, and high is not made yet. And the expanded tab shows what the macro wrote.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "textarea",
+              "\"x:\" u_se< \"Macros\"\nscores := 2 3 r_eshape 80 92 75 60 88 90\nu:m_ean := { ('+ r_/ _r) / t_ally _r }\nhigh := scores > 85\n'+ r_/_1 high\nc\"3 + 4\" x:w_ith< c\"it * it\"\nu:m_ean 2 4 9 1"
+            ]
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button:has-text('Debug')"
+          },
+          {
+            "wait": 1.5
+          }
+        ],
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:has-text('Over')"
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "button:has-text('Over')"
+          },
+          {
+            "wait": 1.8
+          },
+          {
+            "fill": [
+              ".dbg-side input",
+              "scores > 85"
+            ]
+          },
+          {
+            "wait": 0.6
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:has-text('Back')"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button:has-text('Expanded')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "edit",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "As you write it: edit",
+      "narration": "And you can understand a line as you write it. The editor has your text on the left, drawn on the right, and types below. It works in a terminal, and here in the browser.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "button:has-text('Leave')"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button:has-text('Terminal')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "press": "ArrowDown"
+          },
+          {
+            "press": "ArrowDown"
+          },
+          {
+            "press": "ArrowDown"
+          },
+          {
+            "press": "ArrowDown"
+          },
+          {
+            "press": "ArrowDown"
+          },
+          {
+            "press": "ArrowDown"
+          },
+          {
+            "press": "End"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "keys": "2 * scores"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "press": "Control+r"
+          }
+        ]
+      }
+    },
+    {
+      "id": "which",
+      "seconds": 14.5,
+      "heading": "Which tool, when",
+      "narration": "So, which tool, when. Format, for the grouping. Box, for the shape. Show, for each result. Expand, for a macro. Explore, for one part. And debug, for each step.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "items": [
+          {
+            "text": "fmt",
+            "sub": "the grouping"
+          },
+          {
+            "text": "box",
+            "sub": "the shape"
+          },
+          {
+            "text": "show",
+            "sub": "each result"
+          },
+          {
+            "text": "expand",
+            "sub": "a macro"
+          },
+          {
+            "text": "explore",
+            "sub": "one part"
+          },
+          {
+            "text": "debug",
+            "sub": "each step"
+          }
+        ]
+      }
+    },
+    {
+      "id": "more",
+      "seconds": 9,
+      "heading": "And more",
+      "narration": "There is more. A documentation tool, which we will use later. And your own editor can drive the debugger.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "xetal doc",
+            "sub": "documentation"
+          },
+          {
+            "text": "xetal dap",
+            "sub": "the debugger, from your editor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 10.1,
+      "heading": "Next time: machine learning",
+      "narration": "Next time, machine learning, with {X_eTaL|@xtl}. In future episodes, demos and games, math, flow based programming, microservices, and graphics.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "machine learning, with X_eTaL"
+          },
+          {
+            "text": "Future episodes",
+            "sub": "demos and games, math, flow-based programming, microservices, graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 10.6,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the browser editor, and pick a demo. Explore one line, until you know the value of every part. The links are in the description.",
+      "lines": [
+        "open the browser editor, and pick a demo",
+        "explore one line, until you know every value",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

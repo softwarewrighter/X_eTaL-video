@@ -1,0 +1,41 @@
+Array Languages, episode 13. One small X_eTaL program, and every tool for reading it, at the command line and in the browser. See it: pretty print draws it in color, format writes out every bracket, and box draws an array with its shape. Try it: an interactive session, and a notebook that shows each line above what it printed. Check it: types and lint, with a fix button. Look inside: expand shows what a macro wrote, explore keeps the value of every part of an expression, and the debugger steps forward and back. And an editor that draws each line as you type it. Every result is what X_eTaL itself prints. Next time: machine learning, with X_eTaL.
+
+Chapters:
+0:00 Read and understand it
+0:15 One small program
+0:30 What it prints
+0:43 See it: color, grouping, shape
+0:59 The shape of an array
+1:17 Try it: show
+1:37 Check it: type and lint
+1:48 In the browser: Lint and Fix
+2:04 Expand: what a macro wrote
+2:14 Explore: every part
+2:37 Debug: step, and step back
+3:03 As you write it: edit
+3:16 Which tool, when
+3:40 Next time: machine learning
+3:50 Before the next episode
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+Episode 7, Reading and writing X_eTaL: https://youtu.be/Ffj80qgA6WI
+Episode 8, Bindings, values and immutability: https://youtu.be/niLIxzX04SM
+Episode 9, Functions as values: https://youtu.be/YuRpdA3Vl_I
+Episode 10, Pipelines and function composition: https://youtu.be/K4utz6nCSI0
+Episode 11, Check it: types and lints, before it runs: https://youtu.be/VHs4elhPJB4
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #Debugging

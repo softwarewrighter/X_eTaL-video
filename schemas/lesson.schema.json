@@ -124,6 +124,8 @@
             "additionalProperties": false,
             "properties": {
               "url": { "description": "Record this page instead of the lesson's demo (a story's other recordings).", "type": "string", "pattern": "^https://" },
+              "scale": { "description": "The page drawn this much larger (1.5: laid out at 1280 by 720, recorded at 1920 by 1080). On a recording's first scene.", "type": "number", "minimum": 1 },
+              "setup": { "description": "Actions (as in actions) done before the recording starts. On a recording's first scene.", "type": "array", "items": { "type": "object" } },
               "recorder": { "description": "The recording is made by this script instead of scripts/capture.mjs (scripts/cell-live.mjs: the assembly cell, driven in real time).", "type": "string", "minLength": 1 },
               "actions": {
                 "type": "array",
@@ -133,6 +135,9 @@
                     { "type": "object", "required": ["click"], "additionalProperties": false, "properties": { "click": { "description": "A Playwright selector.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["scroll"], "additionalProperties": false, "properties": { "scroll": { "description": "A selector to bring to the top, or 'top'.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["type"], "additionalProperties": false, "properties": { "type": { "description": "A line typed into the page a character at a time, at a typist's pace, then Return.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["fill"], "additionalProperties": false, "properties": { "fill": { "description": "A text box's selector, then the text put in it.", "type": "array", "minItems": 2, "items": { "type": "string" } } } },
+                    { "type": "object", "required": ["hover"], "additionalProperties": false, "properties": { "hover": { "description": "A selector to point at.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["keys"], "additionalProperties": false, "properties": { "keys": { "description": "Text typed a key at a time.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["press"], "additionalProperties": false, "properties": { "press": { "description": "A key (Playwright's name for it).", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["drag"], "additionalProperties": false, "properties": { "drag": { "description": "Drag from the middle of the page by x and y pixels over some seconds (turns a 3D model).", "type": "array", "minItems": 3, "items": { "type": "number" } } } },
                     { "type": "object", "required": ["select"], "additionalProperties": false, "properties": { "select": { "description": "A select's selector, then the option's label.", "type": "array", "minItems": 2, "items": { "type": "string" } } } }

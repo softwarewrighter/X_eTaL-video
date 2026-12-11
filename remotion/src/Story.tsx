@@ -171,8 +171,9 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
         <div
           style={{
             position: "absolute",
-            left: tall ? 40 : 80,
-            right: tall ? 40 : undefined,
+            // over a recorded page, on the right: its output is at the lower left
+            left: tall ? 40 : scene.capture ? undefined : 80,
+            right: tall ? 40 : scene.capture ? 60 : undefined,
             bottom: tall ? 140 : 56,
             maxWidth: tall ? undefined : width - 160,
             background: theme.overlay,

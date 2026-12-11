@@ -6,7 +6,8 @@
 // published pages, or any page by its URL (demo.url, or a scene's
 // capture.url). Scenes with a capture that follow one another on the
 // same page are one recording (a "run"); a lesson may have several.
-// Each scene's actions (click, select, scroll, type, press, drag, wait)
+// Each scene's actions (click, hover, fill, keys, select, scroll,
+// type, press, drag, wait)
 // run when the scene starts, and a recording lasts as long as its
 // scenes do, so it lines up with the schedule X_eTaL computes.
 //
@@ -20,7 +21,7 @@
 // SLUG-FORMAT-2.mp4 and on for the others, each with a .wav beside it
 // when the page played sound (not tracked).
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -106,6 +107,9 @@ async function act(page, action) {
   else if (action.scroll === "top") await page.evaluate(() => window.scrollTo({ top: 0, behavior: "smooth" }));
   else if (action.scroll) await page.locator(action.scroll).first().evaluate((e) => e.scrollIntoView({ behavior: "smooth", block: "start" }));
   else if (action.type !== undefined) await type(page, action.type);
+  else if (action.fill) await page.locator(action.fill[0]).first().fill(action.fill[1]);
+  else if (action.hover) await page.locator(action.hover).first().hover();
+  else if (action.keys !== undefined) await page.keyboard.type(action.keys, { delay: 110 });
   else if (action.press) await page.keyboard.press(action.press);
   else if (action.drag) {
     const [dx, dy, secs] = action.drag;
@@ -158,7 +162,14 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     mkdirSync(dir, { recursive: true });
     // A GPU, for pages that draw with WebGL (a 3D model).
     const browser = await chromium.launch({ args: ["--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist"] });
-    const context = await browser.newContext({ viewport: { width, height }, recordVideo: { dir, size: { width, height } } });
+    // capture.scale (the run's first scene): the page laid out that much
+    // smaller and drawn that much larger, sharp. Playwright's recorder has
+    // one pixel a CSS pixel, so these frames come from the browser's own
+    // screencast, at the full size, and are numbered at the video's rate.
+    const scale = run.scenes[0].capture.scale || 1;
+    const context = await browser.newContext(scale === 1
+      ? { viewport: { width, height }, recordVideo: { dir, size: { width, height } } }
+      : { viewport: { width: Math.round(width / scale), height: Math.round(height / scale) }, deviceScaleFactor: scale });
     await context.addInitScript(LISTEN);
     const began = Date.now();              // the recording starts with the context
     const page = await context.newPage();
@@ -166,6 +177,21 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     await page.waitForLoadState("networkidle");
     await sleep(1500);                     // the page has run
     if (lesson.demo?.start) { await page.locator(lesson.demo.start).first().click(); await sleep(1500); }
+    // capture.setup: what is done to the page before the recording starts.
+    for (const action of run.scenes[0].capture.setup || []) await act(page, action);
+    const shots = [];
+    let cast = null;
+    if (scale !== 1) {
+      cast = await context.newCDPSession(page);
+      cast.on("Page.screencastFrame", (f) => {
+        const file = join(dir, `shot-${String(shots.length).padStart(6, "0")}.jpg`);
+        writeFileSync(file, Buffer.from(f.data, "base64"));
+        shots.push({ t: f.metadata.timestamp * 1000, file });
+        cast.send("Page.screencastFrameAck", { sessionId: f.sessionId }).catch(() => {});
+      });
+      await cast.send("Page.startScreencast", { format: "jpeg", quality: 95, maxWidth: width, maxHeight: height });
+      await sleep(500);
+    }
     const lead = (Date.now() - began) / 1000;   // cut from the front afterwards
     const t0 = Date.now();
     let due = 0;
@@ -180,12 +206,22 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     await sleep(300);
     await context.close();                 // the recording is written on close
     await browser.close();
-    const webm = join(dir, readdirSync(dir).find((f) => f.endsWith(".webm")));
     const name = captureName(slug, format, k);
     const out = join(root, "remotion", "public", `${name}.mp4`);
     mkdirSync(dirname(out), { recursive: true });
     // The page-load lead cut off, a constant frame rate, the length the scenes have.
-    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", lead.toFixed(3), "-i", webm, "-t", String(due / 1000), "-r", String(lesson.fps), "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out]);
+    if (cast) {
+      if (!shots.length) throw new Error(`capture: ${name}: the browser sent no frames`);
+      const n = Math.round((due / 1000) * lesson.fps);
+      for (let f = 0, s = 0; f < n; f++) {
+        while (s + 1 < shots.length && shots[s + 1].t <= t0 + (f * 1000) / lesson.fps) s++;
+        symlinkSync(shots[s].file, join(dir, `f-${String(f).padStart(6, "0")}.jpg`));
+      }
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(lesson.fps), "-i", join(dir, "f-%06d.jpg"), "-vf", `scale=${width}:${height}`, "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out]);
+    } else {
+      const webm = join(dir, readdirSync(dir).find((f) => f.endsWith(".webm")));
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", lead.toFixed(3), "-i", webm, "-t", String(due / 1000), "-r", String(lesson.fps), "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out]);
+    }
     rmSync(join(root, "remotion", "public", `${name}.wav`), { force: true });
     if (sound?.played.length) {
       writeFileSync(join(dir, "sound.json"), JSON.stringify({ t0, played: sound.played }));
