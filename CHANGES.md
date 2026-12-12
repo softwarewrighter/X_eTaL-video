@@ -11,6 +11,11 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-12
+
+- `lesson` al-14b-more: episode 15, What else you can do with X_eTaL (6:46), narrated by velvetvoice: 18 live pages recorded while running (demonstrations, games, extensions, the data structures, sorting), Life on a board that wraps like a donut, the Mandelbrot set zoomed by clicks at real speed, a maze walked around corners, towers placed and creeps destroyed, the robot cell running; the music visualizer recorded playing this episode music, harbor-bossa; small versions of cat, grep, sort and head checked against the real tools; Forma models; the math to come; upload files.
+- `build` capture.mjs: a click at a point inside an element (`at`), and a fixed page clock (`clock`) so a game that seeds from the clock records the same every time.
+
 ## 2026-12-11
 
 - `lesson` al-12-eager-lazy: its YouTube id (https://youtu.be/iJ-KiYzKKgs) and poster; episodes 12 to 14 public, the site published with them.

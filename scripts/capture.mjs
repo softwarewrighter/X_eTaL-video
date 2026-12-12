@@ -6,7 +6,7 @@
 // published pages, or any page by its URL (demo.url, or a scene's
 // capture.url). Scenes with a capture that follow one another on the
 // same page are one recording (a "run"); a lesson may have several.
-// Each scene's actions (click, hover, fill, keys, select, scroll,
+// Each scene's actions (click, at a point inside with "at", hover, fill, keys, select, scroll,
 // type, press, drag, wait)
 // run when the scene starts, and a recording lasts as long as its
 // scenes do, so it lines up with the schedule X_eTaL computes.
@@ -102,6 +102,7 @@ async function type(page, text) {
 
 async function act(page, action) {
   if (action.wait !== undefined) await sleep(action.wait * 1000);
+  else if (action.click && action.at) { const e = page.locator(action.click).first(); await e.waitFor({ state: "visible" }); const b = await e.boundingBox(); await page.mouse.click(b.x + b.width * action.at[0], b.y + b.height * action.at[1]); }
   else if (action.click) await page.locator(action.click).first().click();
   else if (action.select) await page.locator(action.select[0]).first().selectOption({ label: action.select[1] });
   else if (action.scroll === "top") await page.evaluate(() => window.scrollTo({ top: 0, behavior: "smooth" }));
@@ -171,6 +172,9 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
       ? { viewport: { width, height }, recordVideo: { dir, size: { width, height } } }
       : { viewport: { width: Math.round(width / scale), height: Math.round(height / scale) }, deviceScaleFactor: scale });
     await context.addInitScript(LISTEN);
+    // capture.clock (the run's first scene): the page's clock fixed at that time, for a page that
+    // seeds its randomness from the clock (a game's maze), so every recording is the same.
+    if (run.scenes[0].capture.clock) await context.clock.setFixedTime(new Date(run.scenes[0].capture.clock));
     const began = Date.now();              // the recording starts with the context
     const page = await context.newPage();
     await page.goto(pageOf(run.scenes[0]));

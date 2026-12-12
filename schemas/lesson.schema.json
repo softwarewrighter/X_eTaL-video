@@ -128,13 +128,14 @@
               "url": { "description": "Record this page instead of the lesson's demo (a story's other recordings).", "type": "string", "pattern": "^https://" },
               "scale": { "description": "The page drawn this much larger (1.5: laid out at 1280 by 720, recorded at 1920 by 1080). On a recording's first scene.", "type": "number", "minimum": 1 },
               "setup": { "description": "Actions (as in actions) done before the recording starts. On a recording's first scene.", "type": "array", "items": { "type": "object" } },
+              "clock": { "description": "The page's clock fixed at this time (ISO 8601), for a page that seeds its randomness from the clock, so the recording is the same each time. On a recording's first scene.", "type": "string", "minLength": 1 },
               "recorder": { "description": "The recording is made by this script instead of scripts/capture.mjs (scripts/cell-live.mjs: the assembly cell, driven in real time).", "type": "string", "minLength": 1 },
               "actions": {
                 "type": "array",
                 "items": {
                   "oneOf": [
                     { "type": "object", "required": ["wait"], "additionalProperties": false, "properties": { "wait": { "description": "Seconds.", "type": "number", "minimum": 0 } } },
-                    { "type": "object", "required": ["click"], "additionalProperties": false, "properties": { "click": { "description": "A Playwright selector.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["click"], "additionalProperties": false, "properties": { "click": { "description": "A Playwright selector.", "type": "string", "minLength": 1 }, "at": { "description": "Where to click inside it: fractions of its width and height (0.5 0.5 is the center, the default).", "type": "array", "items": { "type": "number", "minimum": 0 }, "minItems": 2 } } },
                     { "type": "object", "required": ["scroll"], "additionalProperties": false, "properties": { "scroll": { "description": "A selector to bring to the top, or 'top'.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["type"], "additionalProperties": false, "properties": { "type": { "description": "A line typed into the page a character at a time, at a typist's pace, then Return.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["fill"], "additionalProperties": false, "properties": { "fill": { "description": "A text box's selector, then the text put in it.", "type": "array", "minItems": 2, "items": { "type": "string" } } } },

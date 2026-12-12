@@ -1,0 +1,69 @@
+Array Languages, episode 15. Last time, why X_eTaL was made, to study machine learning. Today, what else you can do with it. Demonstrations: the game of Life in one line, on a board that wraps like a donut, the Mandelbrot set zooming in, patterns that grow, gravity, circles on circles drawing a star, a sandpile, and small versions of the Unix tools cat, grep, sort and head. Games built around one array idea each: 2048, Minesweeper, a view in 3D, and tower defense. Extensions in Rust: a music visualizer playing this episode's music, a neon city, and a robot assembly cell. 3D models computed for Forma. And algorithms and data structures, written out and traced. Every page shown runs X_eTaL in your browser. Next time: math.
+
+Chapters:
+0:00 What else you can do with X_eTaL
+0:08 Last time
+0:15 Today
+0:24 Demonstrations
+0:34 Life, in one line
+0:49 A board shaped like a donut
+1:01 Every point at once: the Mandelbrot set
+1:18 Patterns that grow
+1:27 Gravity
+1:37 Circles on circles
+1:50 A sandpile
+2:00 Unix tools, in X_eTaL
+2:16 Games
+2:31 2048
+2:43 Minesweeper
+2:52 A view in 3D
+3:09 Every tower, every creep
+3:23 Extensions
+3:40 A music visualizer
+4:09 The neon city
+4:31 A robot assembly cell
+4:45 3D models, computed
+5:02 Algorithms and data structures
+5:07 Sorting, written out
+5:20 Data structures
+5:34 Where to find them
+5:38 In short
+5:49 Next time: math
+6:15 Before the next episode
+
+The pages shown:
+Demonstrations: https://softwarewrighter.github.io/X_eTaL-demos/
+Life microscope: https://softwarewrighter.github.io/X_eTaL-demos/life-microscope/
+Mandelbrot: https://softwarewrighter.github.io/X_eTaL-demos/mandelbrot/
+Reaction-diffusion: https://softwarewrighter.github.io/X_eTaL-demos/reaction-diffusion/
+Gravity: https://softwarewrighter.github.io/X_eTaL-demos/nbody/
+Fourier epicycles: https://softwarewrighter.github.io/X_eTaL-demos/fourier-epicycles/
+Sandpile: https://softwarewrighter.github.io/X_eTaL-demos/sandpile/
+Games: https://softwarewrighter.github.io/X_eTaL-games/
+Raycaster: https://softwarewrighter.github.io/X_eTaL-games/raycaster/
+Tower defense: https://softwarewrighter.github.io/X_eTaL-games/tower-defense/
+Extensions: https://softwarewrighter.github.io/X_eTaL-extensions/
+The neon city: https://softwarewrighter.github.io/X_eTaL-extensions/three/live/
+The robot assembly cell: https://softwarewrighter.github.io/X_eTaL-extensions/cell/live/
+Forma: https://softwarewrighter.github.io/try-forma/
+Sorting: https://softwarewrighter.github.io/X_eTaL-algorithms/sorting/
+Data structures: https://softwarewrighter.github.io/X_eTaL-data-structures/
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-demos: https://github.com/softwarewrighter/X_eTaL-demos
+X_eTaL-games: https://github.com/softwarewrighter/X_eTaL-games
+X_eTaL-extensions: https://github.com/softwarewrighter/X_eTaL-extensions
+try-forma: https://github.com/softwarewrighter/try-forma
+X_eTaL-algorithms: https://github.com/softwarewrighter/X_eTaL-algorithms
+X_eTaL-data-structures: https://github.com/softwarewrighter/X_eTaL-data-structures
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 14, Why X_eTaL: machine learning: https://youtu.be/eS9DqAVtQYE
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #GameOfLife #Programming

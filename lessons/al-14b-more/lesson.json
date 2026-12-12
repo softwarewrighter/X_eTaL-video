@@ -1,0 +1,1636 @@
+{
+  "slug": "al-14b-more",
+  "kind": "story",
+  "title": "What else you can do with X_eTaL",
+  "summary": "Array languages: what else X_eTaL does besides machine learning. Demonstrations (Life on a board that wraps like a donut, the Mandelbrot set, gravity, a sandpile, small versions of the Unix tools, written in X_eTaL), games built around one array idea each, extensions in Rust (a music visualizer, a neon city, a robot assembly cell), 3D models computed for Forma, and algorithms and data structures, written out and traced.",
+  "order": 114,
+  "fps": 30,
+  "brand": "Array Languages: episode 15",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/harbor-bossa.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "What else you can do with X_eTaL",
+      "lines": [
+        "Demonstrations, games,",
+        "extensions, and more"
+      ],
+      "images": [
+        "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images/block-demo.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 7.1,
+      "heading": "Last time",
+      "narration": "Last time, why {X_eTaL|@xtl} was made, to study machine learning. Today, what else you can do with it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "why X_eTaL: machine learning"
+          },
+          {
+            "text": "Today",
+            "sub": "what else you can do with it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour",
+      "seconds": 9.3,
+      "heading": "Today",
+      "narration": "Demonstrations, games, extensions, three D models, and algorithms and data structures. Every page runs in your browser, and the links are in the description.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Demonstrations",
+            "sub": "programs worth watching"
+          },
+          {
+            "text": "Games",
+            "sub": "one array idea each"
+          },
+          {
+            "text": "Extensions",
+            "sub": "native code, in Rust"
+          },
+          {
+            "text": "3D models",
+            "sub": "Forma"
+          },
+          {
+            "text": "Algorithms and data structures",
+            "sub": "written out, traced"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demos",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Demonstrations",
+      "narration": "First, demonstrations. Each one is a small program, that makes something worth watching. And each page shows the program that ran.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "scroll": "h2:has-text('Life microscope'), h3:has-text('Life microscope')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "life",
+      "seconds": 14.9,
+      "atLeast": 13,
+      "heading": "Life, in one line",
+      "narration": "The game of Life, by John Conway, is one line of {X_eTaL|@xtl}. The board is shifted nine ways. The nine copies are added up, and compared. That gives the next board. Pick a stage, to see every array that line builds.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/life-microscope/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "click": "button:has-text('Play')"
+          },
+          {
+            "wait": 5
+          },
+          {
+            "click": "button.stage >> nth=1"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "click": "button.stage >> nth=2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "donut",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "A board shaped like a donut",
+      "narration": "The shifts wrap around. Off the right edge, you come back on the left. Off the top, you come back at the bottom. So the board is really the surface of a donut.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/life-microscope/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "button.stage >> nth=0"
+          },
+          {
+            "select": [
+              "select",
+              "Glider"
+            ]
+          },
+          {
+            "click": "button:has-text('Play')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mandel",
+      "seconds": 17,
+      "atLeast": 17,
+      "heading": "Every point at once",
+      "narration": "The Mandelbrot set. Every point of the picture is worked out at once, as one array. Click, and it zooms in, along the edge of the set.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/mandelbrot/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "64"
+            ]
+          },
+          {
+            "click": "label:has-text('Click zooms in') input"
+          },
+          {
+            "scroll": "h2:has-text('The picture')"
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.4521,
+              0.5659
+            ]
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.5079,
+              0.5096
+            ]
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.5011,
+              0.4637
+            ]
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.5021,
+              0.4606
+            ]
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.5043,
+              0.4768
+            ]
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.4937,
+              0.4648
+            ]
+          },
+          {
+            "wait": 1.6
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.5023,
+              0.4629
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rd",
+      "seconds": 9,
+      "atLeast": 9,
+      "heading": "Patterns that grow",
+      "narration": "Two chemicals on a grid, spreading, and reacting. A few array expressions a step, and mazes grow by themselves.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/reaction-diffusion/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "button:has-text('Reset')"
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "60"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.25,
+              0.3
+            ]
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.7,
+              0.6
+            ]
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "canvas.pic.big",
+            "at": [
+              0.4,
+              0.8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nbody",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Gravity",
+      "narration": "Gravity. Three equal masses chase each other round a figure eight. The pull of every pair is worked out at once.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/nbody/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "fourier",
+      "seconds": 12.8,
+      "atLeast": 9,
+      "heading": "Circles on circles",
+      "narration": "Circles on circles, each turning at its own speed, chained end to end. The tip of the last one draws the star. With two circles, it is a rough loop. Add more, and it gets closer to the star.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/fourier-epicycles/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "input[type=range]",
+              "2"
+            ]
+          },
+          {
+            "wait": 5
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "4"
+            ]
+          },
+          {
+            "wait": 3
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "8"
+            ]
+          },
+          {
+            "wait": 3
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "16"
+            ]
+          },
+          {
+            "wait": 3
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "40"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sand",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "A sandpile",
+      "narration": "And a sandpile. Drop ten thousand grains in the middle. Every cell topples at once, until a pattern settles.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/sandpile/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('+10,000 at the center')"
+          },
+          {
+            "click": "button:has-text('Play')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pipes",
+      "seconds": 15.4,
+      "heading": "Unix tools, in X_eTaL",
+      "narration": "Not everything is a picture. Here, small versions of the Unix tools cat, grep, sort, and head are written in {X_eTaL|@xtl}. They have only a few options, but on this sample, their output matches the real tools. This is sort.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "xetalcat sample.txt | xetalgrep the | xetalsort | xetalhead -n 3",
+            "label": "the shell"
+          },
+          {
+            "box": "jumps over the lazy dog\nthe lazy dog sleeps\nthe quick brown fox",
+            "label": "matches cat, grep, sort and head on this sample"
+          },
+          {
+            "xtl": "rank := g_rade g_rade p:m_atrix t",
+            "label": "sort.xtl"
+          },
+          {
+            "xtl": "n := p:o_ut (g_rade (p:l_ines t) s_elect rank) s_elect t"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "break-1",
+      "seconds": 5,
+      "heading": "Games",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Puzzles",
+            "sub": "2048, Minesweeper, Sudoku"
+          },
+          {
+            "text": "Action",
+            "sub": "a raycaster, tower defense, a racer"
+          },
+          {
+            "text": "Retro",
+            "sub": "games from BASIC"
+          }
+        ]
+      }
+    },
+    {
+      "id": "games",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Games",
+      "narration": "Next, games. Each one is written around one array idea. The rules are in {X_eTaL|@xtl}, and the page shows only what {X_eTaL|@xtl} prints.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-games/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "h2:has-text('One array idea per game')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g2048",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "2048",
+      "narration": "In twenty forty eight, a move left slides and merges every row at once. The other moves turn the board first, with reverse and transpose.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-games/2048/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[aria-label='type a line']",
+              "a"
+            ]
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 1.2
+          },
+          {
+            "fill": [
+              "input[aria-label='type a line']",
+              "w"
+            ]
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 1.2
+          },
+          {
+            "fill": [
+              "input[aria-label='type a line']",
+              "d"
+            ]
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 1.2
+          },
+          {
+            "fill": [
+              "input[aria-label='type a line']",
+              "s"
+            ]
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 1.2
+          },
+          {
+            "fill": [
+              "input[aria-label='type a line']",
+              "a"
+            ]
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "mines",
+      "seconds": 9,
+      "atLeast": 9,
+      "heading": "Minesweeper",
+      "narration": "Minesweeper counts the mines around each square the way Life counts neighbors. The board is shifted every way, and added up.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-games/minesweeper/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[aria-label='type a line']",
+              "5 5"
+            ]
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "ray",
+      "seconds": 17,
+      "atLeast": 17,
+      "heading": "A view in 3D",
+      "narration": "This one draws a maze in three D. There is one ray for every column of the picture, and all of them step through the maze together, until each one hits a wall.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-games/raycaster/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('Play')"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowRight"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowLeft"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          },
+          {
+            "press": "ArrowUp"
+          },
+          {
+            "wait": 0.11
+          }
+        ],
+        "clock": "2026-12-11T12:00:00Z"
+      }
+    },
+    {
+      "id": "td",
+      "seconds": 14.2,
+      "atLeast": 13,
+      "heading": "Every tower, every creep",
+      "narration": "Tower defense. Every tower is checked against every creep, in one table. Each thing in the game is a row, and each system works on whole columns at once. The racer and the asteroids game are made the same way.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-games/tower-defense/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('Play')"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "press": "1"
+          },
+          {
+            "wait": 0.3
+          },
+          {
+            "click": "dialog svg",
+            "at": [
+              0.3,
+              0.62
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "press": "1"
+          },
+          {
+            "wait": 0.3
+          },
+          {
+            "click": "dialog svg",
+            "at": [
+              0.42,
+              0.55
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "press": "1"
+          },
+          {
+            "wait": 0.3
+          },
+          {
+            "click": "dialog svg",
+            "at": [
+              0.55,
+              0.62
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "press": "1"
+          },
+          {
+            "wait": 0.3
+          },
+          {
+            "click": "dialog svg",
+            "at": [
+              0.36,
+              0.72
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "press": "1"
+          },
+          {
+            "wait": 0.3
+          },
+          {
+            "click": "dialog svg",
+            "at": [
+              0.5,
+              0.48
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "press": "Space"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-2",
+      "seconds": 5,
+      "heading": "Extensions",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Sound",
+            "sub": "play and analyze music"
+          },
+          {
+            "text": "3D",
+            "sub": "a city in your browser"
+          },
+          {
+            "text": "Simulation",
+            "sub": "a robot assembly cell"
+          },
+          {
+            "text": "Data",
+            "sub": "SQLite, the web, images"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ext",
+      "seconds": 12.2,
+      "heading": "Extensions",
+      "narration": "Some things need more than {X_eTaL|@xtl}. A window, sound, a database, or the web. Extensions add them. They are written in Rust, and {X_eTaL|@xtl} calls them like any other function.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "A window",
+            "sub": "arrays as pixels"
+          },
+          {
+            "text": "Sound",
+            "sub": "decode, play, and listen"
+          },
+          {
+            "text": "Data",
+            "sub": "SQLite, HTTP, images"
+          },
+          {
+            "text": "3D",
+            "sub": "a scene, a browser, Blender"
+          }
+        ]
+      }
+    },
+    {
+      "id": "music",
+      "seconds": 14.9,
+      "heading": "A music visualizer",
+      "narration": "Here is a music visualizer. Rust decodes, and plays the music. {X_eTaL|@xtl} works out the spectrum, with one product against tables of cosines and sines. Then it turns that into sixteen spokes. {Bass|base} is blue, the middle green, and high notes orange.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Rust",
+            "sub": "decodes and plays"
+          },
+          {
+            "text": "X_eTaL",
+            "sub": "the spectrum, by one inner product"
+          },
+          {
+            "text": "X_eTaL",
+            "sub": "sixteen spokes, by band"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spectrum",
+      "seconds": 14,
+      "heading": "The visualizer",
+      "lines": [],
+      "clip": "work/al14/spectrum-harbor.mp4"
+    },
+    {
+      "id": "city",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "The neon city",
+      "narration": "This neon city is built by {X_eTaL|@xtl}, from a seed, running in your browser. A three D player draws it. Ride through it, fly, or walk.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/three/live/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          },
+          {
+            "click": "#fly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "city-2",
+      "seconds": 9,
+      "atLeast": 9,
+      "heading": "Another city",
+      "narration": "Press another, and a new city is built.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/three/live/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "#another"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "#ride"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cell",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "A robot assembly cell",
+      "narration": "And a robot assembly cell, simulated. Arms, tools, and a microscope build a small circuit in free air, one command at a time. This program builds a blinking light.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/cell/live/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 8
+          },
+          {
+            "select": [
+              "select:has(option:text-is('4x'))",
+              "4x"
+            ]
+          },
+          {
+            "click": "button:text-is('Whole cell')"
+          }
+        ],
+        "actions": [
+          {
+            "click": "button:text-is('Play')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "forma",
+      "seconds": 17.2,
+      "heading": "3D models, computed",
+      "narration": "Forma is a small three D modeling engine, written in Rust. Here, {X_eTaL|@xtl} works out the shapes as arrays, and writes the model for Forma to build. A castle, a matrix product, a dome, a robot arm, gears, and a goblin.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al14/forma/forma-grid.png"
+      ]
+    },
+    {
+      "id": "break-3",
+      "seconds": 5,
+      "heading": "Algorithms and data structures",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Sorting",
+            "sub": "eight ways, traced"
+          },
+          {
+            "text": "Searching",
+            "sub": "every probe"
+          },
+          {
+            "text": "Data structures",
+            "sub": "persistent, tested"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sort",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "Sorting, written out",
+      "narration": "Algorithms, written out. Bubble sort, selection sort, and six more, each one traced, state by state, with its comparisons and swaps counted. Type your own numbers, and move the step.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-algorithms/sorting/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "2"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "4"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range]",
+              "6"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ds",
+      "seconds": 14.1,
+      "atLeast": 11,
+      "heading": "Data structures",
+      "narration": "And data structures. Stacks, queues, heaps, union find, and graphs. In {X_eTaL|@xtl}, values never change, so every structure is persistent. After a change, the old one is still there.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-data-structures/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.card:has-text('Stack')"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "li:has(span.name:text-is('Heap'))"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "li:has(span.name:text-is('UnionFind'))"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "li:has(span.name:text-is('GraphCSR'))"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "repos",
+      "seconds": 4.1,
+      "heading": "Where to find them",
+      "narration": "Here is where to find them all. Each one has a live page.",
+      "lines": [],
+      "slide": {
+        "type": "table",
+        "columns": [
+          "Repository",
+          "What it holds"
+        ],
+        "items": [
+          {
+            "text": "X_eTaL-demos",
+            "sub": "programs worth watching"
+          },
+          {
+            "text": "X_eTaL-games",
+            "sub": "games, one array idea each"
+          },
+          {
+            "text": "X_eTaL-extensions",
+            "sub": "native code: sound, 3D, data, the web"
+          },
+          {
+            "text": "try-forma",
+            "sub": "3D models, computed"
+          },
+          {
+            "text": "X_eTaL-algorithms",
+            "sub": "algorithms, written out and traced"
+          },
+          {
+            "text": "X_eTaL-data-structures",
+            "sub": "persistent data structures"
+          },
+          {
+            "text": "X_eTaL-libraries",
+            "sub": "reusable libraries and macros"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 11.2,
+      "heading": "In short",
+      "narration": "So, {X_eTaL|@xtl} is not only for machine learning. Pictures, games, sound, three D, and algorithms, all as arrays, and all of it you can run.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Watch",
+            "sub": "demonstrations and games"
+          },
+          {
+            "text": "Extend",
+            "sub": "sound, 3D, data"
+          },
+          {
+            "text": "Learn",
+            "sub": "algorithms, traced"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 7,
+      "heading": "Next time: math",
+      "narration": "Next time, math. In future episodes, flow based programming, microservices, and graphics.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "math"
+          },
+          {
+            "text": "Future episodes",
+            "sub": "flow-based programming, microservices, graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-math",
+      "seconds": 18.3,
+      "heading": "Coming up: the math libraries",
+      "narration": "A polynomial, written the way you write it in math. An equation, written as a paper prints it. Matrices, with solve, inverse, and determinant. Shapes, with areas and convex hulls. And graphs, with shortest paths.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Polynomials",
+            "sub": "written as in math: 3x^2 - 2x + 1"
+          },
+          {
+            "text": "Equations",
+            "sub": "as a paper prints them"
+          },
+          {
+            "text": "Matrices",
+            "sub": "solve, inverse, determinant"
+          },
+          {
+            "text": "Geometry",
+            "sub": "areas, convex hulls"
+          },
+          {
+            "text": "Graphs",
+            "sub": "shortest paths"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 10.7,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the Life page, and put a glider near an edge. Watch it go off one side, and come back on the other. The links are in the description.",
+      "lines": [
+        "open the Life microscope",
+        "a glider near an edge",
+        "links in the description"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}
