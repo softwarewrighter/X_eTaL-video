@@ -1,0 +1,1 @@
+al-14b-more, episode 15 (6:46): 18 live pages recorded while running at real speed, the visualizer on harbor-bossa, the pipes checked against cat/grep/sort/head, Forma as a picture grid (covered later in 14e); capture.mjs gained click 'at' and a fixed 'clock'; uploaded unlisted https://youtu.be/cWPbl2BHC1c, site to publish once public

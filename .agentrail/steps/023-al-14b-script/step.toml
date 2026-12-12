@@ -1,8 +1,9 @@
 number = 23
 slug = "al-14b-script"
-status = "in-progress"
+status = "completed"
 description = "Episode 14b of the array languages series, What else can you do with X_eTaL: ..."
 role = "legacy"
 context_files = []
 created_at = "2026-12-11T12:32:54"
-commits = []
+completed_at = "2026-12-12T08:01:56"
+commits = ["955b4787342cfa88ba4e862cf80e53f561d6599c"]
