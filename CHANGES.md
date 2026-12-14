@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-13
 
+- `docs` the README picture of the site, in its two groups.
 - `feat` the site in two groups, About X_eTaL (Array Languages, the assembly cell) and Built using X_eTaL (Throwback Thursday), with an intro that says so. The videos not on YouTube are other experiments, not coming to YouTube: they move to a page of their own, experiments.html, as thumbnails; the local preview server plays them from out/ (under /X_eTaL-video/local/), never in git or published.
 - `lesson` cell-555 and tbt-2741 linked to their YouTube videos (GStCitdYkNo, 2026-11-27; z1GM6FI9Mc0, 2026-11-19), found by searching the channel since September; cell-555 gets a poster line.
 - `docs` the README picture of the site, with its series sections and dates.
