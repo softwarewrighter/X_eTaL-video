@@ -1,0 +1,1 @@
+Episode 14d of the array languages series (YouTube #17): flow-based programming and microservices (X_eTaL-FBP, X_eTaL-microservices). Before its Next time scene, settle with the author what follows (they may insert an episode after it or reorder the plan rows after 14d). Episode 16 (8QTpAPzRZxw) previews both pages.
