@@ -11,6 +11,12 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-13
+
+- `lesson` al-14c-math: episode 16, Math in X_eTaL (5:24), narrated by velvetvoice, uploaded (https://youtu.be/8QTpAPzRZxw): the libraries page live (a polynomial and its roots typed in; equations as a paper prints them; a line fit; a matrix, its determinant, inverse and the identity, typed and run; a convex hull around forty trees, then the trees as a table; trigonometry; graphs), then linear algebra (the dot product, unit vectors, a shape rotated and sheared by matrices, Eigencube, the transpose), and a look ahead at flow-based programming and microservices; music odd-hours; upload files.
+- `fix` youtube.mjs: a sentence whisper heard as part of the one before it joins that caption, instead of failing the captions.
+- `build` capture.mjs: `cursor`, an arrow drawn where the mouse is, since a headless browser draws none (in the lesson schema).
+
 ## 2026-12-12
 
 - `lesson` al-14b-more uploaded, unlisted, public soon (https://youtu.be/cWPbl2BHC1c): its YouTube id and poster; the site is published once it is public. Forma is covered with graphics (14e).

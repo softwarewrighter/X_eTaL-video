@@ -6,7 +6,7 @@
 // published pages, or any page by its URL (demo.url, or a scene's
 // capture.url). Scenes with a capture that follow one another on the
 // same page are one recording (a "run"); a lesson may have several.
-// Each scene's actions (click, at a point inside with "at", hover, fill, keys, select, scroll,
+// Each scene's actions (click, at a point inside with "at", hover (a drawn pointer with "cursor"), fill, keys, select, scroll,
 // type, press, drag, wait)
 // run when the scene starts, and a recording lasts as long as its
 // scenes do, so it lines up with the schedule X_eTaL computes.
@@ -56,6 +56,16 @@ for (const r of runs) if (!pageOf(r.scenes[0])) { console.error(`capture: ${slug
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, Math.max(0, ms)));
 
+// An arrow that follows the mouse (capture.cursor), drawn above the page and ignored by it.
+const CURSOR = () => {
+  addEventListener("DOMContentLoaded", () => {
+    const c = document.createElement("div");
+    c.innerHTML = '<svg width="28" height="28" viewBox="0 0 28 28"><path d="M3 2 L3 22 L8.5 16.5 L12.5 25 L16 23.5 L12 15 L19.5 15 Z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+    Object.assign(c.style, { position: "fixed", left: "-40px", top: "-40px", zIndex: 2147483647, pointerEvents: "none" });
+    document.documentElement.appendChild(c);
+    addEventListener("mousemove", (e) => { c.style.left = e.clientX - 3 + "px"; c.style.top = e.clientY - 2 + "px"; }, true);
+  });
+};
 // Logs every sample the page starts through Web Audio, with the sample
 // itself (once), its rate and the gain node it plays into.
 const LISTEN = () => {
@@ -175,6 +185,9 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     // capture.clock (the run's first scene): the page's clock fixed at that time, for a page that
     // seeds its randomness from the clock (a game's maze), so every recording is the same.
     if (run.scenes[0].capture.clock) await context.clock.setFixedTime(new Date(run.scenes[0].capture.clock));
+    // capture.cursor (the run's first scene): an arrow drawn where the mouse is, since a headless
+    // browser draws none, for a scene whose point is where the mouse goes (a hover).
+    if (run.scenes[0].capture.cursor) await context.addInitScript(CURSOR);
     const began = Date.now();              // the recording starts with the context
     const page = await context.newPage();
     await page.goto(pageOf(run.scenes[0]));

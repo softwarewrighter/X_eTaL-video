@@ -1,0 +1,670 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, what else you can do with {X_eTaL|@xtl}. Demonstrations, games, and extensions. Today, math.",
+      "seconds": 8.2,
+      "sentences": [
+        {
+          "text": "Last time, what else you can do with X_eTaL.",
+          "heard": "Last time, what else you can do with XTL?",
+          "sent": "Last time, what else you can do with Ex-tee-ell.",
+          "start": 0.4,
+          "end": 4.1
+        },
+        {
+          "text": "Demonstrations, games, and extensions.",
+          "heard": "Demonstrations, games, and extensions.",
+          "sent": "Demonstrations, games, and extensions.",
+          "start": 4.1,
+          "end": 6.317
+        },
+        {
+          "text": "Today, math.",
+          "heard": "Today, math.",
+          "sent": "Today, math.",
+          "start": 6.48,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "narration": "First, the math libraries. Polynomials, equations, matrices, geometry, trigonometry, and graphs. Then, the linear algebra underneath them. Every page runs in your browser, and the links are in the description.",
+      "seconds": 15.9,
+      "sentences": [
+        {
+          "text": "First, the math libraries.",
+          "heard": "First, the math libraries,",
+          "sent": "First, the math libraries.",
+          "start": 0.4,
+          "end": 2.236
+        },
+        {
+          "text": "Polynomials, equations, matrices, geometry, trigonometry, and graphs.",
+          "heard": "polynomials, equations, matrices, geometry, trigonometry, and graphs.",
+          "sent": "Polynomials, equations, matrices, geometry, trigonometry, and graphs.",
+          "start": 2.731,
+          "end": 8.631
+        },
+        {
+          "text": "Then, the linear algebra underneath them.",
+          "heard": "Then, the linear algebra underneath them.",
+          "sent": "Then, the linear algebra underneath them.",
+          "start": 8.886,
+          "end": 11.351
+        },
+        {
+          "text": "Every page runs in your browser, and the links are in the description.",
+          "heard": "Every page runs in your browser, and the links are in the description.",
+          "sent": "Every page runs in your browser, and the links are in the description.",
+          "start": 11.929,
+          "end": 15.2
+        }
+      ]
+    },
+    {
+      "id": "libs",
+      "narration": "These libraries are written in {X_eTaL|@xtl}. Each one has demonstrations, that you can run, and edit, right on the page.",
+      "seconds": 8.8,
+      "sentences": [
+        {
+          "text": "These libraries are written in X_eTaL.",
+          "heard": "These libraries are written in XTL.",
+          "sent": "These libraries are written in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 3.01
+        },
+        {
+          "text": "Each one has demonstrations, that you can run, and edit, right on the page.",
+          "heard": "Each one has demonstrations that you can run and edit right on the page.",
+          "sent": "Each one has demonstrations, that you can run, and edit, right on the page.",
+          "start": 3.606,
+          "end": 8.1
+        }
+      ]
+    },
+    {
+      "id": "poly",
+      "narration": "A polynomial, written the way you write it in math. A macro turns it into numbers, when the program is compiled. Here, a new one is typed, and its roots are two and three.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "A polynomial, written the way you write it in math.",
+          "heard": "polynomial written the way you write it in math.",
+          "sent": "A polynomial, written the way you write it in math.",
+          "start": 0.4,
+          "end": 2.645
+        },
+        {
+          "text": "A macro turns it into numbers, when the program is compiled.",
+          "heard": "A macro turns it into numbers when the program is compiled. Here a",
+          "sent": "A macro turns it into numbers, when the program is compiled.",
+          "start": 3.397,
+          "end": 7.17
+        },
+        {
+          "text": "Here, a new one is typed, and its roots are two and three.",
+          "heard": "new one is typed and its roots are 2 and 3.",
+          "sent": "Here, a new one is typed, and its roots are two and three.",
+          "start": 7.509,
+          "end": 11.1
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "narration": "An equation, written as a paper prints it. Here, one layer of a convolutional network. One macro call gives the numbers, and the typeset math, and the numbers are checked against the library.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "An equation, written as a paper prints it.",
+          "heard": "equation written as a paper print set.",
+          "sent": "An equation, written as a paper prints it.",
+          "start": 0.4,
+          "end": 2.45
+        },
+        {
+          "text": "Here, one layer of a convolutional network.",
+          "heard": "Here, one layer of a convolutional network.",
+          "sent": "Here, one layer of a convolutional network.",
+          "start": 2.892,
+          "end": 5.603
+        },
+        {
+          "text": "One macro call gives the numbers, and the typeset math, and the numbers are checked against the library.",
+          "heard": "One macro call gives the numbers and the typeset math, and the numbers are checked against the library.",
+          "sent": "One macro call gives the numbers, and the typeset math, and the numbers are checked against the library.",
+          "start": 6.16,
+          "end": 11.1
+        }
+      ]
+    },
+    {
+      "id": "integ",
+      "narration": "Integrals work too. This activation function, from Hendrycks and Gimpel, is written as an integral, and worked out on thirty two steps.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "Integrals work too.",
+          "heard": "work too.",
+          "sent": "Integrals work too.",
+          "start": 0.4,
+          "end": 1.324
+        },
+        {
+          "text": "This activation function, from Hendrycks and Gimpel, is written as an integral, and worked out on thirty two steps.",
+          "heard": "This activation function from Hendrix and Gimple is written as an integral and worked out on 32 steps.",
+          "sent": "This activation function, from Hendrycks and Gimpel, is written as an integral, and worked out on thirty two steps.",
+          "start": 2.158,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "pipes",
+      "narration": "The machine learning pages use the same macro. This layer is shown four ways. As math, as a pipeline, as the code it became, and in plain {X_eTaL|@xtl}. All four give the same numbers.",
+      "seconds": 13.4,
+      "sentences": [
+        {
+          "text": "The machine learning pages use the same macro.",
+          "heard": "machine learning pages use the same macro.",
+          "sent": "The machine learning pages use the same macro.",
+          "start": 0.4,
+          "end": 3.061
+        },
+        {
+          "text": "This layer is shown four ways.",
+          "heard": "This layer is shown four ways,",
+          "sent": "This layer is shown four ways.",
+          "start": 3.627,
+          "end": 5.156
+        },
+        {
+          "text": "As math, as a pipeline, as the code it became, and in plain X_eTaL.",
+          "heard": "as math, as a pipeline, as the code it became, and in plain XTL.",
+          "sent": "As math, as a pipeline, as the code it became, and in plain Ex-tee-ell.",
+          "start": 5.359,
+          "end": 10.817
+        },
+        {
+          "text": "All four give the same numbers.",
+          "heard": "All four give the same numbers.",
+          "sent": "All four give the same numbers.",
+          "start": 11.194,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "id": "linefit",
+      "narration": "Next, matrices. A straight line through noisy points, by least squares. One solve gives the intercept, and the slope.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "Next, matrices.",
+          "heard": "Next matrices.",
+          "sent": "Next, matrices.",
+          "start": 0.4,
+          "end": 1.395
+        },
+        {
+          "text": "A straight line through noisy points, by least squares.",
+          "heard": "A straight line through noisy points by least squares.",
+          "sent": "A straight line through noisy points, by least squares.",
+          "start": 2.073,
+          "end": 4.885
+        },
+        {
+          "text": "One solve gives the intercept, and the slope.",
+          "heard": "One solve gives the intercept and the slope.",
+          "sent": "One solve gives the intercept, and the slope.",
+          "start": 5.157,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": "inverse",
+      "narration": "Here is a matrix. {a|lowercase letter a}. Its determinant is one. Its inverse. Also, {a|lowercase letter a}, times its inverse, which gives the identity.",
+      "seconds": 22,
+      "sentences": [
+        {
+          "text": "Here is a matrix.",
+          "heard": "Here is a matrix, lowercase letter A.",
+          "sent": "Here is a matrix.",
+          "start": 0.4,
+          "end": 2.304
+        },
+        {
+          "text": "a.",
+          "heard": "",
+          "sent": "lowercase letter a.",
+          "start": 2.492,
+          "end": 2.41
+        },
+        {
+          "text": "Its determinant is one.",
+          "heard": "Its determinant is 1. Its",
+          "sent": "Its determinant is one.",
+          "start": 2.41,
+          "end": 3.736
+        },
+        {
+          "text": "Its inverse.",
+          "heard": "inverse. Also,",
+          "sent": "Its inverse.",
+          "start": 4.241,
+          "end": 4.952
+        },
+        {
+          "text": "Also, a, times its inverse, which gives the identity.",
+          "heard": "lowercase letter A times its inverse, which gives the identity.",
+          "sent": "Also, lowercase letter a, times its inverse, which gives the identity.",
+          "start": 5.342,
+          "end": 9.7
+        }
+      ]
+    },
+    {
+      "id": "hull",
+      "narration": "Geometry. Forty trees, scattered at random. A two by forty matrix, a row of {x|ecks} values, over a row of {y|why} values. The convex hull is the shortest fence around them. Here are its corners, the area inside, and the fence, drawn. Then, the trees themselves, as a table.",
+      "seconds": 24,
+      "sentences": [
+        {
+          "text": "Geometry.",
+          "heard": "geometry",
+          "sent": "Geometry.",
+          "start": 0.4,
+          "end": 0.52
+        },
+        {
+          "text": "Forty trees, scattered at random.",
+          "heard": "40 trees scattered at",
+          "sent": "Forty trees, scattered at random.",
+          "start": 0.52,
+          "end": 1.94
+        },
+        {
+          "text": "A two by forty matrix, a row of x values, over a row of y values.",
+          "heard": "random 2x40 matrix a row of x-values over a row of y-values the convex",
+          "sent": "A two by forty matrix, a row of ecks values, over a row of why values.",
+          "start": 1.94,
+          "end": 8.498
+        },
+        {
+          "text": "The convex hull is the shortest fence around them.",
+          "heard": "hull is the shortest fence around them here",
+          "sent": "The convex hull is the shortest fence around them.",
+          "start": 8.824,
+          "end": 11.243
+        },
+        {
+          "text": "Here are its corners, the area inside, and the fence, drawn.",
+          "heard": "are its corners the area inside and the fence drawn then the",
+          "sent": "Here are its corners, the area inside, and the fence, drawn.",
+          "start": 11.575,
+          "end": 15.045
+        },
+        {
+          "text": "Then, the trees themselves, as a table.",
+          "heard": "trees themselves as a table",
+          "sent": "Then, the trees themselves, as a table.",
+          "start": 15.259,
+          "end": 17.1
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "narration": "Trigonometry. A cable hung between two poles, a hundred meters apart. Its shape is found by bisection, and then, how far it sags.",
+      "seconds": 11.2,
+      "sentences": [
+        {
+          "text": "Trigonometry.",
+          "heard": "trigonometry",
+          "sent": "Trigonometry.",
+          "start": 0.4,
+          "end": 1.084
+        },
+        {
+          "text": "A cable hung between two poles, a hundred meters apart.",
+          "heard": "cable hung between two poles hundred meters apart its",
+          "sent": "A cable hung between two poles, a hundred meters apart.",
+          "start": 2.267,
+          "end": 5.244
+        },
+        {
+          "text": "Its shape is found by bisection, and then, how far it sags.",
+          "heard": "shape is found by bisection and then how far it sags",
+          "sent": "Its shape is found by bisection, and then, how far it sags.",
+          "start": 6.472,
+          "end": 10.5
+        }
+      ]
+    },
+    {
+      "id": "subway",
+      "narration": "Graphs. A small subway map, as a matrix of minutes. The shortest times from the Airport to every station, and what is cut off, when one station shuts.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Graphs.",
+          "heard": "Graphs.",
+          "sent": "Graphs.",
+          "start": 0.4,
+          "end": 1.385
+        },
+        {
+          "text": "A small subway map, as a matrix of minutes.",
+          "heard": "A small subway map is a matrix of minutes.",
+          "sent": "A small subway map, as a matrix of minutes.",
+          "start": 2.162,
+          "end": 4.237
+        },
+        {
+          "text": "The shortest times from the Airport to every station, and what is cut off, when one station shuts.",
+          "heard": "The shortest times from the airport to every station and what is cut off when one station shuts.",
+          "sent": "The shortest times from the Airport to every station, and what is cut off, when one station shuts.",
+          "start": 4.609,
+          "end": 9.1
+        }
+      ]
+    },
+    {
+      "id": "break-la",
+      "narration": "Now, the linear algebra underneath.",
+      "seconds": 3.5,
+      "sentences": [
+        {
+          "text": "Now, the linear algebra underneath.",
+          "heard": "Now the linear algebra underneath.",
+          "sent": "Now, the linear algebra underneath.",
+          "start": 0.4,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "id": "dot",
+      "narration": "The dot product. Multiply two lists, and add up. The outer product, and matrix multiplication, are the same idea, multiplying along matching directions, and adding them up.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "The dot product.",
+          "heard": "The dot product.",
+          "sent": "The dot product.",
+          "start": 0.4,
+          "end": 2.001
+        },
+        {
+          "text": "Multiply two lists, and add up.",
+          "heard": "Multiply two lists and add up.",
+          "sent": "Multiply two lists, and add up.",
+          "start": 2.13,
+          "end": 3.73
+        },
+        {
+          "text": "The outer product, and matrix multiplication, are the same idea, multiplying along matching directions, and adding them up.",
+          "heard": "The outer product and matrix multiplication are the same idea multiplying along matching directions and adding them up.",
+          "sent": "The outer product, and matrix multiplication, are the same idea, multiplying along matching directions, and adding them up.",
+          "start": 4,
+          "end": 10.8
+        }
+      ]
+    },
+    {
+      "id": "sphere",
+      "narration": "Normalizing. Scale each vector to length one, and they all sit on a sphere. Pick two points, and compare the straight line through the sphere, with the great circle along it.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Normalizing.",
+          "heard": "Normalizing",
+          "sent": "Normalizing.",
+          "start": 0.4,
+          "end": 1.763
+        },
+        {
+          "text": "Scale each vector to length one, and they all sit on a sphere.",
+          "heard": "scale each vector to length 1 and they all sit on a sphere.",
+          "sent": "Scale each vector to length one, and they all sit on a sphere.",
+          "start": 1.93,
+          "end": 5.285
+        },
+        {
+          "text": "Pick two points, and compare the straight line through the sphere, with the great circle along it.",
+          "heard": "Pick two points and compare the straight line through the sphere the great circle along it.",
+          "sent": "Pick two points, and compare the straight line through the sphere, with the great circle along it.",
+          "start": 5.679,
+          "end": 10.1
+        }
+      ]
+    },
+    {
+      "id": "transform",
+      "narration": "A matrix moves a shape. Here is a house. Turned, by a rotation. And sheared, by a matrix product.",
+      "seconds": 26,
+      "sentences": [
+        {
+          "text": "A matrix moves a shape.",
+          "heard": "matrix moves a shape.",
+          "sent": "A matrix moves a shape.",
+          "start": 0.4,
+          "end": 2.584
+        },
+        {
+          "text": "Here is a house.",
+          "heard": "Here is a house,",
+          "sent": "Here is a house.",
+          "start": 2.734,
+          "end": 3.497
+        },
+        {
+          "text": "Turned, by a rotation.",
+          "heard": "turned by a rotation,",
+          "sent": "Turned, by a rotation.",
+          "start": 3.68,
+          "end": 5.036
+        },
+        {
+          "text": "And sheared, by a matrix product.",
+          "heard": "and sheared by a matrix product.",
+          "sent": "And sheared, by a matrix product.",
+          "start": 5.205,
+          "end": 7.1
+        }
+      ]
+    },
+    {
+      "id": "cube",
+      "narration": "Rotations, in a puzzle. {Eigencube|eye ken cube}, by Steffen Smolka, ported to {X_eTaL|@xtl}, treats a Rubik cube as rotation matrices. Each turn is a matrix product. Scramble it, and solve it.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Rotations, in a puzzle.",
+          "heard": "Rotations in a puzzle.",
+          "sent": "Rotations, in a puzzle.",
+          "start": 0.4,
+          "end": 1.748
+        },
+        {
+          "text": "Eigencube, by Steffen Smolka, ported to X_eTaL, treats a Rubik cube as rotation matrices.",
+          "heard": "iKen Cube by Stefan Smolka, ported to XTL, treats a Rubik cube as rotation matrices.",
+          "sent": "eye ken cube, by Steffen Smolka, ported to Ex-tee-ell, treats a Rubik cube as rotation matrices.",
+          "start": 2.318,
+          "end": 8.664
+        },
+        {
+          "text": "Each turn is a matrix product.",
+          "heard": "Each turn is a matrix product.",
+          "sent": "Each turn is a matrix product.",
+          "start": 8.806,
+          "end": 10.908
+        },
+        {
+          "text": "Scramble it, and solve it.",
+          "heard": "Scramble it and solve it.",
+          "sent": "Scramble it, and solve it.",
+          "start": 11.112,
+          "end": 12.3
+        }
+      ]
+    },
+    {
+      "id": "transpose",
+      "narration": "The transpose. The numbers stay where they are in memory. Only the strides change, so nothing is copied.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "The transpose.",
+          "heard": "The transpose.",
+          "sent": "The transpose.",
+          "start": 0.4,
+          "end": 1.734
+        },
+        {
+          "text": "The numbers stay where they are in memory.",
+          "heard": "The numbers stay where they are in memory.",
+          "sent": "The numbers stay where they are in memory.",
+          "start": 1.926,
+          "end": 3.814
+        },
+        {
+          "text": "Only the strides change, so nothing is copied.",
+          "heard": "Only the strides change, so nothing is copied.",
+          "sent": "Only the strides change, so nothing is copied.",
+          "start": 4.147,
+          "end": 6.5
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, math in {X_eTaL|@xtl} looks like math. Polynomials and equations, as you write them. Ranked matrices, shapes, and graphs, as arrays. And all of it runs in your browser.",
+      "seconds": 12.1,
+      "sentences": [
+        {
+          "text": "So, math in X_eTaL looks like math.",
+          "heard": "So, math in XTL looks like math,",
+          "sent": "So, math in Ex-tee-ell looks like math.",
+          "start": 0.4,
+          "end": 3.071
+        },
+        {
+          "text": "Polynomials and equations, as you write them.",
+          "heard": "polynomials and equations as you write them.",
+          "sent": "Polynomials and equations, as you write them.",
+          "start": 4.223,
+          "end": 6.205
+        },
+        {
+          "text": "Ranked matrices, shapes, and graphs, as arrays.",
+          "heard": "Ranked matrices, shapes, and graphs as arrays,",
+          "sent": "Ranked matrices, shapes, and graphs, as arrays.",
+          "start": 6.659,
+          "end": 9.639
+        },
+        {
+          "text": "And all of it runs in your browser.",
+          "heard": "and all of it runs in your browser.",
+          "sent": "And all of it runs in your browser.",
+          "start": 9.916,
+          "end": 11.4
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, flow based programming, and microservices.",
+      "seconds": 3.9,
+      "sentences": [
+        {
+          "text": "Next time, flow based programming, and microservices.",
+          "heard": "time, flow-based programming and microservices.",
+          "sent": "Next time, flow based programming, and microservices.",
+          "start": 0.4,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "id": "next-fbp",
+      "narration": "Flow based programming, the classic form by Paul Morrison, written in {X_eTaL|@xtl}. Processes pass packets through bounded connections, tick by tick.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Flow based programming, the classic form by Paul Morrison, written in X_eTaL.",
+          "heard": "programming, the classic form by Paul Morrison, written in XTL.",
+          "sent": "Flow based programming, the classic form by Paul Morrison, written in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 4.479
+        },
+        {
+          "text": "Processes pass packets through bounded connections, tick by tick.",
+          "heard": "Processes pass packets through bounded connections tick by tick.",
+          "sent": "Processes pass packets through bounded connections, tick by tick.",
+          "start": 5.167,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "id": "next-ms",
+      "narration": "And microservices. Here, a canary release. Raise the error rate of the new version, and it is rolled back.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "And microservices.",
+          "heard": "microservices",
+          "sent": "And microservices.",
+          "start": 0.4,
+          "end": 1.382
+        },
+        {
+          "text": "Here, a canary release.",
+          "heard": "here a canary release",
+          "sent": "Here, a canary release.",
+          "start": 1.609,
+          "end": 3.383
+        },
+        {
+          "text": "Raise the error rate of the new version, and it is rolled back.",
+          "heard": "raise the error rate of the new version and it is rolled back",
+          "sent": "Raise the error rate of the new version, and it is rolled back.",
+          "start": 3.67,
+          "end": 6.8
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the Polynomials page. Type a polynomial of your own, and find its roots. The links are in the description.",
+      "seconds": 9.7,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the Polynomials page.",
+          "heard": "Before the next episode, open the polynomials page. Type",
+          "sent": "Before the next episode, open the Polynomials page.",
+          "start": 0.4,
+          "end": 4.058
+        },
+        {
+          "text": "Type a polynomial of your own, and find its roots.",
+          "heard": "Type a polynomial of your own and find its roots. The",
+          "sent": "Type a polynomial of your own, and find its roots.",
+          "start": 4.238,
+          "end": 6.923
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 7.385,
+          "end": 9
+        }
+      ]
+    }
+  ]
+}

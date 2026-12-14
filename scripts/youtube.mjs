@@ -40,9 +40,13 @@ lesson.scenes.forEach((s, i) => {
   const v = voice.scenes.find((x) => x.id === s.id);
   if (!v || v.narration !== s.narration) fail(`scene ${s.id}: its narration changed since it was spoken (just voice ${slug})`);
   const start = timing.starts[i] / timing.fps;
+  let prev = null;
   for (const t of v.sentences) {
     if (t.start === undefined) fail(`voice.json has no sentence times (just voice ${slug})`);
-    cues.push({ from: start + t.start, to: start + t.end, text: t.text });
+    // A sentence whisper heard as part of the one before it has no time of its own: it joins that caption.
+    if (prev && !(t.end > t.start)) { prev.text += " " + t.text; continue; }
+    prev = { from: start + t.start, to: start + t.end, text: t.text };
+    cues.push(prev);
   }
 });
 // A cue ends after it starts and before the next one starts (YouTube refuses the file otherwise).

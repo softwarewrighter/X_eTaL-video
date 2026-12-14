@@ -1,0 +1,59 @@
+Array Languages, episode 16. Last time, what else you can do with X_eTaL. Today, math. On the libraries page: a polynomial written as in math, and its roots; equations as a paper prints them, integrals too; the same layer four ways; matrices, a line fit by least squares, a determinant and an inverse, typed in and run; geometry, a fence around forty trees, listed as a table; trigonometry; and graphs. Then the linear algebra underneath: the dot product, unit vectors, a shape moved by matrices, a puzzle cube as rotation matrices, and the transpose. Every page shown runs X_eTaL in your browser. Next time: flow-based programming and microservices.
+
+Chapters:
+0:00 Math in X_eTaL
+0:08 Last time
+0:16 Today
+0:32 The libraries
+0:41 A polynomial, as in math
+0:57 An equation, as a paper prints it
+1:09 Integrals too
+1:19 The same layer, four ways
+1:32 Matrices
+1:42 Determinant and inverse
+2:04 Geometry
+2:28 Trigonometry
+2:40 Graphs
+2:52 Linear algebra
+2:55 The dot product
+3:07 Unit vectors
+3:21 A matrix moves a shape
+3:47 Rotations, in a puzzle
+4:01 The transpose
+4:13 In short
+4:25 Next time
+4:53 Before the next episode
+
+The pages shown:
+Libraries: https://softwarewrighter.github.io/X_eTaL-libraries/
+Polynomials: https://softwarewrighter.github.io/X_eTaL-libraries/#Polynomials/notation
+Equations: https://softwarewrighter.github.io/X_eTaL-libraries/#Equations/cnn
+Pipelines: https://softwarewrighter.github.io/X_eTaL-ML/pipelines/
+Line fit: https://softwarewrighter.github.io/X_eTaL-libraries/#Matrix/line-fit
+Convex hull: https://softwarewrighter.github.io/X_eTaL-libraries/#Geometry/hull
+Catenary: https://softwarewrighter.github.io/X_eTaL-libraries/#Trig/catenary
+Subway graph: https://softwarewrighter.github.io/X_eTaL-libraries/#Graphs/subway
+Tensors playground: https://softwarewrighter.github.io/X_eTaL-tensors/play/
+Sphere: https://softwarewrighter.github.io/X_eTaL-manifolds/sphere-hello/
+Eigencube: https://softwarewrighter.github.io/X_eTaL-demos/eigencube/
+Flow-based programming: https://softwarewrighter.github.io/X_eTaL-FBP/
+Microservices: https://softwarewrighter.github.io/X_eTaL-microservices/
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-ML: https://github.com/softwarewrighter/X_eTaL-ML
+X_eTaL-tensors: https://github.com/softwarewrighter/X_eTaL-tensors
+X_eTaL-manifolds: https://github.com/softwarewrighter/X_eTaL-manifolds
+X_eTaL-demos: https://github.com/softwarewrighter/X_eTaL-demos
+X_eTaL-FBP: https://github.com/softwarewrighter/X_eTaL-FBP
+X_eTaL-microservices: https://github.com/softwarewrighter/X_eTaL-microservices
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 15, What else you can do with X_eTaL: https://youtu.be/cWPbl2BHC1c
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #LinearAlgebra #Math

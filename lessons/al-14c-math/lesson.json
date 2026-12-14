@@ -1,0 +1,912 @@
+{
+  "slug": "al-14c-math",
+  "kind": "story",
+  "title": "Math in X_eTaL",
+  "summary": "Array languages: math in X_eTaL. Polynomials written as in math, equations as a paper prints them, matrices (least squares, determinant, inverse), geometry, trigonometry and graphs, run and edited on the libraries page; then the linear algebra underneath: dot products, unit vectors, a shape moved by matrices, a Rubik cube as rotation matrices, and the transpose.",
+  "order": 115,
+  "fps": 30,
+  "brand": "Array Languages: episode 16",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/odd-hours.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "poster": 200,
+  "youtube": "8QTpAPzRZxw",
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Math in X_eTaL",
+      "lines": [
+        "Polynomials, equations,",
+        "matrices, and more"
+      ],
+      "images": [
+        "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images/block-linear-algebra.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 8.2,
+      "heading": "Last time",
+      "narration": "Last time, what else you can do with {X_eTaL|@xtl}. Demonstrations, games, and extensions. Today, math.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "demonstrations, games, extensions"
+          },
+          {
+            "text": "Today",
+            "sub": "math"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour",
+      "seconds": 15.9,
+      "heading": "Today",
+      "narration": "First, the math libraries. Polynomials, equations, matrices, geometry, trigonometry, and graphs. Then, the linear algebra underneath them. Every page runs in your browser, and the links are in the description.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "The math libraries",
+            "sub": "polynomials, equations, matrices, geometry, trig, graphs"
+          },
+          {
+            "text": "Linear algebra",
+            "sub": "dot products, unit vectors, transforms, the transpose"
+          }
+        ]
+      }
+    },
+    {
+      "id": "libs",
+      "seconds": 8.8,
+      "atLeast": 8,
+      "heading": "The libraries",
+      "narration": "These libraries are written in {X_eTaL|@xtl}. Each one has demonstrations, that you can run, and edit, right on the page.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "h2:has-text('Libraries in action')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "poly",
+      "seconds": 16,
+      "atLeast": 16,
+      "heading": "A polynomial, as in math",
+      "narration": "A polynomial, written the way you write it in math. A macro turns it into numbers, when the program is compiled. Here, a new one is typed, and its roots are two and three.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Polynomials/notation",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button:text-is('Edit')"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\npl:r_oots @ pl:p_oly< \"x^2 - 5x + 6\""
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cnn",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "An equation, as a paper prints it",
+      "narration": "An equation, written as a paper prints it. Here, one layer of a convolutional network. One macro call gives the numbers, and the typeset math, and the numbers are checked against the library.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Equations/cnn",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "integ",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Integrals too",
+      "narration": "Integrals work too. This activation function, from Hendrycks and Gimpel, is written as an integral, and worked out on thirty two steps.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Equations/integrals",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pipes",
+      "seconds": 13.4,
+      "atLeast": 12,
+      "heading": "The same layer, four ways",
+      "narration": "The machine learning pages use the same macro. This layer is shown four ways. As math, as a pipeline, as the code it became, and in plain {X_eTaL|@xtl}. All four give the same numbers.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-ML/pipelines/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "scroll": "h2:has-text('The pipeline')"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "scroll": "h2:has-text('They agree')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "linefit",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Matrices",
+      "narration": "Next, matrices. A straight line through noisy points, by least squares. One solve gives the intercept, and the slope.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Matrix/line-fit",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "inverse",
+      "seconds": 22,
+      "atLeast": 22,
+      "heading": "Determinant and inverse",
+      "narration": "Here is a matrix. {a|lowercase letter a}. Its determinant is one. Its inverse. Also, {a|lowercase letter a}, times its inverse, which gives the identity.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Matrix/low-rank-update",
+        "scale": 1.5,
+        "setup": [
+          {
+            "click": "button:text-is('Edit')"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "fill": [
+              "textarea.editor",
+              "\"mx:\" u_se< \"Matrix\"\na := 2 2 r_eshape 2.0 1.0 1.0 1.0\na"
+            ]
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "textarea.editor"
+          }
+        ],
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\nmx:d_et a"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\nmx:i_nverse a"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\na mx:m_ul mx:i_nverse a"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "hull",
+      "seconds": 24,
+      "atLeast": 24,
+      "heading": "Geometry",
+      "narration": "Geometry. Forty trees, scattered at random. A two by forty matrix, a row of {x|ecks} values, over a row of {y|why} values. The convex hull is the shortest fence around them. Here are its corners, the area inside, and the fence, drawn. Then, the trees themselves, as a table.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Geometry/hull",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "div.pictures svg >> nth=-1"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button:text-is('Edit')"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\n\"f:\" u_se< \"Format\"\nf:t_able (\"x\" \"y\") c_at 40 2 r_eshape 1 f:f_ixed o_\\ trees"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out >> nth=-1"
+          },
+          {
+            "wait": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "cat",
+      "seconds": 11.2,
+      "atLeast": 10,
+      "heading": "Trigonometry",
+      "narration": "Trigonometry. A cable hung between two poles, a hundred meters apart. Its shape is found by bisection, and then, how far it sags.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Trig/catenary",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "subway",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Graphs",
+      "narration": "Graphs. A small subway map, as a matrix of minutes. The shortest times from the Airport to every station, and what is cut off, when one station shuts.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Graphs/subway",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-la",
+      "seconds": 3.5,
+      "heading": "Linear algebra",
+      "narration": "Now, the linear algebra underneath.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Linear algebra",
+            "sub": "dot products, unit vectors, transforms, the transpose"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dot",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "The dot product",
+      "narration": "The dot product. Multiply two lists, and add up. The outer product, and matrix multiplication, are the same idea, multiplying along matching directions, and adding them up.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-tensors/play/#demo-07-tensor-contraction",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:text-is('Run')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "button:text-is('Run')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sphere",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "Unit vectors",
+      "narration": "Normalizing. Scale each vector to length one, and they all sit on a sphere. Pick two points, and compare the straight line through the sphere, with the great circle along it.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-manifolds/sphere-hello/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "h2:has-text('The six points')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:text-is('1 and 4')"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "click": "button:text-is('2 and 5')"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "drag": [
+              120,
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transform",
+      "seconds": 26,
+      "atLeast": 26,
+      "heading": "A matrix moves a shape",
+      "narration": "A matrix moves a shape. Here is a house. Turned, by a rotation. And sheared, by a matrix product.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Geometry/hull",
+        "scale": 1.5,
+        "setup": [
+          {
+            "click": "button:text-is('Edit')"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "fill": [
+              "textarea.editor",
+              "\"ge:\" u_se< \"Geometry\"\n\"mx:\" u_se< \"Matrix\"\nhouse := 2 5 r_eshape 0.0 2.0 2.0 1.0 0.0  0.0 0.0 2.0 3.0 2.0\nge:s_how! house"
+            ]
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "textarea.editor"
+          }
+        ],
+        "actions": [
+          {
+            "wait": 0.5
+          },
+          {
+            "scroll": "div.pictures svg >> nth=-1"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "scroll": "textarea.editor"
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\nge:s_how! 0.5 ge:r_otate house"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "div.pictures svg >> nth=-1"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "scroll": "textarea.editor"
+          },
+          {
+            "click": "textarea.editor"
+          },
+          {
+            "press": "Meta+ArrowDown"
+          },
+          {
+            "keys": "\nge:s_how! (2 2 r_eshape 1.0 0.5 0.0 1.0) mx:m_ul house"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "div.pictures svg >> nth=-1"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "cube",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "Rotations, in a puzzle",
+      "narration": "Rotations, in a puzzle. {Eigencube|eye ken cube}, by Steffen Smolka, ported to {X_eTaL|@xtl}, treats a Rubik cube as rotation matrices. Each turn is a matrix product. Scramble it, and solve it.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-demos/eigencube/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:text-is('Scramble')"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "click": "button.solve"
+          }
+        ]
+      }
+    },
+    {
+      "id": "transpose",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "The transpose",
+      "narration": "The transpose. The numbers stay where they are in memory. Only the strides change, so nothing is copied.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-tensors/play/#demo-03-reshape-and-strides",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:text-is('Run')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "button:text-is('Run')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 12.1,
+      "heading": "In short",
+      "narration": "So, math in {X_eTaL|@xtl} looks like math. Polynomials and equations, as you write them. Ranked matrices, shapes, and graphs, as arrays. And all of it runs in your browser.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "As you write it",
+            "sub": "polynomials, equations"
+          },
+          {
+            "text": "As arrays",
+            "sub": "matrices, shapes, graphs"
+          },
+          {
+            "text": "In your browser",
+            "sub": "run it, edit it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 3.9,
+      "heading": "Next time",
+      "narration": "Next time, flow based programming, and microservices.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "flow-based programming and microservices"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-fbp",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Coming up: flow-based programming",
+      "narration": "Flow based programming, the classic form by Paul Morrison, written in {X_eTaL|@xtl}. Processes pass packets through bounded connections, tick by tick.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-ms",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Coming up: microservices",
+      "narration": "And microservices. Here, a canary release. Raise the error rate of the new version, and it is rolled back.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#simulator",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range] >> nth=2",
+              "1.2"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range] >> nth=2",
+              "2.5"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range] >> nth=2",
+              "4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 9.7,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the Polynomials page. Type a polynomial of your own, and find its roots. The links are in the description.",
+      "lines": [
+        "open the Polynomials page",
+        "type your own polynomial",
+        "find its roots"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

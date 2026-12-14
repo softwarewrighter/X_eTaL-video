@@ -128,6 +128,7 @@
               "url": { "description": "Record this page instead of the lesson's demo (a story's other recordings).", "type": "string", "pattern": "^https://" },
               "scale": { "description": "The page drawn this much larger (1.5: laid out at 1280 by 720, recorded at 1920 by 1080). On a recording's first scene.", "type": "number", "minimum": 1 },
               "setup": { "description": "Actions (as in actions) done before the recording starts. On a recording's first scene.", "type": "array", "items": { "type": "object" } },
+              "cursor": { "description": "An arrow drawn where the mouse is (a headless browser draws none), for a scene whose point is where the mouse goes, a hover. On a recording's first scene.", "type": "boolean" },
               "clock": { "description": "The page's clock fixed at this time (ISO 8601), for a page that seeds its randomness from the clock, so the recording is the same each time. On a recording's first scene.", "type": "string", "minLength": 1 },
               "recorder": { "description": "The recording is made by this script instead of scripts/capture.mjs (scripts/cell-live.mjs: the assembly cell, driven in real time).", "type": "string", "minLength": 1 },
               "actions": {
