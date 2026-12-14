@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-13
 
+- `feat` the site: cards grouped by series (Array Languages, numbered; short demonstrations; the assembly cell; Throwback Thursday), each linked video with the date YouTube gives it (`published`, Pacific; in the schema; `just link SLUG URL [DATE]` records it), and only committed lessons shown. The dates were read from YouTube for all 17 linked videos, and every id was checked against the Array Languages playlist (all 16 episodes match). Episodes 15 and 16 are public: the site is published.
 - `lesson` al-14c-math: episode 16, Math in X_eTaL (5:24), narrated by velvetvoice, uploaded (https://youtu.be/8QTpAPzRZxw): the libraries page live (a polynomial and its roots typed in; equations as a paper prints them; a line fit; a matrix, its determinant, inverse and the identity, typed and run; a convex hull around forty trees, then the trees as a table; trigonometry; graphs), then linear algebra (the dot product, unit vectors, a shape rotated and sheared by matrices, Eigencube, the transpose), and a look ahead at flow-based programming and microservices; music odd-hours; upload files.
 - `fix` youtube.mjs: a sentence whisper heard as part of the one before it joins that caption, instead of failing the captions.
 - `build` capture.mjs: `cursor`, an arrow drawn where the mouse is, since a headless browser draws none (in the lesson schema).

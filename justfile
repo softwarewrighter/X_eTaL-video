@@ -118,9 +118,9 @@ voice-preflight slug:
 youtube slug:
     scripts/youtube.mjs "$1"
 
-# Record a lesson's YouTube video (uploaded by hand from out/SLUG-youtube/) so the site embeds it: just link nbody https://youtube.com/shorts/ID
-link slug url:
-    scripts/link.mjs "$1" "$2"
+# Record a lesson's YouTube video (uploaded by hand from out/SLUG-youtube/) so the site embeds it: just link nbody https://youtube.com/shorts/ID [YYYY-MM-DD, the date YouTube gives it; today if not given]
+link slug url date="":
+    scripts/link.mjs "$1" "$2" $3
 
 # A lesson's review page (a card a scene: still, its stretch of the video, narration, audio, what whisper heard), served by just serve-pages
 review slug:
