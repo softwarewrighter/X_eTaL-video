@@ -13,6 +13,8 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-14
 
+- `docs` the README picture of the site, with episode 17.
+
 - `lesson` al-14d-fbp, Array Languages episode 17, Flow-Based Programming and Microservices in X_eTaL (5:50): X_eTaL-FBP (what it is, the Components pipeline, backpressure, a network as text with one port misspelled live, the scheduler, the Classical FBP Explorer and its bottleneck, composites, records) and X_eTaL-microservices (topology, load balancing, a canary rolled back, the proof of concept, the studio and its X_eTaL description); next time, graphics. Narrated by velvetvoice, uploaded as https://youtu.be/-TVyYnnAfXQ and linked; the music spring-court.
 - `build` scripts/capture.mjs: CAPTURE_FROM=N and CAPTURE_RUNS="2 8" record only some runs again, so one broken page step no longer means recording every page.
 
