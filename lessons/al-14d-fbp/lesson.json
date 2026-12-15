@@ -1,0 +1,772 @@
+{
+  "slug": "al-14d-fbp",
+  "kind": "story",
+  "title": "Flow-Based Programming and Microservices in X_eTaL",
+  "summary": "Array languages: flow-based programming and microservices in X_eTaL. J. Paul Morrison's classical FBP: processes passing packets through bounded connections, backpressure, a network written as text and checked by the compiler, the deterministic scheduler, the Classical FBP Explorer, composites and records; then microservices built on it: a topology as data, load balancing, a canary release rolled back, a bad version withdrawn, and the studio, a distributed application checked and run in the browser.",
+  "order": 116,
+  "fps": 30,
+  "brand": "Array Languages: episode 17",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/spring-court.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "poster": 200,
+  "youtube": "-TVyYnnAfXQ",
+  "published": "2026-12-14",
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Flow-Based Programming and Microservices",
+      "lines": [
+        "Networks of processes,",
+        "and whole distributed systems, as data"
+      ],
+      "images": [
+        "/Users/mike/Library/CloudStorage/Dropbox/FilesSharedWithWMA/images/block-fbp-pipes.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9.7,
+      "heading": "Last time",
+      "narration": "Last time, math in {X_eTaL|@xtl}. Polynomials, equations, and matrices. Today, flow based programming, and microservices.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "math: polynomials, equations, matrices"
+          },
+          {
+            "text": "Today",
+            "sub": "flow-based programming and microservices"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour",
+      "seconds": 17.4,
+      "heading": "Today",
+      "narration": "First, flow based programming. Processes that pass packets, through bounded connections. Then, microservices. A whole distributed application, as data you can check, and run. Every page runs in your browser, and the links are in the description.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Flow-based programming",
+            "sub": "processes, packets, bounded connections"
+          },
+          {
+            "text": "Microservices",
+            "sub": "a distributed application as data: checked, simulated, run"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fbp",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "Flow-based programming",
+      "narration": "Flow based programming is the classic form, by Paul Morrison, here written in {X_eTaL|@xtl}. An application is a network of processes. They pass information packets, through bounded connections, between named ports.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "scroll": "h3:has-text('The libraries')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "apart",
+      "seconds": 10.3,
+      "atLeast": 10,
+      "heading": "The network, apart from its parts",
+      "narration": "The network is defined apart from its components, so a component never names its neighbors. And a full connection holds its producer back. That is called backpressure.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/#Components/pipeline",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "div.pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": "back",
+      "seconds": 16.6,
+      "atLeast": 16,
+      "heading": "Backpressure",
+      "narration": "Here is backpressure, in numbers. A producer offers twelve packets a second, and a consumer takes eight. The connection holds sixteen, so it is full by second four. From then on, four packets a second wait with the producer. A larger connection only delays this.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/#Connections/backpressure",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "div.pictures"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "scroll": "pre.out"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notation",
+      "seconds": 20,
+      "atLeast": 20,
+      "heading": "A network, written as text",
+      "narration": "A network can be written as text. Each line connects an output port to an input port, with a capacity. This one processes orders. A macro turns it into a table, when the program is compiled. So here, one misspelled port stops the compiler, at that line.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/#Networks/notation",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button:text-is('Edit')"
+          },
+          {
+            "wait": 0.8
+          },
+          {
+            "fill": [
+              "textarea.editor",
+              "#!/usr/bin/env xetal\n# A network written as text: the research's order-processing network\n# (p. 52) in the notation n_etwork< reads when the program is\n# compiled. A misspelled process or port, a missing capacity or an\n# output used twice stops the compiler at the line; try one.\n# Run with \"just demo Networks notation\".\n\"nw:\" u_se< \"Networks\"\n\"t:\" u_se< \"Strings\"\norder := @ nw:n_etwork< r\"\n  # processes: name: INPUT PORTS -> OUTPUT PORTS\n  gateway: ERROR RESULT -> OUT\n  validate: IN -> OK REJECT\n  inventory: IN UNDO -> OUT\n  payment: IN -> OUT\n  saga: ORDER STOCK PAYMENT -> RESERVE CHARGE COMPENSATE COMPLETE EVENT\n  audit: IN ->\n  # connections: from.PORT -> to.PORT [capacity policy], block if none\n  gateway.OUT -> validate.IN [64]\n  validate.OKAY -> saga.ORDER [32]\n  validate.REJECT -> gateway.ERROR [16]\n  saga.RESERVE -> inventory.IN [32]\n  inventory.OUT -> saga.STOCK [32]\n  saga.CHARGE -> payment.IN [32]\n  payment.OUT -> saga.PAYMENT [32]\n  saga.COMPENSATE -> inventory.UNDO [16]\n  saga.COMPLETE -> gateway.RESULT [64]\n  saga.EVENT -> audit.IN [128 dropOldest]\n\"\n_ := '{ b -> p_rint! d_isclose b } m_ap nw:l_isting order\nnames := nw:p_rocesses order\n_ := p_rint! @ f_ormat< \"{t_ally names} processes, {t_ally nw:c_onnections order} connections, {'+ r_/ 5 s_elect_2 nw:c_onnections order} IPs of buffering\"\n_ := p_rint! \"problems: \" c_at f_ormat t_ally nw:p_roblems order\n_ := p_rint! \"on a feedback loop: \" c_at \" \" t:j_oin (nw:l_oops order) r_eplicate names\n_ := p_rint! \"policies (1 block, 2 drop oldest): \" c_at f_ormat 6 s_elect_2 nw:c_onnections order\n"
+            ]
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "sched",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "The scheduler",
+      "narration": "The scheduler runs a network, tick by tick. It is deterministic, so every run is repeatable, and a run is a test. Here, a producer that ignores backpressure. What does not fit stays with it, and it is blocked. Memory stays bounded, and nothing is lost.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/#Scheduler/blocked",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "scroll": "div.pictures"
+          }
+        ]
+      }
+    },
+    {
+      "id": "explorer",
+      "seconds": 14.5,
+      "atLeast": 14,
+      "heading": "The classical explorer",
+      "narration": "The classical explorer. Generate, transform, filter, and collect. Each process has its own rate, and each connection its own capacity. Collect takes one packet every other tick, so the connections fill, all the way back.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button.run:has-text('Try it')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "div.pictures"
+          },
+          {
+            "wait": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "bottle",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "Where the bottleneck is",
+      "narration": "Give collect a connection of twelve, and everything before it finishes by tick six. But the run still takes sixteen ticks. Make collect faster instead, and the whole run is done by tick six.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre.out >> nth=-1"
+          },
+          {
+            "wait": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "composite",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Composite components",
+      "narration": "A network can be used as one component. Here, a cleaning stage is used twice, and the network is flattened, before it runs. Nested inside another network, it gives the same numbers.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/#Networks/composites",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "records",
+      "seconds": 14.4,
+      "atLeast": 14,
+      "heading": "Packets of data",
+      "narration": "Packets can carry any {X_eTaL|@xtl} data. Here, the details of employees. Their layout is written once, as text, and a macro writes the code to pack, and unpack them. The sales staff are kept, and given their monthly pay.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-FBP/#Records/payroll",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "press": "End"
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-ms",
+      "seconds": 4.4,
+      "heading": "Microservices",
+      "narration": "Now, microservices, built on flow based programming.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Microservices",
+            "sub": "built on X_eTaL-FBP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question",
+      "seconds": 14.5,
+      "atLeast": 14,
+      "heading": "A distributed system, as data",
+      "narration": "The question is whether an array language can describe a whole distributed system, as data. Data you can run, and analyze. Here, the policies are {X_eTaL|@xtl} functions over arrays. Where a transaction goes, and when a new version is rolled back.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 4
+          },
+          {
+            "scroll": "h3"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "topology",
+      "seconds": 17.7,
+      "atLeast": 14,
+      "heading": "Topology",
+      "narration": "A topology, as data. An order system, as a matrix of who calls whom. What each outage takes down. The order to deploy in, in waves. And the slowest path of one order.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#Topology/orders",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "balance",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "Load balancing",
+      "narration": "Load balancing. Five instances, and forty requests. Least cost, on stale measurements, sends all of them to one instance. The other methods spread them out, each in its own way.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#Balance/compare",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "scroll": ".chip.current"
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "canary",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "A canary release",
+      "narration": "The deployment simulator. A canary sends a fifth of the traffic to the new version. Raise its error rate past the limit, and it is rolled back. Every number here comes from an {X_eTaL|@xtl} program, shown below it.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#simulator",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range] >> nth=2",
+              "1.2"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range] >> nth=2",
+              "2.5"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "input[type=range] >> nth=2",
+              "4"
+            ]
+          },
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "h3:has-text('The program')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "poc",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "A bad version, withdrawn",
+      "narration": "A proof of concept. Three services in a row. A new version of the middle one is deployed, and a canary starts. This version stalls on five percent of its calls. Its error rate passes two percent, and it is withdrawn, in window four.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#poc",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "click": "button.chip:has-text('Stalls')"
+          },
+          {
+            "wait": 5
+          },
+          {
+            "scroll": "h3:has-text('The candidate')"
+          },
+          {
+            "wait": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "studio",
+      "seconds": 20,
+      "atLeast": 20,
+      "heading": "The studio",
+      "narration": "The studio. A distributed application on one view. Hosts on a grid, the versions of each service placed on them, and the calls between them. Change anything, and {X_eTaL|@xtl} checks it at once. Run it, and the workload goes through, with the numbers on each instance.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#studio",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "scroll": "button.run"
+          },
+          {
+            "wait": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "studio-xtl",
+      "seconds": 8,
+      "atLeast": 8,
+      "heading": "The description, in X_eTaL",
+      "narration": "And the description it checks, and runs, is {X_eTaL|@xtl}.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-microservices/#studio",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('Show the description')"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre.xtl"
+          },
+          {
+            "wait": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 13.1,
+      "heading": "In short",
+      "narration": "So, in {X_eTaL|@xtl}, a network, or a whole distributed application, is data. It is checked as it is written, and simulated tick by tick, so every run is repeatable. And all of it runs in your browser.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "As data",
+            "sub": "a network, a distributed application"
+          },
+          {
+            "text": "Checked and simulated",
+            "sub": "every run repeatable"
+          },
+          {
+            "text": "In your browser",
+            "sub": "run it, edit it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 2.8,
+      "heading": "Next time",
+      "narration": "Next time, graphics.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "graphics: the GPU, ray tracing, 3D models"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-gpu",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "Coming up: graphics",
+      "narration": "Graphics on the {GPU|gee, pee, you}, and ray tracing, written in {X_eTaL|@xtl}, and running in your browser.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-graphics/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-forma",
+      "seconds": 8,
+      "atLeast": 8,
+      "heading": "Coming up: 3D models",
+      "narration": "And {3D|three dee} models, built with Forma.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/try-forma/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 11.7,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the explorer. Change a rate, or a capacity, and guess when collect finishes. Then, run it. The links are in the description.",
+      "lines": [
+        "open the Classical FBP Explorer",
+        "change a rate or a capacity",
+        "guess when collect finishes, then run it"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

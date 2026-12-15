@@ -17,6 +17,7 @@
 // mixed into a WAV of the recording's length: the page's own sound,
 // since a headless recording has none.
 //   scripts/capture.mjs SLUG [landscape|portrait]...   # default: the lesson's format (scripts/format.sh)
+// CAPTURE_FROM=N records only runs N and after; CAPTURE_RUNS="2 8" only those runs.
 // Writes remotion/public/captures/SLUG-FORMAT.mp4 for the first run,
 // SLUG-FORMAT-2.mp4 and on for the others, each with a .wav beside it
 // when the page played sound (not tracked).
@@ -168,6 +169,8 @@ function mix(sound, t0, seconds, file) {
 for (const format of formats.length ? formats : Object.keys(AREAS)) {
   const [width, height] = (story ? FULL : AREAS)[format];
   for (const [k, run] of runs.entries()) {
+    if (k + 1 < Number(process.env.CAPTURE_FROM || 1)) continue;   // CAPTURE_FROM=N: only runs N and after (a failed run redone)
+    if (process.env.CAPTURE_RUNS && !process.env.CAPTURE_RUNS.split(/[ ,]+/).includes(String(k + 1))) continue;   // CAPTURE_RUNS="2 8": only those
     const dir = join(root, "work", slug, "capture", `${format}${k ? `-${k + 1}` : ""}`);
     rmSync(dir, { recursive: true, force: true });
     mkdirSync(dir, { recursive: true });

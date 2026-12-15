@@ -1,0 +1,747 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, math in {X_eTaL|@xtl}. Polynomials, equations, and matrices. Today, flow based programming, and microservices.",
+      "seconds": 9.7,
+      "sentences": [
+        {
+          "text": "Last time, math in X_eTaL.",
+          "heard": "Last time, math in XTL.",
+          "sent": "Last time, math in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 2.252
+        },
+        {
+          "text": "Polynomials, equations, and matrices.",
+          "heard": "Polynomials, equations, and matrices.",
+          "sent": "Polynomials, equations, and matrices.",
+          "start": 2.922,
+          "end": 5.645
+        },
+        {
+          "text": "Today, flow based programming, and microservices.",
+          "heard": "Today, flow-based programming and microservices.",
+          "sent": "Today, flow based programming, and microservices.",
+          "start": 6.294,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "narration": "First, flow based programming. Processes that pass packets, through bounded connections. Then, microservices. A whole distributed application, as data you can check, and run. Every page runs in your browser, and the links are in the description.",
+      "seconds": 17.4,
+      "sentences": [
+        {
+          "text": "First, flow based programming.",
+          "heard": "First, flow-based programming.",
+          "sent": "First, flow based programming.",
+          "start": 0.4,
+          "end": 1.923
+        },
+        {
+          "text": "Processes that pass packets, through bounded connections.",
+          "heard": "Processes that pass packets through bounded connections.",
+          "sent": "Processes that pass packets, through bounded connections.",
+          "start": 2.672,
+          "end": 6.031
+        },
+        {
+          "text": "Then, microservices.",
+          "heard": "Then, microservices. A",
+          "sent": "Then, microservices.",
+          "start": 6.374,
+          "end": 8.271
+        },
+        {
+          "text": "A whole distributed application, as data you can check, and run.",
+          "heard": "A whole distributed application as data you can check and run.",
+          "sent": "A whole distributed application, as data you can check, and run.",
+          "start": 9.07,
+          "end": 12.323
+        },
+        {
+          "text": "Every page runs in your browser, and the links are in the description.",
+          "heard": "Every page runs in your browser and the links are in the description.",
+          "sent": "Every page runs in your browser, and the links are in the description.",
+          "start": 13.203,
+          "end": 16.7
+        }
+      ]
+    },
+    {
+      "id": "fbp",
+      "narration": "Flow based programming is the classic form, by Paul Morrison, here written in {X_eTaL|@xtl}. An application is a network of processes. They pass information packets, through bounded connections, between named ports.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Flow based programming is the classic form, by Paul Morrison, here written in X_eTaL.",
+          "heard": "programming is the classic form by Paul Morrison, here written in XTL.",
+          "sent": "Flow based programming is the classic form, by Paul Morrison, here written in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 5.548
+        },
+        {
+          "text": "An application is a network of processes.",
+          "heard": "An application is a network of processes. They",
+          "sent": "An application is a network of processes.",
+          "start": 5.795,
+          "end": 7.779
+        },
+        {
+          "text": "They pass information packets, through bounded connections, between named ports.",
+          "heard": "pass information packets through bounded connections between named ports.",
+          "sent": "They pass information packets, through bounded connections, between named ports.",
+          "start": 8.082,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "apart",
+      "narration": "The network is defined apart from its components, so a component never names its neighbors. And a full connection holds its producer back. That is called backpressure.",
+      "seconds": 10.3,
+      "sentences": [
+        {
+          "text": "The network is defined apart from its components, so a component never names its neighbors.",
+          "heard": "network is defined apart from its components, so a component never names its neighbors,",
+          "sent": "The network is defined apart from its components, so a component never names its neighbors.",
+          "start": 0.4,
+          "end": 5.681
+        },
+        {
+          "text": "And a full connection holds its producer back.",
+          "heard": "and a full connection holds its producer back.",
+          "sent": "And a full connection holds its producer back.",
+          "start": 5.834,
+          "end": 7.787
+        },
+        {
+          "text": "That is called backpressure.",
+          "heard": "That is called back pressure.",
+          "sent": "That is called backpressure.",
+          "start": 8.544,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "narration": "Here is backpressure, in numbers. A producer offers twelve packets a second, and a consumer takes eight. The connection holds sixteen, so it is full by second four. From then on, four packets a second wait with the producer. A larger connection only delays this.",
+      "seconds": 16.6,
+      "sentences": [
+        {
+          "text": "Here is backpressure, in numbers.",
+          "heard": "Here is back pressure in numbers. A",
+          "sent": "Here is backpressure, in numbers.",
+          "start": 0.4,
+          "end": 2.104
+        },
+        {
+          "text": "A producer offers twelve packets a second, and a consumer takes eight.",
+          "heard": "producer offers 12 packets a second and a consumer takes eight.",
+          "sent": "A producer offers twelve packets a second, and a consumer takes eight.",
+          "start": 2.466,
+          "end": 6.324
+        },
+        {
+          "text": "The connection holds sixteen, so it is full by second four.",
+          "heard": "The connection holds 16, so it is full by second four.",
+          "sent": "The connection holds sixteen, so it is full by second four.",
+          "start": 6.659,
+          "end": 9.931
+        },
+        {
+          "text": "From then on, four packets a second wait with the producer.",
+          "heard": "From then on, four packets a second wait with the producer. A",
+          "sent": "From then on, four packets a second wait with the producer.",
+          "start": 10.502,
+          "end": 13.348
+        },
+        {
+          "text": "A larger connection only delays this.",
+          "heard": "larger connection only delays this.",
+          "sent": "A larger connection only delays this.",
+          "start": 13.574,
+          "end": 15.9
+        }
+      ]
+    },
+    {
+      "id": "notation",
+      "narration": "A network can be written as text. Each line connects an output port to an input port, with a capacity. This one processes orders. A macro turns it into a table, when the program is compiled. So here, one misspelled port stops the compiler, at that line.",
+      "seconds": 20,
+      "sentences": [
+        {
+          "text": "A network can be written as text.",
+          "heard": "Network can be written as text.",
+          "sent": "A network can be written as text.",
+          "start": 0.4,
+          "end": 1.91
+        },
+        {
+          "text": "Each line connects an output port to an input port, with a capacity.",
+          "heard": "Each line connects an output port to an input port with a capacity.",
+          "sent": "Each line connects an output port to an input port, with a capacity.",
+          "start": 2.477,
+          "end": 5.606
+        },
+        {
+          "text": "This one processes orders.",
+          "heard": "This one processes orders. A macro",
+          "sent": "This one processes orders.",
+          "start": 6.468,
+          "end": 8.337
+        },
+        {
+          "text": "A macro turns it into a table, when the program is compiled.",
+          "heard": "macro turns it into a table when the program is compiled. So",
+          "sent": "A macro turns it into a table, when the program is compiled.",
+          "start": 9.122,
+          "end": 12.042
+        },
+        {
+          "text": "So here, one misspelled port stops the compiler, at that line.",
+          "heard": "here one misspelled port stops the compiler at that line.",
+          "sent": "So here, one misspelled port stops the compiler, at that line.",
+          "start": 12.31,
+          "end": 15.3
+        }
+      ]
+    },
+    {
+      "id": "sched",
+      "narration": "The scheduler runs a network, tick by tick. It is deterministic, so every run is repeatable, and a run is a test. Here, a producer that ignores backpressure. What does not fit stays with it, and it is blocked. Memory stays bounded, and nothing is lost.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "The scheduler runs a network, tick by tick.",
+          "heard": "scheduler runs a network, tick by tick.",
+          "sent": "The scheduler runs a network, tick by tick.",
+          "start": 0.4,
+          "end": 2.52
+        },
+        {
+          "text": "It is deterministic, so every run is repeatable, and a run is a test.",
+          "heard": "It is deterministic, so every run is repeatable, and a run is a test.",
+          "sent": "It is deterministic, so every run is repeatable, and a run is a test.",
+          "start": 2.999,
+          "end": 7.825
+        },
+        {
+          "text": "Here, a producer that ignores backpressure.",
+          "heard": "Here, a producer that ignores back pressure.",
+          "sent": "Here, a producer that ignores backpressure.",
+          "start": 8.138,
+          "end": 10.244
+        },
+        {
+          "text": "What does not fit stays with it, and it is blocked.",
+          "heard": "What does not fit stays with it, and it is blocked.",
+          "sent": "What does not fit stays with it, and it is blocked.",
+          "start": 10.998,
+          "end": 13.221
+        },
+        {
+          "text": "Memory stays bounded, and nothing is lost.",
+          "heard": "Memory stays bounded, and nothing is lost.",
+          "sent": "Memory stays bounded, and nothing is lost.",
+          "start": 13.903,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "explorer",
+      "narration": "The classical explorer. Generate, transform, filter, and collect. Each process has its own rate, and each connection its own capacity. Collect takes one packet every other tick, so the connections fill, all the way back.",
+      "seconds": 14.5,
+      "sentences": [
+        {
+          "text": "The classical explorer.",
+          "heard": "The classical explorer.",
+          "sent": "The classical explorer.",
+          "start": 0.4,
+          "end": 2.273
+        },
+        {
+          "text": "Generate, transform, filter, and collect.",
+          "heard": "Generate, transform, filter, and collect.",
+          "sent": "Generate, transform, filter, and collect.",
+          "start": 2.454,
+          "end": 5.49
+        },
+        {
+          "text": "Each process has its own rate, and each connection its own capacity.",
+          "heard": "Each process has its own rate and each connection its own",
+          "sent": "Each process has its own rate, and each connection its own capacity.",
+          "start": 5.701,
+          "end": 9.241
+        },
+        {
+          "text": "Collect takes one packet every other tick, so the connections fill, all the way back.",
+          "heard": "capacity. Collect takes one packet every other tick so the connections fill all the way back.",
+          "sent": "Collect takes one packet every other tick, so the connections fill, all the way back.",
+          "start": 9.675,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "id": "bottle",
+      "narration": "Give collect a connection of twelve, and everything before it finishes by tick six. But the run still takes sixteen ticks. Make collect faster instead, and the whole run is done by tick six.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Give collect a connection of twelve, and everything before it finishes by tick six.",
+          "heard": "Give collect a connection of 12 and everything before it finishes by tick 6, but",
+          "sent": "Give collect a connection of twelve, and everything before it finishes by tick six.",
+          "start": 0.4,
+          "end": 4.956
+        },
+        {
+          "text": "But the run still takes sixteen ticks.",
+          "heard": "the run still takes 16 ticks.",
+          "sent": "But the run still takes sixteen ticks.",
+          "start": 5.238,
+          "end": 8.408
+        },
+        {
+          "text": "Make collect faster instead, and the whole run is done by tick six.",
+          "heard": "Make collect faster instead and the whole run is done by tick 6.",
+          "sent": "Make collect faster instead, and the whole run is done by tick six.",
+          "start": 8.595,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "composite",
+      "narration": "A network can be used as one component. Here, a cleaning stage is used twice, and the network is flattened, before it runs. Nested inside another network, it gives the same numbers.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "A network can be used as one component.",
+          "heard": "network can be used as one component.",
+          "sent": "A network can be used as one component.",
+          "start": 0.4,
+          "end": 2.308
+        },
+        {
+          "text": "Here, a cleaning stage is used twice, and the network is flattened, before it runs.",
+          "heard": "Here, a cleaning stage is used twice, and the network is flattened before it runs.",
+          "sent": "Here, a cleaning stage is used twice, and the network is flattened, before it runs.",
+          "start": 2.738,
+          "end": 7.139
+        },
+        {
+          "text": "Nested inside another network, it gives the same numbers.",
+          "heard": "Nested inside another network, it gives the same numbers.",
+          "sent": "Nested inside another network, it gives the same numbers.",
+          "start": 7.437,
+          "end": 10.1
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "narration": "Packets can carry any {X_eTaL|@xtl} data. Here, the details of employees. Their layout is written once, as text, and a macro writes the code to pack, and unpack them. The sales staff are kept, and given their monthly pay.",
+      "seconds": 14.4,
+      "sentences": [
+        {
+          "text": "Packets can carry any X_eTaL data.",
+          "heard": "Packets can carry any XTL data.",
+          "sent": "Packets can carry any Ex-tee-ell data.",
+          "start": 0.4,
+          "end": 2.554
+        },
+        {
+          "text": "Here, the details of employees.",
+          "heard": "Here are the details of employees. Their",
+          "sent": "Here, the details of employees.",
+          "start": 3.047,
+          "end": 4.948
+        },
+        {
+          "text": "Their layout is written once, as text, and a macro writes the code to pack, and unpack them.",
+          "heard": "Their layout is written once as text and a macro writes the code to pack and unpack them.",
+          "sent": "Their layout is written once, as text, and a macro writes the code to pack, and unpack them.",
+          "start": 5.44,
+          "end": 10.464
+        },
+        {
+          "text": "The sales staff are kept, and given their monthly pay.",
+          "heard": "The sales staff are kept and given their monthly pay.",
+          "sent": "The sales staff are kept, and given their monthly pay.",
+          "start": 11.288,
+          "end": 13.7
+        }
+      ]
+    },
+    {
+      "id": "break-ms",
+      "narration": "Now, microservices, built on flow based programming.",
+      "seconds": 4.4,
+      "sentences": [
+        {
+          "text": "Now, microservices, built on flow based programming.",
+          "heard": "Now, microservices built on flow-based programming.",
+          "sent": "Now, microservices, built on flow based programming.",
+          "start": 0.4,
+          "end": 3.7
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "narration": "The question is whether an array language can describe a whole distributed system, as data. Data you can run, and analyze. Here, the policies are {X_eTaL|@xtl} functions over arrays. Where a transaction goes, and when a new version is rolled back.",
+      "seconds": 14.5,
+      "sentences": [
+        {
+          "text": "The question is whether an array language can describe a whole distributed system, as data.",
+          "heard": "question is whether an array language can describe a whole distributed system as data,",
+          "sent": "The question is whether an array language can describe a whole distributed system, as data.",
+          "start": 0.4,
+          "end": 4.739
+        },
+        {
+          "text": "Data you can run, and analyze.",
+          "heard": "data you can run and analyze.",
+          "sent": "Data you can run, and analyze.",
+          "start": 4.969,
+          "end": 6.783
+        },
+        {
+          "text": "Here, the policies are X_eTaL functions over arrays.",
+          "heard": "Here the policies are XTL functions over arrays, where a",
+          "sent": "Here, the policies are Ex-tee-ell functions over arrays.",
+          "start": 7.111,
+          "end": 10.368
+        },
+        {
+          "text": "Where a transaction goes, and when a new version is rolled back.",
+          "heard": "transaction goes, and when a new version is rolled back.",
+          "sent": "Where a transaction goes, and when a new version is rolled back.",
+          "start": 10.798,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "id": "topology",
+      "narration": "A topology, as data. An order system, as a matrix of who calls whom. What each outage takes down. The order to deploy in, in waves. And the slowest path of one order.",
+      "seconds": 17.7,
+      "sentences": [
+        {
+          "text": "A topology, as data.",
+          "heard": "topology as data, an",
+          "sent": "A topology, as data.",
+          "start": 0.4,
+          "end": 4.108
+        },
+        {
+          "text": "An order system, as a matrix of who calls whom.",
+          "heard": "order system as a matrix of who calls whom, what",
+          "sent": "An order system, as a matrix of who calls whom.",
+          "start": 4.712,
+          "end": 8.428
+        },
+        {
+          "text": "What each outage takes down.",
+          "heard": "each outage takes down,",
+          "sent": "What each outage takes down.",
+          "start": 8.651,
+          "end": 11.924
+        },
+        {
+          "text": "The order to deploy in, in waves.",
+          "heard": "the order to deploy in in waves, and the",
+          "sent": "The order to deploy in, in waves.",
+          "start": 12.164,
+          "end": 15.216
+        },
+        {
+          "text": "And the slowest path of one order.",
+          "heard": "slowest path of one order.",
+          "sent": "And the slowest path of one order.",
+          "start": 15.438,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "id": "balance",
+      "narration": "Load balancing. Five instances, and forty requests. Least cost, on stale measurements, sends all of them to one instance. The other methods spread them out, each in its own way.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Load balancing.",
+          "heard": "Load balancing.",
+          "sent": "Load balancing.",
+          "start": 0.4,
+          "end": 1.846
+        },
+        {
+          "text": "Five instances, and forty requests.",
+          "heard": "Five instances and 40 requests. Least",
+          "sent": "Five instances, and forty requests.",
+          "start": 2.16,
+          "end": 4.002
+        },
+        {
+          "text": "Least cost, on stale measurements, sends all of them to one instance.",
+          "heard": "cost on stale measurements sends all of them to one instance. The",
+          "sent": "Least cost, on stale measurements, sends all of them to one instance.",
+          "start": 4.84,
+          "end": 8.7
+        },
+        {
+          "text": "The other methods spread them out, each in its own way.",
+          "heard": "other methods spread them out, each in its own way.",
+          "sent": "The other methods spread them out, each in its own way.",
+          "start": 9.043,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "canary",
+      "narration": "The deployment simulator. A canary sends a fifth of the traffic to the new version. Raise its error rate past the limit, and it is rolled back. Every number here comes from an {X_eTaL|@xtl} program, shown below it.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "The deployment simulator.",
+          "heard": "deployment simulator. A",
+          "sent": "The deployment simulator.",
+          "start": 0.4,
+          "end": 1.536
+        },
+        {
+          "text": "A canary sends a fifth of the traffic to the new version.",
+          "heard": "canary sends a fifth of the traffic to the new version,",
+          "sent": "A canary sends a fifth of the traffic to the new version.",
+          "start": 2.476,
+          "end": 5.521
+        },
+        {
+          "text": "Raise its error rate past the limit, and it is rolled back.",
+          "heard": "raise its error rate past the limit, and it is rolled back.",
+          "sent": "Raise its error rate past the limit, and it is rolled back.",
+          "start": 5.83,
+          "end": 9.683
+        },
+        {
+          "text": "Every number here comes from an X_eTaL program, shown below it.",
+          "heard": "Every number here comes from an XTL program shown below it.",
+          "sent": "Every number here comes from an Ex-tee-ell program, shown below it.",
+          "start": 10.206,
+          "end": 13.3
+        }
+      ]
+    },
+    {
+      "id": "poc",
+      "narration": "A proof of concept. Three services in a row. A new version of the middle one is deployed, and a canary starts. This version stalls on five percent of its calls. Its error rate passes two percent, and it is withdrawn, in window four.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "A proof of concept.",
+          "heard": "proof of concept.",
+          "sent": "A proof of concept.",
+          "start": 0.4,
+          "end": 1.38
+        },
+        {
+          "text": "Three services in a row.",
+          "heard": "Three services in a row. A",
+          "sent": "Three services in a row.",
+          "start": 1.871,
+          "end": 3.029
+        },
+        {
+          "text": "A new version of the middle one is deployed, and a canary starts.",
+          "heard": "new version of the middle one is deployed and a canary starts. This",
+          "sent": "A new version of the middle one is deployed, and a canary starts.",
+          "start": 3.806,
+          "end": 7.057
+        },
+        {
+          "text": "This version stalls on five percent of its calls.",
+          "heard": "version stalls on 5% of its calls. Its error",
+          "sent": "This version stalls on five percent of its calls.",
+          "start": 7.394,
+          "end": 10.394
+        },
+        {
+          "text": "Its error rate passes two percent, and it is withdrawn, in window four.",
+          "heard": "rate passes 2% and it is withdrawn in window 4.",
+          "sent": "Its error rate passes two percent, and it is withdrawn, in window four.",
+          "start": 10.99,
+          "end": 15.2
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "narration": "The studio. A distributed application on one view. Hosts on a grid, the versions of each service placed on them, and the calls between them. Change anything, and {X_eTaL|@xtl} checks it at once. Run it, and the workload goes through, with the numbers on each instance.",
+      "seconds": 20,
+      "sentences": [
+        {
+          "text": "The studio.",
+          "heard": "The studio,",
+          "sent": "The studio.",
+          "start": 0.4,
+          "end": 2.986
+        },
+        {
+          "text": "A distributed application on one view.",
+          "heard": "a distributed application on one view,",
+          "sent": "A distributed application on one view.",
+          "start": 3.164,
+          "end": 5.332
+        },
+        {
+          "text": "Hosts on a grid, the versions of each service placed on them, and the calls between them.",
+          "heard": "hosts on a grid, the versions of each service placed on them, and the calls between them.",
+          "sent": "Hosts on a grid, the versions of each service placed on them, and the calls between them.",
+          "start": 5.53,
+          "end": 10.282
+        },
+        {
+          "text": "Change anything, and X_eTaL checks it at once.",
+          "heard": "Change anything and XTL checks it at once.",
+          "sent": "Change anything, and Ex-tee-ell checks it at once.",
+          "start": 10.709,
+          "end": 13.7
+        },
+        {
+          "text": "Run it, and the workload goes through, with the numbers on each instance.",
+          "heard": "Run it and the workload goes through with the numbers on each instance.",
+          "sent": "Run it, and the workload goes through, with the numbers on each instance.",
+          "start": 13.7,
+          "end": 16.9
+        }
+      ]
+    },
+    {
+      "id": "studio-xtl",
+      "narration": "And the description it checks, and runs, is {X_eTaL|@xtl}.",
+      "seconds": 8,
+      "sentences": [
+        {
+          "text": "And the description it checks, and runs, is X_eTaL.",
+          "heard": "the description it checks and runs is XTL.",
+          "sent": "And the description it checks, and runs, is Ex-tee-ell.",
+          "start": 0.4,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, in {X_eTaL|@xtl}, a network, or a whole distributed application, is data. It is checked as it is written, and simulated tick by tick, so every run is repeatable. And all of it runs in your browser.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "So, in X_eTaL, a network, or a whole distributed application, is data.",
+          "heard": "in XTL, a network or a whole distributed application is data.",
+          "sent": "So, in Ex-tee-ell, a network, or a whole distributed application, is data.",
+          "start": 0.4,
+          "end": 5.305
+        },
+        {
+          "text": "It is checked as it is written, and simulated tick by tick, so every run is repeatable.",
+          "heard": "It is checked as it is written, and simulated tick by tick, so every run is repeatable,",
+          "sent": "It is checked as it is written, and simulated tick by tick, so every run is repeatable.",
+          "start": 5.639,
+          "end": 10.783
+        },
+        {
+          "text": "And all of it runs in your browser.",
+          "heard": "and all of it runs in your browser.",
+          "sent": "And all of it runs in your browser.",
+          "start": 11.039,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, graphics.",
+      "seconds": 2.8,
+      "sentences": [
+        {
+          "text": "Next time, graphics.",
+          "heard": "Next time, graphics.",
+          "sent": "Next time, graphics.",
+          "start": 0.4,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "id": "next-gpu",
+      "narration": "Graphics on the {GPU|gee, pee, you}, and ray tracing, written in {X_eTaL|@xtl}, and running in your browser.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "Graphics on the GPU, and ray tracing, written in X_eTaL, and running in your browser.",
+          "heard": "Graphics on the GPU and ray tracing written in XTL and running in your browser.",
+          "sent": "Graphics on the gee, pee, you, and ray tracing, written in Ex-tee-ell, and running in your browser.",
+          "start": 0.4,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "id": "next-forma",
+      "narration": "And {3D|three dee} models, built with Forma.",
+      "seconds": 8,
+      "sentences": [
+        {
+          "text": "And 3D models, built with Forma.",
+          "heard": "and 3d models built with Forma.",
+          "sent": "And three dee models, built with Forma.",
+          "start": 0.4,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the explorer. Change a rate, or a capacity, and guess when collect finishes. Then, run it. The links are in the description.",
+      "seconds": 11.7,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the explorer.",
+          "heard": "Before the next episode, open the Explorer,",
+          "sent": "Before the next episode, open the explorer.",
+          "start": 0.4,
+          "end": 3.306
+        },
+        {
+          "text": "Change a rate, or a capacity, and guess when collect finishes.",
+          "heard": "change a rate or a capacity, and guess when collect finishes, then run it. The",
+          "sent": "Change a rate, or a capacity, and guess when collect finishes.",
+          "start": 3.466,
+          "end": 8.921
+        },
+        {
+          "text": "Then, run it.",
+          "heard": "",
+          "sent": "Then, run it.",
+          "start": 9.466,
+          "end": 9.18
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 9.18,
+          "end": 11
+        }
+      ]
+    }
+  ]
+}
