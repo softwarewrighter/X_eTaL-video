@@ -1,0 +1,808 @@
+{
+  "slug": "al-15-first-program",
+  "kind": "story",
+  "title": "Your First X_eTaL Program",
+  "summary": "Array languages: your first complete X_eTaL program, two dice, built step by step in the browser and run after every step: the faces as one array, a roll animated, every sum by an outer product, ten thousand rolls simulated and charted, a type error caught, checks that fail and then pass; then the file, its doc tests, its types and its lints.",
+  "order": 118,
+  "fps": 30,
+  "brand": "Array Languages: episode 19",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/first-light.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "poster": 200,
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Your First X_eTaL Program",
+      "lines": [
+        "Two dice,",
+        "step by step"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al-15-first-program/title-glass-dice.webp"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 5.7,
+      "heading": "Last time",
+      "narration": "Last time, graphics in {X_eTaL|@xtl}. Today, your first complete program, built step by step.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "graphics: the GPU, ray tracing, 3D models"
+          },
+          {
+            "text": "Today",
+            "sub": "your first complete program, step by step"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 11.2,
+      "heading": "Two dice",
+      "narration": "The program is about two dice. A roll, animated. Every sum, worked out exactly. Ten thousand rolls, simulated. And at the end, the program checks itself.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "A roll",
+            "sub": "animated"
+          },
+          {
+            "text": "Every sum",
+            "sub": "exact"
+          },
+          {
+            "text": "Ten thousand rolls",
+            "sub": "simulated, and charted"
+          },
+          {
+            "text": "Checks",
+            "sub": "the program tests itself"
+          }
+        ]
+      }
+    },
+    {
+      "id": "editor",
+      "seconds": 11.9,
+      "atLeast": 9,
+      "heading": "The editor",
+      "narration": "We write it in the browser, on the {X_eTaL|@xtl} libraries page. Press edit. Type on the left, in plain text. On the right, the same program is drawn decorated. Run runs it.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:text-is('Edit')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "fill": [
+              "textarea.editor",
+              ""
+            ]
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "seconds": 14.3,
+      "atLeast": 9,
+      "heading": "Step 1: the faces",
+      "narration": "First, the faces. A face is a three by three grid, with a one for each pip. Six faces make one array, six by three by three. Drawn as a grid, a stack of grids is shown as frames, one after another.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n"
+            ]
+          },
+          {
+            "keys": "_ := []S_HOW []G_RID faces"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "svg[role=img] >> nth=0"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "seconds": 17,
+      "atLeast": 17,
+      "heading": "Step 2: a roll",
+      "narration": "Now a roll. Roll gives twelve random faces for each die. Select those faces, join the two dice side by side, and draw them. The dice tumble, and land. The animation is just an array.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n"
+            ]
+          },
+          {
+            "keys": "_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "svg[role=img] >> nth=-1"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "seconds": 11,
+      "atLeast": 11,
+      "heading": "Step 3: every sum",
+      "narration": "Every sum of two dice. Table, with plus, pairs every number from one to six with every other. One line, and all thirty six sums.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\n"
+            ]
+          },
+          {
+            "keys": "sums := (r_ange 6) '+ t_able r_ange 6\nsums"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "seconds": 19,
+      "atLeast": 19,
+      "heading": "Step 4: a type error",
+      "narration": "Next, count the ways to make each total, from two to twelve. Written with map, it does not run. The type checker says ways holds boxes, where numbers were expected, and shows where that type came from.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\nsums := (r_ange 6) '+ t_able r_ange 6\nsums\n\n# How many ways to make each total, 2 to 12.\n\"p:\" u_se< \"Plot\"\ntotals := 1 + r_ange 11\n"
+            ]
+          },
+          {
+            "keys": "ways := '{ s -> '+ r_/ r_avel s = sums } m_ap totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "text=Box Int"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "seconds": 9.8,
+      "atLeast": 6,
+      "heading": "Step 5: fixed",
+      "narration": "Each, instead of map, keeps plain numbers. Now the bars. One way to make two, six ways to make seven. Seven is the most likely sum.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\nsums := (r_ange 6) '+ t_able r_ange 6\nsums\n\n# How many ways to make each total, 2 to 12.\n\"p:\" u_se< \"Plot\"\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways"
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "seconds": 19,
+      "atLeast": 19,
+      "heading": "Step 6: simulate",
+      "narration": "Now ten thousand rolls of two dice, added, and counted the same way.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\nsums := (r_ange 6) '+ t_able r_ange 6\nsums\n\n# How many ways to make each total, 2 to 12.\n\"p:\" u_se< \"Plot\"\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways\n\n# Ten thousand rolls, simulated.\nn := 10000\n"
+            ]
+          },
+          {
+            "keys": "rolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6\nseen := '{ s -> '+ r_/ s = rolls } e_ach totals\nseen"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre.out >> nth=-1"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "seconds": 20,
+      "atLeast": 20,
+      "heading": "Step 7: a chart",
+      "narration": "The exact counts and the simulated ones, on one chart, with the sums along the bottom. The two lines nearly agree.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\nsums := (r_ange 6) '+ t_able r_ange 6\nsums\n\n# How many ways to make each total, 2 to 12.\n\"p:\" u_se< \"Plot\"\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways\n\n# Ten thousand rolls, simulated.\nn := 10000\nrolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6\nseen := '{ s -> '+ r_/ s = rolls } e_ach totals\nseen\n\n# Exact against simulated, as a chart.\nexact := (f_loat n) * (f_loat ways) / 36.0\nu:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }\n"
+            ]
+          },
+          {
+            "keys": "_ := (\"Two dice\" \"sum\" \"rolls\" \"exact\" \"simulated\") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "svg:has-text('Two dice')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "seconds": 19,
+      "atLeast": 19,
+      "heading": "Step 8: checks",
+      "narration": "Now the program checks itself, with the check library. Thirty six outcomes. Six ways to make seven. The counts are symmetric. And seven is the most common. One check is wrong on purpose. The report says what was expected, and what came out.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\nsums := (r_ange 6) '+ t_able r_ange 6\nsums\n\n# How many ways to make each total, 2 to 12.\n\"p:\" u_se< \"Plot\"\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways\n\n# Ten thousand rolls, simulated.\nn := 10000\nrolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6\nseen := '{ s -> '+ r_/ s = rolls } e_ach totals\nseen\n\n# Exact against simulated, as a chart.\nexact := (f_loat n) * (f_loat ways) / 36.0\nu:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }\n_ := (\"Two dice\" \"sum\" \"rolls\" \"exact\" \"simulated\") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen\n\n# The program checks itself.\n\"ch:\" u_se< \"Check\"\nc1 := \"36 outcomes\" ch:t_est 36 ch:i_s '+ r_/ ways\nc3 := \"symmetric\" ch:t_est ways ch:i_s r_ev ways\nc4 := \"7 is the most common\" ch:t_est 7 ch:i_s f_irst (g_rade n_eg seen) s_elect totals\n"
+            ]
+          },
+          {
+            "keys": "c2 := \"six ways to make 7\" ch:t_est 5 ch:i_s 6 s_elect ways\nch:r_eport c1 ch:a_nd c2 ch:a_nd c3 ch:a_nd c4"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre:has-text('1 FAILED')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "seconds": 6,
+      "atLeast": 6,
+      "heading": "Step 9: all passed",
+      "narration": "Fix the check, and run again. Four checks, all passed.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice, step by step. The six faces of a die: 1 is a pip.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\n_ := []S_HOW []G_RID faces\n\n# A roll: twelve tumbles of each die, the last one the throw.\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Every sum of two dice: an outer product.\nsums := (r_ange 6) '+ t_able r_ange 6\nsums\n\n# How many ways to make each total, 2 to 12.\n\"p:\" u_se< \"Plot\"\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways\n\n# Ten thousand rolls, simulated.\nn := 10000\nrolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6\nseen := '{ s -> '+ r_/ s = rolls } e_ach totals\nseen\n\n# Exact against simulated, as a chart.\nexact := (f_loat n) * (f_loat ways) / 36.0\nu:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }\n_ := (\"Two dice\" \"sum\" \"rolls\" \"exact\" \"simulated\") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen\n\n# The program checks itself.\n\"ch:\" u_se< \"Check\"\nc1 := \"36 outcomes\" ch:t_est 36 ch:i_s '+ r_/ ways\nc3 := \"symmetric\" ch:t_est ways ch:i_s r_ev ways\nc4 := \"7 is the most common\" ch:t_est 7 ch:i_s f_irst (g_rade n_eg seen) s_elect totals\nc2 := \"six ways to make 7\" ch:t_est 6 ch:i_s 6 s_elect ways\nch:r_eport c1 ch:a_nd c2 ch:a_nd c3 ch:a_nd c4"
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre:has-text('all passed')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "file",
+      "seconds": 9.6,
+      "heading": "As a file",
+      "narration": "The finished program, saved as a file. Counting the ways is now a function, with a comment that says what it does, and an example of it, with the answer.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "## u:w_ays sums: how many of the sums make each total, 2 to 12."
+          },
+          {
+            "xtl": "## >> u:w_ays 2 7 7 12"
+          },
+          {
+            "xtl": "## 1 0 0 0 0 2 0 0 0 0 1"
+          },
+          {
+            "xtl": "u:w_ays := { sums -> '{ s -> '+ r_/ s = sums } e_ach 1 + r_ange 11 }"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doctest",
+      "seconds": 7.8,
+      "heading": "Doc tests",
+      "narration": "That example is a test. Doc, test, runs every example in the file, and compares the answers. One passed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal doc --test dice.xtl"
+          },
+          {
+            "code": "doc tests in dice.xtl: 1 example"
+          },
+          {
+            "code": "u:w_ays >> u:w_ays 2 7 7 12 ... ok"
+          },
+          {
+            "code": "doc test result: ok. 1 passed; 0 failed"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "seconds": 11.7,
+      "heading": "Types",
+      "narration": "Type lists the type of every definition. Ways takes whole numbers, and gives whole numbers. Exact is a list of decimals. None of these types was written. All were worked out.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type dice.xtl"
+          },
+          {
+            "code": "faces : Int"
+          },
+          {
+            "code": "u:w_ays : Int -> Int"
+          },
+          {
+            "code": "ways : Int"
+          },
+          {
+            "code": "exact : Float"
+          },
+          {
+            "code": "u:p_oints : Float -> Box Float"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lint",
+      "seconds": 12.4,
+      "heading": "Lints",
+      "narration": "Lint looks for code that could be simpler. In the draft, a lambda only passes its argument on to format. Lint says to quote format instead. The finished file has no findings.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal lint draft.xtl"
+          },
+          {
+            "code": "warning[redundant-lambda]: this lambda only passes its arguments to `f_ormat`: write `'f_ormat`"
+          },
+          {
+            "xtl": "'{ s -> f_ormat s } m_ap totals"
+          },
+          {
+            "xtl": "'f_ormat m_ap totals"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 12.6,
+      "heading": "In short",
+      "narration": "So, a first {X_eTaL|@xtl} program. Built a few lines at a time, and run after every step. Types caught a mistake before it ran. Checks, doc tests, and lints, keep it right.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "A few lines at a time",
+            "sub": "run after every step"
+          },
+          {
+            "text": "Types",
+            "sub": "a mistake caught before it ran"
+          },
+          {
+            "text": "Checks, doc tests, lints",
+            "sub": "the program tests itself"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 6.4,
+      "heading": "Next time",
+      "narration": "Next time, a second program. A small command line tool, with the arguments library.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "a second program: a command-line tool, with the Args library"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-begin",
+      "seconds": 6.7,
+      "heading": "It starts with one line",
+      "narration": "It starts with one line. The words given on the command line, as a list of boxed texts.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[]ARGS"
+          },
+          {
+            "code": "$ xetal run begin.xtl -3 notes.txt"
+          },
+          {
+            "code": "┌→─────────────────┐"
+          },
+          {
+            "code": "│ ┌→─┐ ┌→────────┐ │"
+          },
+          {
+            "code": "│ │-3│ │notes.txt│ │"
+          },
+          {
+            "code": "│ └──┘ └─────────┘ │"
+          },
+          {
+            "code": "└∊─────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-end",
+      "seconds": 9.8,
+      "heading": "And ends as a tool",
+      "narration": "And it ends as a real tool. The first lines of a file. It takes a count, prints its help, and stops with a clear message when no file is given.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run head.xtl -3 notes.txt"
+          },
+          {
+            "code": "one"
+          },
+          {
+            "code": "two"
+          },
+          {
+            "code": "three"
+          },
+          {
+            "code": "$ xetal run head.xtl --help"
+          },
+          {
+            "code": "usage: head.xtl [-N | -n N] FILE  (the first N lines of FILE, 10 by default)"
+          },
+          {
+            "code": "$ xetal run head.xtl -3"
+          },
+          {
+            "code": "error[panic]: usage: head.xtl [-N | -n N] FILE  (the first N lines of FILE, 10 by default)"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 10.5,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the libraries page, and change the program to three dice, and find which sums are now the most common. The links are in the description.",
+      "lines": [
+        "open the X_eTaL libraries page, press Edit",
+        "change the program to three dice",
+        "which sums are the most common now?"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-16
+
+- `lesson` al-15-first-program, Array Languages episode 19, Your First X_eTaL Program (4:40): the two-dice program typed into the libraries page editor in nine steps and run after each (faces, a roll, every sum, a type error fixed, a simulation, a chart, checks), then the file from the command line (doc tests, types, lints); next time, a head tool with the Args library (begin and end slides from the program, built and run). Narrated by velvetvoice, built scene by scene in order; the music first-light; the title image the glass dice. Title, description and chapters for the upload.
+
 ## 2026-12-15
 
 - `build` scripts/xtl-png.mjs and `just xtl-png FILE OUT`: an X_eTaL program as a colored picture (render --html, the colors of remotion/src/theme.ts, JuliaMono), since GitHub does not color Markdown; dice-xtl.png shown in dice-xtl-rendered.md.

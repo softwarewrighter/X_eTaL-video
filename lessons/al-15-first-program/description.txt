@@ -1,0 +1,45 @@
+Array Languages, episode 19. Last time, graphics in X_eTaL. Today, your first complete X_eTaL program, built step by step in the browser and run after every step: two dice. The faces drawn as grids, a roll animated, every sum worked out exactly with an outer product, a type error found and fixed, ten thousand simulated rolls, both counts on one chart, and checks that test the program. Then the same program as a file, from the command line: doc tests, types and lints. Next time: a second program, a small command line tool, with the Args library.
+
+Chapters:
+0:00 Your First X_eTaL Program
+0:08 Last time
+0:13 Two dice
+0:24 The editor
+0:36 Step 1: the faces
+0:51 Step 2: a roll
+1:08 Step 3: every sum
+1:19 Step 4: a type error
+1:38 Step 5: fixed
+1:47 Step 6: simulate
+2:06 Step 7: a chart
+2:26 Step 8: checks
+2:45 Step 9: all passed
+2:51 As a file
+3:01 Doc tests
+3:09 Types
+3:21 Lints
+3:33 In short
+3:46 Next time
+4:08 Before the next episode
+
+Try it: open the libraries page, pick Check, press Edit, and type along:
+https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading
+
+The program:
+The finished file, dice.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-15-first-program/dice.xtl
+The program after each step: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-15-first-program/stages
+dice.xtl, colored as X_eTaL draws it: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-15-first-program/dice-xtl-rendered.md
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-video: https://github.com/softwarewrighter/X_eTaL-video
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 18, Graphics in X_eTaL: https://youtu.be/7Btm-ihegBo
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #Programming #Tutorial #Dice
