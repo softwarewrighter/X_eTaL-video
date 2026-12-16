@@ -181,3 +181,7 @@ warnings *dirs:
 # After rustup update: move rust-toolchain.toml to the new stable (or VERSION) and run the warning check
 toolchain-bump *version:
     scripts/toolchain-bump.sh {{version}}
+
+# A lesson narrated by velvetvoice onto its review page scene by scene, in order, each complete (audio, whisper, picture or recording) before the next, then the whole video: just narrate-inorder al-14e-graphics
+narrate-inorder slug:
+    node scripts/velvet.mjs add "$1" && scripts/velvet-inorder.sh "$1"

@@ -1,0 +1,747 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, flow based programming, and microservices, in {X_eTaL|@xtl}. Today, graphics.",
+      "seconds": 7.5,
+      "sentences": [
+        {
+          "text": "Last time, flow based programming, and microservices, in X_eTaL.",
+          "heard": "Last time, Flow-based programming and microservices in XTL.",
+          "sent": "Last time, flow based programming, and microservices, in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 4.927
+        },
+        {
+          "text": "Today, graphics.",
+          "heard": "Today, Graphics.",
+          "sent": "Today, graphics.",
+          "start": 5.247,
+          "end": 6.8
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "narration": "First, drawing on the graphics card. Then, ray tracing. Then, {3D|three dee} models, built from arrays. Every page runs in your browser, and the links are in the description.",
+      "seconds": 11.3,
+      "sentences": [
+        {
+          "text": "First, drawing on the graphics card.",
+          "heard": "First, drawing on the graphics card,",
+          "sent": "First, drawing on the graphics card.",
+          "start": 0.4,
+          "end": 2.74
+        },
+        {
+          "text": "Then, ray tracing.",
+          "heard": "then ray tracing,",
+          "sent": "Then, ray tracing.",
+          "start": 2.74,
+          "end": 4.32
+        },
+        {
+          "text": "Then, 3D models, built from arrays.",
+          "heard": "then 3D models built from arrays.",
+          "sent": "Then, three dee models, built from arrays.",
+          "start": 4.464,
+          "end": 7.465
+        },
+        {
+          "text": "Every page runs in your browser, and the links are in the description.",
+          "heard": "Every page runs in your browser and the links are in the description.",
+          "sent": "Every page runs in your browser, and the links are in the description.",
+          "start": 7.599,
+          "end": 10.6
+        }
+      ]
+    },
+    {
+      "id": "gfx",
+      "narration": "This is a small renderer, written in Rust. An {X_eTaL|@xtl} program describes a scene as arrays, and it is drawn on Metal, Vulkan, {Direct3D|direct three dee} twelve, or {WebGPU|web, gee, pee, you}. Here, it runs in your browser.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "This is a small renderer, written in Rust.",
+          "heard": "is a small renderer written in Rust.",
+          "sent": "This is a small renderer, written in Rust.",
+          "start": 0.4,
+          "end": 2.403
+        },
+        {
+          "text": "An X_eTaL program describes a scene as arrays, and it is drawn on Metal, Vulkan, Direct3D twelve, or WebGPU.",
+          "heard": "An XTL program describes a scene as a raise and it is drawn on metal Vulcan. Direct3d12 or Web GPU here",
+          "sent": "An Ex-tee-ell program describes a scene as arrays, and it is drawn on Metal, Vulkan, direct three dee twelve, or web, gee, pee, you.",
+          "start": 2.981,
+          "end": 11.395
+        },
+        {
+          "text": "Here, it runs in your browser.",
+          "heard": "it runs in your browser.",
+          "sent": "Here, it runs in your browser.",
+          "start": 11.519,
+          "end": 12.6
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "narration": "Walk through a small level, with textures. Or, through a maze, where the walls stop you.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Walk through a small level, with textures.",
+          "heard": "through a small level with textures,",
+          "sent": "Walk through a small level, with textures.",
+          "start": 0.4,
+          "end": 2.285
+        },
+        {
+          "text": "Or, through a maze, where the walls stop you.",
+          "heard": "or through a maze where the walls stop you.",
+          "sent": "Or, through a maze, where the walls stop you.",
+          "start": 2.75,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "id": "inst",
+      "narration": "A field of moving cubes, all drawn at once. A hundred, then a thousand, then ten thousand, then a hundred thousand.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "A field of moving cubes, all drawn at once.",
+          "heard": "field of moving cubes all drawn",
+          "sent": "A field of moving cubes, all drawn at once.",
+          "start": 0.4,
+          "end": 2.4
+        },
+        {
+          "text": "A hundred, then a thousand, then ten thousand, then a hundred thousand.",
+          "heard": "at once, 100, then 1,000, then 10,000, then 100,000.",
+          "sent": "A hundred, then a thousand, then ten thousand, then a hundred thousand.",
+          "start": 2.4,
+          "end": 7.4
+        }
+      ]
+    },
+    {
+      "id": "rooms",
+      "narration": "Rooms, lit by up to a thousand moving lights. Then shadows. Then the finishing touches, a glow, and soft shading.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Rooms, lit by up to a thousand moving lights.",
+          "heard": "Rooms lit by up to a thousand moving lights,",
+          "sent": "Rooms, lit by up to a thousand moving lights.",
+          "start": 0.4,
+          "end": 3.177
+        },
+        {
+          "text": "Then shadows.",
+          "heard": "then shadows,",
+          "sent": "Then shadows.",
+          "start": 3.413,
+          "end": 4.161
+        },
+        {
+          "text": "Then the finishing touches, a glow, and soft shading.",
+          "heard": "then the finishing touches, a glow and soft shading.",
+          "sent": "Then the finishing touches, a glow, and soft shading.",
+          "start": 4.422,
+          "end": 7.9
+        }
+      ]
+    },
+    {
+      "id": "break-rt",
+      "narration": "Now, ray tracing.",
+      "seconds": 2.9,
+      "sentences": [
+        {
+          "text": "Now, ray tracing.",
+          "heard": "Now ray tracing.",
+          "sent": "Now, ray tracing.",
+          "start": 0.4,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "id": "rt",
+      "narration": "Ray tracing, in {X_eTaL|@xtl}. A ray for every pixel, lit by a point light, with hard shadows, and one mirror reflection. Here is the reference picture, and a small test, run in the page.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "Ray tracing, in X_eTaL.",
+          "heard": "Ray tracing in XTL. A ray",
+          "sent": "Ray tracing, in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 1.829
+        },
+        {
+          "text": "A ray for every pixel, lit by a point light, with hard shadows, and one mirror reflection.",
+          "heard": "for every pixel lit by a point light with hard shadows and one mirror reflection.",
+          "sent": "A ray for every pixel, lit by a point light, with hard shadows, and one mirror reflection.",
+          "start": 2.694,
+          "end": 7.484
+        },
+        {
+          "text": "Here is the reference picture, and a small test, run in the page.",
+          "heard": "Here is the reference picture and a small test run in the page.",
+          "sent": "Here is the reference picture, and a small test, run in the page.",
+          "start": 7.923,
+          "end": 11.9
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "narration": "Glass. Light bends as it passes through, by the laws of optics. A glass sphere, a bright panel above it, and soft shadows.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Glass.",
+          "heard": "Glass.",
+          "sent": "Glass.",
+          "start": 0.4,
+          "end": 0.949
+        },
+        {
+          "text": "Light bends as it passes through, by the laws of optics.",
+          "heard": "Light bends as it passes through by the laws of optics. A",
+          "sent": "Light bends as it passes through, by the laws of optics.",
+          "start": 1.533,
+          "end": 4.229
+        },
+        {
+          "text": "A glass sphere, a bright panel above it, and soft shadows.",
+          "heard": "glass sphere, a bright panel above it, and soft shadows.",
+          "sent": "A glass sphere, a bright panel above it, and soft shadows.",
+          "start": 4.857,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "gpu",
+      "narration": "The same array programs can run on graphics cards, old ones and new, as thousands of threads at once. Every answer is checked against {X_eTaL|@xtl} itself. Here, a fly through, ray traced on the {GPU|gee, pee, you}.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "The same array programs can run on graphics cards, old ones and new, as thousands of threads at once.",
+          "heard": "same array programs can run on graphics cards, old ones, and new, as thousands of threads at once.",
+          "sent": "The same array programs can run on graphics cards, old ones and new, as thousands of threads at once.",
+          "start": 0.4,
+          "end": 5.9
+        },
+        {
+          "text": "Every answer is checked against X_eTaL itself.",
+          "heard": "Every answer is checked against XTL itself. Here,",
+          "sent": "Every answer is checked against Ex-tee-ell itself.",
+          "start": 6.078,
+          "end": 8.909
+        },
+        {
+          "text": "Here, a fly through, ray traced on the GPU.",
+          "heard": "a fly-through, ray traced on the GPU.",
+          "sent": "Here, a fly through, ray traced on the gee, pee, you.",
+          "start": 9.554,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "break-3d",
+      "narration": "Now, {3D|three dee} models.",
+      "seconds": 3.4,
+      "sentences": [
+        {
+          "text": "Now, 3D models.",
+          "heard": "Now, 3D models.",
+          "sent": "Now, three dee models.",
+          "start": 0.4,
+          "end": 2.7
+        }
+      ]
+    },
+    {
+      "id": "forma",
+      "narration": "{Sculta|skull tah} is a small modeling engine, written in Rust. Here, {X_eTaL|@xtl} programs work out the shapes as arrays, and write the model for {Sculta|skull tah} to build. Each one has its program, a picture, a blueprint, and a view you can turn.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "Sculta is a small modeling engine, written in Rust.",
+          "heard": "SkullTA is a small modeling engine written in Rust.",
+          "sent": "skull tah is a small modeling engine, written in Rust.",
+          "start": 0.4,
+          "end": 4.111
+        },
+        {
+          "text": "Here, X_eTaL programs work out the shapes as arrays, and write the model for Sculta to build.",
+          "heard": "Here, XTL programs work out the shapes as arrays and write the model for SkullTA to build.",
+          "sent": "Here, Ex-tee-ell programs work out the shapes as arrays, and write the model for skull tah to build.",
+          "start": 4.341,
+          "end": 9.03
+        },
+        {
+          "text": "Each one has its program, a picture, a blueprint, and a view you can turn.",
+          "heard": "Each one has its program, picture, a blueprint, and a view you can turn.",
+          "sent": "Each one has its program, a picture, a blueprint, and a view you can turn.",
+          "start": 9.239,
+          "end": 14.5
+        }
+      ]
+    },
+    {
+      "id": "castles",
+      "narration": "Larger models too. Two castles, computed the same way. Each one can be turned, and zoomed, in {3D|three dee}.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "Larger models too.",
+          "heard": "models too,",
+          "sent": "Larger models too.",
+          "start": 0.4,
+          "end": 1.367
+        },
+        {
+          "text": "Two castles, computed the same way.",
+          "heard": "two castles computed the same way.",
+          "sent": "Two castles, computed the same way.",
+          "start": 1.879,
+          "end": 3.495
+        },
+        {
+          "text": "Each one can be turned, and zoomed, in 3D.",
+          "heard": "Each one can be turned and zoomed in 3D.",
+          "sent": "Each one can be turned, and zoomed, in three dee.",
+          "start": 4.211,
+          "end": 7.1
+        }
+      ]
+    },
+    {
+      "id": "anim",
+      "narration": "They can move. This goblin follows your pointer, and reaches where you click. {X_eTaL|@xtl} works out each pose, running in the page.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "They can move.",
+          "heard": "They can move.",
+          "sent": "They can move.",
+          "start": 0.4,
+          "end": 1.779
+        },
+        {
+          "text": "This goblin follows your pointer, and reaches where you click.",
+          "heard": "This goblin follows your pointer and reaches where you click. XTL works",
+          "sent": "This goblin follows your pointer, and reaches where you click.",
+          "start": 1.945,
+          "end": 5.119
+        },
+        {
+          "text": "X_eTaL works out each pose, running in the page.",
+          "heard": "out each pose, running in the page.",
+          "sent": "Ex-tee-ell works out each pose, running in the page.",
+          "start": 7.02,
+          "end": 9.9
+        }
+      ]
+    },
+    {
+      "id": "blender",
+      "narration": "Old machines, rebuilt in {3D|three dee}. These models are written through the Blender extension of {X_eTaL|@xtl}. The {IBM|eye, bee, em} twenty seven forty one terminal, the {console|console} printer, and more.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "Old machines, rebuilt in 3D.",
+          "heard": "machines rebuilt in 3D.",
+          "sent": "Old machines, rebuilt in three dee.",
+          "start": 0.4,
+          "end": 3.151
+        },
+        {
+          "text": "These models are written through the Blender extension of X_eTaL.",
+          "heard": "These models are written through the Blender extension of XTL.",
+          "sent": "These models are written through the Blender extension of Ex-tee-ell.",
+          "start": 3.317,
+          "end": 7.32
+        },
+        {
+          "text": "The IBM twenty seven forty one terminal, the console printer, and more.",
+          "heard": "The I, B, M2741 terminal, the console printer, and more.",
+          "sent": "The eye, bee, em twenty seven forty one terminal, the console printer, and more.",
+          "start": 7.32,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "narration": "A whole computer room. And a rack of servers.",
+      "seconds": 6.7,
+      "sentences": [
+        {
+          "text": "A whole computer room.",
+          "heard": "whole computer room and",
+          "sent": "A whole computer room.",
+          "start": 0.4,
+          "end": 4.243
+        },
+        {
+          "text": "And a rack of servers.",
+          "heard": "a rack of servers.",
+          "sent": "And a rack of servers.",
+          "start": 4.373,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "voxels",
+      "narration": "A world of voxels, from the extensions of {X_eTaL|@xtl}. An island of thirty two chunks. {X_eTaL|@xtl} builds it from noise, plants the trees, and finds the faces to draw. Rust draws them.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "A world of voxels, from the extensions of X_eTaL.",
+          "heard": "world of voxels from the extensions of XTL.",
+          "sent": "A world of voxels, from the extensions of Ex-tee-ell.",
+          "start": 0.4,
+          "end": 3.932
+        },
+        {
+          "text": "An island of thirty two chunks.",
+          "heard": "An island of 32 chunks.",
+          "sent": "An island of thirty two chunks.",
+          "start": 4.076,
+          "end": 5.517
+        },
+        {
+          "text": "X_eTaL builds it from noise, plants the trees, and finds the faces to draw.",
+          "heard": "XTL builds it from noise, plants the trees, and finds the faces to draw.",
+          "sent": "Ex-tee-ell builds it from noise, plants the trees, and finds the faces to draw.",
+          "start": 5.759,
+          "end": 9.708
+        },
+        {
+          "text": "Rust draws them.",
+          "heard": "Rust draws them.",
+          "sent": "Rust draws them.",
+          "start": 10.567,
+          "end": 11.2
+        }
+      ]
+    },
+    {
+      "id": "fly",
+      "narration": "Then, an endless world, made a column at a time, as you go. Walk on it, or fly over it.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "Then, an endless world, made a column at a time, as you go.",
+          "heard": "Then an endless world made a column at a time as you go.",
+          "sent": "Then, an endless world, made a column at a time, as you go.",
+          "start": 0.4,
+          "end": 3.476
+        },
+        {
+          "text": "Walk on it, or fly over it.",
+          "heard": "Walk on it or fly over it.",
+          "sent": "Walk on it, or fly over it.",
+          "start": 4.176,
+          "end": 5.5
+        }
+      ]
+    },
+    {
+      "id": "rubik",
+      "narration": "A Rubik cube, made of voxels. The cube itself is arrays. Its fifty four stickers, and each quarter turn, a permutation of them.",
+      "seconds": 10.3,
+      "sentences": [
+        {
+          "text": "A Rubik cube, made of voxels.",
+          "heard": "rubic cube made of voxels.",
+          "sent": "A Rubik cube, made of voxels.",
+          "start": 0.4,
+          "end": 2.989
+        },
+        {
+          "text": "The cube itself is arrays.",
+          "heard": "The cube itself is a raise.",
+          "sent": "The cube itself is arrays.",
+          "start": 3.12,
+          "end": 5.23
+        },
+        {
+          "text": "Its fifty four stickers, and each quarter turn, a permutation of them.",
+          "heard": "It's 54 stickers and each quarter turn a permutation of them.",
+          "sent": "Its fifty four stickers, and each quarter turn, a permutation of them.",
+          "start": 5.23,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "id": "solve",
+      "narration": "Scramble it, and solve it. The {Eigencube|eye ken cube} library holds the cube as rotation matrices, and finds the turns by search. Then, each turn is played on the cube.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Scramble it, and solve it.",
+          "heard": "Scramble it and solve it.",
+          "sent": "Scramble it, and solve it.",
+          "start": 0.4,
+          "end": 1.871
+        },
+        {
+          "text": "The Eigencube library holds the cube as rotation matrices, and finds the turns by search.",
+          "heard": "The iKenCube library holds the cube as rotation matrices and finds the turns by search.",
+          "sent": "The eye ken cube library holds the cube as rotation matrices, and finds the turns by search.",
+          "start": 2.11,
+          "end": 8.277
+        },
+        {
+          "text": "Then, each turn is played on the cube.",
+          "heard": "Then each turn is played on the cube.",
+          "sent": "Then, each turn is played on the cube.",
+          "start": 8.513,
+          "end": 10.4
+        }
+      ]
+    },
+    {
+      "id": "shaders",
+      "narration": "Still to come, shaders. A new repository, {X_eTaL|@xtl} shaders, has just started. It is to compile ordinary {X_eTaL|@xtl} array functions into shaders for the graphics card. The same function also runs in {X_eTaL|@xtl} itself, so it can be tested without a graphics card.",
+      "seconds": 18.4,
+      "sentences": [
+        {
+          "text": "Still to come, shaders.",
+          "heard": "Still to come shaders. A",
+          "sent": "Still to come, shaders.",
+          "start": 0.4,
+          "end": 2.405
+        },
+        {
+          "text": "A new repository, X_eTaL shaders, has just started.",
+          "heard": "new repository, XTL Shaders, has just started.",
+          "sent": "A new repository, Ex-tee-ell shaders, has just started.",
+          "start": 2.645,
+          "end": 6.845
+        },
+        {
+          "text": "It is to compile ordinary X_eTaL array functions into shaders for the graphics card.",
+          "heard": "It is to compile ordinary XTL array functions into shaders for the graphics card.",
+          "sent": "It is to compile ordinary Ex-tee-ell array functions into shaders for the graphics card.",
+          "start": 7.196,
+          "end": 13.218
+        },
+        {
+          "text": "The same function also runs in X_eTaL itself, so it can be tested without a graphics card.",
+          "heard": "The same function also runs in XTL itself, so it can be tested without a graphics card.",
+          "sent": "The same function also runs in Ex-tee-ell itself, so it can be tested without a graphics card.",
+          "start": 13.366,
+          "end": 17.7
+        }
+      ]
+    },
+    {
+      "id": "shader-light",
+      "narration": "For example, the light on a surface. A color, times the sum of the normal times the light direction, never below zero. No vector types to declare.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "For example, the light on a surface.",
+          "heard": "example, the light on a surface. A",
+          "sent": "For example, the light on a surface.",
+          "start": 0.4,
+          "end": 2.036
+        },
+        {
+          "text": "A color, times the sum of the normal times the light direction, never below zero.",
+          "heard": "color times the sum of the normal times the light direction, never below zero. No",
+          "sent": "A color, times the sum of the normal times the light direction, never below zero.",
+          "start": 2.543,
+          "end": 6.428
+        },
+        {
+          "text": "No vector types to declare.",
+          "heard": "No vector types to declare.",
+          "sent": "No vector types to declare.",
+          "start": 7.121,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, in {X_eTaL|@xtl}, a picture is arrays. Drawn on the graphics card, ray traced pixel by pixel, or built as a solid model. And most of it runs in your browser.",
+      "seconds": 12.4,
+      "sentences": [
+        {
+          "text": "So, in X_eTaL, a picture is arrays.",
+          "heard": "in XTL, a picture",
+          "sent": "So, in Ex-tee-ell, a picture is arrays.",
+          "start": 0.4,
+          "end": 1.64
+        },
+        {
+          "text": "Drawn on the graphics card, ray traced pixel by pixel, or built as a solid model.",
+          "heard": "is a raise, drawn on the graphics card, ray traced pixel by pixel, or built as a solid model.",
+          "sent": "Drawn on the graphics card, ray traced pixel by pixel, or built as a solid model.",
+          "start": 2.076,
+          "end": 9.914
+        },
+        {
+          "text": "And most of it runs in your browser.",
+          "heard": "And most of it runs in your browser.",
+          "sent": "And most of it runs in your browser.",
+          "start": 10.199,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, your first complete {X_eTaL|@xtl} program, built step by step. Two dice.",
+      "seconds": 5.4,
+      "sentences": [
+        {
+          "text": "Next time, your first complete X_eTaL program, built step by step.",
+          "heard": "Next time your first complete XTL program built step-by-step to",
+          "sent": "Next time, your first complete Ex-tee-ell program, built step by step.",
+          "start": 0.4,
+          "end": 3.801
+        },
+        {
+          "text": "Two dice.",
+          "heard": "to dice.",
+          "sent": "Two dice.",
+          "start": 4.156,
+          "end": 4.7
+        }
+      ]
+    },
+    {
+      "id": "dice-1",
+      "narration": "First, the six faces of a die, each a grid of ones and zeros. Then a roll, drawn as frames, so the dice tumble.",
+      "seconds": 15,
+      "sentences": [
+        {
+          "text": "First, the six faces of a die, each a grid of ones and zeros.",
+          "heard": "First, the six faces of a die, each a grid of ones and zeros,",
+          "sent": "First, the six faces of a die, each a grid of ones and zeros.",
+          "start": 0.4,
+          "end": 5.044
+        },
+        {
+          "text": "Then a roll, drawn as frames, so the dice tumble.",
+          "heard": "then a roll drawn as frames so the dice tumbles.",
+          "sent": "Then a roll, drawn as frames, so the dice tumble.",
+          "start": 5.308,
+          "end": 8.1
+        }
+      ]
+    },
+    {
+      "id": "dice-2",
+      "narration": "Then every sum of two dice, exact, from one outer product. Seven can be made six ways. Two, and twelve, only one way.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "Then every sum of two dice, exact, from one outer product.",
+          "heard": "Then every sum of two dice exact from one outer product.",
+          "sent": "Then every sum of two dice, exact, from one outer product.",
+          "start": 0.4,
+          "end": 4.023
+        },
+        {
+          "text": "Seven can be made six ways.",
+          "heard": "Seven can be made six ways,",
+          "sent": "Seven can be made six ways.",
+          "start": 4.16,
+          "end": 6.24
+        },
+        {
+          "text": "Two, and twelve, only one way.",
+          "heard": "two and twelve only one way.",
+          "sent": "Two, and twelve, only one way.",
+          "start": 6.43,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "id": "dice-3",
+      "narration": "Then ten thousand rolls, simulated, and charted against the exact counts. They agree closely.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "Then ten thousand rolls, simulated, and charted against the exact counts.",
+          "heard": "Then 10,000 rolls simulated and charted against the exact counts.",
+          "sent": "Then ten thousand rolls, simulated, and charted against the exact counts.",
+          "start": 0.4,
+          "end": 4.875
+        },
+        {
+          "text": "They agree closely.",
+          "heard": "They agree closely.",
+          "sent": "They agree closely.",
+          "start": 5.359,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "id": "dice-4",
+      "narration": "Last, the program checks itself. Four checks, all passed.",
+      "seconds": 11,
+      "sentences": [
+        {
+          "text": "Last, the program checks itself.",
+          "heard": "Last, the program checks itself.",
+          "sent": "Last, the program checks itself.",
+          "start": 0.4,
+          "end": 3.24
+        },
+        {
+          "text": "Four checks, all passed.",
+          "heard": "Four checks, all passed.",
+          "sent": "Four checks, all passed.",
+          "start": 3.24,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the graphics page. Try the rooms, and press the keys one to four. The links are in the description.",
+      "seconds": 9.6,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the graphics page.",
+          "heard": "Before the next episode, open the graphics page,",
+          "sent": "Before the next episode, open the graphics page.",
+          "start": 0.4,
+          "end": 3.246
+        },
+        {
+          "text": "Try the rooms, and press the keys one to four.",
+          "heard": "try the rooms and press the keys 1 to 4. The links",
+          "sent": "Try the rooms, and press the keys one to four.",
+          "start": 4.178,
+          "end": 6.486
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "are in the description.",
+          "sent": "The links are in the description.",
+          "start": 7.563,
+          "end": 8.9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+Array Languages, episode 18. Last time, flow-based programming and microservices in X_eTaL. Today, graphics. First, a small renderer written in Rust draws an X_eTaL scene on Metal, Vulkan, Direct3D 12 or WebGPU: a cube, a textured level and a maze, a hundred thousand instanced cubes, rooms of moving lights and shadows. Then ray tracing, with the RayTrace and Glass libraries, and on the GPU with X_eTaL-gpu. Then 3D models computed as arrays for Sculta: a spiral staircase, two castles, an animated goblin; old machines rebuilt in Blender; a world of voxels, and a Rubik cube scrambled and solved by the Eigencube library. Still to come: X_eTaL-shaders, a new repository, just started, to compile ordinary X_eTaL array functions to shaders. Every page shown runs in your browser. Next time: your first complete X_eTaL program, built step by step: two dice.
+
+Chapters:
+0:00 Graphics in X_eTaL
+0:08 Last time
+0:16 Today
+0:27 Drawing on the GPU
+0:43 Walk through a level
+0:55 A hundred thousand cubes
+1:05 Lights and shadows
+1:20 The RayTrace library
+1:34 Glass
+1:46 On the GPU
+2:07 Sculta
+2:25 Castles
+2:38 Animation
+2:50 Old machines, in Blender
+3:06 More models
+3:13 A world of voxels
+3:25 An endless world
+3:35 A Rubik cube of voxels
+3:45 Scrambled, and solved
+3:57 Still to come: shaders
+4:16 A shader, as array code
+4:25 In short
+4:37 Next time
+4:43 Step one: a roll
+4:58 Step two: every sum
+5:10 Step three: simulate
+5:28 Step four: checks
+
+The pages shown:
+Graphics: https://softwarewrighter.github.io/X_eTaL-graphics/
+Walk through a level: https://softwarewrighter.github.io/X_eTaL-graphics/#walk
+Instancing: https://softwarewrighter.github.io/X_eTaL-graphics/#instancing
+Rooms: https://softwarewrighter.github.io/X_eTaL-graphics/#rooms
+RayTrace: https://softwarewrighter.github.io/X_eTaL-libraries/#RayTrace/sphere
+Glass: https://softwarewrighter.github.io/X_eTaL-libraries/#Glass/example
+X_eTaL-gpu: https://softwarewrighter.github.io/X_eTaL-gpu/
+Sculta, from X_eTaL: https://softwarewrighter.github.io/try-sculta/xetal.html
+Animation: https://softwarewrighter.github.io/try-sculta/anim.html
+Old machines in 3D: https://softwarewrighter.github.io/console-3D/live/
+Voxels and the Rubik cube: https://softwarewrighter.github.io/X_eTaL-extensions/
+The libraries, with an editor: https://softwarewrighter.github.io/X_eTaL-libraries/
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-graphics: https://github.com/softwarewrighter/X_eTaL-graphics
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-gpu: https://github.com/softwarewrighter/X_eTaL-gpu
+try-sculta: https://github.com/softwarewrighter/try-sculta
+console-3D: https://github.com/softwarewrighter/console-3D
+s1130-3D: https://github.com/softwarewrighter/s1130-3D
+lucy-3D: https://github.com/softwarewrighter/lucy-3D
+X_eTaL-extensions: https://github.com/softwarewrighter/X_eTaL-extensions
+X_eTaL-shaders: https://github.com/softwarewrighter/X_eTaL-shaders
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 17, Flow-Based Programming and Microservices in X_eTaL: https://youtu.be/-TVyYnnAfXQ
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #ComputerGraphics #RayTracing #WebGPU

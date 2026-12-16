@@ -7,7 +7,7 @@
 // capture.url). Scenes with a capture that follow one another on the
 // same page are one recording (a "run"); a lesson may have several.
 // Each scene's actions (click, at a point inside with "at", hover (a drawn pointer with "cursor"), fill, keys, select, scroll,
-// type, press, drag, wait)
+// type, press, replay (a video from its start, filling the frame, looping), wheel (over an element, to zoom), hold (a key held for some seconds, turning by a drag meanwhile), drag, wait)
 // run when the scene starts, and a recording lasts as long as its
 // scenes do, so it lines up with the schedule X_eTaL computes.
 //
@@ -123,10 +123,34 @@ async function act(page, action) {
   else if (action.hover) await page.locator(action.hover).first().hover();
   else if (action.keys !== undefined) await page.keyboard.type(action.keys, { delay: 110 });
   else if (action.press) await page.keyboard.press(action.press);
+  else if (action.replay) {
+    // a video on the page from its start (it may have played while the page loaded), filling the frame, looping, without its controls
+    await page.locator(action.replay).first().evaluate((v) => {
+      Object.assign(v.style, { position: "fixed", inset: "0", width: "100vw", height: "100vh", objectFit: "contain", background: "#000" });
+      v.controls = false; v.loop = true; v.muted = true; v.currentTime = 0; return v.play();
+    });
+  }
+  else if (action.wheel) {
+    // the scroll wheel over an element (zooms a 3D view): dy in all, over secs
+    const [sel, dy, secs] = action.wheel;
+    const b = await page.locator(sel).first().boundingBox();
+    await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
+    const n = Math.max(1, Math.round(secs * 20));
+    for (let i = 0; i < n; i++) { await page.mouse.wheel(0, dy / n); await sleep((secs * 1000) / n); }
+  }
+  else if (action.hold) {
+    // a key held down for secs (walking in a 3D page), the view turned by a drag of dx, dy meanwhile if given
+    const [key, secs, dx = 0, dy = 0] = action.hold;
+    await page.keyboard.down(key);
+    if (dx || dy) await act(page, { drag: [dx, dy, secs] }); else await sleep(secs * 1000);
+    await page.keyboard.up(key);
+  }
   else if (action.drag) {
+    // from the middle of the page, or of the element action.on names (a 3D view in a page)
     const [dx, dy, secs] = action.drag;
     const { width, height } = page.viewportSize();
-    const [x, y] = [width / 2, height / 2];
+    let [x, y] = [width / 2, height / 2];
+    if (action.on) { const b = await page.locator(action.on).first().boundingBox(); [x, y] = [b.x + b.width / 2, b.y + b.height / 2]; }
     await page.mouse.move(x, y);
     await page.mouse.down();
     const n = Math.max(1, Math.round(secs * 30));
@@ -194,7 +218,8 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     const began = Date.now();              // the recording starts with the context
     const page = await context.newPage();
     await page.goto(pageOf(run.scenes[0]));
-    await page.waitForLoadState("networkidle");
+    // a page that streams (a video opened by itself) never goes quiet: loaded is enough after 3 s
+    await page.waitForLoadState("networkidle", { timeout: 3000 }).catch(() => {});
     await sleep(1500);                     // the page has run
     if (lesson.demo?.start) { await page.locator(lesson.demo.start).first().click(); await sleep(1500); }
     // capture.setup: what is done to the page before the recording starts.

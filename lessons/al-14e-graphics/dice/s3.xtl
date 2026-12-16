@@ -1,0 +1,8 @@
+
+# Step 3: ten thousand rolls, simulated, against the exact counts.
+n := 10000
+rolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6
+seen := '{ s -> '+ r_/ s = rolls } e_ach totals
+exact := (f_loat n) * (f_loat ways) / 36.0
+u:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }
+_ := ("Two dice" "sum" "rolls" "exact" "simulated") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen
