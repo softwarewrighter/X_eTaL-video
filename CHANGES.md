@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-16
 
+- `chore` saga: al-15-first-program done, al-16-args-tool (episode 20, head with Args) begun.
 - `docs` the README picture of the site, with episode 19.
 - `chore` saga: al-15-first-program in progress (recorded before publishing the site).
 - `lesson` al-15-first-program linked: uploaded as https://youtu.be/jBNMhoGnNcQ (2026-12-16), embedded on the site.

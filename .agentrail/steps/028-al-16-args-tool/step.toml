@@ -1,0 +1,8 @@
+number = 28
+slug = "al-16-args-tool"
+status = "in-progress"
+description = "Episode 20 (plan row 16): a second program, a small command-line tool, head(1..."
+role = "legacy"
+context_files = []
+created_at = "2026-12-16T13:57:09"
+commits = []
