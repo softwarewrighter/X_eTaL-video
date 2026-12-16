@@ -9,6 +9,13 @@ run, by the pinned X_eTaL:
 
 The whole program after each step is in [stages/](stages/).
 
+In color, as the video and the live pages draw it (made by `just xtl-png
+lessons/al-15-first-program/dice.xtl lessons/al-15-first-program/dice-xtl.png`):
+
+![dice.xtl, decorated and colored](dice-xtl.png)
+
+The same, as text to copy:
+
 ```text
 ⍝!/usr/bin/env xetal
 ⍝│ Two dice: a roll, animated; every sum, exact; ten thousand rolls,

@@ -185,3 +185,7 @@ toolchain-bump *version:
 # A lesson narrated by velvetvoice onto its review page scene by scene, in order, each complete (audio, whisper, picture or recording) before the next, then the whole video: just narrate-inorder al-14e-graphics
 narrate-inorder slug:
     node scripts/velvet.mjs add "$1" && scripts/velvet-inorder.sh "$1"
+
+# An X_eTaL program as a colored picture, as the video draws it (for Markdown, which GitHub will not color): just xtl-png lessons/al-15-first-program/dice.xtl lessons/al-15-first-program/dice-xtl.png
+xtl-png file out:
+    node scripts/xtl-png.mjs "$1" "$2"

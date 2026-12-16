@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-15
 
+- `build` scripts/xtl-png.mjs and `just xtl-png FILE OUT`: an X_eTaL program as a colored picture (render --html, the colors of remotion/src/theme.ts, JuliaMono), since GitHub does not color Markdown; dice-xtl.png shown in dice-xtl-rendered.md.
 - `lesson` al-15-first-program/dice-xtl-rendered.md: the finished program as X_eTaL draws it (xetal render), for the blog to link; Unicode in a code block, outside the ASCII-only docs.
 - `lesson` al-15-first-program/stages/: the whole two-dice program after each of its nine steps, each run at the pinned X_eTaL (04 stops at its type error and 08 reports its failing check, as in the video), linked from the outline for the blog.
 - `fix` docs/music.json: first-light recorded as used by al-15-first-program (the gate failed on it after 8137c4e, which was committed with the gate failing).
