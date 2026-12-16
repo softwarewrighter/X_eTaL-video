@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-15
 
+- `lesson` al-15-first-program/stages/: the whole two-dice program after each of its nine steps, each run at the pinned X_eTaL (04 stops at its type error and 08 reports its failing check, as in the video), linked from the outline for the blog.
 - `fix` docs/music.json: first-light recorded as used by al-15-first-program (the gate failed on it after 8137c4e, which was committed with the gate failing).
 - `lesson` al-15-first-program (work in progress): the two-dice program of episode 19, one file (dice.xtl), the steps as typed in the editor (steps/), the draft lint reads (draft.xtl) and the outline for the blog (outline.md).
 - `fix` scripts/velvet.mjs: swap --partial before any audio is made (a title scene first) no longer fails.

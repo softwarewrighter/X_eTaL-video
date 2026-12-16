@@ -73,6 +73,9 @@ The steps are in `steps/` (each file: what is already there, then
 
 - The finished program, one file:
   https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-15-first-program/dice.xtl
+- The whole program after each step, ready to paste and run (04 stops
+  with its type error, 08 reports its failing check, on purpose):
+  https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-15-first-program/stages
 - The steps as typed: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-15-first-program/steps
 - The draft the lint finding comes from:
   https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-15-first-program/draft.xtl
