@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-15
 
+- `docs` the README picture of the site, with episode 18.
 - `lesson` al-14e-graphics, Array Languages episode 18, Graphics in X_eTaL (6:09): X_eTaL-graphics (the cube, a level and a maze walked through, a hundred thousand instanced cubes, rooms of lights and shadows), ray tracing (RayTrace, Glass, X_eTaL-gpu), 3D models for Sculta (the staircase, two castles turned and zoomed, the goblin), the Blender machines, the voxel world and Rubik cube of X_eTaL-extensions, X_eTaL-shaders as just started; next time, the two-dice program typed and run step by step in the libraries page editor (dice/). Narrated by velvetvoice, built scene by scene in order; the music aurora; the title image the ray-traced cube and pyramid. Uploaded as https://youtu.be/7Btm-ihegBo and linked.
 - `build` scripts/capture.mjs: hold (a key held while dragging), wheel (zoom a 3D view), drag on an element, replay (a video from its start, filling the frame, looping); a page that streams is recorded after 3 s without waiting for the network to go quiet. The lesson schema takes them.
 - `build` scripts/velvet-inorder.sh and `just narrate-inorder SLUG`: each scene complete on the review page (audio, whisper, picture) in order, page recordings run by run, then the full render.
