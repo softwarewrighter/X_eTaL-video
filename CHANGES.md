@@ -13,6 +13,8 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-15
 
+- `lesson` al-15-first-program (work in progress): the two-dice program of episode 19, one file (dice.xtl), the steps as typed in the editor (steps/), the draft lint reads (draft.xtl) and the outline for the blog (outline.md).
+- `fix` scripts/velvet.mjs: swap --partial before any audio is made (a title scene first) no longer fails.
 - `chore` saga: al-14e-script done, al-15-first-program next.
 - `docs` the README picture of the site, with episode 18.
 - `lesson` al-14e-graphics, Array Languages episode 18, Graphics in X_eTaL (6:09): X_eTaL-graphics (the cube, a level and a maze walked through, a hundred thousand instanced cubes, rooms of lights and shadows), ray tracing (RayTrace, Glass, X_eTaL-gpu), 3D models for Sculta (the staircase, two castles turned and zoomed, the goblin), the Blender machines, the voxel world and Rubik cube of X_eTaL-extensions, X_eTaL-shaders as just started; next time, the two-dice program typed and run step by step in the libraries page editor (dice/). Narrated by velvetvoice, built scene by scene in order; the music aurora; the title image the ray-traced cube and pyramid. Uploaded as https://youtu.be/7Btm-ihegBo and linked.

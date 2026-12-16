@@ -83,7 +83,7 @@ if (cmd === "use") {
   console.log(`velvet: ${record.scenes.length} of ${scenes.length} scenes made`);
 }
 if (cmd === "swap") {
-  const v = J(`${dir}/voice.json`), old = existsSync(`lessons/${slug}/voice.json`) ? J(`lessons/${slug}/voice.json`) : { scenes: [] };
+  const v = existsSync(`${dir}/voice.json`) ? J(`${dir}/voice.json`) : { scenes: [] }, old = existsSync(`lessons/${slug}/voice.json`) ? J(`lessons/${slug}/voice.json`) : { scenes: [] };
   if (!process.argv.includes("--partial") && scenes.some((s) => v.scenes.find((r) => r.id === s.id)?.key !== keyOf(s))) { console.error("velvet: not every scene is made (velvet.mjs use)"); process.exit(1); }
   mkdirSync(vox, { recursive: true });
   if (!/velvet/.test(old.voice || "") && old.scenes.length) { writeFileSync(`${vox}/voice.json`, JSON.stringify(old, null, 2) + "\n"); for (const s of scenes) if (existsSync(`work/${slug}/voice/${s.id}.wav`)) copyFileSync(`work/${slug}/voice/${s.id}.wav`, `${vox}/${s.id}.wav`); }

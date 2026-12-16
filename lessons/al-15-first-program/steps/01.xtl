@@ -1,0 +1,4 @@
+# Two dice, step by step. The six faces of a die: 1 is a pip.
+faces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1
+#---
+_ := []S_HOW []G_RID faces

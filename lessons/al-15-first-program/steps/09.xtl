@@ -1,0 +1,9 @@
+
+
+# The program checks itself.
+"ch:" u_se< "Check"
+c1 := "36 outcomes" ch:t_est 36 ch:i_s '+ r_/ ways
+c3 := "symmetric" ch:t_est ways ch:i_s r_ev ways
+c4 := "7 is the most common" ch:t_est 7 ch:i_s f_irst (g_rade n_eg seen) s_elect totals
+c2 := "six ways to make 7" ch:t_est 6 ch:i_s 6 s_elect ways
+ch:r_eport c1 ch:a_nd c2 ch:a_nd c3 ch:a_nd c4

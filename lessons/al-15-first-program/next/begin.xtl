@@ -1,0 +1,3 @@
+#!/usr/bin/env xetal
+## A command-line program, step one: the words it was given.
+[]ARGS
