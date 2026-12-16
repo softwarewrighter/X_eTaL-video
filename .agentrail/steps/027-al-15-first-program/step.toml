@@ -1,6 +1,6 @@
 number = 27
 slug = "al-15-first-program"
-status = "pending"
+status = "in-progress"
 description = "Episode 19 (plan row 15): your first complete X_eTaL program, a step-by-step ..."
 role = "legacy"
 context_files = []
