@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-17
 
+- `docs` docs/xetal-asks.md: the needless-apply lint (X_eTaL 2c48b28b, V5) and the reduce along the last axis (the rank form, no change needed, V3) marked landed.
 - `chore` saga: al-16-args-tool done, al-17-tuples (episode 21, tuples and .xtln) begun.
 - `docs` the README picture of the site, with episode 20.
 - `lesson` al-16-args-tool linked: uploaded as https://youtu.be/wdnYm4t_FjM (2026-12-17), embedded on the site.
