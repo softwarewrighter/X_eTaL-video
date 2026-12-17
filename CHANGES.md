@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-17
 
+- `lesson` al-16-args-tool/notes.txt: each line names its ordinal (first line to twelfth line), and the file ends without a final newline, so no output on screen ends with an empty line (the author).
 - `lesson` al-16-args-tool stages reordered and extended (the author): help first as a one-line string, mistakes, standard input (pipes and redirection), then help on several lines as a raw string r#"..."# holding quotes of its own, and a one-line version; head.xtl is 41 lines; the outline follows.
 - `feat` scripts/props.mjs and remotion/src/Panel.tsx: a multi-line X_eTaL source (a raw string) is rendered whole and drawn as one panel entry of several rows.
 - `vendor` X_eTaL pinned at 530594b8 (from dec771ee): standard input from a pipe read again (dfa83942, the ask filed for head), the underline on a later letter an error (d9d711ce), and 115 more commits. The gate, the three library baselines and all 35 lessons pass unchanged; dice.xtl and head.xtl run, doc-test and lint clean.

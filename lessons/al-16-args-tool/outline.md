@@ -18,10 +18,10 @@ no Rust extensions. Every output in the video is what the pinned
 4. Step 1, the words: `[]ARGS` is the command line words, a list of
    boxed texts (`-3`, `notes.txt`).
 5. Step 2, open the file: `[]N_GET` gives the whole file the first
-   word names; `| tail -3` shows the output ends at twelve.
+   word names; `| tail -3` shows the output ends at the twelfth line.
 6. Step 3, the first ten lines: `u:h_ead` finds the newlines
    (`w_here`) and takes the text up to the tenth. Run: the output now
-   ends at ten.
+   ends at the tenth line.
 7. A count breaks it: `-3 notes.txt` takes `-3` as the file name
    (`error[io]`); a library does the reading of the words.
 8. Step 4, a library: `"ar:" u_se< "Args"`. Without XETAL_PATH the
