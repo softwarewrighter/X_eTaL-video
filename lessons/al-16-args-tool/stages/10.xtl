@@ -1,0 +1,41 @@
+#!/usr/bin/env xetal
+## head.xtl: the first lines of a file, or of standard input.
+"ar:" u_se< "Args"
+
+## Printed for -h or --help.
+usage := r#"usage: head.xtl [-N | -n N] [FILE]  (the first N lines, 10 by default)
+  -h, --help  this help      -v, --version  the version
+With no FILE, standard input: "seq 100 | head.xtl -3"."#
+
+## Printed for -v or --version.
+version := "head.xtl 1.0 (2026-12-17)"
+
+## u:h_ead (n, t): the first n lines of the text t.
+## >> 2 u:h_ead "a\nb\nc\n"
+## a
+## b
+u:h_ead := { n t ->
+  e := w_here t = f_irst "\n"
+  n >= t_ally e ? t
+  ((n s_elect e) - 1) t_ake t
+}
+
+## u:t_ext f: the text of the file named in f, or of standard input.
+u:t_ext := { f ->
+  0 = t_ally f ? []N_GET "/dev/stdin"
+  []N_GET d_isclose f_irst f
+}
+
+## u:m_ain w: the usage or the version when asked for, else the head of
+## the file the words w name, or of standard input.
+u:m_ain := { w ->
+  ar:h_elp? w ? usage
+  0 < ("-v" ar:f_lag? w) + "--version" ar:f_lag? w ? version
+  d := f_ormat 10 ar:c_ount w
+  n := f_loor f_irst n_umbers ("-n", d) ar:o_r w
+  f := (e_nclose "-n") ar:r_est w
+  1 < t_ally f ? []P_ANIC "head.xtl: one file at most (see --help)"
+  n u:h_ead u:t_ext f
+}
+
+u:m_ain []ARGS

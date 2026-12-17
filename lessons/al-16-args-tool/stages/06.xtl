@@ -1,7 +1,7 @@
 "ar:" u_se< "Args"
 
-## The text printed for -h or --help.
-usage := "usage: head.xtl [-N | -n N] FILE  (the first N lines of FILE, 10 by default)"
+## Printed for -h or --help.
+usage := "usage: head.xtl [-N | -n N] FILE  (the first N lines, 10 by default)"
 
 ## u:h_ead (n, t): the first n lines of the text t.
 u:h_ead := { n t ->
