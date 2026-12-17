@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-17
 
+- `lesson` al-16-args-tool linked: uploaded as https://youtu.be/wdnYm4t_FjM (2026-12-17), embedded on the site.
 - `lesson` al-16-args-tool, Array Languages episode 20, A Command-Line Tool in X_eTaL (4:46): head built in eleven steps, each run in the shell at the pinned X_eTaL (every output on screen is the shell output lesson.mjs records); help on four lines as a raw string with quotes inside; focus moved sentence by sentence; panels checked to fit eight rows. Narrated by velvetvoice, built scene by scene in order; the music sleigh-swing (Holiday); the title picture the blog dark-background glass prompt. Title, description and chapters for the upload.
 - `fix` remotion/src/Panel.tsx: a multi-line entry keeps the left indent of the other lines.
 - `lesson` al-16-args-tool/notes.txt: each line names its ordinal (first line to twelfth line), and the file ends without a final newline, so no output on screen ends with an empty line (the author).
