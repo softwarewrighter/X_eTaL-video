@@ -11,6 +11,11 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-17
+
+- `lesson` al-16-args-tool (work in progress): head, the command-line tool of episode 20, step by step with the Args library: the whole program after each step (stages/), the finished head.xtl and notes.txt, the next episode example (next/: a tuple, settings.xtln read by d_ata< and f_ield<), and the outline for the blog (outline.md).
+- `docs` docs/music.json: the ten Holiday tracks of music-pipe-rs, one for each video still to come this month (the author, 2026-12-17): sleigh-swing for al-16-args-tool, then merry-waltz, bell-carol, evergreen-box; the tracks planned before are spares.
+
 ## 2026-12-16
 
 - `chore` saga: al-15-first-program done, al-16-args-tool (episode 20, head with Args) begun.
