@@ -1,0 +1,761 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, your first {X_eTaL|@xtl} program, two dice. Today, a second program. A command line tool, built step by step.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "Last time, your first X_eTaL program, two dice.",
+          "heard": "Last time your first XTL program, two dice.",
+          "sent": "Last time, your first Ex-tee-ell program, two dice.",
+          "start": 0.4,
+          "end": 3.88
+        },
+        {
+          "text": "Today, a second program.",
+          "heard": "Today, a second program.",
+          "sent": "Today, a second program.",
+          "start": 4.101,
+          "end": 6.103
+        },
+        {
+          "text": "A command line tool, built step by step.",
+          "heard": "A command line tool built step-by-step.",
+          "sent": "A command line tool, built step by step.",
+          "start": 6.265,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "The tool is head. It prints the first lines of a file, ten unless you ask for more or fewer. It has help, and a version. It works in a pipe. And it says clearly when it is used wrong. We build it in the shell, and run it after every step.",
+      "seconds": 16.1,
+      "sentences": [
+        {
+          "text": "The tool is head.",
+          "heard": "The tool is head.",
+          "sent": "The tool is head.",
+          "start": 0.4,
+          "end": 1.617
+        },
+        {
+          "text": "It prints the first lines of a file, ten unless you ask for more or fewer.",
+          "heard": "It prints the first lines of a file, 10 unless you ask for more or fewer. It",
+          "sent": "It prints the first lines of a file, ten unless you ask for more or fewer.",
+          "start": 1.968,
+          "end": 5.632
+        },
+        {
+          "text": "It has help, and a version.",
+          "heard": "has help, and a version. It works",
+          "sent": "It has help, and a version.",
+          "start": 6.327,
+          "end": 7.953
+        },
+        {
+          "text": "It works in a pipe.",
+          "heard": "in a pipe.",
+          "sent": "It works in a pipe.",
+          "start": 8.763,
+          "end": 9.424
+        },
+        {
+          "text": "And it says clearly when it is used wrong.",
+          "heard": "And it says clearly when it is used wrong.",
+          "sent": "And it says clearly when it is used wrong.",
+          "start": 9.91,
+          "end": 12.433
+        },
+        {
+          "text": "We build it in the shell, and run it after every step.",
+          "heard": "We build it in the shell and run it after every step.",
+          "sent": "We build it in the shell, and run it after every step.",
+          "start": 12.927,
+          "end": 15.4
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "narration": "First, the words on the command line. They come as a list of boxed texts. Here, dash three, and the name of the file.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "First, the words on the command line.",
+          "heard": "First, the words on the command line.",
+          "sent": "First, the words on the command line.",
+          "start": 0.4,
+          "end": 3.28
+        },
+        {
+          "text": "They come as a list of boxed texts.",
+          "heard": "They come as a list of box",
+          "sent": "They come as a list of boxed texts.",
+          "start": 3.28,
+          "end": 4.36
+        },
+        {
+          "text": "Here, dash three, and the name of the file.",
+          "heard": "texts, here -3 and the name of the file.",
+          "sent": "Here, dash three, and the name of the file.",
+          "start": 4.36,
+          "end": 7.8
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "narration": "Now open the file the first word names. The get function gives back a whole file, as text. The last lines it printed end at the twelfth line, the whole file.",
+      "seconds": 9.5,
+      "sentences": [
+        {
+          "text": "Now open the file the first word names.",
+          "heard": "open the file the first word names.",
+          "sent": "Now open the file the first word names.",
+          "start": 0.4,
+          "end": 2.329
+        },
+        {
+          "text": "The get function gives back a whole file, as text.",
+          "heard": "The get function gives back a whole file as text.",
+          "sent": "The get function gives back a whole file, as text.",
+          "start": 2.557,
+          "end": 4.782
+        },
+        {
+          "text": "The last lines it printed end at the twelfth line, the whole file.",
+          "heard": "The last lines that printed end at the 12th line, the whole file.",
+          "sent": "The last lines it printed end at the twelfth line, the whole file.",
+          "start": 5.261,
+          "end": 8.8
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "narration": "Now only the first ten lines. Head finds where each line ends, the positions of the newlines, and takes the text up to the tenth one. A shorter file is printed whole.",
+      "seconds": 11,
+      "sentences": [
+        {
+          "text": "Now only the first ten lines.",
+          "heard": "only the first 10 lines,",
+          "sent": "Now only the first ten lines.",
+          "start": 0.4,
+          "end": 2.88
+        },
+        {
+          "text": "Head finds where each line ends, the positions of the newlines, and takes the text up to the tenth one.",
+          "heard": "head finds where each line ends, the positions of the new lines, and takes the text up to the 10th one. A",
+          "sent": "Head finds where each line ends, the positions of the newlines, and takes the text up to the tenth one.",
+          "start": 2.88,
+          "end": 8.12
+        },
+        {
+          "text": "A shorter file is printed whole.",
+          "heard": "shorter file is printed whole.",
+          "sent": "A shorter file is printed whole.",
+          "start": 8.352,
+          "end": 10.3
+        }
+      ]
+    },
+    {
+      "id": "s03r",
+      "narration": "Run it, and the output now ends at the tenth line.",
+      "seconds": 4,
+      "sentences": [
+        {
+          "text": "Run it, and the output now ends at the tenth line.",
+          "heard": "it and the output now ends at the tenth line.",
+          "sent": "Run it, and the output now ends at the tenth line.",
+          "start": 0.4,
+          "end": 3.3
+        }
+      ]
+    },
+    {
+      "id": "s03b",
+      "narration": "Now ask for three lines. Dash three is taken as the name of the file. Reading the words by hand gets hard fast. A library does it for us.",
+      "seconds": 9.1,
+      "sentences": [
+        {
+          "text": "Now ask for three lines.",
+          "heard": "ask for three lines.",
+          "sent": "Now ask for three lines.",
+          "start": 0.4,
+          "end": 2.37
+        },
+        {
+          "text": "Dash three is taken as the name of the file.",
+          "heard": "Dash 3 is taken as the name of the file. Reading the words by",
+          "sent": "Dash three is taken as the name of the file.",
+          "start": 2.557,
+          "end": 4.602
+        },
+        {
+          "text": "Reading the words by hand gets hard fast.",
+          "heard": "by hand gets hard fast.",
+          "sent": "Reading the words by hand gets hard fast.",
+          "start": 4.926,
+          "end": 6
+        },
+        {
+          "text": "A library does it for us.",
+          "heard": "A library does it for us.",
+          "sent": "A library does it for us.",
+          "start": 6,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "narration": "Use brings in a library, the arguments library, with a short prefix. Run it, and the library is not found. {X_eTaL|@xtl} looks beside the file, in a folder of user libraries, in a path variable, and among its standard libraries. So add its folder to the path.",
+      "seconds": 15.6,
+      "sentences": [
+        {
+          "text": "Use brings in a library, the arguments library, with a short prefix.",
+          "heard": "brings in a library, the arguments library with a short prefix,",
+          "sent": "Use brings in a library, the arguments library, with a short prefix.",
+          "start": 0.4,
+          "end": 3.88
+        },
+        {
+          "text": "Run it, and the library is not found.",
+          "heard": "run it, and the library is not found. xtl",
+          "sent": "Run it, and the library is not found.",
+          "start": 4.155,
+          "end": 6.037
+        },
+        {
+          "text": "X_eTaL looks beside the file, in a folder of user libraries, in a path variable, and among its standard libraries.",
+          "heard": "looks beside the file in a folder of user libraries in a path variable and among its standard libraries.",
+          "sent": "Ex-tee-ell looks beside the file, in a folder of user libraries, in a path variable, and among its standard libraries.",
+          "start": 6.388,
+          "end": 12.795
+        },
+        {
+          "text": "So add its folder to the path.",
+          "heard": "So add its folder to the path.",
+          "sent": "So add its folder to the path.",
+          "start": 12.97,
+          "end": 14.9
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "narration": "The main function takes the words. Count gives the number after a dash, or ten. Rest gives the words that are not options, here the one file.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "The main function takes the words.",
+          "heard": "main function takes the words.",
+          "sent": "The main function takes the words.",
+          "start": 0.4,
+          "end": 2.638
+        },
+        {
+          "text": "Count gives the number after a dash, or ten.",
+          "heard": "\"Count\" gives the number after a dash or ten.",
+          "sent": "Count gives the number after a dash, or ten.",
+          "start": 2.777,
+          "end": 4.874
+        },
+        {
+          "text": "Rest gives the words that are not options, here the one file.",
+          "heard": "\"Rest\" gives the words that are not options. Here the one file.",
+          "sent": "Rest gives the words that are not options, here the one file.",
+          "start": 5.216,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "s05r",
+      "narration": "Now dash three gives three lines.",
+      "seconds": 3.3,
+      "sentences": [
+        {
+          "text": "Now dash three gives three lines.",
+          "heard": "Now dash 3 gives three lines.",
+          "sent": "Now dash three gives three lines.",
+          "start": 0.4,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "narration": "Head also takes dash, {n|en}, and a number. Or gives the value of dash, {n|en}, or a default, here the count, as text. Numbers turns it into a number. Dash, {n|en}, two, gives two lines.",
+      "seconds": 15.6,
+      "sentences": [
+        {
+          "text": "Head also takes dash, n, and a number.",
+          "heard": "Head also takes dash n and a number",
+          "sent": "Head also takes dash, en, and a number.",
+          "start": 0.4,
+          "end": 3.187
+        },
+        {
+          "text": "Or gives the value of dash, n, or a default, here the count, as text.",
+          "heard": "or gives the value of dash n or a default. Here the count as text. Numbers turns",
+          "sent": "Or gives the value of dash, en, or a default, here the count, as text.",
+          "start": 3.673,
+          "end": 9.504
+        },
+        {
+          "text": "Numbers turns it into a number.",
+          "heard": "turns it into a number.",
+          "sent": "Numbers turns it into a number.",
+          "start": 10.693,
+          "end": 11.987
+        },
+        {
+          "text": "Dash, n, two, gives two lines.",
+          "heard": "Dash n 2 gives two lines.",
+          "sent": "Dash, en, two, gives two lines.",
+          "start": 12.4,
+          "end": 14.9
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "narration": "Help. The usage is one line of text, in double quotes. Dash {h|aitch}, or dash dash help, returns it early, before anything else is done.",
+      "seconds": 10.5,
+      "sentences": [
+        {
+          "text": "Help.",
+          "heard": "Help.",
+          "sent": "Help.",
+          "start": 0.4,
+          "end": 0.761
+        },
+        {
+          "text": "The usage is one line of text, in double quotes.",
+          "heard": "The usage is one line of text in double quotes - itch",
+          "sent": "The usage is one line of text, in double quotes.",
+          "start": 1.909,
+          "end": 4.293
+        },
+        {
+          "text": "Dash h, or dash dash help, returns it early, before anything else is done.",
+          "heard": "or - - help returns it early before anything else is done.",
+          "sent": "Dash aitch, or dash dash help, returns it early, before anything else is done.",
+          "start": 4.925,
+          "end": 9.8
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "narration": "Two files is a mistake, and so is none, for now. Panic stops the program with a short message. And the exit code is one, so a script can tell that it failed.",
+      "seconds": 10.1,
+      "sentences": [
+        {
+          "text": "Two files is a mistake, and so is none, for now.",
+          "heard": "files is a mistake, and so is none for now.",
+          "sent": "Two files is a mistake, and so is none, for now.",
+          "start": 0.4,
+          "end": 2.813
+        },
+        {
+          "text": "Panic stops the program with a short message.",
+          "heard": "Panic stops the program with a short message,",
+          "sent": "Panic stops the program with a short message.",
+          "start": 3.64,
+          "end": 5.583
+        },
+        {
+          "text": "And the exit code is one, so a script can tell that it failed.",
+          "heard": "and the exit code is one, so a script can tell that it failed.",
+          "sent": "And the exit code is one, so a script can tell that it failed.",
+          "start": 6.369,
+          "end": 9.4
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "narration": "Now no file means standard input. Text gets the file, or standard input when no file is named. More than one file is still a mistake.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "Now no file means standard input.",
+          "heard": "no file means standard input text",
+          "sent": "Now no file means standard input.",
+          "start": 0.4,
+          "end": 2.139
+        },
+        {
+          "text": "Text gets the file, or standard input when no file is named.",
+          "heard": "gets the file or standard input when no file is named More",
+          "sent": "Text gets the file, or standard input when no file is named.",
+          "start": 2.45,
+          "end": 5.423
+        },
+        {
+          "text": "More than one file is still a mistake.",
+          "heard": "than one file is still a mistake",
+          "sent": "More than one file is still a mistake.",
+          "start": 5.954,
+          "end": 7.8
+        }
+      ]
+    },
+    {
+      "id": "s09r",
+      "narration": "So head works in a pipe, after cat. And with a redirect, from a file. Each time, the first two lines.",
+      "seconds": 7.3,
+      "sentences": [
+        {
+          "text": "So head works in a pipe, after cat.",
+          "heard": "head works in a pipe after cat",
+          "sent": "So head works in a pipe, after cat.",
+          "start": 0.4,
+          "end": 2.297
+        },
+        {
+          "text": "And with a redirect, from a file.",
+          "heard": "and with a redirect from a file each time",
+          "sent": "And with a redirect, from a file.",
+          "start": 2.594,
+          "end": 4.032
+        },
+        {
+          "text": "Each time, the first two lines.",
+          "heard": "the first two lines",
+          "sent": "Each time, the first two lines.",
+          "start": 4.759,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "narration": "Now fuller help, on several lines, and a version. The help is a raw string. An {r|ar}, a hash sign, and a quote, and the text runs over as many lines as it needs, exactly as typed. It even holds quotes of its own, because it ends only at a quote followed by a hash. The version is one line, in plain quotes.",
+      "seconds": 23.2,
+      "sentences": [
+        {
+          "text": "Now fuller help, on several lines, and a version.",
+          "heard": "Now, fuller help on several lines and a version.",
+          "sent": "Now fuller help, on several lines, and a version.",
+          "start": 0.4,
+          "end": 4.239
+        },
+        {
+          "text": "The help is a raw string.",
+          "heard": "The help is a raw string,",
+          "sent": "The help is a raw string.",
+          "start": 4.488,
+          "end": 6.879
+        },
+        {
+          "text": "An r, a hash sign, and a quote, and the text runs over as many lines as it needs, exactly as typed.",
+          "heard": "an R, a hash sign, and a quote, and the text runs over as many lines as it needs exactly as typed.",
+          "sent": "An ar, a hash sign, and a quote, and the text runs over as many lines as it needs, exactly as typed.",
+          "start": 7.1,
+          "end": 15.143
+        },
+        {
+          "text": "It even holds quotes of its own, because it ends only at a quote followed by a hash.",
+          "heard": "Even holds quotes of its own, because it ends only at a quote followed by a hash.",
+          "sent": "It even holds quotes of its own, because it ends only at a quote followed by a hash.",
+          "start": 15.298,
+          "end": 20.32
+        },
+        {
+          "text": "The version is one line, in plain quotes.",
+          "heard": "The version is one line in plain quotes.",
+          "sent": "The version is one line, in plain quotes.",
+          "start": 20.32,
+          "end": 22.5
+        }
+      ]
+    },
+    {
+      "id": "s10r",
+      "narration": "Dash dash help prints all four lines, quotes and all. Dash dash version prints one.",
+      "seconds": 6.3,
+      "sentences": [
+        {
+          "text": "Dash dash help prints all four lines, quotes and all.",
+          "heard": "prints all four lines, quotes and all.",
+          "sent": "Dash dash help prints all four lines, quotes and all.",
+          "start": 0.4,
+          "end": 3.843
+        },
+        {
+          "text": "Dash dash version prints one.",
+          "heard": "--version prints one.",
+          "sent": "Dash dash version prints one.",
+          "start": 4.158,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "narration": "Last, make it a command. A first line names {X_eTaL|@xtl} as the program that runs it. Make the file executable, and it takes its place in a pipe, like any other tool. The first three of a thousand numbers.",
+      "seconds": 14.6,
+      "sentences": [
+        {
+          "text": "Last, make it a command.",
+          "heard": "Last, make it a command.",
+          "sent": "Last, make it a command.",
+          "start": 0.4,
+          "end": 2.301
+        },
+        {
+          "text": "A first line names X_eTaL as the program that runs it.",
+          "heard": "A first line names \"xtl\" as the program that runs it.",
+          "sent": "A first line names Ex-tee-ell as the program that runs it.",
+          "start": 3.185,
+          "end": 6.623
+        },
+        {
+          "text": "Make the file executable, and it takes its place in a pipe, like any other tool.",
+          "heard": "Make the file executable and it takes its place in a pipe like any other tool.",
+          "sent": "Make the file executable, and it takes its place in a pipe, like any other tool.",
+          "start": 6.955,
+          "end": 12.087
+        },
+        {
+          "text": "The first three of a thousand numbers.",
+          "heard": "The first three of a thousand numbers.",
+          "sent": "The first three of a thousand numbers.",
+          "start": 12.322,
+          "end": 13.9
+        }
+      ]
+    },
+    {
+      "id": "doctest",
+      "narration": "Head has an example in its comment, with the answer. Doc, test, runs every example in the file. One passed.",
+      "seconds": 7.7,
+      "sentences": [
+        {
+          "text": "Head has an example in its comment, with the answer.",
+          "heard": "head has an example in its comment with the answer",
+          "sent": "Head has an example in its comment, with the answer.",
+          "start": 0.4,
+          "end": 2.8
+        },
+        {
+          "text": "Doc, test, runs every example in the file.",
+          "heard": "\"Dock, test, runs every example in the file.",
+          "sent": "Doc, test, runs every example in the file.",
+          "start": 3.396,
+          "end": 5.956
+        },
+        {
+          "text": "One passed.",
+          "heard": "One pass.\"",
+          "sent": "One passed.",
+          "start": 6.103,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "narration": "Type lists the type of every definition. Head takes a whole number and a text, and gives a text. Text takes the boxed words. None of these types was written.",
+      "seconds": 10.1,
+      "sentences": [
+        {
+          "text": "Type lists the type of every definition.",
+          "heard": "lists the type of every definition. Head",
+          "sent": "Type lists the type of every definition.",
+          "start": 0.4,
+          "end": 2.139
+        },
+        {
+          "text": "Head takes a whole number and a text, and gives a text.",
+          "heard": "takes a whole number and a text, and gives a text. Text",
+          "sent": "Head takes a whole number and a text, and gives a text.",
+          "start": 2.748,
+          "end": 5.382
+        },
+        {
+          "text": "Text takes the boxed words.",
+          "heard": "takes the boxed words. None of",
+          "sent": "Text takes the boxed words.",
+          "start": 6.203,
+          "end": 7.468
+        },
+        {
+          "text": "None of these types was written.",
+          "heard": "these types was written.",
+          "sent": "None of these types was written.",
+          "start": 8.217,
+          "end": 9.4
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, a second {X_eTaL|@xtl} program. A command line tool, built step by step. A library handles the words. Strings hold one line, or many, quotes and all. Standard input makes it work in a pipe. And it runs like any other command.",
+      "seconds": 15.4,
+      "sentences": [
+        {
+          "text": "So, a second X_eTaL program.",
+          "heard": "So, a second XTL program. A",
+          "sent": "So, a second Ex-tee-ell program.",
+          "start": 0.4,
+          "end": 2.679
+        },
+        {
+          "text": "A command line tool, built step by step.",
+          "heard": "command line tool built step by step.",
+          "sent": "A command line tool, built step by step.",
+          "start": 3.431,
+          "end": 5.907
+        },
+        {
+          "text": "A library handles the words.",
+          "heard": "A library handles the words.",
+          "sent": "A library handles the words.",
+          "start": 6.052,
+          "end": 7.677
+        },
+        {
+          "text": "Strings hold one line, or many, quotes and all.",
+          "heard": "Strings hold one line or many quotes in all.",
+          "sent": "Strings hold one line, or many, quotes and all.",
+          "start": 7.95,
+          "end": 10.382
+        },
+        {
+          "text": "Standard input makes it work in a pipe.",
+          "heard": "Standard input makes it work in a pipe",
+          "sent": "Standard input makes it work in a pipe.",
+          "start": 10.527,
+          "end": 13.102
+        },
+        {
+          "text": "And it runs like any other command.",
+          "heard": "and it runs like any other command.",
+          "sent": "And it runs like any other command.",
+          "start": 13.252,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, tuples, and structured data. And files that hold only data, written in {X_eTaL|@xtl} itself.",
+      "seconds": 6.3,
+      "sentences": [
+        {
+          "text": "Next time, tuples, and structured data.",
+          "heard": "time, tuples some structured data and",
+          "sent": "Next time, tuples, and structured data.",
+          "start": 0.4,
+          "end": 2.192
+        },
+        {
+          "text": "And files that hold only data, written in X_eTaL itself.",
+          "heard": "files that hold only data written in XTL itself.",
+          "sent": "And files that hold only data, written in Ex-tee-ell itself.",
+          "start": 2.492,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "id": "next-begin",
+      "narration": "It starts with a tuple. A name and a number, together in parentheses.",
+      "seconds": 5.6,
+      "sentences": [
+        {
+          "text": "It starts with a tuple.",
+          "heard": "starts with a tuple,",
+          "sent": "It starts with a tuple.",
+          "start": 0.4,
+          "end": 1.953
+        },
+        {
+          "text": "A name and a number, together in parentheses.",
+          "heard": "a name and a number together in parentheses.",
+          "sent": "A name and a number, together in parentheses.",
+          "start": 2.089,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "id": "next-end",
+      "narration": "And it ends with a data file. Settings, written as {X_eTaL|@xtl} values, with their types worked out.",
+      "seconds": 6.4,
+      "sentences": [
+        {
+          "text": "And it ends with a data file.",
+          "heard": "it ends with a data file.",
+          "sent": "And it ends with a data file.",
+          "start": 0.4,
+          "end": 1.944
+        },
+        {
+          "text": "Settings, written as X_eTaL values, with their types worked out.",
+          "heard": "Settings written as XTL values with their types worked out.",
+          "sent": "Settings, written as Ex-tee-ell values, with their types worked out.",
+          "start": 2.134,
+          "end": 5.7
+        }
+      ]
+    },
+    {
+      "id": "next-read",
+      "narration": "A program brings in the file, and takes one field. The port, eight zero eight zero.",
+      "seconds": 6.9,
+      "sentences": [
+        {
+          "text": "A program brings in the file, and takes one field.",
+          "heard": "program brings in the file and",
+          "sent": "A program brings in the file, and takes one field.",
+          "start": 0.4,
+          "end": 1.839
+        },
+        {
+          "text": "The port, eight zero eight zero.",
+          "heard": "takes one field, the port 8080.",
+          "sent": "The port, eight zero eight zero.",
+          "start": 2.234,
+          "end": 6.2
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write tail. The last lines of a file, from head. The links are in the description.",
+      "seconds": 6.9,
+      "sentences": [
+        {
+          "text": "Before the next episode, write tail.",
+          "heard": "Before the next episode right tail the",
+          "sent": "Before the next episode, write tail.",
+          "start": 0.4,
+          "end": 2.251
+        },
+        {
+          "text": "The last lines of a file, from head.",
+          "heard": "last lines of a file from head the links",
+          "sent": "The last lines of a file, from head.",
+          "start": 2.459,
+          "end": 4.215
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "are in the description",
+          "sent": "The links are in the description.",
+          "start": 4.558,
+          "end": 6.2
+        }
+      ]
+    }
+  ]
+}

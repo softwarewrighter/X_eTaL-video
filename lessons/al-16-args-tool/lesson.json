@@ -1,0 +1,1103 @@
+{
+  "slug": "al-16-args-tool",
+  "kind": "story",
+  "title": "A Command-Line Tool in X_eTaL",
+  "summary": "Array languages: a second X_eTaL program, head, a command-line tool built step by step and run from the shell after every step: the words of the command line, a file read, the first lines found by the newlines, the Args library for a count, -n, help and mistakes, then a command of its own with a doc test and its types.",
+  "order": 119,
+  "fps": 30,
+  "brand": "Array Languages: episode 20",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/sleigh-swing.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "poster": 200,
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "A Command-Line Tool in X_eTaL",
+      "lines": [
+        "Your second program,",
+        "step by step"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al-16-args-tool/title-glass-prompt-dark.webp"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9,
+      "heading": "Last time",
+      "narration": "Last time, your first {X_eTaL|@xtl} program, two dice. Today, a second program. A command line tool, built step by step.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "your first program: two dice"
+          },
+          {
+            "text": "Today",
+            "sub": "a second program: a command-line tool"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 16.1,
+      "heading": "head",
+      "narration": "The tool is head. It prints the first lines of a file, ten unless you ask for more or fewer. It has help, and a version. It works in a pipe. And it says clearly when it is used wrong. We build it in the shell, and run it after every step.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "head",
+            "sub": "the first lines of a file"
+          },
+          {
+            "text": "A count",
+            "sub": "-3, or -n 3"
+          },
+          {
+            "text": "Help and a version",
+            "sub": "text of several lines"
+          },
+          {
+            "text": "Pipes",
+            "sub": "standard input when no file is named"
+          },
+          {
+            "text": "Mistakes",
+            "sub": "a clear message, and a failing exit code"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "seconds": 8.5,
+      "heading": "Step 1: the words",
+      "narration": "First, the words on the command line. They come as a list of boxed texts. Here, dash three, and the name of the file.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[]ARGS"
+          },
+          {
+            "code": "$ xetal run head.xtl -3 notes.txt"
+          },
+          {
+            "code": "┌→─────────────────┐"
+          },
+          {
+            "code": "│ ┌→─┐ ┌→────────┐ │"
+          },
+          {
+            "code": "│ │-3│ │notes.txt│ │"
+          },
+          {
+            "code": "│ └──┘ └─────────┘ │"
+          },
+          {
+            "code": "└∊─────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "seconds": 9.5,
+      "heading": "Step 2: open the file",
+      "narration": "Now open the file the first word names. The get function gives back a whole file, as text. The last lines it printed end at the twelfth line, the whole file.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[]N_GET d_isclose f_irst []ARGS"
+          },
+          {
+            "code": "$ xetal run head.xtl notes.txt | tail -3"
+          },
+          {
+            "code": "tenth line"
+          },
+          {
+            "code": "eleventh line"
+          },
+          {
+            "code": "twelfth line"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "seconds": 11,
+      "heading": "Step 3: the first ten lines",
+      "narration": "Now only the first ten lines. Head finds where each line ends, the positions of the newlines, and takes the text up to the tenth one. A shorter file is printed whole.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:h_ead := { n t ->"
+          },
+          {
+            "xtl": "  e := w_here t = f_irst \"\\n\""
+          },
+          {
+            "xtl": "  n >= t_ally e ? t"
+          },
+          {
+            "xtl": "  ((n s_elect e) - 1) t_ake t"
+          },
+          {
+            "xtl": "}"
+          },
+          {
+            "xtl": "10 u:h_ead []N_GET d_isclose f_irst []ARGS"
+          }
+        ],
+        "focus": [
+          [
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03r",
+      "seconds": 4,
+      "heading": "Step 3: run it",
+      "narration": "Run it, and the output now ends at the tenth line.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "10 u:h_ead []N_GET d_isclose f_irst []ARGS"
+          },
+          {
+            "code": "$ xetal run head.xtl notes.txt | tail -3"
+          },
+          {
+            "code": "eighth line"
+          },
+          {
+            "code": "ninth line"
+          },
+          {
+            "code": "tenth line"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03b",
+      "seconds": 9.1,
+      "heading": "A count breaks it",
+      "narration": "Now ask for three lines. Dash three is taken as the name of the file. Reading the words by hand gets hard fast. A library does it for us.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run head.xtl -3 notes.txt"
+          },
+          {
+            "code": "error[io]: []N_GET: -3: No such file or directory (os error 2)"
+          },
+          {
+            "code": " --> head.xtl:8:12"
+          },
+          {
+            "code": "  |"
+          },
+          {
+            "code": "8 | 10 u:h_ead []N_GET d_isclose f_irst []ARGS"
+          },
+          {
+            "code": "  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "seconds": 15.6,
+      "heading": "Step 4: a library",
+      "narration": "Use brings in a library, the arguments library, with a short prefix. Run it, and the library is not found. {X_eTaL|@xtl} looks beside the file, in a folder of user libraries, in a path variable, and among its standard libraries. So add its folder to the path.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"ar:\" u_se< \"Args\""
+          },
+          {
+            "code": "$ xetal run head.xtl -3 notes.txt"
+          },
+          {
+            "code": "error[library-not-found]: no library \"Args\" (looked for Args.xtl and Args.xtlm beside head.xtl, in userlibs/, in XETAL_PATH and among the standard libraries)"
+          },
+          {
+            "code": "$ export XETAL_PATH=~/X_eTaL-libraries/libs/Args/src"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "seconds": 9.2,
+      "heading": "Step 5: a count and a file",
+      "narration": "The main function takes the words. Count gives the number after a dash, or ten. Rest gives the words that are not options, here the one file.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ain := { w ->"
+          },
+          {
+            "xtl": "  n := 10 ar:c_ount w"
+          },
+          {
+            "xtl": "  f := (e_nclose \"-n\") ar:r_est w"
+          },
+          {
+            "xtl": "  n u:h_ead []N_GET d_isclose f_irst f"
+          },
+          {
+            "xtl": "}"
+          },
+          {
+            "xtl": "u:m_ain []ARGS"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05r",
+      "seconds": 3.3,
+      "heading": "Step 5: run it",
+      "narration": "Now dash three gives three lines.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run head.xtl -3 notes.txt"
+          },
+          {
+            "code": "first line"
+          },
+          {
+            "code": "second line"
+          },
+          {
+            "code": "third line"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "seconds": 15.6,
+      "heading": "Step 6: dash n",
+      "narration": "Head also takes dash, {n|en}, and a number. Or gives the value of dash, {n|en}, or a default, here the count, as text. Numbers turns it into a number. Dash, {n|en}, two, gives two lines.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "  d := f_ormat 10 ar:c_ount w"
+          },
+          {
+            "xtl": "  n := f_loor f_irst n_umbers (\"-n\", d) ar:o_r w"
+          },
+          {
+            "code": "$ xetal run head.xtl -n 2 notes.txt"
+          },
+          {
+            "code": "first line"
+          },
+          {
+            "code": "second line"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "seconds": 10.5,
+      "heading": "Step 7: help",
+      "narration": "Help. The usage is one line of text, in double quotes. Dash {h|aitch}, or dash dash help, returns it early, before anything else is done.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "usage := \"usage: head.xtl [-N | -n N] FILE  (the first N lines, 10 by default)\""
+          },
+          {
+            "xtl": "  ar:h_elp? w ? usage"
+          },
+          {
+            "code": "$ xetal run head.xtl --help"
+          },
+          {
+            "code": "usage: head.xtl [-N | -n N] FILE  (the first N lines, 10 by default)"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "seconds": 10.1,
+      "heading": "Step 8: mistakes",
+      "narration": "Two files is a mistake, and so is none, for now. Panic stops the program with a short message. And the exit code is one, so a script can tell that it failed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "  f := (e_nclose \"-n\") ar:r_est w"
+          },
+          {
+            "xtl": "  1 != t_ally f ? []P_ANIC \"head.xtl: give one file (see --help)\""
+          },
+          {
+            "code": "$ xetal run head.xtl notes.txt notes.txt 2>&1 | head -1"
+          },
+          {
+            "code": "error[panic]: head.xtl: give one file (see --help)"
+          },
+          {
+            "code": "$ xetal run head.xtl notes.txt notes.txt 2>/dev/null; echo $?"
+          },
+          {
+            "code": "1"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "seconds": 8.5,
+      "heading": "Step 9: standard input",
+      "narration": "Now no file means standard input. Text gets the file, or standard input when no file is named. More than one file is still a mistake.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:t_ext := { f ->"
+          },
+          {
+            "xtl": "  0 = t_ally f ? []N_GET \"/dev/stdin\""
+          },
+          {
+            "xtl": "  []N_GET d_isclose f_irst f"
+          },
+          {
+            "xtl": "}"
+          },
+          {
+            "xtl": "  1 < t_ally f ? []P_ANIC \"head.xtl: one file at most (see --help)\""
+          },
+          {
+            "xtl": "  n u:h_ead u:t_ext f"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s09r",
+      "seconds": 7.3,
+      "heading": "Pipes and redirection",
+      "narration": "So head works in a pipe, after cat. And with a redirect, from a file. Each time, the first two lines.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ cat notes.txt | xetal run head.xtl -2"
+          },
+          {
+            "code": "first line"
+          },
+          {
+            "code": "second line"
+          },
+          {
+            "code": "$ xetal run head.xtl -2 < notes.txt"
+          },
+          {
+            "code": "first line"
+          },
+          {
+            "code": "second line"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "seconds": 23.2,
+      "heading": "Step 10: help on several lines",
+      "narration": "Now fuller help, on several lines, and a version. The help is a raw string. An {r|ar}, a hash sign, and a quote, and the text runs over as many lines as it needs, exactly as typed. It even holds quotes of its own, because it ends only at a quote followed by a hash. The version is one line, in plain quotes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "usage := r#\"usage: head.xtl [-N | -n N] [FILE]\n  -N, -n N  the first N lines (10 by default)\n  -h, --help  -v, --version  this help, the version\nWith no FILE, standard input: \"seq 9 | head.xtl -3\".\"#"
+          },
+          {
+            "xtl": "version := \"head.xtl 1.0 (2026-12-17)\""
+          },
+          {
+            "xtl": "  0 < (\"-v\" ar:f_lag? w) + \"--version\" ar:f_lag? w ? version"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s10r",
+      "seconds": 6.3,
+      "heading": "Step 10: run it",
+      "narration": "Dash dash help prints all four lines, quotes and all. Dash dash version prints one.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run head.xtl --help"
+          },
+          {
+            "code": "usage: head.xtl [-N | -n N] [FILE]"
+          },
+          {
+            "code": "  -N, -n N  the first N lines (10 by default)"
+          },
+          {
+            "code": "  -h, --help  -v, --version  this help, the version"
+          },
+          {
+            "code": "With no FILE, standard input: \"seq 9 | head.xtl -3\"."
+          },
+          {
+            "code": "$ xetal run head.xtl --version"
+          },
+          {
+            "code": "head.xtl 1.0 (2026-12-17)"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "seconds": 14.6,
+      "heading": "Step 11: a command",
+      "narration": "Last, make it a command. A first line names {X_eTaL|@xtl} as the program that runs it. Make the file executable, and it takes its place in a pipe, like any other tool. The first three of a thousand numbers.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "#!/usr/bin/env xetal"
+          },
+          {
+            "code": "$ chmod +x head.xtl"
+          },
+          {
+            "code": "$ seq 1000 | ./head.xtl -3"
+          },
+          {
+            "code": "1"
+          },
+          {
+            "code": "2"
+          },
+          {
+            "code": "3"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doctest",
+      "seconds": 7.7,
+      "heading": "Doc tests",
+      "narration": "Head has an example in its comment, with the answer. Doc, test, runs every example in the file. One passed.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "## u:h_ead (n, t): the first n lines of the text t."
+          },
+          {
+            "xtl": "## >> 2 u:h_ead \"a\\nb\\nc\\n\""
+          },
+          {
+            "xtl": "## a"
+          },
+          {
+            "xtl": "## b"
+          },
+          {
+            "code": "$ xetal doc --test head.xtl"
+          },
+          {
+            "code": "doc tests in head.xtl: 1 example"
+          },
+          {
+            "code": "u:h_ead >> 2 u:h_ead \"a\\nb\\nc\\n\" ... ok"
+          },
+          {
+            "code": "doc test result: ok. 1 passed; 0 failed"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "seconds": 10.1,
+      "heading": "Types",
+      "narration": "Type lists the type of every definition. Head takes a whole number and a text, and gives a text. Text takes the boxed words. None of these types was written.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type head.xtl"
+          },
+          {
+            "code": "usage : Char"
+          },
+          {
+            "code": "version : Char"
+          },
+          {
+            "code": "u:h_ead : Int -> Char -> Char"
+          },
+          {
+            "code": "u:t_ext : Box Char -> Char"
+          },
+          {
+            "code": "u:m_ain : Box Char -> Char"
+          },
+          {
+            "code": "Char"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 15.4,
+      "heading": "In short",
+      "narration": "So, a second {X_eTaL|@xtl} program. A command line tool, built step by step. A library handles the words. Strings hold one line, or many, quotes and all. Standard input makes it work in a pipe. And it runs like any other command.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Step by step",
+            "sub": "run from the shell after every step"
+          },
+          {
+            "text": "A library",
+            "sub": "Args handles the words"
+          },
+          {
+            "text": "Strings",
+            "sub": "one line in quotes; many lines, quotes and all, in r#\"...\"#"
+          },
+          {
+            "text": "Standard input",
+            "sub": "pipes and redirection"
+          },
+          {
+            "text": "A command",
+            "sub": "#! and chmod +x"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 6.3,
+      "heading": "Next time",
+      "narration": "Next time, tuples, and structured data. And files that hold only data, written in {X_eTaL|@xtl} itself.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "tuples, and structured data in .xtln files"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-begin",
+      "seconds": 5.6,
+      "heading": "It starts with a pair",
+      "narration": "It starts with a tuple. A name and a number, together in parentheses.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "p := (\"port\", 8080)"
+          },
+          {
+            "xtl": "p"
+          },
+          {
+            "code": "$ xetal run begin.xtl"
+          },
+          {
+            "code": "(\"port\", 8080)"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-end",
+      "seconds": 6.4,
+      "heading": "And ends with a data file",
+      "narration": "And it ends with a data file. Settings, written as {X_eTaL|@xtl} values, with their types worked out.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "server := ((\"host\", \"x.local\"), (\"port\", 8080), (\"tls\", 1 = 0))"
+          },
+          {
+            "xtl": "users := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "code": "$ xetal data --types settings.xtln"
+          },
+          {
+            "code": "server : ((Char, Char), (Char, Int), (Char, Bool))"
+          },
+          {
+            "code": "users : Box Char"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-read",
+      "seconds": 6.9,
+      "heading": "Read by a program",
+      "narration": "A program brings in the file, and takes one field. The port, eight zero eight zero.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"d:\" d_ata< \"settings.xtln\""
+          },
+          {
+            "xtl": "\"port\" f_ield< \"d:server\""
+          },
+          {
+            "code": "$ xetal run end.xtl"
+          },
+          {
+            "code": "8080"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 6.9,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, write tail. The last lines of a file, from head. The links are in the description.",
+      "lines": [
+        "start from head.xtl",
+        "write tail.xtl: the last N lines of a file or of standard input",
+        "the same options: -N, -n N, --help, --version"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

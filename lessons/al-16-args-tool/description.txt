@@ -1,0 +1,49 @@
+Array Languages, episode 20. Last time, your first X_eTaL program, two dice. Today, a second program: head, a command-line tool, built step by step in the shell and run after every step. The words of the command line, a file opened, its first lines found by the newlines, then the Args library for a count, -n, help and mistakes. Help as a one-line string, then as a raw string over several lines, quotes and all, with a one-line version. Standard input, so it works in pipes and with redirection. Then a command of its own, with a #! line, a doc test and its types. Next time: tuples and structured data, in .xtln files.
+
+Chapters:
+0:00 A Command-Line Tool in X_eTaL
+0:08 Last time
+0:17 head
+0:33 Step 1: the words
+0:41 Step 2: open the file
+0:51 Step 3: the first ten lines
+1:06 A count breaks it
+1:15 Step 4: a library
+1:30 Step 5: a count and a file
+1:43 Step 6: -n
+1:58 Step 7: help, one line
+2:09 Step 8: mistakes
+2:19 Step 9: standard input
+2:28 Pipes and redirection
+2:35 Step 10: help on several lines, and a version
+3:04 Step 11: a command
+3:19 Doc tests
+3:27 Types
+3:37 In short
+3:52 Next time
+4:17 Before the next episode
+
+The program:
+The finished file, head.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-16-args-tool/head.xtl
+The program after each step: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-16-args-tool/stages
+The file it reads, notes.txt: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-16-args-tool/notes.txt
+The Args library: https://github.com/softwarewrighter/X_eTaL-libraries/tree/main/libs/Args
+
+Run it:
+git clone https://github.com/softwarewrighter/X_eTaL-libraries
+export XETAL_PATH=$PWD/X_eTaL-libraries/libs/Args/src
+xetal run head.xtl -3 notes.txt
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-video: https://github.com/softwarewrighter/X_eTaL-video
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 19, Your First X_eTaL Program: https://youtu.be/jBNMhoGnNcQ
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #CommandLine #Programming #Tutorial

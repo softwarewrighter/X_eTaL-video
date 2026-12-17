@@ -1,9 +1,10 @@
 "ar:" u_se< "Args"
 
 ## Printed for -h or --help.
-usage := r#"usage: head.xtl [-N | -n N] [FILE]  (the first N lines, 10 by default)
-  -h, --help  this help      -v, --version  the version
-With no FILE, standard input: "seq 100 | head.xtl -3"."#
+usage := r#"usage: head.xtl [-N | -n N] [FILE]
+  -N, -n N  the first N lines (10 by default)
+  -h, --help  -v, --version  this help, the version
+With no FILE, standard input: "seq 9 | head.xtl -3"."#
 
 ## Printed for -v or --version.
 version := "head.xtl 1.0 (2026-12-17)"

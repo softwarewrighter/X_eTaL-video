@@ -42,10 +42,10 @@ no Rust extensions. Every output in the video is what the pinned
     redirection: `cat notes.txt | xetal run head.xtl -2` and
     `xetal run head.xtl -2 < notes.txt`.
 14. Step 10, help on several lines: the usage as a raw string
-    `r#"..."#`, three lines, holding quotes of its own (an example
-    command, `"seq 100 | head.xtl -3"`): it ends only at a quote
+    `r#"..."#`, four lines, holding quotes of its own (an example
+    command, `"seq 9 | head.xtl -3"`): it ends only at a quote
     followed by `#`. The version, `-v` or `--version`, is a one-line
-    string. Run: `--help` prints the three lines, quotes and all.
+    string. Run: `--help` prints the four lines, quotes and all.
 15. Step 11, a command: the first line `#!/usr/bin/env xetal`,
     `chmod +x head.xtl`, then `seq 1000 | ./head.xtl -3`.
 16. Doc tests: the `## >>` example of `u:h_ead`, run by
@@ -70,7 +70,7 @@ no Rust extensions. Every output in the video is what the pinned
   (`error[panic]`); the others exit 0.
 - Reading standard input from a pipe needs X_eTaL 530594b8 or later
   (dfa83942); the xetal installed before it failed with "Illegal seek".
-- `head.xtl` (41 lines): `xetal doc --test` 1 passed; `xetal lint` clean; runs as
+- `head.xtl` (42 lines): `xetal doc --test` 1 passed; `xetal lint` clean; runs as
   `./head.xtl` through its `#!` line.
 - `head.xtl` is a teaching version of the Args demo
   (X_eTaL-libraries `libs/Args/demos/head.xtl`); its `u:h_ead` is
