@@ -13,6 +13,8 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-17
 
+- `vendor` X_eTaL pinned at 530594b8 (from dec771ee): standard input from a pipe read again (dfa83942, the ask filed for head), the underline on a later letter an error (d9d711ce), and 115 more commits. The gate, the three library baselines and all 35 lessons pass unchanged; dice.xtl and head.xtl run, doc-test and lint clean.
+- `docs` docs/xetal-asks.md: the pipe ask filed (head in a pipe, with the xetal installed after dec771ee) and landed.
 - `feat` remotion/src/Story.tsx: a .png or .webp title picture (often transparent) is shown whole and unframed, with a glow that follows its outline; other pictures still fill a framed square.
 - `lesson` al-16-args-tool (work in progress): head, the command-line tool of episode 20, step by step with the Args library: the whole program after each step (stages/), the finished head.xtl and notes.txt, the next episode example (next/: a tuple, settings.xtln read by d_ata< and f_ield<), and the outline for the blog (outline.md).
 - `docs` docs/music.json: the ten Holiday tracks of music-pipe-rs, one for each video still to come this month (the author, 2026-12-17): sleigh-swing for al-16-args-tool, then merry-waltz, bell-carol, evergreen-box; the tracks planned before are spares.
