@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-18
 
+- `lesson` al-17-tuples linked: uploaded as https://youtu.be/KyMOgbmSgB4 (2026-12-18), embedded on the site.
 - `lesson` al-17-tuples, Array Languages episode 21 (5:23): narrated by velvetvoice, built scene by scene in order; .xtln said as letters run together ("The file type, ex tee el en, stands for X_eTaL notation", the author); the next-time line reworded after the voice reached its length limit. Title, description and chapters for the upload.
 - `lesson` al-17-tuples: other formats, five scenes: the demos/xtln round trip of the settings to TOML and YAML and back (all four the same, untyped), a TOML list read with []L_IST, and a comparison with Rust serde. docs/xetal-asks.md: the in-memory .xtln ask (read and write text with the checks of []X_GET and []X_PUT, for typed JSON), with the file workaround checked.
 
