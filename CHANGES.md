@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-18
+
+- `lesson` al-17-tuples: other formats, five scenes: the demos/xtln round trip of the settings to TOML and YAML and back (all four the same, untyped), a TOML list read with []L_IST, and a comparison with Rust serde. docs/xetal-asks.md: the in-memory .xtln ask (read and write text with the checks of []X_GET and []X_PUT, for typed JSON), with the file workaround checked.
+
 ## 2026-12-17
 
 - `lesson` al-17-tuples, Array Languages episode 21, Tuples and Data Files in X_eTaL (draft for review): a pair, patterns, a function giving two values, the tuple type error, a record; then settings.xtln shown by xetal data (--types, --json), imported with d_ata< and f_ield<, read with a typed []X_GET (and the xtln-type error), and adduser.xtl writing it with []X_PUT. Every step run at the pinned X_eTaL; outline.md for the blog; the music merry-waltz (Holiday); the title picture block-notations.

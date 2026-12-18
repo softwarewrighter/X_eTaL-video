@@ -345,6 +345,153 @@
       ]
     },
     {
+      "id": "conv",
+      "narration": "{X_eTaL|@xtl} comes with a demonstration program that changes data from one form to another. It takes {JSON|jay, son}, {TOML|tom, el}, {YAML|yam, el}, or {X_eTaL|@xtl} data, and writes all four. From the {JSON|jay, son} of the settings, here they are as {TOML|tom, el}.",
+      "seconds": 15.5,
+      "sentences": [
+        {
+          "text": "X_eTaL comes with a demonstration program that changes data from one form to another.",
+          "heard": "comes with a demonstration program that changes data from one form to another.",
+          "sent": "Ex-tee-ell comes with a demonstration program that changes data from one form to another.",
+          "start": 0.4,
+          "end": 4.907
+        },
+        {
+          "text": "It takes JSON, TOML, YAML, or X_eTaL data, and writes all four.",
+          "heard": "It takes J, Sun, Tom, L, Yam, L, or XTL data and writes all four.",
+          "sent": "It takes jay, son, tom, el, yam, el, or Ex-tee-ell data, and writes all four.",
+          "start": 5.124,
+          "end": 10.645
+        },
+        {
+          "text": "From the JSON of the settings, here they are as TOML.",
+          "heard": "From the J, Sun of the settings, here they are as Tom, L, Sun, and Tom.",
+          "sent": "From the jay, son of the settings, here they are as tom, el.",
+          "start": 11.038,
+          "end": 14.8
+        }
+      ]
+    },
+    {
+      "id": "conv-yaml",
+      "narration": "And as {YAML|yam, el}. The same values, written another way.",
+      "seconds": 4.7,
+      "sentences": [
+        {
+          "text": "And as YAML.",
+          "heard": "And as yam, l,",
+          "sent": "And as yam, el.",
+          "start": 0.4,
+          "end": 1.14
+        },
+        {
+          "text": "The same values, written another way.",
+          "heard": "the same values written another way.",
+          "sent": "The same values, written another way.",
+          "start": 1.599,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "conv-back",
+      "narration": "Each form is checked by converting it back. All four come out the same. But on the way, the values have no types. Each is only text, with its kind.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "Each form is checked by converting it back.",
+          "heard": "form is checked by converting it back.",
+          "sent": "Each form is checked by converting it back.",
+          "start": 0.4,
+          "end": 2.987
+        },
+        {
+          "text": "All four come out the same.",
+          "heard": "All four come out the same.",
+          "sent": "All four come out the same.",
+          "start": 3.147,
+          "end": 5
+        },
+        {
+          "text": "But on the way, the values have no types.",
+          "heard": "But on the way the values have no types.",
+          "sent": "But on the way, the values have no types.",
+          "start": 5,
+          "end": 6.732
+        },
+        {
+          "text": "Each is only text, with its kind.",
+          "heard": "Each is only text with its kind.",
+          "sent": "Each is only text, with its kind.",
+          "start": 7.012,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "toml",
+      "narration": "A {TOML|tom, el} list of texts goes straight in. List gives the users, as boxed texts. Three of them.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "A TOML list of texts goes straight in.",
+          "heard": "Tom L list of texts go straight in",
+          "sent": "A tom, el list of texts goes straight in.",
+          "start": 0.4,
+          "end": 4.397
+        },
+        {
+          "text": "List gives the users, as boxed texts.",
+          "heard": "list gives the users as box texts",
+          "sent": "List gives the users, as boxed texts.",
+          "start": 4.593,
+          "end": 7.304
+        },
+        {
+          "text": "Three of them.",
+          "heard": "three of them",
+          "sent": "Three of them.",
+          "start": 7.73,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "serde",
+      "narration": "In Rust, the {serde|sir, dee} crate turns typed values into many formats, and back. Here, data files keep their types, both ways. {JSON|jay, son}, {TOML|tom, el}, and {YAML|yam, el} work too, but for now without types. Typed {JSON|jay, son} is the next step, asked of {X_eTaL|@xtl}.",
+      "seconds": 16.8,
+      "sentences": [
+        {
+          "text": "In Rust, the serde crate turns typed values into many formats, and back.",
+          "heard": "Rust the Ser, Decrake turns typed values into many formats and back.",
+          "sent": "In Rust, the sir, dee crate turns typed values into many formats, and back.",
+          "start": 0.4,
+          "end": 4.978
+        },
+        {
+          "text": "Here, data files keep their types, both ways.",
+          "heard": "Here data files keep their types, both",
+          "sent": "Here, data files keep their types, both ways.",
+          "start": 5.172,
+          "end": 6.723
+        },
+        {
+          "text": "JSON, TOML, and YAML work too, but for now without types.",
+          "heard": "ways. J, Sun, Tom, L, and YAM will work too, but for now without types. Type",
+          "sent": "jay, son, tom, el, and yam, el work too, but for now without types.",
+          "start": 6.851,
+          "end": 12.408
+        },
+        {
+          "text": "Typed JSON is the next step, asked of X_eTaL.",
+          "heard": "Type J, Sun is the next step, asked of XTL.",
+          "sent": "Typed jay, son is the next step, asked of Ex-tee-ell.",
+          "start": 13.216,
+          "end": 16.1
+        }
+      ]
+    },
+    {
       "id": "s07",
       "narration": "A program brings in the file with a prefix, as it would a library. Field takes one part of the {record|record} by its name. The port, eight zero eight zero. And the users are three.",
       "seconds": 15.4,
@@ -607,6 +754,34 @@
           "sent": "The users were a list of boxes, each holding a text.",
           "start": 0.4,
           "end": 3.9
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write the opposite tool. It removes a user, and refuses a name that is not there. The links are in the description.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "Before the next episode, write the opposite tool.",
+          "heard": "Before the next episode, write the opposite tool.",
+          "sent": "Before the next episode, write the opposite tool.",
+          "start": 0.4,
+          "end": 2.55
+        },
+        {
+          "text": "It removes a user, and refuses a name that is not there.",
+          "heard": "It removes a user and refuses a name that is not there. The links",
+          "sent": "It removes a user, and refuses a name that is not there.",
+          "start": 3.192,
+          "end": 5.899
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "are in the description.",
+          "sent": "The links are in the description.",
+          "start": 6.57,
+          "end": 7.8
         }
       ]
     }

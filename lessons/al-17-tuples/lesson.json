@@ -511,6 +511,212 @@
       }
     },
     {
+      "id": "conv",
+      "seconds": 15.5,
+      "heading": "Other formats",
+      "narration": "{X_eTaL|@xtl} comes with a demonstration program that changes data from one form to another. It takes {JSON|jay, son}, {TOML|tom, el}, {YAML|yam, el}, or {X_eTaL|@xtl} data, and writes all four. From the {JSON|jay, son} of the settings, here they are as {TOML|tom, el}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal data --json settings.xtln > settings.json"
+          },
+          {
+            "code": "$ xetal run roundtrip.xtl settings.json | grep -A2 '^== toml'"
+          },
+          {
+            "code": "== toml"
+          },
+          {
+            "code": "server = { host = \"x.local\", port = 8080, tls = false }"
+          },
+          {
+            "code": "users = [\"ada\", \"grace\", \"ken\"]"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conv-yaml",
+      "seconds": 4.7,
+      "heading": "As YAML",
+      "narration": "And as {YAML|yam, el}. The same values, written another way.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run roundtrip.xtl settings.json | grep -A5 '^== yaml'"
+          },
+          {
+            "code": "== yaml"
+          },
+          {
+            "code": "server:"
+          },
+          {
+            "code": "  host: \"x.local\""
+          },
+          {
+            "code": "  port: 8080"
+          },
+          {
+            "code": "  tls: false"
+          },
+          {
+            "code": "users: [\"ada\", \"grace\", \"ken\"]"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "conv-back",
+      "seconds": 9.2,
+      "heading": "Checked both ways",
+      "narration": "Each form is checked by converting it back. All four come out the same. But on the way, the values have no types. Each is only text, with its kind.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run roundtrip.xtl settings.json | tail -5"
+          },
+          {
+            "code": "== read back"
+          },
+          {
+            "code": "json: same"
+          },
+          {
+            "code": "toml: same"
+          },
+          {
+            "code": "yaml: same"
+          },
+          {
+            "code": "xtln: same"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "toml",
+      "seconds": 8.9,
+      "heading": "A TOML list",
+      "narration": "A {TOML|tom, el} list of texts goes straight in. List gives the users, as boxed texts. Three of them.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ cat settings.toml"
+          },
+          {
+            "code": "server = { host = \"x.local\", port = 8080, tls = false }"
+          },
+          {
+            "code": "users = [\"ada\", \"grace\", \"ken\"]"
+          },
+          {
+            "xtl": "users := \"settings.toml\" []L_IST \"users\""
+          },
+          {
+            "xtl": "t_ally users"
+          },
+          {
+            "code": "$ xetal run toml.xtl"
+          },
+          {
+            "code": "3"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "serde",
+      "seconds": 16.8,
+      "heading": "Compared with serde",
+      "narration": "In Rust, the {serde|sir, dee} crate turns typed values into many formats, and back. Here, data files keep their types, both ways. {JSON|jay, son}, {TOML|tom, el}, and {YAML|yam, el} work too, but for now without types. Typed {JSON|jay, son} is the next step, asked of {X_eTaL|@xtl}.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Rust: serde",
+            "sub": "typed values to and from many formats"
+          },
+          {
+            "text": ".xtln",
+            "sub": "typed both ways: d_ata<, []X_GET, []X_PUT"
+          },
+          {
+            "text": "JSON, TOML, YAML",
+            "sub": "converted, untyped: demos/xtln/roundtrip.xtl"
+          },
+          {
+            "text": "Next",
+            "sub": "JSON straight to a typed value (asked)"
+          }
+        ]
+      }
+    },
+    {
       "id": "s07",
       "seconds": 15.4,
       "heading": "Bring it in",
@@ -877,7 +1083,7 @@
       "id": "next-end",
       "seconds": 10,
       "heading": "Each, opened",
-      "narration": "Open each box, and count. Three, five, three.",
+      "narration": "Open each box, and count the letters in each name. Ada has three, grace has five, and ken has three.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -905,7 +1111,7 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 8.5,
       "heading": "Before the next episode",
       "narration": "Before the next episode, write the opposite tool. It removes a user, and refuses a name that is not there. The links are in the description.",
       "lines": [

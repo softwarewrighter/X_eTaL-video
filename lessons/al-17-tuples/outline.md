@@ -45,6 +45,26 @@ step when it writes the lesson.
 13. Types and JSON: `xetal data --types` gives `users : Box Char` and
     the server's type; `xetal data --json` gives the same values as
     JSON, for any other program.
+13a. Other formats: X_eTaL comes with a demonstration program,
+    `demos/xtln/roundtrip.xtl` (with Json.xtl, Toml.xtl, Yaml.xtl,
+    Xtln.xtl, Tree.xtl, about 1,350 lines written with built-ins only),
+    that reads JSON, TOML, YAML or `.xtln` and writes all four. From
+    `xetal data --json settings.xtln > settings.json`, the settings as
+    TOML: `server = { host = "x.local", port = 8080, tls = false }`,
+    `users = ["ada", "grace", "ken"]`.
+13b. As YAML: the same values, written another way.
+13c. Checked both ways: each form is read back and compared, all four
+    `same`. But on the way the values have no types: each is text with
+    its kind, in one node table (kind, parent, key, text), like
+    `serde_json::Value`.
+13d. A TOML list: `"settings.toml" []L_IST "users"` reads a list of
+    texts from TOML directly (lists and tables of text only); 3.
+13e. Compared with serde: in Rust, serde turns typed values into many
+    formats and back. `.xtln` is typed both ways (`d_ata<`, `[]X_GET`,
+    `[]X_PUT`); JSON, TOML and YAML convert, untyped, through the
+    demonstration. Typed JSON (like `serde_json::from_str::<Config>`)
+    is the next step, asked of X_eTaL: reading `.xtln` from text, not
+    only from a file (docs/xetal-asks.md).
 14. Bring it in: `"d:" d_ata< "settings.xtln"` imports the file with a
     prefix, as a library is; `"port" f_ield< "d:server"` is 8080;
     `t_ally d:users` is 3.
@@ -89,6 +109,10 @@ step when it writes the lesson.
   name.
 - `[]X_PUT` rewrites the file in its canonical form: the comments stay,
   but the blank line between the two entries is dropped.
+- The JSON, TOML and YAML converters are demonstration programs in
+  X_eTaL (`demos/xtln/`), not a library; JSON has no `\u` escapes, TOML
+  lacks dotted keys and multi-line strings, YAML is a subset. The round
+  trip of `settings.json` gives `same` for all four (checked at 530594b8).
 - `adduser.xtl`: `xetal lint` clean; runs as `./adduser.xtl` through
   its `#!` line.
 
@@ -98,6 +122,8 @@ step when it writes the lesson.
   https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-17-tuples/adduser.xtl
 - Each step:
   https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-17-tuples/stages
+- The converters (X_eTaL demos/xtln):
+  https://github.com/softwarewrighter/X_eTaL/tree/main/demos/xtln
 - The data file:
   https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-17-tuples/settings.xtln
 - The next episode's example (boxes):
