@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X_eTaL Video</title>
+<meta name="description" content="Short videos about X_eTaL, the eXperimental Extensible Typed Array Language, built from its live demos: scheduled by X_eTaL, rendered with Remotion.">
+<link rel="icon" href="favicon.ico">
+<style>
+:root { --bg: #0d1117; --panel: #161b22; --rule: #30363d; --ink: #e6edf3; --dim: #8b949e; --accent: #e9ecef; --link: #58a6ff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 56px; }
+a { color: var(--link); }
+.brand { display: flex; align-items: center; gap: 16px; }
+.logo { height: 56px; width: auto; border-radius: 8px; }
+h1 { margin: 0; font-size: 1.9rem; color: var(--accent); }
+.lede { color: var(--ink); max-width: 46rem; margin: 14px 0 6px; }
+.how { color: var(--dim); max-width: 46rem; margin: 0 0 26px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 22px; }
+.card { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.thumb { all: unset; display: block; position: relative; cursor: pointer; aspect-ratio: 16 / 9; background: #000; }
+.thumb:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }
+.thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.soon { cursor: default; }
+.badge { position: absolute; left: 10px; top: 10px; background: rgba(13, 17, 23, .85); color: var(--ink); padding: 2px 10px; border-radius: 6px; font-size: .85rem; border: 1px solid var(--rule); }
+.play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(13, 17, 23, .78); border: 2px solid var(--accent); }
+.play::after { content: ""; position: absolute; left: 25px; top: 18px; border-left: 20px solid var(--accent); border-top: 13px solid transparent; border-bottom: 13px solid transparent; }
+.thumb:hover .play { background: rgba(13, 17, 23, .95); }
+.length { position: absolute; right: 10px; bottom: 10px; background: rgba(13, 17, 23, .85); color: var(--ink); padding: 1px 8px; border-radius: 6px; font-size: .85rem; }
+.about { padding: 14px 16px 16px; }
+.group-title { margin: 40px 0 4px; font-size: 1.7rem; color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 6px; }
+.series-title { margin: 26px 0 4px; font-size: 1.3rem; color: var(--accent); }
+.series-about { margin: 0 0 16px; color: var(--dim); }
+.meta { font-size: .85rem; margin: 0 0 4px !important; color: var(--dim); }
+.about h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.about p { margin: 0 0 10px; color: var(--dim); }
+.links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .92rem; margin: 0 !important; }
+h3 { margin: 40px 0 10px; font-size: 1.1rem; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+td, th { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { color: var(--dim); font-weight: 600; }
+footer { margin-top: 40px; color: var(--dim); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img class="logo" src="xetal-logo-gray.png" alt="X_eTaL"><h1>X_eTaL Video</h1></div>
+<p class="lede">Videos made with <a href="https://github.com/softwarewrighter/X_eTaL">X_eTaL</a>, the eXperimental Extensible Typed Array Language: some are about X_eTaL, a tutorial series and its extensions; others are on other subjects, built using it. They play from the softwarewrighter channel on YouTube.</p>
+<p class="how">Every video here is data: a lesson file, a schedule and animation computed by X_eTaL itself for every frame at once, drawn by one Remotion composition, and narrated in the author's cloned voice. Shorts (two and a half minutes or less) are portrait; longer videos are landscape. <a href="experiments.html">Other video experiments</a>, not on YouTube.</p>
+<h2 class="group-title">About X_eTaL</h2>
+<p class="series-about">The language, its libraries and its extensions.</p>
+<section class="series">
+<h2 class="series-title">Array Languages</h2>
+<p class="series-about">The tutorial series: array programming, and the X_eTaL language, an episode at a time.</p>
+<div class="grid">
+<article class="card" id="al-01-why">
+  <button class="thumb" data-youtube="NfdzVWjje2Y" aria-label="Play Why another programming language? (YouTube)">
+    <img src="al-01-why/poster.jpg" alt="Why another programming language?: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">9:30</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 1 &middot; <time datetime="2026-11-22">Nov 22, 2026</time></p>
+    <h2>Why another programming language?</h2>
+    <p>Array languages, episode 1: thinking in whole arrays instead of one element at a time, where the idea came from (APL, J, K, BQN), and what this typed array language is trying to do.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=NfdzVWjje2Y">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-01-why">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-02-loops">
+  <button class="thumb" data-youtube="YiJYDiD7xqc" aria-label="Play From scalar loops to array operations (YouTube)">
+    <img src="al-02-loops/poster.jpg" alt="From scalar loops to array operations: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:01</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 2 &middot; <time datetime="2026-11-23">Nov 23, 2026</time></p>
+    <h2>From scalar loops to array operations</h2>
+    <p>Array languages, episode 2: map, filter and reduce as whole-array operations in place of a loop, a mask to filter and to count, Rust iterator chains compared, and three steps composed.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=YiJYDiD7xqc">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-02-loops">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-03-shape">
+  <button class="thumb" data-youtube="JbKMtZZT6AY" aria-label="Play Shape, rank, axes and dimensions (YouTube)">
+    <img src="al-03-shape/poster.jpg" alt="Shape, rank, axes and dimensions: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:27</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 3 &middot; <time datetime="2026-11-24">Nov 24, 2026</time></p>
+    <h2>Shape, rank, axes and dimensions</h2>
+    <p>Array languages, episode 3: scalars, vectors, matrices and a rank 3 array; shape, rank and axes; reduce, rotate, reverse and transpose along an axis, the axis written out; ravel back to rank one; tensors in machine learning and on GPUs.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=JbKMtZZT6AY">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-03-shape">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-04-broadcast">
+  <button class="thumb" data-youtube="-te7ZGCdIkE" aria-label="Play Broadcasting (YouTube)">
+    <img src="al-04-broadcast/poster.jpg" alt="Broadcasting: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:18</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 4 &middot; <time datetime="2026-11-25">Nov 25, 2026</time></p>
+    <h2>Broadcasting</h2>
+    <p>Array languages, episode 4: when arrays of different shapes meet. Scalar extension, the same shape, and the error otherwise in X_eTaL; saying how with reshape, transpose, rank and table; APL, J, BQN, K and NumPy compared.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=-te7ZGCdIkE">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-04-broadcast">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-05-idioms">
+  <button class="thumb" data-youtube="YsfU6YFgkYo" aria-label="Play Array idioms (YouTube)">
+    <img src="al-05-idioms/poster.jpg" alt="Array idioms: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:11</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 5 &middot; <time datetime="2026-11-26">Nov 26, 2026</time></p>
+    <h2>Array idioms</h2>
+    <p>Array languages, episode 5: thinking without loops. Running totals with a scan, adjacent changes by shifting, normalizing with an aggregate then each item, counting occurrences with unique and a table; then positions, membership, moving windows and sorting by a key; each beside the loop it replaces, and what it costs.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=YsfU6YFgkYo">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-05-idioms">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-06-tour">
+  <button class="thumb" data-youtube="q1LR7SaIg2g" aria-label="Play The array language family (YouTube)">
+    <img src="al-06-tour/poster.jpg" alt="The array language family: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:37</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 6 &middot; <time datetime="2026-11-27">Nov 27, 2026</time></p>
+    <h2>The array language family</h2>
+    <p>Array languages, episode 6: APL, J, K, BQN and X_eTaL side by side. Running totals, reverse, reading order and a mean as a train in all five; dynamic types against static, inferred ones; and X_eTaL source as typed and as drawn.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=q1LR7SaIg2g">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-06-tour">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-07-reading">
+  <button class="thumb" data-youtube="Ffj80qgA6WI" aria-label="Play Reading and writing X_eTaL (YouTube)">
+    <img src="al-07-reading/poster.jpg" alt="Reading and writing X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">7:22</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 7 &middot; <time datetime="2026-11-29">Nov 29, 2026</time></p>
+    <h2>Reading and writing X_eTaL</h2>
+    <p>Array languages, episode 7: the X_eTaL syntax poster, panel by panel. Function or value, where a name came from, imports, definitions, applying or passing a function, axes, power, lambdas, system names, the guard, what you type for each, and trains; every sample drawn and run.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=Ffj80qgA6WI">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-07-reading">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-08-bindings">
+  <button class="thumb" data-youtube="niLIxzX04SM" aria-label="Play Bindings, values and immutability (YouTube)">
+    <img src="al-08-bindings/poster.jpg" alt="Bindings, values and immutability: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:33</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 8 &middot; <time datetime="2026-12-03">Dec 3, 2026</time></p>
+    <h2>Bindings, values and immutability</h2>
+    <p>Array languages, episode 8: a name and its value in X_eTaL. Bound once, new values from old with amend, scopes, the discard, variables that end in !, hidden state and globals, tuples and patterns, and state passed through a pure function as a tuple; compared with Rust and APL.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=niLIxzX04SM">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-08-bindings">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-09-functions">
+  <button class="thumb" data-youtube="YuRpdA3Vl_I" aria-label="Play Functions as values (YouTube)">
+    <img src="al-09-functions/poster.jpg" alt="Functions as values: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:23</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 9 &middot; <time datetime="2026-12-04">Dec 4, 2026</time></p>
+    <h2>Functions as values</h2>
+    <p>Array languages, episode 9: functions as values in X_eTaL. Call a function or pass it with a quote, bind it to a name, give one reduce many functions, scan, each, power, table and inner, write functions that take and return functions, and see why every function takes one argument: currying and partial application.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=YuRpdA3Vl_I">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-09-functions">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-10-pipelines">
+  <button class="thumb" data-youtube="K4utz6nCSI0" aria-label="Play Pipelines and function composition (YouTube)">
+    <img src="al-10-pipelines/poster.jpg" alt="Pipelines and function composition: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">7:42</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 10 &middot; <time datetime="2026-12-07">Dec 7, 2026</time></p>
+    <h2>Pipelines and function composition</h2>
+    <p>Array languages, episode 10: pipelines and function composition in X_eTaL. A line runs right to left as a pipeline; compose joins two functions; trains do it in brackets: atops, chained atops, forks, forks between two values, hooks with identity, left and right. The explorer draws a fork as a tree, and expand shows the lambda a composition macro writes.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=K4utz6nCSI0">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-10-pipelines">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-11-check">
+  <button class="thumb" data-youtube="VHs4elhPJB4" aria-label="Play Check it: types and lints (YouTube)">
+    <img src="al-11-check/poster.jpg" alt="Check it: types and lints: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">4:06</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 11 &middot; <time datetime="2026-12-08">Dec 8, 2026</time></p>
+    <h2>Check it: types and lints</h2>
+    <p>Array languages, episode 11: checking an X_eTaL program before it runs. xetal type infers every type, and a type names the item, not the shape; a type error stops the program before anything runs, with its place, what was expected and found, and a hint; shapes are checked when it runs, and a lint finds a sure mismatch first. xetal lint: thirty-five lints in six groups, each explained, many fixed for you, a level for each, and a comment that allows one where it is meant.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=VHs4elhPJB4">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-11-check">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-12-eager-lazy">
+  <button class="thumb" data-youtube="iJ-KiYzKKgs" aria-label="Play Eager by default, lazy on request (YouTube)">
+    <img src="al-12-eager-lazy/poster.jpg" alt="Eager by default, lazy on request: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">4:27</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 12 &middot; <time datetime="2026-12-09">Dec 9, 2026</time></p>
+    <h2>Eager by default, lazy on request</h2>
+    <p>Array languages, episode 12: when X_eTaL works out the arguments of a function. Eager by default, right to left; a tilde makes a parameter lazy, worked out on first use and only once, enough for your own if and the textbook Y combinator; laziness is not in the type. How other languages choose: most are eager, the array languages choose a function to call, a Lisp macro gets code, Haskell is lazy. And macros that say it: an anaphor, declared, and a fresh name of a macro's own.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=iJ-KiYzKKgs">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-12-eager-lazy">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-13-read">
+  <button class="thumb" data-youtube="NRn5s3FZ0VA" aria-label="Play Read and understand it (YouTube)">
+    <img src="al-13-read/poster.jpg" alt="Read and understand it: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">4:22</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 13 &middot; <time datetime="2026-12-11">Dec 11, 2026</time></p>
+    <h2>Read and understand it</h2>
+    <p>Array languages, episode 13: every tool for reading an X_eTaL program, at the command line and in the browser, on one small program. Pretty print, format and box to see it; a session, show, the notebook and Step to try it; type and lint to check it; expand for what a macro wrote; explore for the value of every part; the debugger, which steps back; and the editor, which draws a line as you type it.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=NRn5s3FZ0VA">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-13-read">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-14a-ml">
+  <button class="thumb" data-youtube="eS9DqAVtQYE" aria-label="Play Why X_eTaL: machine learning (YouTube)">
+    <img src="al-14a-ml/poster.jpg" alt="Why X_eTaL: machine learning: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">9:58</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 14 &middot; <time datetime="2026-12-11">Dec 11, 2026</time></p>
+    <h2>Why X_eTaL: machine learning</h2>
+    <p>Array languages: why X_eTaL was made, to study machine learning and see it. A layer, softmax and attention as array algebra; small models to watch in the browser (a digit reader, a tiny GPT, training live, a mixture of experts, the arena); and the research: fine-tuning, manifolds, circuits, self-improvement, RET, and the GPU and FPGA.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=eS9DqAVtQYE">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-14a-ml">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-14b-more">
+  <button class="thumb" data-youtube="cWPbl2BHC1c" aria-label="Play What else you can do with X_eTaL (YouTube)">
+    <img src="al-14b-more/poster.jpg" alt="What else you can do with X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:46</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 15 &middot; <time datetime="2026-12-12">Dec 12, 2026</time></p>
+    <h2>What else you can do with X_eTaL</h2>
+    <p>Array languages: what else X_eTaL does besides machine learning. Demonstrations (Life on a board that wraps like a donut, the Mandelbrot set, gravity, a sandpile, small versions of the Unix tools, written in X_eTaL), games built around one array idea each, extensions in Rust (a music visualizer, a neon city, a robot assembly cell), 3D models computed for Forma, and algorithms and data structures, written out and traced.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=cWPbl2BHC1c">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-14b-more">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-14c-math">
+  <button class="thumb" data-youtube="8QTpAPzRZxw" aria-label="Play Math in X_eTaL (YouTube)">
+    <img src="al-14c-math/poster.jpg" alt="Math in X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:24</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 16 &middot; <time datetime="2026-12-13">Dec 13, 2026</time></p>
+    <h2>Math in X_eTaL</h2>
+    <p>Array languages: math in X_eTaL. Polynomials written as in math, equations as a paper prints them, matrices (least squares, determinant, inverse), geometry, trigonometry and graphs, run and edited on the libraries page; then the linear algebra underneath: dot products, unit vectors, a shape moved by matrices, a Rubik cube as rotation matrices, and the transpose.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=8QTpAPzRZxw">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-14c-math">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-14d-fbp">
+  <button class="thumb" data-youtube="-TVyYnnAfXQ" aria-label="Play Flow-Based Programming and Microservices in X_eTaL (YouTube)">
+    <img src="al-14d-fbp/poster.jpg" alt="Flow-Based Programming and Microservices in X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:50</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 17 &middot; <time datetime="2026-12-14">Dec 14, 2026</time></p>
+    <h2>Flow-Based Programming and Microservices in X_eTaL</h2>
+    <p>Array languages: flow-based programming and microservices in X_eTaL. J. Paul Morrison's classical FBP: processes passing packets through bounded connections, backpressure, a network written as text and checked by the compiler, the deterministic scheduler, the Classical FBP Explorer, composites and records; then microservices built on it: a topology as data, load balancing, a canary release rolled back, a bad version withdrawn, and the studio, a distributed application checked and run in the browser.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=-TVyYnnAfXQ">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-14d-fbp">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-14e-graphics">
+  <button class="thumb" data-youtube="7Btm-ihegBo" aria-label="Play Graphics in X_eTaL (YouTube)">
+    <img src="al-14e-graphics/poster.jpg" alt="Graphics in X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">6:09</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 18 &middot; <time datetime="2026-12-15">Dec 15, 2026</time></p>
+    <h2>Graphics in X_eTaL</h2>
+    <p>Array languages: graphics in X_eTaL. A Rust renderer drawing an X_eTaL scene on Metal, Vulkan, Direct3D 12 or WebGPU (a cube, a level and a maze, a hundred thousand cubes, rooms of lights and shadows), ray tracing with the RayTrace and Glass libraries and on GPUs with X_eTaL-gpu, 3D models computed as arrays for Sculta (a staircase, castles, an animated goblin), and old machines rebuilt in Blender.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=7Btm-ihegBo">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-14e-graphics">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-15-first-program">
+  <button class="thumb" data-youtube="jBNMhoGnNcQ" aria-label="Play Your First X_eTaL Program (YouTube)">
+    <img src="al-15-first-program/poster.jpg" alt="Your First X_eTaL Program: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">4:40</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 19 &middot; <time datetime="2026-12-16">Dec 16, 2026</time></p>
+    <h2>Your First X_eTaL Program</h2>
+    <p>Array languages: your first complete X_eTaL program, two dice, built step by step in the browser and run after every step: the faces as one array, a roll animated, every sum by an outer product, ten thousand rolls simulated and charted, a type error caught, checks that fail and then pass; then the file, its doc tests, its types and its lints.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=jBNMhoGnNcQ">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-15-first-program">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-16-args-tool">
+  <button class="thumb" data-youtube="wdnYm4t_FjM" aria-label="Play A Command-Line Tool in X_eTaL (YouTube)">
+    <img src="al-16-args-tool/poster.jpg" alt="A Command-Line Tool in X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">4:46</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 20 &middot; <time datetime="2026-12-17">Dec 17, 2026</time></p>
+    <h2>A Command-Line Tool in X_eTaL</h2>
+    <p>Array languages: a second X_eTaL program, head, a command-line tool built step by step and run from the shell after every step: the words of the command line, a file read, the first lines found by the newlines, the Args library for a count, -n, help and mistakes, then a command of its own with a doc test and its types.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=wdnYm4t_FjM">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-16-args-tool">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="al-17-tuples">
+  <button class="thumb" data-youtube="KyMOgbmSgB4" aria-label="Play Tuples and Data Files in X_eTaL (YouTube)">
+    <img src="al-17-tuples/poster.jpg" alt="Tuples and Data Files in X_eTaL: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:23</span>
+  </button>
+  <div class="about">
+    <p class="meta">Episode 21 &middot; <time datetime="2026-12-18">Dec 18, 2026</time></p>
+    <h2>Tuples and Data Files in X_eTaL</h2>
+    <p>Array languages: tuples in X_eTaL, a pair, patterns that take it apart, a function that gives two values, and a record of name-value pairs; then the same record in a .xtln data file, shown by xetal data, imported with d_ata&lt; and f_ield&lt;, read with a typed []X_GET, and written by a small tool with []X_PUT.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=KyMOgbmSgB4">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-17-tuples">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+</div>
+</section>
+<section class="series">
+<h2 class="series-title">The assembly cell</h2>
+<p class="series-about">A robot cell, written as an X_eTaL extension, builds circuits.</p>
+<div class="grid">
+<article class="card" id="cell-555">
+  <button class="thumb" data-youtube="GStCitdYkNo" aria-label="Play A robot cell builds a 555 blinker (YouTube)">
+    <img src="cell-555/poster.jpg" alt="A robot cell builds a 555 blinker: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:45</span>
+  </button>
+  <div class="about">
+    <p class="meta"><time datetime="2026-11-27">Nov 27, 2026</time></p>
+    <h2>A robot cell builds a 555 blinker</h2>
+    <p>The X_eTaL assembly cell, simulated in the browser, builds a whole 555 LED blinker: the chip in the vise, jumpers between its legs, each resistor and capacitor bent, laid along its pin, soldered and trimmed, the light, the battery snap, and a check against the netlist. At about four times speed, the whole UI showing.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=GStCitdYkNo">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/cell-555">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+<article class="card" id="cell-mv">
+  <button class="thumb" data-youtube="pzzAfSIlk4w" aria-label="Play A robot cell builds two blinking LEDs (YouTube)">
+    <img src="cell-mv/poster.jpg" alt="A robot cell builds two blinking LEDs: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:44</span>
+  </button>
+  <div class="about">
+    <p class="meta"><time datetime="2026-11-30">Nov 30, 2026</time></p>
+    <h2>A robot cell builds two blinking LEDs</h2>
+    <p>The X_eTaL assembly cell, simulated in the browser, builds a circuit of two blinking LEDs (two transistors taking turns) on a ground-plane tile at 32 times speed: the resistors, jumpers to the supply, the transistors with a pincer as heat sink, the red and green lights and capacitors on each side, the battery snap, and eight of eight nets made.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=pzzAfSIlk4w">Watch on YouTube</a>
+      
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/cell-mv">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+</div>
+</section>
+<h2 class="group-title">Built using X_eTaL</h2>
+<p class="series-about">Videos on other subjects: X_eTaL computes their timing and animation, and here made their 3D models.</p>
+<section class="series">
+<h2 class="series-title">Throwback Thursday</h2>
+<p class="series-about">Computing history, with 3D models made in X_eTaL.</p>
+<div class="grid">
+<article class="card" id="tbt-2741">
+  <button class="thumb" data-youtube="z1GM6FI9Mc0" aria-label="Play APL\360 on a 3D IBM 2741 (YouTube)">
+    <img src="tbt-2741/poster.jpg" alt="APL\360 on a 3D IBM 2741: a frame of the video" width="960" height="540" loading="lazy">
+    <span class="play" aria-hidden="true"></span><span class="length">5:34</span>
+  </button>
+  <div class="about">
+    <p class="meta"><time datetime="2026-11-19">Nov 19, 2026</time></p>
+    <h2>APL\360 on a 3D IBM 2741</h2>
+    <p>Throwback Thursday: A'70, APL\360 printing on green-bar paper at an IBM 2741's own pace, in 3D on a model from console-3D, on the way to a virtual computer history museum.</p>
+    <p class="links">
+      <a href="https://www.youtube.com/watch?v=z1GM6FI9Mc0">Watch on YouTube</a>
+      <a href="https://softwarewrighter.github.io/undefined/undefined/">The live demo</a>
+      <a href="https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/tbt-2741">The lesson, as data</a>
+    </p>
+  </div>
+</article>
+</div>
+</section>
+
+<h3>The X_eTaL ecosystem</h3>
+<table>
+<tr><th>Repository</th><th>What it holds</th><th>Live</th></tr>
+<tr><td><a href="https://github.com/softwarewrighter/X_eTaL">X_eTaL</a></td><td>the language: interpreter, REPL, editor, notebook, browser playground</td><td><a href="https://softwarewrighter.github.io/X_eTaL/">playground</a></td></tr>
+<tr><td><a href="https://github.com/softwarewrighter/X_eTaL-demos">X_eTaL-demos</a></td><td>visual array and scientific programs</td><td><a href="https://softwarewrighter.github.io/X_eTaL-demos/">catalog</a></td></tr>
+<tr><td><a href="https://github.com/softwarewrighter/X_eTaL-ML">X_eTaL-ML</a></td><td>machine learning demos</td><td><a href="https://softwarewrighter.github.io/X_eTaL-ML/">catalog</a></td></tr>
+<tr><td><a href="https://github.com/softwarewrighter/X_eTaL-games">X_eTaL-games</a></td><td>games and puzzles</td><td><a href="https://softwarewrighter.github.io/X_eTaL-games/">games</a></td></tr>
+<tr><td><a href="https://github.com/softwarewrighter/X_eTaL-libraries">X_eTaL-libraries</a></td><td>reusable libraries and macro libraries</td><td><a href="https://softwarewrighter.github.io/X_eTaL-libraries/">libraries</a></td></tr>
+<tr><td><a href="https://github.com/softwarewrighter/X_eTaL-video">X_eTaL-video</a> (here)</td><td>these videos, and how they are made</td><td>this page</td></tr>
+</table>
+
+<footer>
+Copyright (c) 2026 Michael A Wright &middot; MIT License &middot; <a href="https://github.com/softwarewrighter/X_eTaL-video">Repository</a> &middot; built from 01b27ec &middot; X_eTaL 530594b
+</footer>
+</main>
+<script>
+// A thumbnail becomes YouTube's player when chosen (the video is
+// hosted by YouTube, not here).
+for (const b of document.querySelectorAll(".thumb[data-youtube]")) b.addEventListener("click", () => {
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.youtube + "?autoplay=1&rel=0";
+  f.title = b.getAttribute("aria-label");
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen = true;
+  b.replaceWith(f);
+});
+// A video not on YouTube plays only where it is served locally, from out/.
+if (["127.0.0.1", "localhost"].includes(location.hostname)) for (const b of document.querySelectorAll(".thumb[data-local]")) {
+  b.classList.remove("soon");
+  b.insertAdjacentHTML("beforeend", '<span class="play" aria-hidden="true"></span>');
+  b.addEventListener("click", () => {
+    const v = document.createElement("video");
+    v.src = "local/" + b.dataset.local; v.controls = true; v.autoplay = true;
+    v.style.cssText = "display:block;width:100%;aspect-ratio:16/9;background:#000";
+    b.replaceWith(v);
+  });
+}
+</script>
+</body>
+</html>
