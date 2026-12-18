@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-17
 
+- `lesson` al-17-tuples, Array Languages episode 21, Tuples and Data Files in X_eTaL (draft for review): a pair, patterns, a function giving two values, the tuple type error, a record; then settings.xtln shown by xetal data (--types, --json), imported with d_ata< and f_ield<, read with a typed []X_GET (and the xtln-type error), and adduser.xtl writing it with []X_PUT. Every step run at the pinned X_eTaL; outline.md for the blog; the music merry-waltz (Holiday); the title picture block-notations.
 - `docs` docs/xetal-asks.md: the needless-apply lint (X_eTaL 2c48b28b, V5) and the reduce along the last axis (the rank form, no change needed, V3) marked landed.
 - `chore` saga: al-16-args-tool done, al-17-tuples (episode 21, tuples and .xtln) begun.
 - `docs` the README picture of the site, with episode 20.
