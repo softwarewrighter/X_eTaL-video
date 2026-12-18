@@ -276,36 +276,43 @@
     },
     {
       "id": "s06",
-      "narration": "Now put the settings in a file of their own. A file ending in, ex, tee, el, en, holds only data, written as {X_eTaL|@xtl} values, with comments. A server, and a list of users. Data prints every value.",
-      "seconds": 14.3,
+      "narration": "Now put the settings in a file of their own. The file type, ex tee el en, stands for {X_eTaL|@xtl} notation. It holds only data, written as {X_eTaL|@xtl} values, with comments. A server, and a list of users. Data prints every value.",
+      "seconds": 17.9,
       "sentences": [
         {
           "text": "Now put the settings in a file of their own.",
-          "heard": "put the settings in a file of their own. A",
+          "heard": "put the settings in a file of their own.",
           "sent": "Now put the settings in a file of their own.",
           "start": 0.4,
-          "end": 2.194
+          "end": 3.28
         },
         {
-          "text": "A file ending in, ex, tee, el, en, holds only data, written as X_eTaL values, with comments.",
-          "heard": "file ending in X T L N holds only data, written as X T L values with comments,",
-          "sent": "A file ending in, ex, tee, el, en, holds only data, written as Ex-tee-ell values, with comments.",
-          "start": 2.547,
-          "end": 9.902
+          "text": "The file type, ex tee el en, stands for X_eTaL notation.",
+          "heard": "The file type XTLN stands for XTL notation.",
+          "sent": "The file type, ex tee el en, stands for Ex-tee-ell notation.",
+          "start": 3.607,
+          "end": 8.647
+        },
+        {
+          "text": "It holds only data, written as X_eTaL values, with comments.",
+          "heard": "It holds only data written as XTL values with comments, a server,",
+          "sent": "It holds only data, written as Ex-tee-ell values, with comments.",
+          "start": 8.92,
+          "end": 13.781
         },
         {
           "text": "A server, and a list of users.",
-          "heard": "server, and a list of users.",
+          "heard": "and a list of users.",
           "sent": "A server, and a list of users.",
-          "start": 10.225,
-          "end": 11.957
+          "start": 14.033,
+          "end": 15.619
         },
         {
           "text": "Data prints every value.",
           "heard": "Data prints every value.",
           "sent": "Data prints every value.",
-          "start": 12.389,
-          "end": 13.6
+          "start": 15.849,
+          "end": 17.2
         }
       ]
     },
@@ -689,8 +696,8 @@
     },
     {
       "id": "sum",
-      "narration": "So, tuples hold values of different types together. Patterns take them apart. A {record|record} is pairs of a name and a value. And an, ex, tee, el, en, file holds only data, loaded and saved with its types checked.",
-      "seconds": 14.7,
+      "narration": "So, tuples hold values of different types together. Patterns take them apart. A {record|record} is pairs of a name and a value. And an ex tee el en file holds only data, loaded and saved with its types checked.",
+      "seconds": 13.4,
       "sentences": [
         {
           "text": "So, tuples hold values of different types together.",
@@ -708,17 +715,17 @@
         },
         {
           "text": "A record is pairs of a name and a value.",
-          "heard": "record is pairs of a name and a value. And",
+          "heard": "record is pairs of a name and a value.",
           "sent": "A record is pairs of a name and a value.",
           "start": 5.169,
-          "end": 8.234
+          "end": 7.704
         },
         {
-          "text": "And an, ex, tee, el, en, file holds only data, loaded and saved with its types checked.",
-          "heard": "And an XTLN file holds only data, loaded and saved with its types checked.",
-          "sent": "And an, ex, tee, el, en, file holds only data, loaded and saved with its types checked.",
-          "start": 8.382,
-          "end": 14
+          "text": "And an ex tee el en file holds only data, loaded and saved with its types checked.",
+          "heard": "And an X, T, L in file holds only data, loaded and saved with its types checked.",
+          "sent": "And an ex tee el en file holds only data, loaded and saved with its types checked.",
+          "start": 7.969,
+          "end": 12.7
         }
       ]
     },
@@ -754,6 +761,27 @@
           "sent": "The users were a list of boxes, each holding a text.",
           "start": 0.4,
           "end": 3.9
+        }
+      ]
+    },
+    {
+      "id": "next-end",
+      "narration": "Open each box, and count the letters in each name. Ada has three, grace has five, and ken has three.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "Open each box, and count the letters in each name.",
+          "heard": "Open each box and count the letters in each name.",
+          "sent": "Open each box, and count the letters in each name.",
+          "start": 0.4,
+          "end": 6.196
+        },
+        {
+          "text": "Ada has three, grace has five, and ken has three.",
+          "heard": "Ada has three, Grace has five, and Ken has three.",
+          "sent": "Ada has three, grace has five, and ken has three.",
+          "start": 6.508,
+          "end": 11.2
         }
       ]
     },

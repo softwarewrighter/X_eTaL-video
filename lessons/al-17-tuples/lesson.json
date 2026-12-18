@@ -391,9 +391,9 @@
     },
     {
       "id": "s06",
-      "seconds": 14.3,
+      "seconds": 17.9,
       "heading": "A data file",
-      "narration": "Now put the settings in a file of their own. A file ending in, ex, tee, el, en, holds only data, written as {X_eTaL|@xtl} values, with comments. A server, and a list of users. Data prints every value.",
+      "narration": "Now put the settings in a file of their own. The file type, ex tee el en, stands for {X_eTaL|@xtl} notation. It holds only data, written as {X_eTaL|@xtl} values, with comments. A server, and a list of users. Data prints every value.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -415,6 +415,10 @@
           }
         ],
         "focus": [
+          [
+            0,
+            1
+          ],
           [
             0,
             1
@@ -989,9 +993,9 @@
     },
     {
       "id": "sum",
-      "seconds": 14.7,
+      "seconds": 13.4,
       "heading": "In short",
-      "narration": "So, tuples hold values of different types together. Patterns take them apart. A {record|record} is pairs of a name and a value. And an, ex, tee, el, en, file holds only data, loaded and saved with its types checked.",
+      "narration": "So, tuples hold values of different types together. Patterns take them apart. A {record|record} is pairs of a name and a value. And an ex tee el en file holds only data, loaded and saved with its types checked.",
       "lines": [],
       "slide": {
         "type": "points",
@@ -1081,7 +1085,7 @@
     },
     {
       "id": "next-end",
-      "seconds": 10,
+      "seconds": 11.9,
       "heading": "Each, opened",
       "narration": "Open each box, and count the letters in each name. Ada has three, grace has five, and ken has three.",
       "lines": [],

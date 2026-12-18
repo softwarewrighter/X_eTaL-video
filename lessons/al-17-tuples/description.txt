@@ -1,0 +1,54 @@
+Array Languages, episode 21. Last time, a command-line tool, head. Today, tuples: values of different types held together, patterns that take them apart, a function that gives back two values, why a tuple is not an array, and a record of name-value pairs with its type. Then the same settings in a .xtln file, X_eTaL notation, data only: shown by xetal data (with --types and --json), converted to TOML and YAML and back by a demonstration program, a TOML list read directly, and a comparison with Rust serde. The file brought into a program with d_ata< and f_ield<, read with its type checked, and changed by a small tool, adduser.xtl. Next time: arrays of arrays, boxes and how to open them.
+
+Chapters:
+0:00 Tuples and Data Files in X_eTaL
+0:08 Last time
+0:16 The plan
+0:29 A pair
+0:43 Take it apart
+0:54 Two values back
+1:03 The type of span
+1:09 A tuple is not an array
+1:19 A record
+1:32 The type of a record
+1:41 A data file
+1:58 Its values
+2:03 Types and JSON
+2:12 Other formats: TOML
+2:27 As YAML
+2:32 Checked both ways
+2:41 A TOML list
+2:50 Compared with serde
+3:07 Bring it in
+3:22 Read it, typed
+3:36 The wrong type
+3:45 A tool that writes
+3:57 Run it
+4:09 Types
+4:17 In short
+4:31 Next time
+4:53 Before the next episode
+
+The program:
+The finished tool, adduser.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-17-tuples/adduser.xtl
+Each step: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-17-tuples/stages
+The data file, settings.xtln: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-17-tuples/settings.xtln
+The converters (JSON, TOML, YAML, .xtln): https://github.com/softwarewrighter/X_eTaL/tree/main/demos/xtln
+
+Run it:
+xetal data --types settings.xtln
+./adduser.xtl linus
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-video: https://github.com/softwarewrighter/X_eTaL-video
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 20, A Command-Line Tool in X_eTaL: https://youtu.be/wdnYm4t_FjM
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #JSON #TOML #Programming #Tutorial
