@@ -492,7 +492,7 @@
     },
     {
       "id": "s06m",
-      "seconds": 16,
+      "seconds": 12,
       "heading": "Mix raises the rank",
       "narration": "The matrix of boxes has shape two by three. Mix makes it one array, of rank three. Two by three by six, for the longest range, and the shorter ones are padded with zeros.",
       "lines": [],
@@ -751,7 +751,7 @@
     },
     {
       "id": "f1",
-      "seconds": 16,
+      "seconds": 11,
       "heading": "A real file",
       "narration": "Now a real file, the {README|reed me} of the {X_eTaL|@xtl} repository. Get gives the whole text. Partition on the newlines cuts it into lines, six hundred and fourteen with text in them.",
       "lines": [],
@@ -792,7 +792,7 @@
     },
     {
       "id": "f2",
-      "seconds": 18,
+      "seconds": 13.2,
       "heading": "Boxes in boxes",
       "narration": "Then map cuts every line into words. Each line becomes a box of word boxes, so the boxes are nested two deep. Here, one line, opened. Its words, without the commas, or the question mark.",
       "lines": [],
@@ -847,7 +847,7 @@
     },
     {
       "id": "f3",
-      "seconds": 16,
+      "seconds": 9.6,
       "heading": "A word, without punctuation",
       "narration": "A word is now a run of letters, digits, and underscores. Member marks them, so commas and other punctuation fall away. Its example still passes.",
       "lines": [],
@@ -892,7 +892,7 @@
     },
     {
       "id": "f4",
-      "seconds": 26,
+      "seconds": 18,
       "heading": "The most common words",
       "narration": "All the words of the file, then only those longer than four letters. Unique gives each word once. Index of numbers every word by its place among them. Table, an outer product, compares every word with every number at once, and a sum counts them. Grade puts the counts in order, largest first.",
       "lines": [],
@@ -949,9 +949,9 @@
     },
     {
       "id": "f5",
-      "seconds": 16,
+      "seconds": 9.2,
       "heading": "Run it on the README",
-      "narration": "Over six thousand words. The most common long ones are the name, in lower case, and as written. Then literate, library, and https, from its many links.",
+      "narration": "Over six thousand words. The most common long ones are the name, in lower case, and as written. Then literate, and library.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -1001,7 +1001,7 @@
     },
     {
       "id": "f6",
-      "seconds": 14,
+      "seconds": 8.7,
       "heading": "All at once",
       "narration": "Counting one word at a time, with each, took over twelve seconds here. The outer product does all of it at once, in a quarter of a second.",
       "lines": [],

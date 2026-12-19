@@ -296,6 +296,55 @@
       ]
     },
     {
+      "id": "s06r",
+      "narration": "Boxes can sit in a matrix too. Here, two rows of three, each box a range of a different length.",
+      "seconds": 7,
+      "sentences": [
+        {
+          "text": "Boxes can sit in a matrix too.",
+          "heard": "can sit in a matrix too.",
+          "sent": "Boxes can sit in a matrix too.",
+          "start": 0.4,
+          "end": 2.72
+        },
+        {
+          "text": "Here, two rows of three, each box a range of a different length.",
+          "heard": "Here two rows of three, each box a range of a different length.",
+          "sent": "Here, two rows of three, each box a range of a different length.",
+          "start": 2.72,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": "s06m",
+      "narration": "The matrix of boxes has shape two by three. Mix makes it one array, of rank three. Two by three by six, for the longest range, and the shorter ones are padded with zeros.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "The matrix of boxes has shape two by three.",
+          "heard": "The matrix of boxes has shaped 2x3.",
+          "sent": "The matrix of boxes has shape two by three.",
+          "start": 0.4,
+          "end": 2.88
+        },
+        {
+          "text": "Mix makes it one array, of rank three.",
+          "heard": "Mix makes it one array of rank 3.",
+          "sent": "Mix makes it one array, of rank three.",
+          "start": 3.855,
+          "end": 6.742
+        },
+        {
+          "text": "Two by three by six, for the longest range, and the shorter ones are padded with zeros.",
+          "heard": "2x3x6 for the longest range and the shorter ones are padded with zeros.",
+          "sent": "Two by three by six, for the longest range, and the shorter ones are padded with zeros.",
+          "start": 6.918,
+          "end": 11.3
+        }
+      ]
+    },
+    {
       "id": "s07",
       "narration": "Now a text. Partition cuts it into pieces, one box each. A mask marks the letters that are not spaces. Each run of ones is a word.",
       "seconds": 9.6,
@@ -432,6 +481,188 @@
           "sent": "Longest gives a text.",
           "start": 8.102,
           "end": 9.2
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "narration": "Now a real file, the {README|reed me} of the {X_eTaL|@xtl} repository. Get gives the whole text. Partition on the newlines cuts it into lines, six hundred and fourteen with text in them.",
+      "seconds": 11,
+      "sentences": [
+        {
+          "text": "Now a real file, the README of the X_eTaL repository.",
+          "heard": "Now a real file, the readme of the xtl repository.",
+          "sent": "Now a real file, the reed me of the Ex-tee-ell repository.",
+          "start": 0.4,
+          "end": 3.958
+        },
+        {
+          "text": "Get gives the whole text.",
+          "heard": "Git gives the whole text.",
+          "sent": "Get gives the whole text.",
+          "start": 4.427,
+          "end": 5.451
+        },
+        {
+          "text": "Partition on the newlines cuts it into lines, six hundred and fourteen with text in them.",
+          "heard": "Partition on the newly nice cuts it into lines 614 with text in them.",
+          "sent": "Partition on the newlines cuts it into lines, six hundred and fourteen with text in them.",
+          "start": 5.744,
+          "end": 10.3
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "narration": "Then map cuts every line into words. Each line becomes a box of word boxes, so the boxes are nested two deep. Here, one line, opened. Its words, without the commas, or the question mark.",
+      "seconds": 13.2,
+      "sentences": [
+        {
+          "text": "Then map cuts every line into words.",
+          "heard": "Then MAP cuts every line into words.",
+          "sent": "Then map cuts every line into words.",
+          "start": 0.4,
+          "end": 2.866
+        },
+        {
+          "text": "Each line becomes a box of word boxes, so the boxes are nested two deep.",
+          "heard": "Each line becomes a box of word boxes, so the boxes are nested too deep.",
+          "sent": "Each line becomes a box of word boxes, so the boxes are nested two deep.",
+          "start": 3.168,
+          "end": 7.252
+        },
+        {
+          "text": "Here, one line, opened.",
+          "heard": "Here one line opened. It's",
+          "sent": "Here, one line, opened.",
+          "start": 7.913,
+          "end": 9.143
+        },
+        {
+          "text": "Its words, without the commas, or the question mark.",
+          "heard": "words without the commas or the question marks.",
+          "sent": "Its words, without the commas, or the question mark.",
+          "start": 9.516,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "narration": "A word is now a run of letters, digits, and underscores. Member marks them, so commas and other punctuation fall away. Its example still passes.",
+      "seconds": 9.6,
+      "sentences": [
+        {
+          "text": "A word is now a run of letters, digits, and underscores.",
+          "heard": "word is now a run of letters, digits, and underscores.",
+          "sent": "A word is now a run of letters, digits, and underscores.",
+          "start": 0.4,
+          "end": 3.166
+        },
+        {
+          "text": "Member marks them, so commas and other punctuation fall away.",
+          "heard": "Mem remarks them, so commas and other punctuation fall away.",
+          "sent": "Member marks them, so commas and other punctuation fall away.",
+          "start": 4.04,
+          "end": 6.891
+        },
+        {
+          "text": "Its example still passes.",
+          "heard": "Its example still passes.",
+          "sent": "Its example still passes.",
+          "start": 7.627,
+          "end": 8.9
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "narration": "All the words of the file, then only those longer than four letters. Unique gives each word once. Index of numbers every word by its place among them. Table, an outer product, compares every word with every number at once, and a sum counts them. Grade puts the counts in order, largest first.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "All the words of the file, then only those longer than four letters.",
+          "heard": "the words of the file, then only those longer than 4 letters.",
+          "sent": "All the words of the file, then only those longer than four letters.",
+          "start": 0.4,
+          "end": 3.319
+        },
+        {
+          "text": "Unique gives each word once.",
+          "heard": "Unique gives each word once. Index",
+          "sent": "Unique gives each word once.",
+          "start": 4.128,
+          "end": 5.545
+        },
+        {
+          "text": "Index of numbers every word by its place among them.",
+          "heard": "of numbers every word by its place among them.",
+          "sent": "Index of numbers every word by its place among them.",
+          "start": 6.399,
+          "end": 8.628
+        },
+        {
+          "text": "Table, an outer product, compares every word with every number at once, and a sum counts them.",
+          "heard": "Table, an outer product, compares every word with every number at once. And a sum counts them.",
+          "sent": "Table, an outer product, compares every word with every number at once, and a sum counts them.",
+          "start": 9.013,
+          "end": 13.998
+        },
+        {
+          "text": "Grade puts the counts in order, largest first.",
+          "heard": "Grade puts the counts in order, largest first.",
+          "sent": "Grade puts the counts in order, largest first.",
+          "start": 15.066,
+          "end": 17.3
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "narration": "Over six thousand words. The most common long ones are the name, in lower case, and as written. Then literate, and library.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "Over six thousand words.",
+          "heard": "Over 6,000 words. The",
+          "sent": "Over six thousand words.",
+          "start": 0.4,
+          "end": 2.288
+        },
+        {
+          "text": "The most common long ones are the name, in lower case, and as written.",
+          "heard": "most common long ones are the name in lowercase and is written, then",
+          "sent": "The most common long ones are the name, in lower case, and as written.",
+          "start": 2.745,
+          "end": 7.618
+        },
+        {
+          "text": "Then literate, and library.",
+          "heard": "literate in library.",
+          "sent": "Then literate, and library.",
+          "start": 7.913,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "narration": "Counting one word at a time, with each, took over twelve seconds here. The outer product does all of it at once, in a quarter of a second.",
+      "seconds": 8.7,
+      "sentences": [
+        {
+          "text": "Counting one word at a time, with each, took over twelve seconds here.",
+          "heard": "Counting one word at a time with each took over 12 seconds here. The",
+          "sent": "Counting one word at a time, with each, took over twelve seconds here.",
+          "start": 0.4,
+          "end": 3.987
+        },
+        {
+          "text": "The outer product does all of it at once, in a quarter of a second.",
+          "heard": "outer product does all of it at once in a quarter of a second.",
+          "sent": "The outer product does all of it at once, in a quarter of a second.",
+          "start": 4.937,
+          "end": 8
         }
       ]
     },
