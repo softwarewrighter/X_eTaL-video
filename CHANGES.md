@@ -13,6 +13,8 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `docs` the README picture of the site, with episode 22.
+- `chore` saga: al-18-boxes done, al-19-errors (episode 23, errors, assertions, and Never) begun.
 - `lesson` al-18-boxes linked: uploaded as https://youtu.be/U_9_-nRSwvU (2026-12-19), embedded on the site.
 - `lesson` al-18-boxes (4:53): https left on screen, not spoken (the author); the chapters and description redone for the longer video.
 - `lesson` al-18-boxes, longer (the author): a 2 by 3 matrix of boxes mixed to rank 3 (shape 2 3 6); a real file, X_eTaL's README, cut into lines and each line into words (boxes nested two deep); common.xtl, its most common long words, punctuation stripped, counted all at once with an outer product (0.26 s, against 12.6 s one word at a time with e_ach). outline.md updated for the blog.
