@@ -1,0 +1,2 @@
+h:n! := 0
+'{ @ -> h:n! := h:n! + 1; p_rint! h:n!; h:n! < 3 ? "busy" []S_IGNAL "not yet"; "done" } []T_RAP '{ e -> []R_ETRY e }

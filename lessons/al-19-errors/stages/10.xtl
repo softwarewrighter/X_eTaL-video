@@ -1,0 +1,2 @@
+'{ @ -> p_rint! "working"; 2 } []E_NSURE '{ @ -> p_rint! "cleaned up" }
+'{ @ -> 1 d_iv 0 } []E_NSURE '{ @ -> p_rint! "cleaned up" }

@@ -1,0 +1,2 @@
+u:s_top := { m -> []P_ANIC m }
+u:a_ge := { a -> a < 0 ? []P_ANIC "an age is never negative"; a }

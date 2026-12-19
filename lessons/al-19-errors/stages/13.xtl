@@ -1,0 +1,34 @@
+#!/usr/bin/env xetal
+## ages.xtl FILE: the mean of the ages in a file, one a line.
+
+## u:a_ge a: the age a, or an error of its own when it is negative.
+u:a_ge := { a -> a < 0 ? "bad-age" []S_IGNAL "an age is never negative"; a }
+
+## u:l_oad f: the text of the file f, or no text when it is missing.
+## Any other error goes on.
+u:l_oad := { f ->
+  '{ @ -> []N_GET f } []T_RAP '{ e ->
+    ([]E_CODE e) m_atch "io" ? []R_ECOVER ""
+    []H_ALT e }
+}
+
+## u:m_ean t: the mean of the ages in the text t.
+u:m_ean := { t ->
+  a := 'u:a_ge e_ach n_umbers t
+  0 = t_ally a ? "no ages"
+  "120 >= 'm_ax r_/ a" c_heck< "an age over 120"
+  f_ormat ('+ r_/ a) / f_loat t_ally a
+}
+
+## u:m_ain! w: the mean age in the file the words w name. A bad age
+## is caught and told; "checked" is printed whatever happens.
+u:m_ain! := { w ->
+  1 != t_ally w ? []P_ANIC "ages.xtl: give one file"
+  f := d_isclose f_irst w
+  b := '{ @ -> u:m_ean u:l_oad f } []T_RAP '{ e ->
+    ([]E_CODE e) m_atch "bad-age" ? []R_ECOVER "bad age: " c_at []E_MESSAGE e
+    []H_ALT e }
+  '{ @ -> b } []E_NSURE '{ @ -> p_rint! "checked " c_at f }
+}
+
+u:m_ain! []ARGS

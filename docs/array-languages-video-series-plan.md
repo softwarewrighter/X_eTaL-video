@@ -60,7 +60,8 @@ the shorts) stay as they are.
 | 16 | A second program, a small command-line tool with the Args library (X_eTaL-libraries): head(1), built step by step in the shell (lessons/al-16-args-tool): `[]ARGS`, `[]N_GET`, the first lines by the newlines, `u_se<` and XETAL_PATH, a count, `-n`, help as a one-line string, `[]P_ANIC` and the exit code, standard input (pipes and redirection), help as a raw string over several lines with quotes inside and a one-line version (the author, 2026-12-17), `#!` and `chmod +x`, doc test and types | 4:46 | uploaded 2026-12-17: https://youtu.be/wdnYm4t_FjM (lessons/al-16-args-tool) |
 | 17 | Tuples and structured data, with `.xtln` (X_eTaL notation, data only) | 5:23 | uploaded 2026-12-18: https://youtu.be/KyMOgbmSgB4 (lessons/al-17-tuples) |
 | 18 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 4:53 | uploaded 2026-12-19: https://youtu.be/U_9_-nRSwvU (lessons/al-18-boxes) |
-| 19 | Errors, assertions, and Never | 10 min | planned |
+| 19 | Errors, assertions, and Never | 10 min | in progress (the last episode of 2026; its Next time says the series pauses and resumes in 2027 with strings and glyphs, the author, 2026-12-19) |
+| 20 | Strings and glyphs: `g_lyphs` (grapheme clusters), counting what a reader sees, and more (the author, 2026-12-19); resumes in 2027, after the Stack Languages series | | planned for 2027 |
 
 research2 Video 04, Mapping, filtering and reducing, is dropped: episode
 02 already covers map, filter (a mask and replicate), reduce, counting

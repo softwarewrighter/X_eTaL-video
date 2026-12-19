@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `lesson` al-19-errors (episode 23, draft): the outline for the blog and thirteen steps run at the pin: panic, Never, []S_IGNAL, []E_XIT, c_heck< and a_ssert<, then try, catch and finally ([]T_RAP, catch by []E_CODE, []H_ALT, []E_MESSAGE, []E_NSURE, []R_ETRY, t_ry< and f_inally<), and ages.xtl using them all. docs/array-languages-video-series-plan.md: episode 23 is the last of 2026; strings and glyphs (row 20) resume in 2027, after a Stack Languages series (the author).
 - `docs` the README picture of the site, with episode 22.
 - `chore` saga: al-18-boxes done, al-19-errors (episode 23, errors, assertions, and Never) begun.
 - `lesson` al-18-boxes linked: uploaded as https://youtu.be/U_9_-nRSwvU (2026-12-19), embedded on the site.
