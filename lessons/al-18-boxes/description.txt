@@ -1,0 +1,42 @@
+Array Languages, episode 22. Last time, tuples and files that hold only data. Today, arrays that hold other arrays: boxes. How many boxes there are and what one holds, disclose to open one box (and the error when given many), enclose to make a box, each with a train to open and count every box, map for results of different lengths, mix and enlist to make it flat again, and partition to cut a text into words. Then a program, words.xtl: how long each word of a text is, and the longest, with a doc test and its types. Next time: errors, assertions, and Never.
+
+Chapters:
+0:00 Arrays of Arrays in X_eTaL
+0:08 Last time
+0:15 The plan
+0:31 A list of boxes
+0:43 How many, and what is inside
+0:52 One box at a time
+1:01 Make a box
+1:10 Each
+1:20 Ragged results
+1:34 Back to flat
+1:42 Words
+1:52 Their lengths
+1:59 Run it
+2:06 Doc test
+2:12 Types
+2:22 In short
+2:38 Next time
+2:55 Before the next episode
+
+The program:
+The finished file, words.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-18-boxes/words.xtl
+Each step: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-18-boxes/stages
+
+Run it:
+./words.xtl "arrays of arrays are boxes"
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-video: https://github.com/softwarewrighter/X_eTaL-video
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 21, Tuples and Data Files in X_eTaL: https://youtu.be/KyMOgbmSgB4
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #APL #Programming #Tutorial

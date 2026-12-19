@@ -11,6 +11,11 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-19
+
+- `lesson` al-18-boxes, Array Languages episode 22, Arrays of Arrays in X_eTaL (3:24): boxes, d_isclose (and its rank error), e_nclose, e_ach with a train, m_ap, m_ix and e_nlist, p_artition into words; words.xtl, the lengths of the words of a text and the longest, with a doc test. Every step run at the pin; outline.md for the blog; narrated by velvetvoice in order; the music bell-carol (Holiday); the title picture a transparent Escher-style cube of boxes (the author). Title, description and chapters for the upload.
+- `chore` saga: al-17-tuples done, al-18-boxes (episode 22) begun.
+
 ## 2026-12-18
 
 - `docs` the README picture of the site, with episode 21.
