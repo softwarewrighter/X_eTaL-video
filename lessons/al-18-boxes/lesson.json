@@ -444,6 +444,97 @@
       }
     },
     {
+      "id": "s06r",
+      "seconds": 7,
+      "heading": "Higher rank",
+      "narration": "Boxes can sit in a matrix too. Here, two rows of three, each box a range of a different length.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "┌→────────────────────────────────────┐"
+          },
+          {
+            "code": "↓ ┌→┐       ┌→──┐       ┌→────┐       │"
+          },
+          {
+            "code": "│ │1│       │1 2│       │1 2 3│       │"
+          },
+          {
+            "code": "│ └~┘       └~──┘       └~────┘       │"
+          },
+          {
+            "code": "│ ┌→──────┐ ┌→────────┐ ┌→──────────┐ │"
+          },
+          {
+            "code": "│ │1 2 3 4│ │1 2 3 4 5│ │1 2 3 4 5 6│ │"
+          },
+          {
+            "code": "│ └~──────┘ └~────────┘ └~──────────┘ │"
+          },
+          {
+            "code": "└∊────────────────────────────────────┘"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06m",
+      "seconds": 16,
+      "heading": "Mix raises the rank",
+      "narration": "The matrix of boxes has shape two by three. Mix makes it one array, of rank three. Two by three by six, for the longest range, and the shorter ones are padded with zeros.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "b := 2 3 r_eshape 'r_ange m_ap 1 2 3 4 5 6"
+          },
+          {
+            "xtl": "s_hape b"
+          },
+          {
+            "xtl": "s_hape m_ix b"
+          },
+          {
+            "code": "$ xetal run rank.xtl"
+          },
+          {
+            "code": "2 3"
+          },
+          {
+            "code": "2 3 6"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
       "id": "s07",
       "seconds": 9.6,
       "heading": "Words",
@@ -655,6 +746,280 @@
           [
             3
           ]
+        ]
+      }
+    },
+    {
+      "id": "f1",
+      "seconds": 16,
+      "heading": "A real file",
+      "narration": "Now a real file, the {README|reed me} of the {X_eTaL|@xtl} repository. Get gives the whole text. Partition on the newlines cuts it into lines, six hundred and fourteen with text in them.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "t := []N_GET \"README.md\""
+          },
+          {
+            "xtl": "l := (t != f_irst \"\\n\") p_artition t"
+          },
+          {
+            "xtl": "t_ally l"
+          },
+          {
+            "code": "$ xetal run lines.xtl"
+          },
+          {
+            "code": "614"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f2",
+      "seconds": 18,
+      "heading": "Boxes in boxes",
+      "narration": "Then map cuts every line into words. Each line becomes a box of word boxes, so the boxes are nested two deep. Here, one line, opened. Its words, without the commas, or the question mark.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "lw := '[u:w_ords d_isclose] m_ap l"
+          },
+          {
+            "xtl": "d_isclose 14 s_elect lw"
+          },
+          {
+            "code": "$ xetal run lines.xtl"
+          },
+          {
+            "code": "┌→───────────────────────────────────────────────────┐"
+          },
+          {
+            "code": "│ ┌→──────────┐ ┌→──────┐ ┌→──┐ ┌→──────┐ ┌→───────┐ │"
+          },
+          {
+            "code": "│ │readability│ │tooling│ │and│ │machine│ │learning│ │"
+          },
+          {
+            "code": "│ └───────────┘ └───────┘ └───┘ └───────┘ └────────┘ │"
+          },
+          {
+            "code": "└∊───────────────────────────────────────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f3",
+      "seconds": 16,
+      "heading": "A word, without punctuation",
+      "narration": "A word is now a run of letters, digits, and underscores. Member marks them, so commas and other punctuation fall away. Its example still passes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "letters := \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_\""
+          },
+          {
+            "xtl": "u:w_ords := { t -> (t m_ember? letters) p_artition t }"
+          },
+          {
+            "code": "$ xetal doc --test common.xtl"
+          },
+          {
+            "code": "doc tests in common.xtl: 1 example"
+          },
+          {
+            "code": "u:w_ords >> t_ally u:w_ords \"arrays, of arrays!\" ... ok"
+          },
+          {
+            "code": "doc test result: ok. 1 passed; 0 failed"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f4",
+      "seconds": 26,
+      "heading": "The most common words",
+      "narration": "All the words of the file, then only those longer than four letters. Unique gives each word once. Index of numbers every word by its place among them. Table, an outer product, compares every word with every number at once, and a sum counts them. Grade puts the counts in order, largest first.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := u:w_ords []N_GET d_isclose f_irst []ARGS"
+          },
+          {
+            "xtl": "t_ally w"
+          },
+          {
+            "xtl": "l := (w_here 4 < '[t_ally d_isclose] e_ach w) s_elect w"
+          },
+          {
+            "xtl": "u := u_nique l"
+          },
+          {
+            "xtl": "c := '+ r_/ (u i_ndexOf l) '= t_able r_ange t_ally u"
+          },
+          {
+            "xtl": "top := 8 t_ake g_rade n_eg c"
+          },
+          {
+            "xtl": "top s_elect u"
+          },
+          {
+            "xtl": "top s_elect c"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f5",
+      "seconds": 16,
+      "heading": "Run it on the README",
+      "narration": "Over six thousand words. The most common long ones are the name, in lower case, and as written. Then literate, library, and https, from its many links.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ ./common.xtl README.md"
+          },
+          {
+            "code": "6135"
+          },
+          {
+            "code": "┌→───────────────────────────────────────────────────────────────────────────┐"
+          },
+          {
+            "code": "│ ┌→────┐ ┌→─────┐ ┌→───────┐ ┌→──────┐ ┌→────┐ ┌→────┐ ┌→─────┐ ┌→────────┐ │"
+          },
+          {
+            "code": "│ │xetal│ │X_eTaL│ │literate│ │library│ │https│ │every│ │github│ │decorated│ │"
+          },
+          {
+            "code": "│ └─────┘ └──────┘ └────────┘ └───────┘ └─────┘ └─────┘ └──────┘ └─────────┘ │"
+          },
+          {
+            "code": "└∊───────────────────────────────────────────────────────────────────────────┘"
+          },
+          {
+            "code": "52 43 40 32 31 31 22 21"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f6",
+      "seconds": 14,
+      "heading": "All at once",
+      "narration": "Counting one word at a time, with each, took over twelve seconds here. The outer product does all of it at once, in a quarter of a second.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "One word at a time",
+            "sub": "'{ k -> '+ r_/ k = i } e_ach ...: 12.6 s"
+          },
+          {
+            "text": "All at once",
+            "sub": "'+ r_/ i '= t_able ...: 0.26 s, the same counts"
+          }
         ]
       }
     },

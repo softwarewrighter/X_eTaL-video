@@ -1,0 +1,3 @@
+t := []N_GET "README.md"
+l := (t != f_irst "\n") p_artition t
+t_ally l

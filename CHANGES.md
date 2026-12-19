@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `lesson` al-18-boxes, longer (the author): a 2 by 3 matrix of boxes mixed to rank 3 (shape 2 3 6); a real file, X_eTaL's README, cut into lines and each line into words (boxes nested two deep); common.xtl, its most common long words, punctuation stripped, counted all at once with an outer product (0.26 s, against 12.6 s one word at a time with e_ach). outline.md updated for the blog.
 - `lesson` al-18-boxes, Array Languages episode 22, Arrays of Arrays in X_eTaL (3:24): boxes, d_isclose (and its rank error), e_nclose, e_ach with a train, m_ap, m_ix and e_nlist, p_artition into words; words.xtl, the lengths of the words of a text and the longest, with a doc test. Every step run at the pin; outline.md for the blog; narrated by velvetvoice in order; the music bell-carol (Holiday); the title picture a transparent Escher-style cube of boxes (the author). Title, description and chapters for the upload.
 - `chore` saga: al-17-tuples done, al-18-boxes (episode 22) begun.
 
