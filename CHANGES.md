@@ -13,6 +13,8 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `docs` the README picture of the site, with episode 23.
+- `chore` saga: al-19-errors done; al-20-strings (strings and glyphs) added for 2027, not begun: the series pauses for Stack Languages (the author).
 - `lesson` al-19-errors linked: uploaded as https://youtu.be/3X-2Z4vrxYw (2026-12-19), embedded on the site.
 - `lesson` al-19-errors, Array Languages episode 23, Errors in X_eTaL (4:44), the last of 2026: the macros scene teaches t_ry<, c_atch< and f_inally< with nested code strings (checked by lint, drawn decorated; the author), the remark about this episode's choices dropped; ensure narrated as the ensure function; title, description and chapters for the upload.
 - `lesson` al-19-errors: the lesson (26 scenes), narration and slides, the review page; the title picture block-bosch-chutes (the author); the music evergreen-box (Holiday).
