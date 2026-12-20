@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `lesson` al-19-errors, Array Languages episode 23, Errors in X_eTaL (4:44), the last of 2026: the macros scene teaches t_ry<, c_atch< and f_inally< with nested code strings (checked by lint, drawn decorated; the author), the remark about this episode's choices dropped; ensure narrated as the ensure function; title, description and chapters for the upload.
 - `lesson` al-19-errors: the lesson (26 scenes), narration and slides, the review page; the title picture block-bosch-chutes (the author); the music evergreen-box (Holiday).
 - `lesson` al-19-errors (episode 23, draft): the outline for the blog and thirteen steps run at the pin: panic, Never, []S_IGNAL, []E_XIT, c_heck< and a_ssert<, then try, catch and finally ([]T_RAP, catch by []E_CODE, []H_ALT, []E_MESSAGE, []E_NSURE, []R_ETRY, t_ry< and f_inally<), and ages.xtl using them all. docs/array-languages-video-series-plan.md: episode 23 is the last of 2026; strings and glyphs (row 20) resume in 2027, after a Stack Languages series (the author).
 - `docs` the README picture of the site, with episode 22.

@@ -233,7 +233,7 @@
     },
     {
       "id": "p4",
-      "seconds": 12,
+      "seconds": 6.7,
       "heading": "An exit status",
       "narration": "Exit stops quietly, with a status for the shell. Nothing is printed. An exit is not an error.",
       "lines": [],
@@ -270,7 +270,7 @@
     },
     {
       "id": "c5",
-      "seconds": 12,
+      "seconds": 10.7,
       "heading": "A check",
       "narration": "A check tests a condition. When it fails, it reports it, with the place, and the program goes on.",
       "lines": [],
@@ -309,7 +309,7 @@
     },
     {
       "id": "c6",
-      "seconds": 10,
+      "seconds": 3.8,
       "heading": "An assertion",
       "narration": "An assertion stops instead, as assert does in Rust.",
       "lines": [],
@@ -339,7 +339,7 @@
     },
     {
       "id": "t7",
-      "seconds": 18,
+      "seconds": 11.1,
       "heading": "Try and catch",
       "narration": "Now, catching errors. A trap runs a body, the try. If it stops with an error, the handler gets the error, and answers. Here, recover, with a value of its own.",
       "lines": [],
@@ -375,7 +375,7 @@
     },
     {
       "id": "t8",
-      "seconds": 18,
+      "seconds": 11.7,
       "heading": "Catch by code",
       "narration": "The load function catches only one kind of error. When the code is {io|eye, oh}, it recovers, with no text. Any other error goes on, as it was. Halt is a rethrow.",
       "lines": [],
@@ -416,7 +416,7 @@
     },
     {
       "id": "t8r",
-      "seconds": 14,
+      "seconds": 9.2,
       "heading": "Caught, and not caught",
       "narration": "A missing file gives no text, so the tally is zero. But a division by zero is not caught, and it still stops the program.",
       "lines": [],
@@ -457,7 +457,7 @@
     },
     {
       "id": "t9",
-      "seconds": 12,
+      "seconds": 6.3,
       "heading": "What went wrong",
       "narration": "The error carries a code, and a message. Here, the handler joins them into a text.",
       "lines": [],
@@ -491,9 +491,9 @@
     },
     {
       "id": "t10",
-      "seconds": 18,
+      "seconds": 12.7,
       "heading": "Finally",
-      "narration": "Ensure is finally. The cleanup runs after the body, whatever happens. A value, two, after cleaning up. And for a division by zero, it cleans up, and then the error goes on.",
+      "narration": "The ensure function is finally. The cleanup runs after the body, whatever happens. A value, two, after cleaning up. And for a division by zero, it cleans up, and then the error goes on.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -547,7 +547,7 @@
     },
     {
       "id": "t11",
-      "seconds": 14,
+      "seconds": 13.8,
       "heading": "Retry",
       "narration": "A handler can also retry. This body fails twice, while it is busy. The third time, it is done. After a thousand tries, a trap gives up.",
       "lines": [],
@@ -599,15 +599,18 @@
     },
     {
       "id": "t12",
-      "seconds": 16,
+      "seconds": 20.6,
       "heading": "The macros",
-      "narration": "System macros write the same traps, shorter. Try, with recover. And finally. This episode uses the built in forms, because a text inside these macros needs its quotes escaped again.",
+      "narration": "System macros write the same traps, shorter. Try, with recover. Catch, by the code of the error. And finally. Each macro takes its code as a code string. A code string inside another one takes one more hash, so the quotes inside need no escapes. And the code inside is checked before the program runs, like the rest.",
       "lines": [],
       "panel": {
         "type": "code",
         "lines": [
           {
             "xtl": "c\"1 d_iv 0\" t_ry< c#\"@ r_ecover< \"-1\"\"#"
+          },
+          {
+            "xtl": "c#\"[]N_GET \"no/such/file\"\"# t_ry< c###\"\"io\" c_atch< c##\"@ r_ecover< c#\"\"none\"\"#\"##\"###"
           },
           {
             "xtl": "c\"1 d_iv 0\" f_inally< c#\"p_rint! \"cleaned up\"\"#"
@@ -619,6 +622,9 @@
             "code": "-1"
           },
           {
+            "code": "none"
+          },
+          {
             "code": "cleaned up"
           },
           {
@@ -628,24 +634,37 @@
         "focus": [
           [
             0,
-            1
+            1,
+            2
           ],
           [
             0,
-            3
+            4
           ],
           [
             1,
-            4,
             5
           ],
-          []
+          [
+            2,
+            6,
+            7
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
         ]
       }
     },
     {
       "id": "a13",
-      "seconds": 16,
+      "seconds": 12.1,
       "heading": "A program: the mean age",
       "narration": "Now a program, ages. The mean function turns the text into numbers, and checks each age. It checks for an age over one hundred and twenty. And it divides the sum by the count, as decimals.",
       "lines": [],
@@ -689,7 +708,7 @@
     },
     {
       "id": "a14",
-      "seconds": 20,
+      "seconds": 13,
       "heading": "Try, catch and finally",
       "narration": "The main function is try, catch, and finally. It catches a bad age, and tells it. Any other error goes on. And finally prints checked, whatever happens. The exclamation mark marks a function with an effect.",
       "lines": [],
@@ -747,7 +766,7 @@
     },
     {
       "id": "a15",
-      "seconds": 16,
+      "seconds": 11.9,
       "heading": "Run it",
       "narration": "A good file gives thirty five. Checked comes first, because finally runs before the answer is printed. And a bad age is caught, and told.",
       "lines": [],
@@ -791,7 +810,7 @@
     },
     {
       "id": "a16",
-      "seconds": 14,
+      "seconds": 7.2,
       "heading": "And again",
       "narration": "An age over a hundred and twenty is reported, and the mean is still given. And a missing file has no ages.",
       "lines": [],
@@ -836,7 +855,7 @@
     },
     {
       "id": "types",
-      "seconds": 14,
+      "seconds": 9.3,
       "heading": "Types",
       "narration": "And the types. Age keeps the type of its number. Load and mean give texts. And the main function takes the boxed words.",
       "lines": [],
@@ -881,9 +900,9 @@
     },
     {
       "id": "sum",
-      "seconds": 20,
+      "seconds": 21.2,
       "heading": "In short",
-      "narration": "So, a program stops with a panic, a signal of its own, or an exit, and what never returns has the type Never. A check reports, and an assertion stops. And a trap is try and catch. It can recover, catch by code, halt, or retry, and ensure is finally.",
+      "narration": "So, a program stops with a panic, a signal of its own, or an exit, and what never returns has the type Never. A check reports, and an assertion stops. And a trap is try and catch. It can recover, catch by code, halt, or retry. And the ensure function is finally.",
       "lines": [],
       "slide": {
         "type": "points",
@@ -915,7 +934,7 @@
     },
     {
       "id": "next",
-      "seconds": 14,
+      "seconds": 7.3,
       "heading": "Next time",
       "narration": "This is the last video in this series, this year. The series comes back next year, with strings, glyphs, and more.",
       "lines": [],
@@ -939,7 +958,7 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 8.5,
       "heading": "Before the next episode",
       "narration": "Before the next episode, make ages exit with status two on a bad age, after telling it, and still print checked. The links are in the description.",
       "lines": [

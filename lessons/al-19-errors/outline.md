@@ -75,11 +75,18 @@ Part 3, catching: try, catch and finally:
     a handler that answers `[]R_ETRY e`: it runs again, `1 2 3`, then
     `done` (shown on one line, `| paste -sd' ' -`; at most 1000 runs,
     then `error[retry-limit]`).
-15. The macros: `c"1 d_iv 0" t_ry< c#"@ r_ecover< "-1""#` gives -1;
-    `f_inally<` writes `[]E_NSURE`. The same trap, shorter, built into
-    every file (System macros, not user macros); recovering with a
-    string needs its quotes escaped again inside them, so the episode
-    uses the built-ins.
+15. The macros: the System macros write the same traps, shorter:
+    `c"1 d_iv 0" t_ry< c#"@ r_ecover< "-1""#` gives -1; catch by code,
+    `c#"[]N_GET "no/such/file""# t_ry< c###""io" c_atch< c##"@
+    r_ecover< c#""none""#"##"###` gives `none`; `f_inally<` writes
+    `[]E_NSURE` (`cleaned up`, then the error going on). Each macro
+    takes its code as a code string (`c#"..."#`), and a code string
+    inside another takes one more `#`, so the quotes inside need no
+    escapes; the code inside is parsed before the macro runs and checked
+    by `xetal lint` (`code-check`: a made-up function two levels down is
+    an error), and drawn decorated, where a raw string would be plain
+    text. (System macros,
+    built into every file, not user macros.)
 
 Part 4, a program:
 
