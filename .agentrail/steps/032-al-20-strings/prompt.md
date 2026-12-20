@@ -1,0 +1,1 @@
+Resume in 2027, after the Stack Languages series (the author, 2026-12-19): Array Languages episode 24 (plan row 20), strings and glyphs: g_lyphs (grapheme clusters), counting what a reader sees against code points, and more. Check the pin first; outline for the blog first, then the review page, voice in order, render, upload folder.
