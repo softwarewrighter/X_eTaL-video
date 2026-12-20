@@ -4,7 +4,7 @@
 // draft never shows), its thumbnail, what it is and, once on YouTube,
 // the date YouTube gives it ("published"). The cards are grouped by
 // series: the Array Languages episodes (numbered from "brand", oldest
-// first), the short demonstrations, the assembly cell, Throwback
+// first), the Stack Languages episodes (likewise), the short demonstrations, the assembly cell, Throwback
 // Thursday; within a group, in the order of "order". A lesson linked to
 // YouTube ("youtube", set by just link) plays in YouTube's player on its
 // card: the videos are hosted by YouTube only, never here or in git (the
@@ -42,6 +42,7 @@ const SERIES = [
   { group: "about", title: "Array Languages", about: "The tutorial series: array programming, and the X_eTaL language, an episode at a time.", has: (l) => /^Array Languages: episode \d+$/.test(l.brand ?? "") },
   { group: "about", title: "Short demonstrations", about: "Short videos, most built from one live demo page.", has: (l) => !l.brand },
   { group: "about", title: "The assembly cell", about: "A robot cell, written as an X_eTaL extension, builds circuits.", has: (l) => /^X_eTaL extensions: the assembly cell/.test(l.brand ?? "") },
+  { group: "built", title: "Stack Languages", about: "The tutorial series on stack languages: Forth, from COR24 Forth through Reva to Forthlet, an episode at a time.", has: (l) => /^Stack Languages: episode \d+$/.test(l.brand ?? "") },
   { group: "built", title: "Throwback Thursday", about: "Computing history, with 3D models made in X_eTaL.", has: (l) => /^Throwback Thursday/.test(l.brand ?? "") },
 ];
 const missed = lessons.filter((l) => !SERIES.some((g) => g.has(l)));

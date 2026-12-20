@@ -13,6 +13,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `docs` the Stack Languages series plan (docs/stack-languages-video-series-plan.md): 20 episodes of 5 to 6 minutes in three sections (COR24 Forth, Reva and reva-fork, Forthlet), each scene planned; the classic Forth words woven in by group, with the CORE and CORE EXT words each of the three Forths has; the series rules (the stack in every episode, no repeats; the author); Forth's history checked against Moore and HOPL II.
+- `tool` scripts/forth.sh and just forth: run Forth on COR24 Forth (forth-from-forth) for the Stack Languages lessons.
+- `site` a Stack Languages section on the live page.
+- `lesson` sl-01-stacks, Stack Languages episode 1, What Is a Stack Language?: the outline, for the blog.
 - `docs` the README picture of the site, with episode 23.
 - `chore` saga: al-19-errors done; al-20-strings (strings and glyphs) added for 2027, not begun: the series pauses for Stack Languages (the author).
 - `lesson` al-19-errors linked: uploaded as https://youtu.be/3X-2Z4vrxYw (2026-12-19), embedded on the site.

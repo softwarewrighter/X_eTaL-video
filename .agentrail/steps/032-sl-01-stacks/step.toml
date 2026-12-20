@@ -1,0 +1,8 @@
+number = 32
+slug = "sl-01-stacks"
+status = "in-progress"
+description = "Stack Languages, episode 1 (docs/stack-languages-video-series-plan.md, row 1)..."
+role = "production"
+context_files = []
+created_at = "2026-12-19T18:52:25"
+commits = []

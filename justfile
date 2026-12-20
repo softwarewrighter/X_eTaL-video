@@ -189,3 +189,7 @@ narrate-inorder slug:
 # An X_eTaL program as a colored picture, as the video draws it (for Markdown, which GitHub will not color): just xtl-png lessons/al-15-first-program/dice.xtl lessons/al-15-first-program/dice-xtl.png
 xtl-png file out:
     node scripts/xtl-png.mjs "$1" "$2"
+
+# Run Forth on COR24 Forth (sw-cor24-forth, forth-from-forth): just forth '3 4 + .'
+forth text:
+    @printf '%s\n' "$1" | scripts/forth.sh
