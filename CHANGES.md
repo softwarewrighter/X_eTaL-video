@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-19
 
+- `lesson` sl-01-stacks, the lesson: 23 scenes (5:47 estimated), stack pictures drawn as SVG, every Forth line run on COR24 Forth, the live page recorded (typed with key presses), title picture keyed from green, green palette, silent-snow music; the review page.
 - `docs` the Stack Languages series plan (docs/stack-languages-video-series-plan.md): 20 episodes of 5 to 6 minutes in three sections (COR24 Forth, Reva and reva-fork, Forthlet), each scene planned; the classic Forth words woven in by group, with the CORE and CORE EXT words each of the three Forths has; the series rules (the stack in every episode, no repeats; the author); Forth's history checked against Moore and HOPL II.
 - `tool` scripts/forth.sh and just forth: run Forth on COR24 Forth (forth-from-forth) for the Stack Languages lessons.
 - `site` a Stack Languages section on the live page.

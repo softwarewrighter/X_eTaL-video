@@ -1,0 +1,623 @@
+{
+  "slug": "sl-01-stacks",
+  "kind": "story",
+  "title": "What Is a Stack Language?",
+  "summary": "Stack languages: what a stack is, postfix (reverse Polish) notation, 3 4 + . a word at a time, the first Forth words (+ - * / MOD . .S DUP DROP SWAP OVER), other stack languages, Forth from 1968, and COR24 Forth in the browser.",
+  "order": 200,
+  "fps": 30,
+  "brand": "Stack Languages: episode 1",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/silent-snow.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "What Is a Stack Language?",
+      "lines": [
+        "Forth, the stack,",
+        "and reverse Polish notation"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/title-dishes.png"
+      ]
+    },
+    {
+      "id": "plan",
+      "seconds": 15,
+      "heading": "The plan",
+      "narration": "This is a new series, on stack languages. First, what a stack is, and the order a stack language writes in. Then the first words of Forth. A little history. And last, {COR24|core twenty four} Forth, running in the browser.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "The stack",
+            "sub": "and postfix: 3 4 +"
+          },
+          {
+            "text": "The first words",
+            "sub": "+ - * / . .S DUP DROP SWAP OVER"
+          },
+          {
+            "text": "Forth",
+            "sub": "from 1968"
+          },
+          {
+            "text": "COR24 Forth",
+            "sub": "in the browser"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pile",
+      "seconds": 8,
+      "heading": "A stack",
+      "narration": "A stack is a pile of values. One goes on. Two goes on top of it. Then three. The last one on is the first one off.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/pile-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/pile-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/pile-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/pile-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/pile-4.svg"
+      ]
+    },
+    {
+      "id": "postfix",
+      "seconds": 16.3,
+      "heading": "Infix and postfix",
+      "narration": "Most languages write three plus four, with the plus between its operands. That is infix. A stack language writes three, four, plus. The operator comes after its operands. That is postfix, also called reverse {Polish|Pole ish} notation.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "items": [
+          {
+            "text": "Infix",
+            "sub": "3 + 4"
+          },
+          {
+            "text": "Postfix, reverse Polish",
+            "sub": "3 4 +"
+          }
+        ]
+      }
+    },
+    {
+      "id": "polish",
+      "seconds": 8.2,
+      "heading": "Why Polish",
+      "narration": "{Polish|Pole ish} notation, from a {Polish|Pole ish} logician in the nineteen twenties, puts the operator first. Reverse {Polish|Pole ish} puts it last.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Polish notation",
+            "sub": "+ 3 4: the operator first (the 1920s)"
+          },
+          {
+            "text": "Reverse Polish",
+            "sub": "3 4 +: the operator last"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r347",
+      "seconds": 13.5,
+      "heading": "Three four plus dot",
+      "narration": "Here is three four plus dot, one word at a time. Three goes on the stack. Four goes on top of it. Plus takes the top two, adds them, and puts back seven. And dot takes the seven off, and prints it.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/r347-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/r347-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/r347-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/r347-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/r347-3.svg"
+      ]
+    },
+    {
+      "id": "forth",
+      "seconds": 7.3,
+      "heading": "In Forth",
+      "narration": "In Forth, that one line is the whole program. It prints seven, and then ok, ready for the next line.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "3 4 + .  7  ok"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "parens",
+      "seconds": 13.1,
+      "heading": "No parentheses",
+      "narration": "There are no parentheses to write. Two plus three, times four, is two three plus, four times. Two plus three times four is two three four times, plus. The order of the words is the order of the work.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "2 3 + 4 * .  20  ok"
+          },
+          {
+            "code": "2 3 4 * + .  14  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "order",
+      "seconds": 12.1,
+      "heading": "Order matters",
+      "narration": "For minus and divide, order matters. The value on top is the second operand. Ten three minus is seven. Seven two divide is three, and seven two mod is the remainder, one.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "10 3 - .  7  ok"
+          },
+          {
+            "code": "7 2 / .  3  ok"
+          },
+          {
+            "code": "7 2 MOD .  1  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dots",
+      "seconds": 7.3,
+      "heading": "Seeing the stack",
+      "narration": "{.S|dot, ess} shows the stack, without changing it. First the depth, three, then the items, with the top on the right.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "1 2 3 .S  <3 >1 2 3  ok"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "shuffle",
+      "seconds": 10.6,
+      "heading": "DUP, DROP, SWAP, OVER",
+      "narration": "Four words move values on the stack. Dup copies the top. Drop throws the top away. Swap trades the top two. And over copies the second one, over the top.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/dup.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/dup.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/drop.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/swap.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-01-stacks/pics/over.svg"
+      ]
+    },
+    {
+      "id": "shuffle-run",
+      "seconds": 7.1,
+      "heading": "In Forth",
+      "narration": "Here they are in Forth, each followed by dot, ess. And five dup times multiplies five by itself, twenty five.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "5 DUP .S  <2 >5 5  ok"
+          },
+          {
+            "code": "1 2 DROP .S  <1 >1  ok"
+          },
+          {
+            "code": "1 2 SWAP .S  <2 >2 1  ok"
+          },
+          {
+            "code": "1 2 OVER .S  <3 >1 2 1  ok"
+          },
+          {
+            "code": "5 DUP * .  25  ok"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "effects",
+      "seconds": 13.4,
+      "heading": "Words and the stack",
+      "narration": "Every Forth word takes its inputs from the stack, and leaves its outputs there. Its stack effect says which, before and after the dashes. Values pass from word to word on the stack, with nothing between the words but spaces.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Every word works on the stack",
+            "sub": "inputs from it, outputs to it"
+          },
+          {
+            "text": "Stack effects",
+            "sub": "+ ( a b -- sum )   DUP ( a -- a a )   SWAP ( a b -- b a )"
+          },
+          {
+            "text": "Nothing between words",
+            "sub": "but spaces"
+          }
+        ]
+      }
+    },
+    {
+      "id": "others",
+      "seconds": 20.9,
+      "heading": "Other stack languages",
+      "narration": "Forth is not the only stack language. Hewlett Packard calculators take reverse {Polish|Pole ish}. PostScript, the page language of printers, is one. So is {dc|dee, see}, the Unix desk calculator, and Joy, and Factor. {Uiua|wee, wah} is a stack language with arrays, from the {APL|eh, pee, elle} family. And the machines under Java and WebAssembly run on a stack.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "items": [
+          {
+            "text": "Forth",
+            "sub": "the subject of this series"
+          },
+          {
+            "text": "HP calculators",
+            "sub": "reverse Polish entry"
+          },
+          {
+            "text": "PostScript",
+            "sub": "the page language of printers"
+          },
+          {
+            "text": "dc, Joy, Factor",
+            "sub": "a desk calculator, and two concatenative languages"
+          },
+          {
+            "text": "Uiua",
+            "sub": "a stack language with arrays, from the APL family"
+          },
+          {
+            "text": "Java bytecode, WebAssembly",
+            "sub": "stack machines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1968",
+      "seconds": 15.6,
+      "heading": "Forth, 1968",
+      "narration": "Forth was made by Chuck Moore. He wrote the first one at Mohasco Industries, on an {IBM|@ibm} eleven thirty, in nineteen sixty eight. He meant it as fourth generation software. But that computer kept file names to five letters, so fourth lost its {u|you}.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Chuck Moore",
+            "sub": "Forth's inventor"
+          },
+          {
+            "text": "1968",
+            "sub": "Mohasco Industries, an IBM 1130"
+          },
+          {
+            "text": "Fourth generation software"
+          },
+          {
+            "text": "Five letters",
+            "sub": "FOURTH became FORTH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h1971",
+      "seconds": 18,
+      "heading": "Forth from 1971",
+      "narration": "In nineteen seventy one he moved to the National Radio Astronomy Observatory. There Forth ran the radio telescope at Kitt Peak, in Arizona. A company followed, Forth Incorporated, and then standards, in seventy nine, eighty three, and ninety four.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "1971",
+            "sub": "the National Radio Astronomy Observatory"
+          },
+          {
+            "text": "Kitt Peak, Arizona",
+            "sub": "Forth ran the radio telescope"
+          },
+          {
+            "text": "FORTH, Inc.",
+            "sub": "Moore, Elizabeth Rather, Edward Conklin"
+          },
+          {
+            "text": "Standards",
+            "sub": "Forth-79, Forth-83, ANS Forth 1994"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cor24",
+      "seconds": 18,
+      "heading": "COR24 Forth",
+      "narration": "This series starts with {COR24|core twenty four} Forth. {COR24|core twenty four} is a twenty four bit {RISC|risk} processor, designed by MakerLisp, made to run on an {FPGA|eff, pee, gee, eh}. {COR24|core twenty four} Forth is my Forth for it. Then come Reva, and Forthlet.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "COR24",
+            "sub": "a 24-bit RISC CPU by MakerLisp, for an FPGA"
+          },
+          {
+            "text": "COR24 Forth",
+            "sub": "the first Forth of this series"
+          },
+          {
+            "text": "Then Reva",
+            "sub": "and reva-fork"
+          },
+          {
+            "text": "Then Forthlet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "browser",
+      "seconds": 20,
+      "heading": "In the browser",
+      "narration": "And it runs in the browser. The page runs the {COR24|core twenty four} emulator, built for WebAssembly, with Forth on it. Type three four plus dot, and it prints seven. Then one two three, dot, ess, shows the stack.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-embed.github.io/web-sw-cor24-forth/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 4
+          }
+        ],
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "click": ".input-bar input"
+          },
+          {
+            "keys": "3 4 + ."
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": ".input-bar input"
+          },
+          {
+            "keys": "1 2 3 .S"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 18,
+      "heading": "In short",
+      "narration": "So, a stack language passes values on a stack. It writes the operator after its operands, so it needs no parentheses. Dot prints, and dot, ess shows the stack. And dup, drop, swap and over move what is on it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "A stack",
+            "sub": "values passed from word to word"
+          },
+          {
+            "text": "Postfix",
+            "sub": "no parentheses: the order of the words is the order of the work"
+          },
+          {
+            "text": ". and .S",
+            "sub": "print, and show the stack"
+          },
+          {
+            "text": "DUP DROP SWAP OVER",
+            "sub": "move what is on it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 8,
+      "heading": "Next time",
+      "narration": "Next time, words. Listing the words Forth knows, and defining new ones.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0
+        ],
+        "items": [
+          {
+            "text": "Next time: words",
+            "sub": "WORDS, : and ;, SEE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 14,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, write two plus three, times four minus one, in postfix, and run it in the browser. The link is in the description.",
+      "lines": [
+        "(2 + 3) * (4 - 1)",
+        "in postfix",
+        "run it at sw-embed.github.io/web-sw-cor24-forth"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}
