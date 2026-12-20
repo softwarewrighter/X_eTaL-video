@@ -1,0 +1,984 @@
+{
+  "slug": "al-19-errors",
+  "kind": "story",
+  "title": "Errors in X_eTaL",
+  "summary": "Array languages: errors in X_eTaL, the last episode of 2026: how a program stops ([]P_ANIC, []S_IGNAL, []E_XIT) and the type Never, checks and assertions, then try, catch and finally with traps ([]T_RAP, catch by code, []H_ALT, []R_ETRY, []E_NSURE), and ages.xtl using them all.",
+  "order": 122,
+  "fps": 30,
+  "brand": "Array Languages: episode 23",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/evergreen-box.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Errors in X_eTaL",
+      "lines": [
+        "Stop, check, catch:",
+        "try, catch and finally"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al-19-errors/block-bosch-chutes.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 8.9,
+      "heading": "Last time",
+      "narration": "Last time, arrays of arrays, and boxes. Today, errors. How a program stops, and how it can catch an error, and go on.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "arrays of arrays: boxes"
+          },
+          {
+            "text": "Today",
+            "sub": "errors: stop, check, catch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 15.1,
+      "heading": "The plan",
+      "narration": "First, the ways a program stops, and the type of what never returns. Then checks, and assertions. Then catching errors, with try, catch, and finally. And last, a program that uses them all.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Stop",
+            "sub": "panic, signal, exit; the type Never"
+          },
+          {
+            "text": "Check",
+            "sub": "c_heck< reports, a_ssert< stops"
+          },
+          {
+            "text": "Catch",
+            "sub": "try, catch and finally: []T_RAP, []E_NSURE"
+          },
+          {
+            "text": "A program",
+            "sub": "ages.xtl"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p1",
+      "seconds": 14.7,
+      "heading": "A panic",
+      "narration": "A panic stops the program. The guard asks whether the age is negative. Forty two passes. Minus one stops, with the message, and the place.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:a_ge := { a -> a < 0 ? []P_ANIC \"an age is never negative\"; a }"
+          },
+          {
+            "xtl": "u:a_ge 42"
+          },
+          {
+            "xtl": "u:a_ge -1"
+          },
+          {
+            "code": "$ xetal run age.xtl"
+          },
+          {
+            "code": "42"
+          },
+          {
+            "code": "error[panic]: an age is never negative"
+          },
+          {
+            "code": "1 | u:a_ge := { a -> a < 0 ? []P_ANIC \"an age is never negative\"; a }"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "seconds": 10.8,
+      "heading": "Never",
+      "narration": "The type of a panic is Never, because it never gives a value. So a function that only panics gives Never. And age still gives a number, because Never fits beside any type.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:s_top := { m -> []P_ANIC m }"
+          },
+          {
+            "xtl": "u:a_ge := { a -> a < 0 ? []P_ANIC \"an age is never negative\"; a }"
+          },
+          {
+            "code": "$ xetal type age.xtl"
+          },
+          {
+            "code": "u:s_top : Char -> Never"
+          },
+          {
+            "code": "u:a_ge : Num a => a -> a"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "seconds": 8.7,
+      "heading": "An error of your own",
+      "narration": "Signal stops with an error of your own. The code on the left, bad age, names the kind of error. So a handler can tell it from the others.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:a_ge := { a -> a < 0 ? \"bad-age\" []S_IGNAL \"an age is never negative\"; a }"
+          },
+          {
+            "xtl": "u:a_ge -1"
+          },
+          {
+            "code": "$ xetal run age.xtl"
+          },
+          {
+            "code": "error[bad-age]: an age is never negative"
+          },
+          {
+            "code": "1 | u:a_ge := { a -> a < 0 ? \"bad-age\" []S_IGNAL \"an age is never negative\"; a }"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "p4",
+      "seconds": 12,
+      "heading": "An exit status",
+      "narration": "Exit stops quietly, with a status for the shell. Nothing is printed. An exit is not an error.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "[]E_XIT 3"
+          },
+          {
+            "xtl": "\"never printed\""
+          },
+          {
+            "code": "$ xetal run exit.xtl; echo $?"
+          },
+          {
+            "code": "3"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c5",
+      "seconds": 12,
+      "heading": "A check",
+      "narration": "A check tests a condition. When it fails, it reports it, with the place, and the program goes on.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"1 > 2\" c_heck< \"one is not more than two\""
+          },
+          {
+            "xtl": "\"after the check\""
+          },
+          {
+            "code": "$ xetal run check.xtl"
+          },
+          {
+            "code": "check failed: 1 > 2 (one is not more than two) [check.xtl:1]"
+          },
+          {
+            "code": "@"
+          },
+          {
+            "code": "after the check"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "c6",
+      "seconds": 10,
+      "heading": "An assertion",
+      "narration": "An assertion stops instead, as assert does in Rust.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"1 > 2\" a_ssert< \"one is not more than two\""
+          },
+          {
+            "xtl": "\"never printed\""
+          },
+          {
+            "code": "$ xetal run check.xtl"
+          },
+          {
+            "code": "error[assertion]: assertion failed: 1 > 2 (one is not more than two)"
+          },
+          {
+            "code": "1 | \"1 > 2\" a_ssert< \"one is not more than two\""
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "t7",
+      "seconds": 18,
+      "heading": "Try and catch",
+      "narration": "Now, catching errors. A trap runs a body, the try. If it stops with an error, the handler gets the error, and answers. Here, recover, with a value of its own.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ @ -> []N_GET \"no/such/file\" } []T_RAP '{ e -> []R_ECOVER \"no file, so nothing\" }"
+          },
+          {
+            "code": "$ xetal run trap.xtl"
+          },
+          {
+            "code": "no file, so nothing"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t8",
+      "seconds": 18,
+      "heading": "Catch by code",
+      "narration": "The load function catches only one kind of error. When the code is {io|eye, oh}, it recovers, with no text. Any other error goes on, as it was. Halt is a rethrow.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:l_oad := { f ->"
+          },
+          {
+            "xtl": "  '{ @ -> []N_GET f } []T_RAP '{ e ->"
+          },
+          {
+            "xtl": "    ([]E_CODE e) m_atch \"io\" ? []R_ECOVER \"\""
+          },
+          {
+            "xtl": "    []H_ALT e }"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t8r",
+      "seconds": 14,
+      "heading": "Caught, and not caught",
+      "narration": "A missing file gives no text, so the tally is zero. But a division by zero is not caught, and it still stops the program.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "t_ally u:l_oad \"no/such/file\""
+          },
+          {
+            "xtl": "'{ @ -> 1 d_iv 0 } []T_RAP '{ e -> ([]E_CODE e) m_atch \"io\" ? []R_ECOVER 0; []H_ALT e }"
+          },
+          {
+            "code": "$ xetal run trap.xtl"
+          },
+          {
+            "code": "0"
+          },
+          {
+            "code": "error[division-by-zero]: division by zero"
+          },
+          {
+            "code": "7 | '{ @ -> 1 d_iv 0 } []T_RAP '{ e -> ([]E_CODE e) m_atch \"io\" ? []R_ECOVER 0; []H_ALT e }"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t9",
+      "seconds": 12,
+      "heading": "What went wrong",
+      "narration": "The error carries a code, and a message. Here, the handler joins them into a text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ @ -> \"bad-age\" []S_IGNAL \"an age is never negative\" } []T_RAP '{ e ->"
+          },
+          {
+            "xtl": "  []R_ECOVER ([]E_CODE e) c_at \": \" c_at []E_MESSAGE e }"
+          },
+          {
+            "code": "$ xetal run trap.xtl"
+          },
+          {
+            "code": "bad-age: an age is never negative"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t10",
+      "seconds": 18,
+      "heading": "Finally",
+      "narration": "Ensure is finally. The cleanup runs after the body, whatever happens. A value, two, after cleaning up. And for a division by zero, it cleans up, and then the error goes on.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ @ -> p_rint! \"working\"; 2 } []E_NSURE '{ @ -> p_rint! \"cleaned up\" }"
+          },
+          {
+            "xtl": "'{ @ -> 1 d_iv 0 } []E_NSURE '{ @ -> p_rint! \"cleaned up\" }"
+          },
+          {
+            "code": "$ xetal run trap.xtl"
+          },
+          {
+            "code": "working"
+          },
+          {
+            "code": "cleaned up"
+          },
+          {
+            "code": "2"
+          },
+          {
+            "code": "cleaned up"
+          },
+          {
+            "code": "error[division-by-zero]: division by zero"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t11",
+      "seconds": 14,
+      "heading": "Retry",
+      "narration": "A handler can also retry. This body fails twice, while it is busy. The third time, it is done. After a thousand tries, a trap gives up.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "h:n! := 0"
+          },
+          {
+            "xtl": "'{ @ ->"
+          },
+          {
+            "xtl": "  h:n! := h:n! + 1; p_rint! h:n!"
+          },
+          {
+            "xtl": "  h:n! < 3 ? \"busy\" []S_IGNAL \"not yet\""
+          },
+          {
+            "xtl": "  \"done\" } []T_RAP '{ e -> []R_ETRY e }"
+          },
+          {
+            "code": "$ xetal run trap.xtl | paste -sd ' ' -"
+          },
+          {
+            "code": "1 2 3 done"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t12",
+      "seconds": 16,
+      "heading": "The macros",
+      "narration": "System macros write the same traps, shorter. Try, with recover. And finally. This episode uses the built in forms, because a text inside these macros needs its quotes escaped again.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "c\"1 d_iv 0\" t_ry< c#\"@ r_ecover< \"-1\"\"#"
+          },
+          {
+            "xtl": "c\"1 d_iv 0\" f_inally< c#\"p_rint! \"cleaned up\"\"#"
+          },
+          {
+            "code": "$ xetal run trap.xtl"
+          },
+          {
+            "code": "-1"
+          },
+          {
+            "code": "cleaned up"
+          },
+          {
+            "code": "error[division-by-zero]: division by zero"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "a13",
+      "seconds": 16,
+      "heading": "A program: the mean age",
+      "narration": "Now a program, ages. The mean function turns the text into numbers, and checks each age. It checks for an age over one hundred and twenty. And it divides the sum by the count, as decimals.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ean := { t ->"
+          },
+          {
+            "xtl": "  a := 'u:a_ge e_ach n_umbers t"
+          },
+          {
+            "xtl": "  0 = t_ally a ? \"no ages\""
+          },
+          {
+            "xtl": "  \"120 >= 'm_ax r_/ a\" c_heck< \"an age over 120\""
+          },
+          {
+            "xtl": "  f_ormat ('+ r_/ a) / f_loat t_ally a"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a14",
+      "seconds": 20,
+      "heading": "Try, catch and finally",
+      "narration": "The main function is try, catch, and finally. It catches a bad age, and tells it. Any other error goes on. And finally prints checked, whatever happens. The exclamation mark marks a function with an effect.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:m_ain! := { w ->"
+          },
+          {
+            "xtl": "  1 != t_ally w ? []P_ANIC \"ages.xtl: give one file\""
+          },
+          {
+            "xtl": "  f := d_isclose f_irst w"
+          },
+          {
+            "xtl": "  b := '{ @ -> u:m_ean u:l_oad f } []T_RAP '{ e ->"
+          },
+          {
+            "xtl": "    ([]E_CODE e) m_atch \"bad-age\" ? []R_ECOVER \"bad age: \" c_at []E_MESSAGE e"
+          },
+          {
+            "xtl": "    []H_ALT e }"
+          },
+          {
+            "xtl": "  '{ @ -> b } []E_NSURE '{ @ -> p_rint! \"checked \" c_at f }"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a15",
+      "seconds": 16,
+      "heading": "Run it",
+      "narration": "A good file gives thirty five. Checked comes first, because finally runs before the answer is printed. And a bad age is caught, and told.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ ./ages.xtl ages.txt"
+          },
+          {
+            "code": "checked ages.txt"
+          },
+          {
+            "code": "35.0"
+          },
+          {
+            "code": "$ ./ages.xtl bad.txt"
+          },
+          {
+            "code": "checked bad.txt"
+          },
+          {
+            "code": "bad age: an age is never negative"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a16",
+      "seconds": 14,
+      "heading": "And again",
+      "narration": "An age over a hundred and twenty is reported, and the mean is still given. And a missing file has no ages.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ ./ages.xtl old.txt"
+          },
+          {
+            "code": "check failed: 120 >= 'm_ax r_/ a (an age over 120) [./ages.xtl:19]"
+          },
+          {
+            "code": "checked old.txt"
+          },
+          {
+            "code": "69.0"
+          },
+          {
+            "code": "$ ./ages.xtl none.txt"
+          },
+          {
+            "code": "checked none.txt"
+          },
+          {
+            "code": "no ages"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "seconds": 14,
+      "heading": "Types",
+      "narration": "And the types. Age keeps the type of its number. Load and mean give texts. And the main function takes the boxed words.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type ages.xtl"
+          },
+          {
+            "code": "u:a_ge : Num a => a -> a"
+          },
+          {
+            "code": "u:l_oad : Char -> Char"
+          },
+          {
+            "code": "u:m_ean : Char -> Char"
+          },
+          {
+            "code": "u:m_ain! : Box Char -> Char"
+          },
+          {
+            "code": "Char"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 20,
+      "heading": "In short",
+      "narration": "So, a program stops with a panic, a signal of its own, or an exit, and what never returns has the type Never. A check reports, and an assertion stops. And a trap is try and catch. It can recover, catch by code, halt, or retry, and ensure is finally.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Stop",
+            "sub": "[]P_ANIC, []S_IGNAL, []E_XIT: the type Never"
+          },
+          {
+            "text": "Check",
+            "sub": "c_heck< reports, a_ssert< stops"
+          },
+          {
+            "text": "Try and catch",
+            "sub": "[]T_RAP: []R_ECOVER, []E_CODE, []H_ALT, []R_ETRY"
+          },
+          {
+            "text": "Finally",
+            "sub": "[]E_NSURE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 14,
+      "heading": "Next time",
+      "narration": "This is the last video in this series, this year. The series comes back next year, with strings, glyphs, and more.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "The last video of this series this year",
+            "sub": "Array Languages pauses"
+          },
+          {
+            "text": "Next year",
+            "sub": "strings, glyphs, and more"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 14,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, make ages exit with status two on a bad age, after telling it, and still print checked. The links are in the description.",
+      "lines": [
+        "start from ages.xtl",
+        "on a bad age: tell it, then exit with status 2",
+        "and still print checked (finally)"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

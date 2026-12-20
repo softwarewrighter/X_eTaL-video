@@ -22,7 +22,8 @@ step when it writes the lesson.
 
 ## Scenes
 
-1. Title: Errors in X_eTaL.
+1. Title: Errors in X_eTaL. Stop, check, catch: try, catch and finally
+   (the picture: a chutes-and-ladders board, block-bosch-chutes).
 2. Last time: arrays of arrays, boxes (episode 22). Today: errors.
 3. The plan: stopping; checking; catching (try, catch, finally); a
    program that uses them all.
@@ -72,7 +73,8 @@ Part 3, catching: try, catch and finally:
     zero, `cleaned up` and the error going on.
 14. Retry: a body that fails twice (`"busy" []S_IGNAL "not yet"`) and
     a handler that answers `[]R_ETRY e`: it runs again, `1 2 3`, then
-    `done` (at most 1000 runs, then `error[retry-limit]`).
+    `done` (shown on one line, `| paste -sd' ' -`; at most 1000 runs,
+    then `error[retry-limit]`).
 15. The macros: `c"1 d_iv 0" t_ry< c#"@ r_ecover< "-1""#` gives -1;
     `f_inally<` writes `[]E_NSURE`. The same trap, shorter, built into
     every file (System macros, not user macros); recovering with a

@@ -1,0 +1,159 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, arrays of arrays, and boxes. Today, errors. How a program stops, and how it can catch an error, and go on.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "Last time, arrays of arrays, and boxes.",
+          "heard": "Last time arrays of arrays in boxes.",
+          "sent": "Last time, arrays of arrays, and boxes.",
+          "start": 0.4,
+          "end": 2.929
+        },
+        {
+          "text": "Today, errors.",
+          "heard": "Today errors.",
+          "sent": "Today, errors.",
+          "start": 3.102,
+          "end": 3.958
+        },
+        {
+          "text": "How a program stops, and how it can catch an error, and go on.",
+          "heard": "How a program stops and how it can catch an error and go on.",
+          "sent": "How a program stops, and how it can catch an error, and go on.",
+          "start": 4.199,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, the ways a program stops, and the type of what never returns. Then checks, and assertions. Then catching errors, with try, catch, and finally. And last, a program that uses them all.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "First, the ways a program stops, and the type of what never returns.",
+          "heard": "First, the ways a program stops and the type of what never returns,",
+          "sent": "First, the ways a program stops, and the type of what never returns.",
+          "start": 0.4,
+          "end": 4.686
+        },
+        {
+          "text": "Then checks, and assertions.",
+          "heard": "then checks, and assertions,",
+          "sent": "Then checks, and assertions.",
+          "start": 4.933,
+          "end": 7.622
+        },
+        {
+          "text": "Then catching errors, with try, catch, and finally.",
+          "heard": "then catching errors with try, catch, and finally.",
+          "sent": "Then catching errors, with try, catch, and finally.",
+          "start": 7.838,
+          "end": 11.701
+        },
+        {
+          "text": "And last, a program that uses them all.",
+          "heard": "And last, a program that uses them all.",
+          "sent": "And last, a program that uses them all.",
+          "start": 11.948,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "narration": "A panic stops the program. The guard asks whether the age is negative. Forty two passes. Minus one stops, with the message, and the place.",
+      "seconds": 14.7,
+      "sentences": [
+        {
+          "text": "A panic stops the program.",
+          "heard": "panic stops the program.",
+          "sent": "A panic stops the program.",
+          "start": 0.4,
+          "end": 4.042
+        },
+        {
+          "text": "The guard asks whether the age is negative.",
+          "heard": "The guard asks whether the age is negative.",
+          "sent": "The guard asks whether the age is negative.",
+          "start": 4.921,
+          "end": 7.889
+        },
+        {
+          "text": "Forty two passes.",
+          "heard": "Forty-two passes.",
+          "sent": "Forty two passes.",
+          "start": 9.355,
+          "end": 10.369
+        },
+        {
+          "text": "Minus one stops, with the message, and the place.",
+          "heard": "Minus one stops with the message and the place.",
+          "sent": "Minus one stops, with the message, and the place.",
+          "start": 11.424,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "narration": "The type of a panic is Never, because it never gives a value. So a function that only panics gives Never. And age still gives a number, because Never fits beside any type.",
+      "seconds": 10.8,
+      "sentences": [
+        {
+          "text": "The type of a panic is Never, because it never gives a value.",
+          "heard": "type of a panic is never because it never gives a value, so",
+          "sent": "The type of a panic is Never, because it never gives a value.",
+          "start": 0.4,
+          "end": 3.041
+        },
+        {
+          "text": "So a function that only panics gives Never.",
+          "heard": "a function that only panics gives never. And",
+          "sent": "So a function that only panics gives Never.",
+          "start": 3.846,
+          "end": 5.905
+        },
+        {
+          "text": "And age still gives a number, because Never fits beside any type.",
+          "heard": "And age still gives a number because never fits beside any type.",
+          "sent": "And age still gives a number, because Never fits beside any type.",
+          "start": 6.239,
+          "end": 10.1
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "narration": "Signal stops with an error of your own. The code on the left, bad age, names the kind of error. So a handler can tell it from the others.",
+      "seconds": 8.7,
+      "sentences": [
+        {
+          "text": "Signal stops with an error of your own.",
+          "heard": "Signal stops with an error of your own. The",
+          "sent": "Signal stops with an error of your own.",
+          "start": 0.4,
+          "end": 2.255
+        },
+        {
+          "text": "The code on the left, bad age, names the kind of error.",
+          "heard": "code on the left, bad age, names the kind of error,",
+          "sent": "The code on the left, bad age, names the kind of error.",
+          "start": 2.758,
+          "end": 5.939
+        },
+        {
+          "text": "So a handler can tell it from the others.",
+          "heard": "so a handler can tell it from the others.",
+          "sent": "So a handler can tell it from the others.",
+          "start": 6.379,
+          "end": 8
+        }
+      ]
+    }
+  ]
+}
