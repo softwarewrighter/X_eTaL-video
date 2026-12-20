@@ -1,0 +1,48 @@
+Stack Languages, episode 1, the first of a new series beside Array Languages. What a stack language is: a stack, a pile of values where the last one on is the first one off, and postfix, reverse Polish notation, where the operator comes after its operands. Three four plus dot, a word at a time, with the stack after each word, and then in Forth, where it prints 7 ok. No parentheses, order matters, seeing the stack with .S, and the words that rearrange it, DUP, DROP, SWAP and OVER. Other stack languages, a brief history of Forth, from Chuck Moore at Mohasco Industries in 1968 to the radio telescope at Kitt Peak, and COR24 Forth, the first of the three Forths of this series, running in the browser.
+
+Chapters:
+0:00 What Is a Stack Language?
+0:08 The plan
+0:23 A stack
+0:31 Infix and postfix
+0:47 Why Polish
+0:55 Three four plus dot
+1:09 In Forth
+1:15 No parentheses
+1:28 Order matters
+1:41 Seeing the stack
+1:48 DUP, DROP, SWAP, OVER
+1:58 Shuffling in Forth
+2:06 Words and the stack
+2:19 Other stack languages
+2:40 Forth, 1968
+2:55 Forth from 1971
+3:11 COR24 Forth
+3:26 In the browser
+3:39 In short
+3:54 Next time
+4:00 Before the next episode
+
+The words of this episode:
++ - * / MOD . .S DUP DROP SWAP OVER
+
+Try it:
+3 4 + .          7  ok
+1 2 3 .S         <3 >1 2 3  ok
+5 DUP * .        25  ok
+
+The exercise: write (2 + 3) * (4 - 1) in postfix, and run it in the browser.
+
+COR24 Forth in your browser: https://sw-embed.github.io/web-sw-cor24-forth/
+COR24 Forth: https://github.com/sw-embed/sw-cor24-forth
+The browser page: https://github.com/sw-embed/web-sw-cor24-forth
+The episode outline: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/sl-01-stacks/outline.md
+
+The history of Forth:
+Chuck Moore, Forth - The Early Years: https://colorforth.github.io/HOPL.html
+Rather, Colburn and Moore, The Evolution of Forth: https://www.forth.com/resources/forth-programming-language/
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#Forth #StackLanguages #RPN #Programming #Tutorial #RetroComputing

@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-20
+
+- `lesson` sl-01-stacks, the upload: title and description (chapters, the words of the episode, links to COR24 Forth in the browser and its repositories, the Forth history sources); scene 7 says okay; the capture types with key presses at scale 1.5; voice.json tracked; the full video 4:30.
+
 ## 2026-12-19
 
 - `lesson` sl-01-stacks, the lesson: 23 scenes (5:47 estimated), stack pictures drawn as SVG, every Forth line run on COR24 Forth, the live page recorded (typed with key presses), title picture keyed from green, green palette, silent-snow music; the review page.
