@@ -104,6 +104,6 @@ for (const sc of scenes) if (F[sc.id]) { const n = sc.panel.lines.length; if (F[
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/silent-snow.wav" };
-const lesson = { ...h, slug: "sl-01-stacks", title: "What Is a Stack Language?", summary: "Stack languages: what a stack is, postfix (reverse Polish) notation, 3 4 + . a word at a time, the first Forth words (+ - * / MOD . .S DUP DROP SWAP OVER), other stack languages, Forth from 1968, and COR24 Forth in the browser.", order: 200, palette: "green", brand: "Stack Languages: episode 1", scenes };
+const lesson = { ...h, slug: "sl-01-stacks", title: "What Is a Stack Language?", summary: "Stack languages: what a stack is, postfix (reverse Polish) notation, 3 4 + . a word at a time, the first Forth words (+ - * / MOD . .S DUP DROP SWAP OVER), other stack languages, Forth from 1968, and COR24 Forth in the browser.", order: 200, youtube: "PvKMSWGNJXw", published: "2026-12-20", palette: "green", brand: "Stack Languages: episode 1", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));

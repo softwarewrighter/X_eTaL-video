@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-20
 
+- `lesson` sl-01-stacks linked, https://youtu.be/PvKMSWGNJXw (published 2026-12-20).
 - `lesson` sl-01-stacks, the upload: title and description (chapters, the words of the episode, links to COR24 Forth in the browser and its repositories, the Forth history sources); scene 7 says okay; the capture types with key presses at scale 1.5; voice.json tracked; the full video 4:30.
 
 ## 2026-12-19
