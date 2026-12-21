@@ -1,8 +1,9 @@
 number = 32
 slug = "sl-01-stacks"
-status = "in-progress"
+status = "completed"
 description = "Stack Languages, episode 1 (docs/stack-languages-video-series-plan.md, row 1)..."
 role = "production"
 context_files = []
 created_at = "2026-12-19T18:52:25"
-commits = []
+completed_at = "2026-12-21T09:34:07"
+commits = ["759490b2130416a9bf1d30770b75add80f10ddff"]
