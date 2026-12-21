@@ -206,36 +206,36 @@
     },
     {
       "id": "three",
-      "narration": "Three more words move items on the stack. Rot brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.",
-      "seconds": 9.9,
+      "narration": "Three more words move items on the stack. {Rot|wrote} brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.",
+      "seconds": 10.3,
       "sentences": [
         {
           "text": "Three more words move items on the stack.",
-          "heard": "three more words move items on the stack.",
+          "heard": "more words move items on the stack.",
           "sent": "Three more words move items on the stack.",
           "start": 0.4,
-          "end": 2.356
+          "end": 3.22
         },
         {
           "text": "Rot brings the third item up to the top.",
-          "heard": "Rot brings the third item up to the top. Nip drops",
-          "sent": "Rot brings the third item up to the top.",
-          "start": 2.929,
-          "end": 4.627
+          "heard": "Rope brings the third item up to the top.",
+          "sent": "wrote brings the third item up to the top.",
+          "start": 3.22,
+          "end": 5.689
         },
         {
           "text": "Nip drops the second item.",
-          "heard": "the second item and",
+          "heard": "Nip drops the second item.",
           "sent": "Nip drops the second item.",
-          "start": 5.734,
-          "end": 6.937
+          "start": 5.855,
+          "end": 7.529
         },
         {
           "text": "And tuck copies the top under the second.",
-          "heard": "Tuck copies the top under the second.",
+          "heard": "And tuck copies the top under the second.",
           "sent": "And tuck copies the top under the second.",
-          "start": 7.569,
-          "end": 9.2
+          "start": 7.759,
+          "end": 9.6
         }
       ]
     },
@@ -516,6 +516,55 @@
           "sent": "Cube was compiled with the old square, and keeps it.",
           "start": 7.725,
           "end": 10
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "narration": "To fix a word, define it again, correctly. Now three square is nine. The newest definition wins, and the wrong one stays in the dictionary, hidden. Standard Forth can also remove words, with forget, or with a marker, but {COR24|core twenty four} Forth does not have them. Reva has hide, which brings the old one back. The best habit is to keep words in a file, fix the file, and load it again.",
+      "seconds": 23.4,
+      "sentences": [
+        {
+          "text": "To fix a word, define it again, correctly.",
+          "heard": "fix a word, define it again correctly. Now",
+          "sent": "To fix a word, define it again, correctly.",
+          "start": 0.4,
+          "end": 2.448
+        },
+        {
+          "text": "Now three square is nine.",
+          "heard": "Now 3 square is 9.",
+          "sent": "Now three square is nine.",
+          "start": 3.22,
+          "end": 4.364
+        },
+        {
+          "text": "The newest definition wins, and the wrong one stays in the dictionary, hidden.",
+          "heard": "The newest definition wins, and the wrong one stays in the dictionary, hidden.",
+          "sent": "The newest definition wins, and the wrong one stays in the dictionary, hidden.",
+          "start": 5.246,
+          "end": 8.696
+        },
+        {
+          "text": "Standard Forth can also remove words, with forget, or with a marker, but COR24 Forth does not have them.",
+          "heard": "Standard 4th can also remove words with forget or with a marker, but core 24 4th does not have them. Rivet",
+          "sent": "Standard Forth can also remove words, with forget, or with a marker, but core twenty four Forth does not have them.",
+          "start": 9.123,
+          "end": 14.727
+        },
+        {
+          "text": "Reva has hide, which brings the old one back.",
+          "heard": "has hide, which brings the old one back. The",
+          "sent": "Reva has hide, which brings the old one back.",
+          "start": 15.525,
+          "end": 17.914
+        },
+        {
+          "text": "The best habit is to keep words in a file, fix the file, and load it again.",
+          "heard": "The best habit is to keep words in a file, fix the file, and load it again.",
+          "sent": "The best habit is to keep words in a file, fix the file, and load it again.",
+          "start": 18.25,
+          "end": 22.7
         }
       ]
     },

@@ -90,8 +90,8 @@ series plan is docs/stack-languages-video-series-plan.md.
     three items on the stack.
 11. **A word as a formula.** The sum of two squares:
     ```
-    : HYPOT2 ( a b -- a*a+b*b ) SQUARE SWAP SQUARE + ;
-    3 4 HYPOT2 .          25  ok
+    : SUMSQ ( a b -- a*a+b*b ) SQUARE SWAP SQUARE + ;
+    3 4 SUMSQ .          25  ok
     ```
     Its stack, a word at a time: `3`, `3 4`, `3 16`, `16 3`, `16 9`,
     `25`.
@@ -102,7 +102,22 @@ series plan is docs/stack-languages-video-series-plan.md.
     3 SQUARE .            6  ok
     3 CUBE .              27  ok
     ```
-13. **Interpreting and compiling.** The same words run at once, or,
+13. **Fixing a word.** Define it again, correctly; the newest
+    definition wins, and the wrong one stays in the dictionary, hidden:
+    ```
+    : SQUARE DUP + ;      ok
+    : SQUARE DUP * ;      ok
+    3 SQUARE .            9  ok
+    ```
+    Standard Forth can also remove words: `FORGET SQUARE` (Forth-79
+    and Forth-83; obsolescent in Forth 2012) removes the newest SQUARE
+    and everything defined after it, and `MARKER name` (since 1994)
+    makes a word that removes everything defined after it. Neither
+    COR24 Forth nor Forthlet has them. Reva has `hide`, which makes
+    the newest definition invisible, so the old one is found again
+    (shown in section 2). The best habit: keep words in a file, fix
+    the file, and load it again from a fresh start.
+14. **Interpreting and compiling.** The same words run at once, or,
     between a colon and a semicolon, are compiled to run later:
     ```
     2 3 + .               5  ok
@@ -110,7 +125,7 @@ series plan is docs/stack-languages-video-series-plan.md.
     FIVE .                5  ok
     SEE FIVE              LIT 2 LIT 3 + ;
     ```
-14. **In the browser.** Defining `SQUARE` on the live page
+15. **In the browser.** Defining `SQUARE` on the live page
     (https://sw-embed.github.io/web-sw-cor24-forth/) and using it.
 
 ## Exercise

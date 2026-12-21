@@ -256,9 +256,9 @@
     },
     {
       "id": "three",
-      "seconds": 9.9,
+      "seconds": 10.3,
       "heading": "ROT, NIP, TUCK",
-      "narration": "Three more words move items on the stack. Rot brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.",
+      "narration": "Three more words move items on the stack. {Rot|wrote} brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.",
       "lines": [],
       "images": [
         "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/rot.svg",
@@ -520,6 +520,57 @@
           ],
           [
             2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fix",
+      "seconds": 23.4,
+      "heading": "Fixing a word",
+      "narration": "To fix a word, define it again, correctly. Now three square is nine. The newest definition wins, and the wrong one stays in the dictionary, hidden. Standard Forth can also remove words, with forget, or with a marker, but {COR24|core twenty four} Forth does not have them. Reva has hide, which brings the old one back. The best habit is to keep words in a file, fix the file, and load it again.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ fix it: define it again"
+          },
+          {
+            "code": ": SQUARE DUP * ;      ok"
+          },
+          {
+            "code": "3 SQUARE .      9  ok"
+          },
+          {
+            "code": "\\ standard Forth: FORGET SQUARE, or MARKER"
+          },
+          {
+            "code": "\\ Reva: hide SQUARE"
+          },
+          {
+            "code": "\\ best: words in a file; fix it, load it again"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
           ]
         ]
       }
