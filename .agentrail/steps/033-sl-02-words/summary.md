@@ -1,0 +1,1 @@
+sl-02-words, Stack Languages episode 2, Words (4:32): outline, lesson with 23 scenes incl. Fixing a word, narration, upload folder; linked https://youtu.be/B0ollnRcz8Q; site published; README picture retaken.

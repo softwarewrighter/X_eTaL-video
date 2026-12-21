@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-21
 
+- `chore` saga: sl-02-words done; sl-03-flags next.
 - `docs` README picture of the site, with Stack Languages episode 2 linked.
 - `fix` sl-02-words linked to the right video, https://youtu.be/B0ollnRcz8Q (the id m8__YY0QyX4 was wrong).
 - `lesson` sl-02-words linked, https://youtu.be/m8__YY0QyX4 (published 2026-12-21).
