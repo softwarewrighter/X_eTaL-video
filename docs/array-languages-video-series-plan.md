@@ -62,6 +62,7 @@ the shorts) stay as they are.
 | 18 | Working with arrays of arrays: boxes, `d_isclose`, `'[t_ally d_isclose] e_ach` | 4:53 | uploaded 2026-12-19: https://youtu.be/U_9_-nRSwvU (lessons/al-18-boxes) |
 | 19 | Errors, assertions, and Never: try, catch and finally (lessons/al-19-errors); the last episode of 2026, its Next time says the series pauses and resumes in 2027 with strings and glyphs (the author, 2026-12-19) | 4:44 | uploaded 2026-12-19: https://youtu.be/3X-2Z4vrxYw |
 | 20 | Strings and glyphs: `g_lyphs` (grapheme clusters), counting what a reader sees, and more (the author, 2026-12-19); resumes in 2027, after the Stack Languages series | | planned for 2027 |
+| 21 | Tacit vs pointed programming, from demos/tacit.xtl of the X_eTaL repository (X_eTaL 466834dc, the live demo; the pin moves to it or later at that step start): each idea written twice, as a lambda naming its argument and tacitly, with the same result: forks (the mean, the spread, a dyadic fork), an atop, `c_ompose` and `t_hen` (a pipeline bound to a name), derived functions (`'+ r_/`), the rank form with a quoted train, `p_ower`, `s_wap` and the Warbler; trains and `c_ompose` were introduced in episode 10, so here they are named in passing and the new part is the side-by-side comparison (the author, 2026-12-21) | | planned for January 2027, after episode 20 |
 
 research2 Video 04, Mapping, filtering and reducing, is dropped: episode
 02 already covers map, filter (a mask and replicate), reduce, counting
