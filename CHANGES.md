@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-21
 
+- `fix` sl-02-words linked to the right video, https://youtu.be/B0ollnRcz8Q (the id m8__YY0QyX4 was wrong).
 - `lesson` sl-02-words linked, https://youtu.be/m8__YY0QyX4 (published 2026-12-21).
 - `lesson` sl-02-words, the upload: title and description (chapters, the words of the episode, lines to try, the exercise, links to COR24 Forth and episode 1); the full video 4:32.
 - `lesson` sl-02-words: scene 17, Fixing a word (define it again; FORGET and MARKER named, which COR24 Forth lacks; Reva hide in passing; keep words in a file); ROT said wrote; the outline matched (SUMSQ, item 13).

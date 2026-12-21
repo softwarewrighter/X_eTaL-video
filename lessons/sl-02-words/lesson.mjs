@@ -121,6 +121,6 @@ const scenes = [
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/joy-brass.wav" };
-const lesson = { ...h, slug: "sl-02-words", title: "Words", summary: "Stack languages: Forth words. The dictionary (WORDS), defining a word with : and ;, comments and stack effects, SEE, ROT NIP TUCK PICK ?DUP, the pair words, 1+ 1- NEGATE ABS MAX MIN /MOD, factoring, a word as a formula, redefining, and interpreting against compiling.", order: 201, youtube: "m8__YY0QyX4", published: "2026-12-21", palette: "green", brand: "Stack Languages: episode 2", scenes };
+const lesson = { ...h, slug: "sl-02-words", title: "Words", summary: "Stack languages: Forth words. The dictionary (WORDS), defining a word with : and ;, comments and stack effects, SEE, ROT NIP TUCK PICK ?DUP, the pair words, 1+ 1- NEGATE ABS MAX MIN /MOD, factoring, a word as a formula, redefining, and interpreting against compiling.", order: 201, youtube: "B0ollnRcz8Q", published: "2026-12-21", palette: "green", brand: "Stack Languages: episode 2", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));
