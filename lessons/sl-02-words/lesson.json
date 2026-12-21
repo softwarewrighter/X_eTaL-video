@@ -1,0 +1,708 @@
+{
+  "slug": "sl-02-words",
+  "kind": "story",
+  "title": "Words",
+  "summary": "Stack languages: Forth words. The dictionary (WORDS), defining a word with : and ;, comments and stack effects, SEE, ROT NIP TUCK PICK ?DUP, the pair words, 1+ 1- NEGATE ABS MAX MIN /MOD, factoring, a word as a formula, redefining, and interpreting against compiling.",
+  "order": 201,
+  "fps": 30,
+  "brand": "Stack Languages: episode 2",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/joy-brass.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Words",
+      "lines": [
+        "Listing the words Forth knows,",
+        "and defining new ones"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/title.svg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9.9,
+      "heading": "Last time",
+      "narration": "Last time, the stack, postfix, and the first words of Forth. Today, words. Listing the words Forth knows, and defining new ones.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          1
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "the stack, postfix: + - * / . .S DUP DROP SWAP OVER"
+          },
+          {
+            "text": "Today: words",
+            "sub": "listing them, and defining new ones"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 12,
+      "heading": "The plan",
+      "narration": "First, the dictionary, and a word of our own. Then more words that move the stack, and small arithmetic. Then how to build words from words, and what happens when a word is defined.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": ": ;  WORDS  SEE",
+            "sub": "the dictionary, and a new word"
+          },
+          {
+            "text": "ROT NIP TUCK PICK 2DUP ...",
+            "sub": "1+ 1- NEGATE ABS MAX MIN /MOD"
+          },
+          {
+            "text": "Factoring",
+            "sub": "words from words, interpreting and compiling"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dictionary",
+      "seconds": 14.2,
+      "heading": "The dictionary",
+      "narration": "Forth keeps its words in a dictionary. The word, words, lists them, the newest first. Everything in Forth is a word, even colon, and if. A word it does not know, it answers with a question mark.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "WORDS"
+          },
+          {
+            "code": "  ['] QUIT INTERPRET DUMP-ALL PRIM-MARKER SEE"
+          },
+          {
+            "code": "  SEE-CFA SEE-CELL >NAME VER WORDS PRINT-NAME"
+          },
+          {
+            "code": "  NUMBER DIGIT-VALUE ' FIND STR= .S"
+          },
+          {
+            "code": "  DEPTH . DECIMAL HEX SPACE CR"
+          },
+          {
+            "code": "  ...  (127 words)"
+          },
+          {
+            "code": "FOO      ?  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [],
+          [
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "define",
+      "seconds": 16,
+      "heading": "A new word",
+      "narration": "A colon starts a new word. Then its name, square, and the words it runs, dup and times. A semicolon ends it. Now square is used like any other word. Five square, dot, prints twenty five. And words now lists square first.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SQUARE DUP * ;      ok"
+          },
+          {
+            "code": "5 SQUARE .      25  ok"
+          },
+          {
+            "code": "WORDS"
+          },
+          {
+            "code": "  SQUARE ['] QUIT INTERPRET DUMP-ALL PRIM-MARKER"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comments",
+      "seconds": 12.3,
+      "heading": "Comments and stack effects",
+      "narration": "A word in parentheses is a comment. By custom it gives the stack effect, what the word takes, and what it leaves. Square takes one number, and leaves its square. A backslash comments to the end of the line.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SQUARE ( n -- n*n ) DUP * ;      ok"
+          },
+          {
+            "code": "6 SQUARE .      36  ok"
+          },
+          {
+            "code": "\\ this line is a comment"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "see",
+      "seconds": 8.3,
+      "heading": "SEE",
+      "narration": "See shows what a word was compiled from. See square shows dup, times. And see if shows that if is a Forth word too, written in Forth.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "SEE SQUARE      DUP * ;   ok"
+          },
+          {
+            "code": "SEE IF      LIT 0BRANCH , HERE @ LIT 0 , ;   ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "three",
+      "seconds": 9.9,
+      "heading": "ROT, NIP, TUCK",
+      "narration": "Three more words move items on the stack. Rot brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/rot.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/rot.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/nip.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/tuck.svg"
+      ]
+    },
+    {
+      "id": "three-run",
+      "seconds": 4.7,
+      "heading": "In Forth",
+      "narration": "Here they are in Forth, each followed by {.S|dot, ess}, with the top on the right.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "1 2 3 ROT .S      <3 >2 3 1  ok"
+          },
+          {
+            "code": "1 2 NIP .S      <1 >2  ok"
+          },
+          {
+            "code": "1 2 TUCK .S      <3 >2 1 2  ok"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "pick",
+      "seconds": 9.9,
+      "heading": "PICK and ?DUP",
+      "narration": "Pick copies an item from further down. Zero pick is the top, so two pick copies the third, ten. Question dup copies the top only when it is not zero.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "10 20 30 2 PICK .S      <4 >10 20 30 10  ok"
+          },
+          {
+            "code": "5 ?DUP .S      <2 >5 5  ok"
+          },
+          {
+            "code": "0 ?DUP .S      <1 >0  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pairs",
+      "seconds": 14.5,
+      "heading": "Pairs",
+      "narration": "The two words treat two items as one. Two dup copies a pair, and two drop drops one. Two swap and two over are run here on Forthlet, the third Forth of this series. {COR24|core twenty four} Forth gives them in another order today.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "1 2 2DUP .S      <4 >1 2 1 2  ok"
+          },
+          {
+            "code": "1 2 3 4 2DROP .S      <2 >1 2  ok"
+          },
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": "1 2 3 4 2SWAP .S      <4 >3 4 1 2"
+          },
+          {
+            "code": "1 2 3 4 2OVER .S      <6 >1 2 3 4 1 2"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arith",
+      "seconds": 16,
+      "heading": "Small arithmetic",
+      "narration": "Short words do common steps. One plus, and one minus. Negate, and the absolute value. Max and min. Slash mod leaves the remainder, and the quotient on top. And two star doubles, and two slash halves, here on Forthlet.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "5 1+ .  5 1- .      6 4  ok"
+          },
+          {
+            "code": "5 NEGATE .  -7 ABS .      -5 7  ok"
+          },
+          {
+            "code": "3 8 MAX .  3 8 MIN .      8 3  ok"
+          },
+          {
+            "code": "17 5 /MOD .S      <2 >2 3  ok"
+          },
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": "5 2* .  9 2/ .      10 4"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factor",
+      "seconds": 13.2,
+      "heading": "Factoring",
+      "narration": "Words are built from words. Cube is dup, then square, then times. Three cube prints twenty seven. That is the Forth way. Many small words, each keeping two or three items on the stack.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": CUBE DUP SQUARE * ;      ok"
+          },
+          {
+            "code": "3 CUBE .      27  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "sumsq",
+      "seconds": 7.1,
+      "heading": "A word as a formula",
+      "narration": "A word can be a formula. This one adds the squares of two numbers. Three four, sum square, prints twenty five.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SUMSQ ( a b -- a*a+b*b ) SQUARE SWAP SQUARE + ;      ok"
+          },
+          {
+            "code": "3 4 SUMSQ .      25  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sumsq-run",
+      "seconds": 12.1,
+      "heading": "Its stack",
+      "narration": "Here is its stack, a word at a time. Three, and four. Square makes sixteen. Swap brings the three up. Square makes nine. And plus leaves twenty five.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/hyp-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/hyp-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/hyp-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/hyp-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/hyp-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/hyp-5.svg"
+      ]
+    },
+    {
+      "id": "redefine",
+      "seconds": 10.7,
+      "heading": "Redefining",
+      "narration": "Define square again, wrongly, as dup plus. Now three square is six. But cube still prints twenty seven. Cube was compiled with the old square, and keeps it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SQUARE DUP + ;      ok"
+          },
+          {
+            "code": "3 SQUARE .      6  ok"
+          },
+          {
+            "code": "3 CUBE .      27  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compile",
+      "seconds": 13.4,
+      "heading": "Interpreting and compiling",
+      "narration": "Typed at the prompt, words run at once. Two three plus, dot, prints five. Between a colon and a semicolon, the same words are compiled, to run later. See five shows them, with each number as a literal.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "2 3 + .      5  ok"
+          },
+          {
+            "code": ": FIVE 2 3 + ;      ok"
+          },
+          {
+            "code": "FIVE .      5  ok"
+          },
+          {
+            "code": "SEE FIVE      LIT 2 LIT 3 + ;   ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "browser",
+      "seconds": 7.4,
+      "heading": "In the browser",
+      "narration": "On the {COR24|core twenty four} Forth page, define square, and use it. Five square, dot, prints twenty five.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-embed.github.io/web-sw-cor24-forth/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 4
+          }
+        ],
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": ".input-bar input"
+          },
+          {
+            "keys": ": SQUARE DUP * ;"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": ".input-bar input"
+          },
+          {
+            "keys": "5 SQUARE ."
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 13.8,
+      "heading": "In short",
+      "narration": "So, Forth keeps its words in a dictionary, and words lists them. Colon and semicolon define a new one, and see shows it. A comment gives the stack effect. And short words, built from short words, are the Forth way.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "WORDS",
+            "sub": "the dictionary, newest first"
+          },
+          {
+            "text": ": ;  SEE",
+            "sub": "define a word, and see it"
+          },
+          {
+            "text": "( a b -- c )",
+            "sub": "the stack effect, a comment"
+          },
+          {
+            "text": "Factoring",
+            "sub": "short words from short words"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 5.9,
+      "heading": "Next time",
+      "narration": "Next time, flags and decisions. Comparisons, true and false, and if, else, then.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0
+        ],
+        "items": [
+          {
+            "text": "Next time: flags and decisions",
+            "sub": "= < > 0=  TRUE FALSE  IF ELSE THEN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 8,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, define average, which takes two numbers and leaves their average. Four ten average, dot, should print seven.",
+      "lines": [
+        ": AVERAGE ( a b -- n ) ... ;",
+        "4 10 AVERAGE .   \\ 7",
+        "run it at sw-embed.github.io/web-sw-cor24-forth"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

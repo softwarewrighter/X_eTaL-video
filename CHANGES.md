@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-21
 
+- `lesson` sl-02-words, Stack Languages episode 2, Words: the outline for the blog, the lesson (22 scenes, 5:33 estimated: WORDS, : ;, comments and stack effects, SEE, ROT NIP TUCK PICK ?DUP, the pairs, small arithmetic, factoring, SUMSQ drawn a word at a time, redefining, interpreting and compiling, the live page), every Forth line run on COR24 Forth, with 2SWAP 2OVER 2* 2/ on Forthlet; joy-brass music; the review page.
 - `plan` Array Languages episode 21 planned for January 2027, after episode 20: Tacit vs Pointed Programming, from demos/tacit.xtl of the X_eTaL repository (plan row 21, saga step al-21-tacit).
 
 ## 2026-12-20
