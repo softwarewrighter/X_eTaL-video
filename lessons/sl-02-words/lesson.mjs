@@ -5,7 +5,7 @@
 // and the live page. Every Forth line is run when this file writes the lesson: on COR24 Forth (scripts/forth.sh,
 // the forth-from-forth kernel), shown as it prints, or, for 2SWAP and 2OVER (whose COR24 Forth results come out in
 // another order at the pinned commit) and 2* and 2/ (which it lacks), on Forthlet. COR24 Forth is not changed now
-// (the author, 2026-12-19). The pictures are drawn here as SVG into work/sl-02-words/pics/ (generated, never tracked).
+// (the author, 2026-12-19). The title picture is the author's (work/sl-02-words/title-tiles.png, 2026-12-21); the stack pictures are drawn here as SVG into work/sl-02-words/pics/ (generated, never tracked).
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { resolve } from "node:path";
@@ -69,19 +69,6 @@ ${note ? `<text x="260" y="${baseY - 110}" font-family="${mono}" font-size="64" 
   const p = `${PICS}/${name}.svg`; writeFileSync(p, svg); return p;
 };
 
-// The title picture: the dictionary as a stack of words, the newest on top.
-const titlePic = (() => {
-  const W = 900, H = 900, mono = "Menlo, 'DejaVu Sans Mono', monospace";
-  const ws = ["SUMSQ", "CUBE", "SQUARE", ";", ":", "SWAP", "DUP", "*", "+"];
-  const bh = 78, gap = 10, y0 = (H - ws.length * (bh + gap)) / 2;
-  const blocks = ws.map((w, i) => {
-    const y = y0 + i * (bh + gap), mine = i < 3, bw = 420 + (i % 3) * 40, x = (W - bw) / 2;
-    return `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="12" fill="${mine ? "rgb(20,56,42)" : "rgb(24,38,30)"}" stroke="${mine ? "rgb(86,211,136)" : "rgb(44,62,52)"}" stroke-width="4"/><text x="${W / 2}" y="${y + 54}" font-family="${mono}" font-size="46" text-anchor="middle" fill="${mine ? "rgb(86,211,136)" : "rgb(230,237,243)"}">${esc(w)}</text>`;
-  }).join("");
-  const p = `${PICS}/title.svg`;
-  writeFileSync(p, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${blocks}</svg>`);
-  return p;
-})();
 
 const three = [
   pic("rot", { words: ["1", "2", "3", "ROT"], at: 3, stack: ["2", "3", "1"] }),
@@ -105,13 +92,13 @@ const NW = words.length;
 
 const COR = "{COR24|core twenty four}", DOTS = "{.S|dot, ess}";
 const scenes = [
-  { id: "title", seconds: 8, heading: "Words", lines: ["Listing the words Forth knows,", "and defining new ones"], images: [titlePic] },
+  { id: "title", seconds: 8, heading: "Words", lines: ["Listing the words Forth knows,", "and defining new ones"], images: ["/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/title-tiles.png"] },
   { id: "recap", seconds: 10, heading: "Last time", narration: "Last time, the stack, postfix, and the first words of Forth. Today, words. Listing the words Forth knows, and defining new ones.", lines: [], slide: pts([0, 1, 1], ["Last time", "the stack, postfix: + - * / . .S DUP DROP SWAP OVER"], ["Today: words", "listing them, and defining new ones"]) },
   { id: "plan", seconds: 14, heading: "The plan", narration: "First, the dictionary, and a word of our own. Then more words that move the stack, and small arithmetic. Then how to build words from words, and what happens when a word is defined.", lines: [], slide: pts([0, 0, 1, 2], [": ;  WORDS  SEE", "the dictionary, and a new word"], ["ROT NIP TUCK PICK 2DUP ...", "1+ 1- NEGATE ABS MAX MIN /MOD"], ["Factoring", "words from words, interpreting and compiling"]) },
   { id: "dictionary", seconds: 16, heading: "The dictionary", narration: `Forth keeps its words in a dictionary. The word, words, lists them, the newest first. Everything in Forth is a word, even colon, and if. A word it does not know, it answers with a question mark.`, lines: [], panel: panel([{ code: "WORDS" }, ...[0, 6, 12, 18].map((i) => ({ code: "  " + words.slice(i + 1, i + 7).join(" ") })), { code: `  ...  (${NW - 1} words)` }, ...d("FOO")], [[0], [0, 1, 2, 3, 4, 5], [], [6]]) },
   { id: "define", seconds: 18, heading: "A new word", narration: "A colon starts a new word. Then its name, square, and the words it runs, dup and times. A semicolon ends it. Now square is used like any other word. Five square, dot, prints twenty five. And words now lists square first.", lines: [], panel: panel([...d(": SQUARE DUP * ;", "5 SQUARE ."), ...wordsLines.slice(1, 3)], [[0], [0], [0], [1], [1], [2, 3]]) },
   { id: "comments", seconds: 14, heading: "Comments and stack effects", narration: "A word in parentheses is a comment. By custom it gives the stack effect, what the word takes, and what it leaves. Square takes one number, and leaves its square. A backslash comments to the end of the line.", lines: [], panel: panel([...d(": SQUARE ( n -- n*n ) DUP * ;", "6 SQUARE ."), { code: "\\ this line is a comment" }], [[0], [0], [0, 1], [2]]) },
-  { id: "see", seconds: 14, heading: "SEE", narration: "See shows what a word was compiled from. See square shows dup, times. And see if shows that if is a Forth word too, written in Forth.", lines: [], panel: panel(d("SEE SQUARE", "SEE IF"), [[], [0], [1]]) },
+  { id: "see", seconds: 14, heading: "SEE", narration: "See shows what a word was compiled from. See square shows {dup|dupe}, times. Tried on if, it shows that if is a Forth word too, written in Forth.", lines: [], panel: panel(d("SEE SQUARE", "SEE IF"), [[], [0], [1]]) },
   { id: "three", seconds: 20, heading: "ROT, NIP, TUCK", narration: "Three more words move items on the stack. Rot brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.", lines: [], images: [three[0], three[0], three[1], three[2]] },
   { id: "three-run", seconds: 10, heading: "In Forth", narration: `Here they are in Forth, each followed by ${DOTS}, with the top on the right.`, lines: [], panel: panel(forth("1 2 3 ROT .S", "1 2 NIP .S", "1 2 TUCK .S")) },
   { id: "pick", seconds: 16, heading: "PICK and ?DUP", narration: "Pick copies an item from further down. Zero pick is the top, so two pick copies the third, ten. Question dup copies the top only when it is not zero.", lines: [], panel: panel(pickRun, [[0], [0], [1, 2]]) },
@@ -120,7 +107,7 @@ const scenes = [
   { id: "factor", seconds: 16, heading: "Factoring", narration: "Words are built from words. Cube is dup, then square, then times. Three cube prints twenty seven. That is the Forth way. Many small words, each keeping two or three items on the stack.", lines: [], panel: panel(d(": CUBE DUP SQUARE * ;", "3 CUBE ."), [[], [0], [1], [], []]) },
   { id: "sumsq", seconds: 12, heading: "A word as a formula", narration: "A word can be a formula. This one adds the squares of two numbers. Three four, sum square, prints twenty five.", lines: [], panel: panel(d(": SUMSQ ( a b -- a*a+b*b ) SQUARE SWAP SQUARE + ;", "3 4 SUMSQ ."), [[0], [0], [1]]) },
   { id: "sumsq-run", seconds: 18, heading: "Its stack", narration: "Here is its stack, a word at a time. Three, and four. Square makes sixteen. Swap brings the three up. Square makes nine. And plus leaves twenty five.", lines: [], images: [hyp[0], hyp[1], hyp[2], hyp[3], hyp[4], hyp[5]] },
-  { id: "redefine", seconds: 16, heading: "Redefining", narration: "Define square again, wrongly, as dup plus. Now three square is six. But cube still prints twenty seven. Cube was compiled with the old square, and keeps it.", lines: [], panel: panel(d(": SQUARE DUP + ;", "3 SQUARE .", "3 CUBE ."), [[0], [1], [2], [2]]) },
+  { id: "redefine", seconds: 16, heading: "Redefining", narration: "Define square again, wrongly, as {dup|dupe} plus. Now three square is six. But cube still prints twenty seven. Cube was compiled with the old square, and keeps it.", lines: [], panel: panel(d(": SQUARE DUP + ;", "3 SQUARE .", "3 CUBE ."), [[0], [1], [2], [2]]) },
   { id: "compile", seconds: 18, heading: "Interpreting and compiling", narration: "Typed at the prompt, words run at once. Two three plus, dot, prints five. Between a colon and a semicolon, the same words are compiled, to run later. See five shows them, with each number as a literal.", lines: [], panel: panel(d("2 3 + .", ": FIVE 2 3 + ;", "FIVE .", "SEE FIVE"), [[0], [0], [1, 2], [3]]) },
   { id: "browser", seconds: 16, heading: "In the browser", narration: `On the ${COR} Forth page, define square, and use it. Five square, dot, prints twenty five.`, lines: [], capture: { url: "https://sw-embed.github.io/web-sw-cor24-forth/", scale: 1.5, setup: [{ wait: 4 }], actions: [{ wait: 2 }, { click: ".input-bar input" }, { keys: ": SQUARE DUP * ;" }, { press: "Enter" }, { wait: 2 }, { click: ".input-bar input" }, { keys: "5 SQUARE ." }, { press: "Enter" }, { wait: 3 }] } },
   { id: "sum", seconds: 18, heading: "In short", narration: "So, Forth keeps its words in a dictionary, and words lists them. Colon and semicolon define a new one, and see shows it. A comment gives the stack effect. And short words, built from short words, are the Forth way.", lines: [], slide: pts([0, 1, 2, 3], ["WORDS", "the dictionary, newest first"], [": ;  SEE", "define a word, and see it"], ["( a b -- c )", "the stack effect, a comment"], ["Factoring", "short words from short words"]) },

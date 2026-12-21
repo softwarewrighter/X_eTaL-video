@@ -38,7 +38,7 @@
         "and defining new ones"
       ],
       "images": [
-        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/pics/title.svg"
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-02-words/title-tiles.png"
       ]
     },
     {
@@ -229,9 +229,9 @@
     },
     {
       "id": "see",
-      "seconds": 8.3,
+      "seconds": 8.4,
       "heading": "SEE",
-      "narration": "See shows what a word was compiled from. See square shows dup, times. And see if shows that if is a Forth word too, written in Forth.",
+      "narration": "See shows what a word was compiled from. See square shows {dup|dupe}, times. Tried on if, it shows that if is a Forth word too, written in Forth.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -493,7 +493,7 @@
       "id": "redefine",
       "seconds": 10.7,
       "heading": "Redefining",
-      "narration": "Define square again, wrongly, as dup plus. Now three square is six. But cube still prints twenty seven. Cube was compiled with the old square, and keeps it.",
+      "narration": "Define square again, wrongly, as {dup|dupe} plus. Now three square is six. But cube still prints twenty seven. Cube was compiled with the old square, and keeps it.",
       "lines": [],
       "panel": {
         "type": "code",
