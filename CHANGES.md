@@ -10,11 +10,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `plan` saga planning and reordering, `release` milestone release,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
+
 ## 2026-12-21
 
 - `plan` Array Languages episode 21 planned for January 2027, after episode 20: Tacit vs Pointed Programming, from demos/tacit.xtl of the X_eTaL repository (plan row 21, saga step al-21-tacit).
-
-
 
 ## 2026-12-20
 
