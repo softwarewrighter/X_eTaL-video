@@ -1,0 +1,49 @@
+Stack Languages, episode 2. Last time, the stack, postfix, and the first words of Forth. Today, words: Forth keeps its words in a dictionary, WORDS lists them, and a colon and a semicolon define new ones. Comments and stack effects, SEE, the stack words ROT, NIP, TUCK, PICK and ?DUP, the pair words, and the small arithmetic words. Then building words from words: factoring, a word as a formula with its stack drawn a word at a time, redefining a word, fixing one, and interpreting against compiling. Every line runs on COR24 Forth, except four on Forthlet, the third Forth of this series.
+
+Chapters:
+0:00 Words
+0:08 Last time
+0:17 The plan
+0:29 The dictionary
+0:44 A new word
+1:00 Comments and stack effects
+1:12 SEE
+1:20 ROT, NIP, TUCK
+1:31 In Forth
+1:35 PICK and ?DUP
+1:45 Pairs
+2:00 Small arithmetic
+2:16 Factoring
+2:29 A word as a formula
+2:36 Its stack
+2:48 Redefining
+2:59 Fixing a word
+3:22 Interpreting and compiling
+3:36 In the browser
+3:43 In short
+3:57 Next time
+4:03 Before the next episode
+
+The words of this episode:
+: ; ( \ WORDS SEE ROT NIP TUCK PICK ?DUP 2DUP 2DROP 2SWAP 2OVER 1+ 1- 2* 2/ NEGATE ABS MAX MIN /MOD
+
+Try it:
+: SQUARE DUP * ;      ok
+5 SQUARE .            25  ok
+: CUBE DUP SQUARE * ;      ok
+3 CUBE .              27  ok
+: SUMSQ ( a b -- a*a+b*b ) SQUARE SWAP SQUARE + ;      ok
+3 4 SUMSQ .           25  ok
+
+The exercise: define AVERAGE ( a b -- n ); 4 10 AVERAGE . should print 7.
+
+COR24 Forth in your browser: https://sw-embed.github.io/web-sw-cor24-forth/
+COR24 Forth: https://github.com/sw-embed/sw-cor24-forth
+The browser page: https://github.com/sw-embed/web-sw-cor24-forth
+The episode outline: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/sl-02-words/outline.md
+Episode 1, What Is a Stack Language?: https://youtu.be/PvKMSWGNJXw
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#Forth #StackLanguages #Programming #Tutorial #RetroComputing

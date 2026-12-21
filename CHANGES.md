@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-21
 
+- `lesson` sl-02-words, the upload: title and description (chapters, the words of the episode, lines to try, the exercise, links to COR24 Forth and episode 1); the full video 4:32.
 - `lesson` sl-02-words: scene 17, Fixing a word (define it again; FORGET and MARKER named, which COR24 Forth lacks; Reva hide in passing; keep words in a file); ROT said wrote; the outline matched (SUMSQ, item 13).
 - `lesson` sl-02-words narrated (4:08): the title picture is the author's mahjong tiles (transparent); SEE and redefining re-voiced (if kept, dup said dupe); voice.json tracked.
 - `lesson` sl-02-words, Stack Languages episode 2, Words: the outline for the blog, the lesson (22 scenes, 5:33 estimated: WORDS, : ;, comments and stack effects, SEE, ROT NIP TUCK PICK ?DUP, the pairs, small arithmetic, factoring, SUMSQ drawn a word at a time, redefining, interpreting and compiling, the live page), every Forth line run on COR24 Forth, with 2SWAP 2OVER 2* 2/ on Forthlet; joy-brass music; the review page.
