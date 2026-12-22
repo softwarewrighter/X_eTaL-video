@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-22
 
+- `docs` README picture of the site, with Stack Languages episode 3 linked.
 - `lesson` sl-03-flags linked, https://youtu.be/OLVGui9NxAs (published 2026-12-22).
 - `lesson` sl-03-flags: In short says both ways should leave the same number of items, and Forth does not check it (the author); chapters moved; the full video 4:57.
 - `lesson` sl-03-flags: scene 14 says what each branch leaves (BIG? as a whole leaves nothing); MAX says remains; scene 19 is a panel of the typed lines and their answers, not the page recording (the page shows no typed lines); the upload title and description; the full video 4:56.
