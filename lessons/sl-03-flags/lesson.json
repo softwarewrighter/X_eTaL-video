@@ -1,0 +1,763 @@
+{
+  "slug": "sl-03-flags",
+  "kind": "story",
+  "title": "Flags and Decisions",
+  "summary": "Stack languages: flags and decisions in Forth. A flag (-1 true, 0 false), the comparisons, unsigned U<, TRUE and FALSE, AND OR XOR INVERT on bits and on flags, IF THEN and IF ELSE THEN, ABS and MAX written with IF, flags as numbers, a sign word, and SEE of THEN and ELSE.",
+  "order": 202,
+  "fps": 30,
+  "brand": "Stack Languages: episode 3",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/herald-choir.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Flags and Decisions",
+      "lines": [
+        "True, false,",
+        "and IF ELSE THEN"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/title-blocks.png"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 9.4,
+      "heading": "Last time",
+      "narration": "Last time, words. Listing them, defining new ones, and building words from words. Today, flags and decisions.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Last time: words",
+            "sub": "WORDS  : ;  SEE  ROT NIP TUCK"
+          },
+          {
+            "text": "Today: flags and decisions",
+            "sub": "= < >  AND OR  IF ELSE THEN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 14.1,
+      "heading": "The plan",
+      "narration": "First, what a comparison leaves on the stack, a flag. Then {AND|and}, {OR|or}, and {INVERT|invert}, which combine flags. Then {IF|if}, {ELSE|else}, and {THEN|then}, which decide. And some words written with them.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "A flag",
+            "sub": "= <> < > 0= 0<"
+          },
+          {
+            "text": "Combining flags",
+            "sub": "AND OR XOR INVERT"
+          },
+          {
+            "text": "Deciding",
+            "sub": "IF ELSE THEN"
+          },
+          {
+            "text": "Words with IF",
+            "sub": "ABS, MAX, a sign word"
+          }
+        ]
+      }
+    },
+    {
+      "id": "flag",
+      "seconds": 15.2,
+      "heading": "A flag",
+      "narration": "Three four less than asks, is three less than four. Three goes on, then four. Less than takes both, and leaves a flag. It is true, minus one. Four three less than is false, zero.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/lt-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/lt-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/lt-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/lt-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/lt-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/gt-2.svg"
+      ]
+    },
+    {
+      "id": "bits",
+      "seconds": 16,
+      "heading": "True is all ones",
+      "narration": "Minus one is a number with every bit set, and false has every bit clear. Forth seventy nine used one for true. Forth eighty three changed it to minus one, and the standard kept it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "items": [
+          {
+            "text": "True: -1",
+            "sub": "every bit set: 1111 1111 1111 1111 1111 1111"
+          },
+          {
+            "text": "False: 0",
+            "sub": "every bit clear"
+          },
+          {
+            "text": "Forth-79 used 1",
+            "sub": "Forth-83 and the standards since use -1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "compare",
+      "seconds": 18,
+      "heading": "Comparisons",
+      "narration": "Each comparison takes two numbers and leaves a flag. Equals, not equal, less than, and greater than. Two more test a single number. {0=|zero equals} asks, is it zero. And {0<|zero less} asks, is it negative.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "3 4 < .      -1  ok"
+          },
+          {
+            "code": "4 3 < .      0  ok"
+          },
+          {
+            "code": "3 3 = .      -1  ok"
+          },
+          {
+            "code": "3 4 <> .      -1  ok"
+          },
+          {
+            "code": "3 4 > .      0  ok"
+          },
+          {
+            "code": "0 0= .  5 0= .      -1 0  ok"
+          },
+          {
+            "code": "-5 0< .  5 0< .      -1 0  ok"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            0,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "unsigned",
+      "seconds": 16,
+      "heading": "Unsigned",
+      "narration": "Minus one is less than one. But taken as an unsigned number, minus one is the largest there is. {U<|you less than} compares that way. {COR24|core twenty four} Forth and Forthlet do not have it, so here it runs on Reva, in lower case.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "-1 1 < .      -1  ok"
+          },
+          {
+            "code": "\\ on Reva"
+          },
+          {
+            "code": "-1 1 u< .      0"
+          },
+          {
+            "code": "1 -1 u< .      -1"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truefalse",
+      "seconds": 16,
+      "heading": "TRUE and FALSE",
+      "narration": "Standard Forth names the two flags {TRUE|true} and {FALSE|false}. {COR24|core twenty four} Forth does not have them, but two short definitions make them. Reva has them, in lower case.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": TRUE -1 ;      ok"
+          },
+          {
+            "code": ": FALSE 0 ;      ok"
+          },
+          {
+            "code": "TRUE . FALSE .      -1 0  ok"
+          },
+          {
+            "code": "\\ on Reva"
+          },
+          {
+            "code": "true . false .      -1 0"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "logic",
+      "seconds": 18,
+      "heading": "AND, OR, XOR, INVERT",
+      "narration": "{AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits. Twelve is one one zero zero, and ten is one zero one zero. {AND|and} keeps the bits set in both, eight. {OR|or} keeps the bits set in either, fourteen. {XOR|ex or} keeps the bits that differ, six.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ 12 is 1100, 10 is 1010"
+          },
+          {
+            "code": "12 10 AND .      8  ok"
+          },
+          {
+            "code": "12 10 OR .      14  ok"
+          },
+          {
+            "code": "12 10 XOR .      6  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "combine",
+      "seconds": 16,
+      "heading": "Combining flags",
+      "narration": "Since true is all ones, the same words combine flags. Three less than four, {AND|and} five less than six, is true. And {INVERT|invert} turns true into false, and false into true.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "3 4 < 5 6 < AND .      -1  ok"
+          },
+          {
+            "code": "-1 0 AND .      0  ok"
+          },
+          {
+            "code": "0 -1 OR .      -1  ok"
+          },
+          {
+            "code": "TRUE INVERT .      0  ok"
+          },
+          {
+            "code": "0 INVERT .      -1  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ifthen",
+      "seconds": 18,
+      "heading": "IF THEN",
+      "narration": "{IF|if} takes a flag. When it is true, the words up to {THEN|then} run. When it is false, they are skipped. {IF|if} works only inside a definition. {?NEG|Question neg} prints negative, for a negative number. This runs on Forthlet, which has dot quote, to print text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": ": ?NEG ( n -- ) 0< IF .\" negative\" THEN ;"
+          },
+          {
+            "code": "-5 ?NEG      negative"
+          },
+          {
+            "code": "5 ?NEG"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "abs",
+      "seconds": 14,
+      "heading": "ABS with IF",
+      "narration": "Here is {ABS|abs}, the absolute value, written with {IF|if}. Duplicate the number, and test it with {0<|zero less}. If it is negative, negate it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": ABS ( n -- u ) DUP 0< IF NEGATE THEN ;      ok"
+          },
+          {
+            "code": "-7 ABS .      7  ok"
+          },
+          {
+            "code": "7 ABS .      7  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "abs-run",
+      "seconds": 20,
+      "heading": "Its stack",
+      "narration": "Minus seven goes on. {DUP|dupe} copies it. {0<|zero less} leaves true, minus one. {IF|if} takes the flag. {NEGATE|negate} makes seven. And {THEN|then} ends the choice. For seven, the flag is false, and {IF|if} skips to {THEN|then}.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-5.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-03-flags/pics/abs-pos.svg"
+      ]
+    },
+    {
+      "id": "ifelse",
+      "seconds": 18,
+      "heading": "IF ELSE THEN",
+      "narration": "With {ELSE|else}, one of two ways runs. {BIG?|Big question} prints {Y|why} for a number over a hundred, and {N|en} otherwise. {EMIT|emit} prints a character by its code, eighty nine for {Y|why}. Both ways leave the same on the stack, one code for {EMIT|emit}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": BIG? ( n -- ) 100 > IF 89 ELSE 78 THEN EMIT ;      ok"
+          },
+          {
+            "code": "500 BIG?      Y ok"
+          },
+          {
+            "code": "5 BIG?      N ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "max",
+      "seconds": 16,
+      "heading": "MAX with IF",
+      "narration": "{MAX|max} copies the pair, and compares them. If the first is less, swap them. Then drop the top, and the larger one is left.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": MAX ( a b -- max ) 2DUP < IF SWAP THEN DROP ;      ok"
+          },
+          {
+            "code": "3 8 MAX .      8  ok"
+          },
+          {
+            "code": "8 3 MAX .      8  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "numbers",
+      "seconds": 16,
+      "heading": "Flags as numbers",
+      "narration": "A flag is a number, so it works in arithmetic. {AND|and} with a flag keeps a value, or makes it zero. And {NEGATE|negate} turns true into one, for counting.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "5 3 > 10 AND .      10  ok"
+          },
+          {
+            "code": "5 7 > 10 AND .      0  ok"
+          },
+          {
+            "code": "3 4 < NEGATE .      1  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "signum",
+      "seconds": 16,
+      "heading": "A sign word",
+      "narration": "{SIGNUM|sig num} leaves minus one, zero, or one, for the sign of a number. One {IF|if} can sit inside another. Each {IF|if} has its own {THEN|then}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SIGNUM ( n -- -1|0|1 ) DUP 0< IF DROP -1 ELSE 0= IF 0 ELSE 1 THEN THEN ;      ok"
+          },
+          {
+            "code": "-9 SIGNUM .  0 SIGNUM .  9 SIGNUM .      -1 0 1  ok"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "see",
+      "seconds": 16,
+      "heading": "SEE THEN",
+      "narration": "{IF|if}, {ELSE|else}, and {THEN|then} are Forth words too. They run while a definition is compiled, and build a branch, a jump. {SEE|see} shows their Forth. How they work comes in a later episode.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "SEE THEN      HERE @ OVER - SWAP ! ;   ok"
+          },
+          {
+            "code": "SEE ELSE      LIT BRANCH , HERE @ LIT 0 , SWAP HERE @ OVER - SWAP ! ;   ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "browser",
+      "seconds": 14,
+      "heading": "In the browser",
+      "narration": "On the {COR24|core twenty four} Forth page, define {ABS|abs}, and try it. Minus seven {ABS|abs}, dot, prints seven.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-embed.github.io/web-sw-cor24-forth/",
+        "scale": 1.5,
+        "setup": [
+          {
+            "wait": 4
+          }
+        ],
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": ".input-bar input"
+          },
+          {
+            "keys": ": ABS DUP 0< IF NEGATE THEN ;"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": ".input-bar input"
+          },
+          {
+            "keys": "-7 ABS ."
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 18,
+      "heading": "In short",
+      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways leave the stack the same.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "A flag",
+            "sub": "-1 true, 0 false"
+          },
+          {
+            "text": "AND OR XOR INVERT",
+            "sub": "on bits, and so on flags"
+          },
+          {
+            "text": "IF ELSE THEN",
+            "sub": "inside a definition"
+          },
+          {
+            "text": "Both ways",
+            "sub": "leave the stack the same"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 8,
+      "heading": "Next time",
+      "narration": "Next time, loops and recursion. {BEGIN|begin}, {UNTIL|until}, {DO|do}, {LOOP|loop}, and words that call themselves.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0
+        ],
+        "items": [
+          {
+            "text": "Next time: loops and recursion",
+            "sub": "BEGIN UNTIL WHILE REPEAT DO LOOP RECURSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 14,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, define clamp. It takes a number, a low, and a high, and keeps the number between them. Fifteen zero ten clamp, dot, should print ten.",
+      "lines": [
+        ": CLAMP ( n lo hi -- n' ) ... ;",
+        "15 0 10 CLAMP .   \\ 10",
+        "run it at sw-embed.github.io/web-sw-cor24-forth"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

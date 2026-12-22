@@ -11,6 +11,11 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-22
+
+- `lesson` sl-03-flags, Stack Languages episode 3, Flags and Decisions: the outline for the blog, the lesson (24 scenes: a flag, true as all ones, the comparisons, U< on Reva, TRUE and FALSE defined, AND OR XOR INVERT, IF THEN with ." on Forthlet, ABS with its stack, IF ELSE THEN, MAX, flags as numbers, SIGNUM, SEE THEN), Forth words in capitals in the captions; the author's Forth blocks title; herald-choir music; the review page.
+
+
 ## 2026-12-21
 
 - `chore` saga: sl-02-words done; sl-03-flags next.
