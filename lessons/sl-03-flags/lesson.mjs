@@ -140,6 +140,6 @@ const scenes = [
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/herald-choir.wav" };
-const lesson = { ...h, slug: "sl-03-flags", title: "Flags and Decisions", summary: "Stack languages: flags and decisions in Forth. A flag (-1 true, 0 false), the comparisons, unsigned U<, TRUE and FALSE, AND OR XOR INVERT on bits and on flags, IF THEN and IF ELSE THEN, ABS and MAX written with IF, flags as numbers, a sign word, and SEE of THEN and ELSE.", order: 202, palette: "green", brand: "Stack Languages: episode 3", scenes };
+const lesson = { ...h, slug: "sl-03-flags", title: "Flags and Decisions", summary: "Stack languages: flags and decisions in Forth. A flag (-1 true, 0 false), the comparisons, unsigned U<, TRUE and FALSE, AND OR XOR INVERT on bits and on flags, IF THEN and IF ELSE THEN, ABS and MAX written with IF, flags as numbers, a sign word, and SEE of THEN and ELSE.", order: 202, youtube: "OLVGui9NxAs", published: "2026-12-22", palette: "green", brand: "Stack Languages: episode 3", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));
