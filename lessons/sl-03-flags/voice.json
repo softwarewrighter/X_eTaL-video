@@ -647,8 +647,8 @@
     },
     {
       "id": "sum",
-      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways leave the same number of items.",
-      "seconds": 19.4,
+      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways should leave the same number of items. Forth does not check it.",
+      "seconds": 21.1,
       "sentences": [
         {
           "text": "So, a comparison leaves a flag, minus one for true, zero for false.",
@@ -662,21 +662,28 @@
           "heard": "or, x, or, and invert work on bits, and so on flags,",
           "sent": "and, or, ex or, and invert work on bits, and so on flags.",
           "start": 6.213,
-          "end": 12.199
+          "end": 12.798
         },
         {
           "text": "IF, ELSE, and THEN choose, inside a definition.",
-          "heard": "if, else, and then choose inside a definition,",
+          "heard": "if, else, and then choose, inside a definition,",
           "sent": "if, else, and then choose, inside a definition.",
-          "start": 12.385,
-          "end": 16.008
+          "start": 13.13,
+          "end": 15.981
         },
         {
-          "text": "And both ways leave the same number of items.",
-          "heard": "and both ways leave the same number of items.",
-          "sent": "And both ways leave the same number of items.",
-          "start": 16.446,
-          "end": 18.7
+          "text": "And both ways should leave the same number of items.",
+          "heard": "and both ways should leave the same number of items,",
+          "sent": "And both ways should leave the same number of items.",
+          "start": 16.403,
+          "end": 18.861
+        },
+        {
+          "text": "Forth does not check it.",
+          "heard": "fourth does not check it.",
+          "sent": "Forth does not check it.",
+          "start": 19.265,
+          "end": 20.4
         }
       ]
     },

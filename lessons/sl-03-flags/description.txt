@@ -21,8 +21,8 @@ Chapters:
 3:34 SEE THEN
 3:47 Try it
 3:59 In short
-4:18 Next time
-4:25 Before the next episode
+4:20 Next time
+4:26 Before the next episode
 
 The words of this episode:
 = <> < > 0= 0< U< TRUE FALSE AND OR XOR INVERT IF ELSE THEN

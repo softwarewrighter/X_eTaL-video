@@ -662,9 +662,9 @@
     },
     {
       "id": "sum",
-      "seconds": 19.4,
+      "seconds": 21.1,
       "heading": "In short",
-      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways leave the same number of items.",
+      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways should leave the same number of items. Forth does not check it.",
       "lines": [],
       "slide": {
         "type": "points",
@@ -689,7 +689,7 @@
           },
           {
             "text": "Both ways",
-            "sub": "leave the same number of items"
+            "sub": "should leave the same number of items: Forth does not check"
           }
         ]
       }
