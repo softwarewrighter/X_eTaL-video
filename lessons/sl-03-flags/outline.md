@@ -17,7 +17,7 @@ it. The series plan is docs/stack-languages-video-series-plan.md.
 ## Outline
 
 1. **A flag.** Three four less than asks, is three less than four. Three goes on, then four. Less than takes both, and leaves a flag. It is true, minus one. Four three less than is false, zero.
-2. **True is all ones.** Why minus one? It is a number with every bit set, and false has every bit clear. Forth seventy nine used one for true. Forth eighty three changed it to minus one, and the standard kept it.
+2. **True is all ones.** Minus one is a number with every bit set, and false has every bit clear. Forth seventy nine used one for true. Forth eighty three changed it to minus one. ANS Forth kept it, and named the two values TRUE and FALSE.
 3. **Comparisons.** Each comparison takes two numbers and leaves a flag. Equals, not equal, less than, and greater than. Two more test a single number. 0= asks, is it zero. And 0< asks, is it negative.
    ```
    3 4 < .      -1  ok
@@ -78,7 +78,7 @@ it. The series plan is docs/stack-languages-video-series-plan.md.
    500 BIG?      Y ok
    5 BIG?      N ok
    ```
-12. **MAX with IF.** MAX copies the pair, and compares them. If the first is less, swap them. Then drop the top, and the larger one is left.
+12. **MAX with IF.** MAX copies the pair, and compares them. If the first is less, swap them. Last, drop the top, and the larger one is left.
    ```
    : MAX ( a b -- max ) 2DUP < IF SWAP THEN DROP ;      ok
    3 8 MAX .      8  ok

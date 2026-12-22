@@ -1,0 +1,712 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, words. Listing them, defining new ones, and building words from words. Today, flags and decisions.",
+      "seconds": 9.4,
+      "sentences": [
+        {
+          "text": "Last time, words.",
+          "heard": "Last time, words.",
+          "sent": "Last time, words.",
+          "start": 0.4,
+          "end": 2.25
+        },
+        {
+          "text": "Listing them, defining new ones, and building words from words.",
+          "heard": "Listing them, defining new ones, and building words from words.",
+          "sent": "Listing them, defining new ones, and building words from words.",
+          "start": 2.25,
+          "end": 6.317
+        },
+        {
+          "text": "Today, flags and decisions.",
+          "heard": "Today, flags and decisions.",
+          "sent": "Today, flags and decisions.",
+          "start": 6.48,
+          "end": 8.7
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, what a comparison leaves on the stack, a flag. Second, {AND|and}, {OR|or}, and {INVERT|invert}, which combine flags. Third, {IF|if}, {ELSE|else}, and {THEN|then}, which decide. And some words written with them.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "First, what a comparison leaves on the stack, a flag.",
+          "heard": "First, what a comparison leaves on the stack, flag; second, an",
+          "sent": "First, what a comparison leaves on the stack, a flag.",
+          "start": 0.4,
+          "end": 3.794
+        },
+        {
+          "text": "Second, AND, OR, and INVERT, which combine flags.",
+          "heard": "an or and invert, which combine flags; third,",
+          "sent": "Second, and, or, and invert, which combine flags.",
+          "start": 4.154,
+          "end": 7.915
+        },
+        {
+          "text": "Third, IF, ELSE, and THEN, which decide.",
+          "heard": "third, if, else, and then, which decide; and",
+          "sent": "Third, if, else, and then, which decide.",
+          "start": 8.111,
+          "end": 10.308
+        },
+        {
+          "text": "And some words written with them.",
+          "heard": "some words written with them.",
+          "sent": "And some words written with them.",
+          "start": 10.553,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "flag",
+      "narration": "Three four less than asks, is three less than four. Three goes on, then four. Less than takes both, and leaves a flag. It is true, minus one. Four three less than is false, zero.",
+      "seconds": 15.2,
+      "sentences": [
+        {
+          "text": "Three four less than asks, is three less than four.",
+          "heard": "3, 4 less than asks, is 3 less than 4? 3",
+          "sent": "Three four less than asks, is three less than four.",
+          "start": 0.4,
+          "end": 5.64
+        },
+        {
+          "text": "Three goes on, then four.",
+          "heard": "goes on, then 4.",
+          "sent": "Three goes on, then four.",
+          "start": 5.769,
+          "end": 7.064
+        },
+        {
+          "text": "Less than takes both, and leaves a flag.",
+          "heard": "4. Less than takes both, and leaves a flag.",
+          "sent": "Less than takes both, and leaves a flag.",
+          "start": 7.208,
+          "end": 10.024
+        },
+        {
+          "text": "It is true, minus one.",
+          "heard": "It is true. Minus",
+          "sent": "It is true, minus one.",
+          "start": 10.321,
+          "end": 11.623
+        },
+        {
+          "text": "Four three less than is false, zero.",
+          "heard": "1. 4, 3 less than is false, 0.",
+          "sent": "Four three less than is false, zero.",
+          "start": 11.76,
+          "end": 14.5
+        }
+      ]
+    },
+    {
+      "id": "bits",
+      "narration": "Minus one is a number with every bit set, and false has every bit clear. Forth seventy nine used one for true. Forth eighty three changed it to minus one. {ANS|eh, en, ess} Forth kept it, and named the two values {TRUE|true} and {FALSE|false}.",
+      "seconds": 15.8,
+      "sentences": [
+        {
+          "text": "Minus one is a number with every bit set, and false has every bit clear.",
+          "heard": "one is a number with every bit set and false has every bit clear.",
+          "sent": "Minus one is a number with every bit set, and false has every bit clear.",
+          "start": 0.4,
+          "end": 4.148
+        },
+        {
+          "text": "Forth seventy nine used one for true.",
+          "heard": "Forth seventy-nine used one for true.",
+          "sent": "Forth seventy nine used one for true.",
+          "start": 4.896,
+          "end": 6.558
+        },
+        {
+          "text": "Forth eighty three changed it to minus one.",
+          "heard": "Forth eighty-three changed it to minus one.",
+          "sent": "Forth eighty three changed it to minus one.",
+          "start": 7.278,
+          "end": 9.662
+        },
+        {
+          "text": "ANS Forth kept it, and named the two values TRUE and FALSE.",
+          "heard": "A, N, S forth kept it and named the two values true and false.",
+          "sent": "eh, en, ess Forth kept it, and named the two values true and false.",
+          "start": 10.255,
+          "end": 15.1
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "narration": "Each comparison takes two numbers and leaves a flag. Equals, not equal, less than, and greater than. Two more test a single number. {0=|zero equals} asks, is it zero. And {0<|zero less} asks, is it negative.",
+      "seconds": 14.3,
+      "sentences": [
+        {
+          "text": "Each comparison takes two numbers and leaves a flag.",
+          "heard": "comparison takes two numbers and leaves a flag.",
+          "sent": "Each comparison takes two numbers and leaves a flag.",
+          "start": 0.4,
+          "end": 3.004
+        },
+        {
+          "text": "Equals, not equal, less than, and greater than.",
+          "heard": "Equals, not equal, less than,",
+          "sent": "Equals, not equal, less than, and greater than.",
+          "start": 3.436,
+          "end": 5.436
+        },
+        {
+          "text": "Two more test a single number.",
+          "heard": "and greater than. Two more test a single number. Zero",
+          "sent": "Two more test a single number.",
+          "start": 5.561,
+          "end": 8.114
+        },
+        {
+          "text": "0= asks, is it zero.",
+          "heard": "equals asks, \"Is it zero?\" And",
+          "sent": "zero equals asks, is it zero.",
+          "start": 8.469,
+          "end": 10.669
+        },
+        {
+          "text": "And 0< asks, is it negative.",
+          "heard": "zero less asks, \"Is it negative?\"",
+          "sent": "And zero less asks, is it negative.",
+          "start": 11.41,
+          "end": 13.6
+        }
+      ]
+    },
+    {
+      "id": "unsigned",
+      "narration": "Minus one is less than one. But taken as an unsigned number, minus one is the largest there is. {U<|you less than} compares that way. {COR24|core twenty four} Forth and Forthlet do not have it, so here it runs on Reva, in lower case.",
+      "seconds": 12.9,
+      "sentences": [
+        {
+          "text": "Minus one is less than one.",
+          "heard": "is less than 1.",
+          "sent": "Minus one is less than one.",
+          "start": 0.4,
+          "end": 2.301
+        },
+        {
+          "text": "But taken as an unsigned number, minus one is the largest there is.",
+          "heard": "But taken as an unsigned number, -1 is the largest there is",
+          "sent": "But taken as an unsigned number, minus one is the largest there is.",
+          "start": 2.618,
+          "end": 5.79
+        },
+        {
+          "text": "U< compares that way.",
+          "heard": "you less than compares that way.",
+          "sent": "you less than compares that way.",
+          "start": 5.79,
+          "end": 7.07
+        },
+        {
+          "text": "COR24 Forth and Forthlet do not have it, so here it runs on Reva, in lower case.",
+          "heard": "Core 24/4 and 4thlet do not have it, so here it runs on Riva, in lower case.",
+          "sent": "core twenty four Forth and Forthlet do not have it, so here it runs on Reva, in lower case.",
+          "start": 7.515,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "id": "truefalse",
+      "narration": "Standard Forth names the two flags {TRUE|true} and {FALSE|false}. {COR24|core twenty four} Forth does not have them, but two short definitions make them. Reva has them, in lower case.",
+      "seconds": 10.2,
+      "sentences": [
+        {
+          "text": "Standard Forth names the two flags TRUE and FALSE.",
+          "heard": "Standard fourth names the two flags true and false.",
+          "sent": "Standard Forth names the two flags true and false.",
+          "start": 0.4,
+          "end": 2.871
+        },
+        {
+          "text": "COR24 Forth does not have them, but two short definitions make them.",
+          "heard": "Core 24 fourth does not have them, but two short definitions make them.",
+          "sent": "core twenty four Forth does not have them, but two short definitions make them.",
+          "start": 3.43,
+          "end": 8.72
+        },
+        {
+          "text": "Reva has them, in lower case.",
+          "heard": "Rivet has them in lowercase.",
+          "sent": "Reva has them, in lower case.",
+          "start": 8.72,
+          "end": 9.5
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "narration": "{AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits. Twelve is one one zero zero, and ten is one zero one zero. {AND|and} keeps the bits set in both, eight. {OR|or} keeps the bits set in either, fourteen. {XOR|ex or} keeps the bits that differ, six.",
+      "seconds": 17.5,
+      "sentences": [
+        {
+          "text": "AND, OR, XOR, and INVERT work on bits.",
+          "heard": "and or X or and invert work on bits",
+          "sent": "and, or, ex or, and invert work on bits.",
+          "start": 0.4,
+          "end": 4.155
+        },
+        {
+          "text": "Twelve is one one zero zero, and ten is one zero one zero.",
+          "heard": "12 is 1 1 0 0 and 10 is 1 0 1 0 and",
+          "sent": "Twelve is one one zero zero, and ten is one zero one zero.",
+          "start": 4.448,
+          "end": 9.036
+        },
+        {
+          "text": "AND keeps the bits set in both, eight.",
+          "heard": "keeps the bits set in both 8",
+          "sent": "and keeps the bits set in both, eight.",
+          "start": 9.316,
+          "end": 11.282
+        },
+        {
+          "text": "OR keeps the bits set in either, fourteen.",
+          "heard": "or keeps the bits set in either 14 X or",
+          "sent": "or keeps the bits set in either, fourteen.",
+          "start": 11.595,
+          "end": 14.688
+        },
+        {
+          "text": "XOR keeps the bits that differ, six.",
+          "heard": "or keeps the bits that differ 6",
+          "sent": "ex or keeps the bits that differ, six.",
+          "start": 14.887,
+          "end": 16.8
+        }
+      ]
+    },
+    {
+      "id": "combine",
+      "narration": "Since true is all ones, the same words combine flags. Three less than four, {AND|and} five less than six, is true. And {INVERT|invert} turns true into false, and false into true.",
+      "seconds": 12.2,
+      "sentences": [
+        {
+          "text": "Since true is all ones, the same words combine flags.",
+          "heard": "Since true is all ones, the same words combine flags.",
+          "sent": "Since true is all ones, the same words combine flags.",
+          "start": 0.4,
+          "end": 4.024
+        },
+        {
+          "text": "Three less than four, AND five less than six, is true.",
+          "heard": "Three less than four and five less than six is true. An",
+          "sent": "Three less than four, and five less than six, is true.",
+          "start": 4.173,
+          "end": 8.104
+        },
+        {
+          "text": "And INVERT turns true into false, and false into true.",
+          "heard": "invert turns true into false and false into true.",
+          "sent": "And invert turns true into false, and false into true.",
+          "start": 8.24,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "ifthen",
+      "narration": "{IF|if} takes a flag. When it is true, the words up to {THEN|then} run. When it is false, they are skipped. {IF|if} works only inside a definition. {?NEG|Question neg} prints negative, for a negative number. This runs on Forthlet, which has dot quote, to print text.",
+      "seconds": 16.3,
+      "sentences": [
+        {
+          "text": "IF takes a flag.",
+          "heard": "If takes a flag,",
+          "sent": "if takes a flag.",
+          "start": 0.4,
+          "end": 1.251
+        },
+        {
+          "text": "When it is true, the words up to THEN run.",
+          "heard": "when it is true, the words up to then run. When",
+          "sent": "When it is true, the words up to then run.",
+          "start": 2.215,
+          "end": 4.149
+        },
+        {
+          "text": "When it is false, they are skipped.",
+          "heard": "When it is false, they are skipped,",
+          "sent": "When it is false, they are skipped.",
+          "start": 5.252,
+          "end": 6.916
+        },
+        {
+          "text": "IF works only inside a definition.",
+          "heard": "if works only inside a definition. Question",
+          "sent": "if works only inside a definition.",
+          "start": 7.046,
+          "end": 9.467
+        },
+        {
+          "text": "?",
+          "heard": "neg prints negative for a negative number.",
+          "sent": "Question neg prints negative, for a negative number.",
+          "start": 9.823,
+          "end": 12.183
+        },
+        {
+          "text": "NEG prints negative, for a negative number.",
+          "heard": "This runs on four-flip, which has dot quote to print text.",
+          "sent": "This runs on Forthlet, which has dot quote, to print text.",
+          "start": 12.586,
+          "end": 15.6
+        }
+      ]
+    },
+    {
+      "id": "abs",
+      "narration": "Here is {ABS|abs}, the absolute value, written with {IF|if}. Duplicate the number, and test it with {0<|zero less}. If it is negative, negate it.",
+      "seconds": 10.4,
+      "sentences": [
+        {
+          "text": "Here is ABS, the absolute value, written with IF.",
+          "heard": "Here is abs, the absolute value, written with",
+          "sent": "Here is abs, the absolute value, written with if.",
+          "start": 0.4,
+          "end": 2.957
+        },
+        {
+          "text": "Duplicate the number, and test it with 0<.",
+          "heard": "if duplicate the number and test it with zero less.",
+          "sent": "Duplicate the number, and test it with zero less.",
+          "start": 3.104,
+          "end": 7.214
+        },
+        {
+          "text": "If it is negative, negate it.",
+          "heard": "If it is negative, negate it.",
+          "sent": "If it is negative, negate it.",
+          "start": 8.182,
+          "end": 9.7
+        }
+      ]
+    },
+    {
+      "id": "abs-run",
+      "narration": "Minus seven goes on. {DUP|dupe} copies it. {0<|zero less} leaves true, minus one. {IF|if} takes the flag. {NEGATE|negate} makes seven. And {THEN|then} ends the choice. For seven, the flag is false, and {IF|if} skips to {THEN|then}.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "Minus seven goes on.",
+          "heard": "goes on, dupe copies it. 0",
+          "sent": "Minus seven goes on.",
+          "start": 0.4,
+          "end": 2.076
+        },
+        {
+          "text": "DUP copies it.",
+          "heard": "",
+          "sent": "dupe copies it.",
+          "start": 2.642,
+          "end": 2.41
+        },
+        {
+          "text": "0< leaves true, minus one.",
+          "heard": "0 less leaves true, -1 if takes the flag.",
+          "sent": "zero less leaves true, minus one.",
+          "start": 2.41,
+          "end": 5.385
+        },
+        {
+          "text": "IF takes the flag.",
+          "heard": "",
+          "sent": "if takes the flag.",
+          "start": 5.836,
+          "end": 5.83
+        },
+        {
+          "text": "NEGATE makes seven.",
+          "heard": "",
+          "sent": "negate makes seven.",
+          "start": 5.83,
+          "end": 5.83
+        },
+        {
+          "text": "And THEN ends the choice.",
+          "heard": "Negate makes 7, and then ends the choice.",
+          "sent": "And then ends the choice.",
+          "start": 5.83,
+          "end": 9.143
+        },
+        {
+          "text": "For seven, the flag is false, and IF skips to THEN.",
+          "heard": "For 7, the flag is false, and if skips to then…",
+          "sent": "For seven, the flag is false, and if skips to then.",
+          "start": 9.502,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "ifelse",
+      "narration": "With {ELSE|else}, one of two ways runs. {BIG?|Big question} prints {Y|why} for a number over a hundred, and {N|en} otherwise. {EMIT|emit} prints a character by its code, eighty nine for {Y|why}. Both ways leave the same on the stack, one code for {EMIT|emit}.",
+      "seconds": 13.2,
+      "sentences": [
+        {
+          "text": "With ELSE, one of two ways runs.",
+          "heard": "With else, one of two ways runs.",
+          "sent": "With else, one of two ways runs.",
+          "start": 0.4,
+          "end": 2.196
+        },
+        {
+          "text": "BIG?",
+          "heard": "BigQuestion prints Y for a number over 100, and an otherwise",
+          "sent": "Big question prints why for a number over a hundred, and en otherwise.",
+          "start": 2.426,
+          "end": 6.56
+        },
+        {
+          "text": "prints Y for a number over a hundred, and N otherwise.",
+          "heard": "Emit prints character by its code 89 for Y.",
+          "sent": "emit prints a character by its code, eighty nine for why.",
+          "start": 6.56,
+          "end": 9.388
+        },
+        {
+          "text": "EMIT prints a character by its code, eighty nine for Y.",
+          "heard": "Both ways leave the same on the stack, one code for Emit.",
+          "sent": "Both ways leave the same on the stack, one code for emit.",
+          "start": 9.716,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "max",
+      "narration": "{MAX|max} copies the pair, and compares them. If the first is less, swap them. Last, drop the top, and the larger one is left.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "MAX copies the pair, and compares them.",
+          "heard": "copies the pair and compares them. If",
+          "sent": "max copies the pair, and compares them.",
+          "start": 0.4,
+          "end": 2.402
+        },
+        {
+          "text": "If the first is less, swap them.",
+          "heard": "the first is less, swap them.",
+          "sent": "If the first is less, swap them.",
+          "start": 3.281,
+          "end": 5.618
+        },
+        {
+          "text": "Last, drop the top, and the larger one is left.",
+          "heard": "Last drop the top and the larger one is less.",
+          "sent": "Last, drop the top, and the larger one is left.",
+          "start": 5.799,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "narration": "A flag is a number, so it works in arithmetic. {AND|and} with a flag keeps a value, or makes it zero. And {NEGATE|negate} turns true into one, for counting.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "A flag is a number, so it works in arithmetic.",
+          "heard": "flag is a number, so it works in arithmetic,",
+          "sent": "A flag is a number, so it works in arithmetic.",
+          "start": 0.4,
+          "end": 2.459
+        },
+        {
+          "text": "AND with a flag keeps a value, or makes it zero.",
+          "heard": "and with a flag keeps a value or makes it zero, and",
+          "sent": "and with a flag keeps a value, or makes it zero.",
+          "start": 3.015,
+          "end": 5.318
+        },
+        {
+          "text": "And NEGATE turns true into one, for counting.",
+          "heard": "negate turns true into one for counting.",
+          "sent": "And negate turns true into one, for counting.",
+          "start": 6.397,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "id": "signum",
+      "narration": "{SIGNUM|sig num} leaves minus one, zero, or one, for the sign of a number. One {IF|if} can sit inside another. Each {IF|if} has its own {THEN|then}.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "SIGNUM leaves minus one, zero, or one, for the sign of a number.",
+          "heard": "signum leaves minus one zero or one for the sign of a number one",
+          "sent": "sig num leaves minus one, zero, or one, for the sign of a number.",
+          "start": 0.4,
+          "end": 3.753
+        },
+        {
+          "text": "One IF can sit inside another.",
+          "heard": "if can sit inside another",
+          "sent": "One if can sit inside another.",
+          "start": 4.174,
+          "end": 6.148
+        },
+        {
+          "text": "Each IF has its own THEN.",
+          "heard": "each if has its own then",
+          "sent": "Each if has its own then.",
+          "start": 6.975,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "narration": "{IF|if}, {ELSE|else}, and {THEN|then} are Forth words too. They run while a definition is compiled, and build a branch, a jump. {SEE|see} shows their Forth. How they work comes in a later episode.",
+      "seconds": 13.4,
+      "sentences": [
+        {
+          "text": "IF, ELSE, and THEN are Forth words too.",
+          "heard": "Else, and then our fourth words too.",
+          "sent": "if, else, and then are Forth words too.",
+          "start": 0.4,
+          "end": 4.56
+        },
+        {
+          "text": "They run while a definition is compiled, and build a branch, a jump.",
+          "heard": "They run while a definition is compiled, and build a branch, a jump, see shows their fourth.",
+          "sent": "They run while a definition is compiled, and build a branch, a jump.",
+          "start": 4.857,
+          "end": 10.288
+        },
+        {
+          "text": "SEE shows their Forth.",
+          "heard": "",
+          "sent": "see shows their Forth.",
+          "start": 11.034,
+          "end": 11.08
+        },
+        {
+          "text": "How they work comes in a later episode.",
+          "heard": "How they work comes in a later episode.",
+          "sent": "How they work comes in a later episode.",
+          "start": 11.08,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "narration": "On the {COR24|core twenty four} Forth page, define {ABS|abs}, and try it. Minus seven {ABS|abs}, dot, prints seven.",
+      "seconds": 8,
+      "sentences": [
+        {
+          "text": "On the COR24 Forth page, define ABS, and try it.",
+          "heard": "the core 24/4 page, define abs and try it.",
+          "sent": "On the core twenty four Forth page, define abs, and try it.",
+          "start": 0.4,
+          "end": 3.931
+        },
+        {
+          "text": "Minus seven ABS, dot, prints seven.",
+          "heard": "Minus 7 abs dot print 7.",
+          "sent": "Minus seven abs, dot, prints seven.",
+          "start": 4.16,
+          "end": 7.3
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways leave the stack the same.",
+      "seconds": 19.1,
+      "sentences": [
+        {
+          "text": "So, a comparison leaves a flag, minus one for true, zero for false.",
+          "heard": "a comparison leaves a flag -1 for true, 0 for false,",
+          "sent": "So, a comparison leaves a flag, minus one for true, zero for false.",
+          "start": 0.4,
+          "end": 5.265
+        },
+        {
+          "text": "AND, OR, XOR, and INVERT work on bits, and so on flags.",
+          "heard": "and/or X or, and invert work on bits, and so on flags, if, else,",
+          "sent": "and, or, ex or, and invert work on bits, and so on flags.",
+          "start": 5.801,
+          "end": 12.798
+        },
+        {
+          "text": "IF, ELSE, and THEN choose, inside a definition.",
+          "heard": "else, and then choose inside a definition,",
+          "sent": "if, else, and then choose, inside a definition.",
+          "start": 13.138,
+          "end": 16.638
+        },
+        {
+          "text": "And both ways leave the stack the same.",
+          "heard": "and both ways leave the stack the same.",
+          "sent": "And both ways leave the stack the same.",
+          "start": 16.759,
+          "end": 18.4
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, loops and recursion. {BEGIN|begin}, {UNTIL|until}, {DO|do}, {LOOP|loop}, and words that call themselves.",
+      "seconds": 6.4,
+      "sentences": [
+        {
+          "text": "Next time, loops and recursion.",
+          "heard": "Next time loops and recursion begin",
+          "sent": "Next time, loops and recursion.",
+          "start": 0.4,
+          "end": 2.797
+        },
+        {
+          "text": "BEGIN, UNTIL, DO, LOOP, and words that call themselves.",
+          "heard": "until do, loop, and words that call themselves.",
+          "sent": "begin, until, do, loop, and words that call themselves.",
+          "start": 2.943,
+          "end": 5.7
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, define clamp. It takes a number, a low, and a high, and keeps the number between them. Fifteen zero ten clamp, dot, should print ten.",
+      "seconds": 9.8,
+      "sentences": [
+        {
+          "text": "Before the next episode, define clamp.",
+          "heard": "Before the next episode, define clamp. It takes",
+          "sent": "Before the next episode, define clamp.",
+          "start": 0.4,
+          "end": 2.137
+        },
+        {
+          "text": "It takes a number, a low, and a high, and keeps the number between them.",
+          "heard": "a number, a low, and a high, and keeps the number between them. A",
+          "sent": "It takes a number, a low, and a high, and keeps the number between them.",
+          "start": 2.544,
+          "end": 6.218
+        },
+        {
+          "text": "Fifteen zero ten clamp, dot, should print ten.",
+          "heard": "15-0-10 clamp dot should print 10.",
+          "sent": "Fifteen zero ten clamp, dot, should print ten.",
+          "start": 6.595,
+          "end": 9.1
+        }
+      ]
+    }
+  ]
+}

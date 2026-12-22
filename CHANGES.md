@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-22
 
+- `lesson` sl-03-flags narrated (4:46): scene 5 names ANS Forth (kept -1, named TRUE and FALSE); the plan says first, second, third, and MAX says last, so then is said only as THEN (the author); voice.json tracked.
 - `lesson` sl-03-flags, Stack Languages episode 3, Flags and Decisions: the outline for the blog, the lesson (24 scenes: a flag, true as all ones, the comparisons, U< on Reva, TRUE and FALSE defined, AND OR XOR INVERT, IF THEN with ." on Forthlet, ABS with its stack, IF ELSE THEN, MAX, flags as numbers, SIGNUM, SEE THEN), Forth words in capitals in the captions; the author's Forth blocks title; herald-choir music; the review page.
 
 
