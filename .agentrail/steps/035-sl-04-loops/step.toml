@@ -1,6 +1,6 @@
 number = 35
 slug = "sl-04-loops"
-status = "pending"
+status = "in-progress"
 description = "lessons/sl-04-loops/: Stack Languages episode 4, loops and recursion (BEGIN U..."
 role = "production"
 context_files = []

@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-22
 
+- `docs` sl-04-loops, Stack Languages episode 4, Loops and Recursion: the outline for the blog, every line run (LEAVE on Reva; none of the three Forths has +LOOP).
 - `chore` saga: sl-03-flags done; sl-04-loops next.
 - `docs` README picture of the site, with Stack Languages episode 3 linked.
 - `lesson` sl-03-flags linked, https://youtu.be/OLVGui9NxAs (published 2026-12-22).
