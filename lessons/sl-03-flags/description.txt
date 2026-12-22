@@ -1,0 +1,49 @@
+Stack Languages, episode 3. Last time, words: listing them, defining new ones, and building words from words. Today, flags and decisions. A comparison leaves a flag on the stack, -1 for true and 0 for false; why true is all ones, and how Forth-79, Forth-83 and ANS Forth chose. The comparisons, unsigned comparison, TRUE and FALSE, and AND, OR, XOR and INVERT, on bits and on flags. Then IF THEN and IF ELSE THEN, with ABS, MAX and a sign word written with them, the stack through IF a word at a time, flags as numbers, and SEE of THEN and ELSE. Most lines run on COR24 Forth; U< runs on Reva and ." on Forthlet, which have them.
+
+Chapters:
+0:00 Flags and Decisions
+0:08 Last time
+0:17 The plan
+0:30 A flag
+0:45 True is all ones
+1:01 Comparisons
+1:15 Unsigned
+1:28 TRUE and FALSE
+1:38 AND, OR, XOR, INVERT
+1:56 Combining flags
+2:08 IF THEN
+2:24 ABS with IF
+2:34 Its stack
+2:48 IF ELSE THEN
+3:06 MAX with IF
+3:16 Flags as numbers
+3:25 A sign word
+3:34 SEE THEN
+3:47 Try it
+3:59 In short
+4:18 Next time
+4:25 Before the next episode
+
+The words of this episode:
+= <> < > 0= 0< U< TRUE FALSE AND OR XOR INVERT IF ELSE THEN
+
+Try it:
+3 4 < .          -1  ok
+: ABS ( n -- u ) DUP 0< IF NEGATE THEN ;      ok
+-7 ABS .         7  ok
+: MAX ( a b -- max ) 2DUP < IF SWAP THEN DROP ;      ok
+3 8 MAX .        8  ok
+
+The exercise: define CLAMP ( n lo hi -- n' ); 15 0 10 CLAMP . should print 10.
+
+COR24 Forth in your browser: https://sw-embed.github.io/web-sw-cor24-forth/
+COR24 Forth: https://github.com/sw-embed/sw-cor24-forth
+The browser page: https://github.com/sw-embed/web-sw-cor24-forth
+The episode outline: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/sl-03-flags/outline.md
+Episode 1, What Is a Stack Language?: https://youtu.be/PvKMSWGNJXw
+Episode 2, Words: https://youtu.be/B0ollnRcz8Q
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#Forth #StackLanguages #Programming #Tutorial #RetroComputing

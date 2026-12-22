@@ -72,13 +72,13 @@ it. The series plan is docs/stack-languages-video-series-plan.md.
    7 ABS .      7  ok
    ```
 10. **Its stack.** Minus seven goes on. DUP copies it. 0< leaves true, minus one. IF takes the flag. NEGATE makes seven. And THEN ends the choice. For seven, the flag is false, and IF skips to THEN.
-11. **IF ELSE THEN.** With ELSE, one of two ways runs. Big question prints Y for a number over a hundred, and N otherwise. EMIT prints a character by its code, eighty nine for Y. Both ways leave the same on the stack, one code for EMIT.
+11. **IF ELSE THEN.** With ELSE, one of two ways runs. Big question prints Y for a number over a hundred, and N otherwise. EMIT prints a character by its code, eighty nine for Y. Each way leaves one code on the stack, and EMIT takes it. So BIG? as a whole leaves nothing, as its stack effect says.
    ```
    : BIG? ( n -- ) 100 > IF 89 ELSE 78 THEN EMIT ;      ok
    500 BIG?      Y ok
    5 BIG?      N ok
    ```
-12. **MAX with IF.** MAX copies the pair, and compares them. If the first is less, swap them. Last, drop the top, and the larger one is left.
+12. **MAX with IF.** MAX copies the pair, and compares them. If the first is less, swap them. Last, drop the top. The larger one remains.
    ```
    : MAX ( a b -- max ) 2DUP < IF SWAP THEN DROP ;      ok
    3 8 MAX .      8  ok
@@ -100,7 +100,7 @@ it. The series plan is docs/stack-languages-video-series-plan.md.
    SEE THEN      HERE @ OVER - SWAP ! ;   ok
    SEE ELSE      LIT BRANCH , HERE @ LIT 0 , SWAP HERE @ OVER - SWAP ! ;   ok
    ```
-16. **In the browser.** On the COR24 Forth page, define ABS, and try it. Minus seven ABS, dot, prints seven.
+16. **Try it.** Try it on the COR24 Forth page (https://sw-embed.github.io/web-sw-cor24-forth/): `: ABS DUP 0< IF NEGATE THEN ;` answers `ok`, and `-7 ABS .` prints `7  ok`.
 
 ## Exercise
 

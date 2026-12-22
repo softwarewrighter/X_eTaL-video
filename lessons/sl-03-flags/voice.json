@@ -451,8 +451,8 @@
     },
     {
       "id": "ifelse",
-      "narration": "With {ELSE|else}, one of two ways runs. {BIG?|Big question} prints {Y|why} for a number over a hundred, and {N|en} otherwise. {EMIT|emit} prints a character by its code, eighty nine for {Y|why}. Both ways leave the same on the stack, one code for {EMIT|emit}.",
-      "seconds": 13.2,
+      "narration": "With {ELSE|else}, one of two ways runs. {BIG?|Big question} prints {Y|why} for a number over a hundred, and {N|en} otherwise. {EMIT|emit} prints a character by its code, eighty nine for {Y|why}. Each way leaves one code on the stack, and {EMIT|emit} takes it. So {BIG?|big question} as a whole leaves nothing, as its stack effect says.",
+      "seconds": 18.9,
       "sentences": [
         {
           "text": "With ELSE, one of two ways runs.",
@@ -463,52 +463,66 @@
         },
         {
           "text": "BIG?",
-          "heard": "BigQuestion prints Y for a number over 100, and an otherwise",
+          "heard": "BigQuestion prints Y for a number over a hundred,",
           "sent": "Big question prints why for a number over a hundred, and en otherwise.",
           "start": 2.426,
-          "end": 6.56
+          "end": 5.558
         },
         {
           "text": "prints Y for a number over a hundred, and N otherwise.",
-          "heard": "Emit prints character by its code 89 for Y.",
+          "heard": "and an otherwise Emit prints character by its code 89 for Y.",
           "sent": "emit prints a character by its code, eighty nine for why.",
-          "start": 6.56,
+          "start": 5.707,
           "end": 9.388
         },
         {
           "text": "EMIT prints a character by its code, eighty nine for Y.",
-          "heard": "Both ways leave the same on the stack, one code for Emit.",
-          "sent": "Both ways leave the same on the stack, one code for emit.",
+          "heard": "Each way leaves one code on the stack, and Emit takes it. So",
+          "sent": "Each way leaves one code on the stack, and emit takes it.",
           "start": 9.716,
-          "end": 12.5
+          "end": 13.878
+        },
+        {
+          "text": "Each way leaves one code on the stack, and EMIT takes it.",
+          "heard": "BigQuestion as a whole leaves nothing, as its stack effect says.",
+          "sent": "So big question as a whole leaves nothing, as its stack effect says.",
+          "start": 14.308,
+          "end": 18.2
         }
       ]
     },
     {
       "id": "max",
-      "narration": "{MAX|max} copies the pair, and compares them. If the first is less, swap them. Last, drop the top, and the larger one is left.",
-      "seconds": 8.9,
+      "narration": "{MAX|max} copies the pair, and compares them. If the first is less, swap them. Last, drop the top. The larger one remains.",
+      "seconds": 9.6,
       "sentences": [
         {
           "text": "MAX copies the pair, and compares them.",
-          "heard": "copies the pair and compares them. If",
+          "heard": "copies the pair and compares them.",
           "sent": "max copies the pair, and compares them.",
           "start": 0.4,
           "end": 2.402
         },
         {
           "text": "If the first is less, swap them.",
-          "heard": "the first is less, swap them.",
+          "heard": "If the first is less, swap them.",
           "sent": "If the first is less, swap them.",
-          "start": 3.281,
-          "end": 5.618
+          "start": 3.203,
+          "end": 6.262
         },
         {
-          "text": "Last, drop the top, and the larger one is left.",
-          "heard": "Last drop the top and the larger one is less.",
-          "sent": "Last, drop the top, and the larger one is left.",
-          "start": 5.799,
-          "end": 8.2
+          "text": "Last, drop the top.",
+          "heard": "swap them. Last, drop the top.",
+          "sent": "Last, drop the top.",
+          "start": 6.44,
+          "end": 6.954
+        },
+        {
+          "text": "The larger one remains.",
+          "heard": "The larger one remains.",
+          "sent": "The larger one remains.",
+          "start": 7.819,
+          "end": 8.9
         }
       ]
     },
@@ -605,57 +619,64 @@
     },
     {
       "id": "browser",
-      "narration": "On the {COR24|core twenty four} Forth page, define {ABS|abs}, and try it. Minus seven {ABS|abs}, dot, prints seven.",
-      "seconds": 8,
+      "narration": "Try it on the {COR24|core twenty four} Forth page, linked in the description. Type the definition of {ABS|abs}, and it answers {ok|okay}. And minus seven {ABS|abs}, dot, prints seven.",
+      "seconds": 11.6,
       "sentences": [
         {
-          "text": "On the COR24 Forth page, define ABS, and try it.",
-          "heard": "the core 24/4 page, define abs and try it.",
-          "sent": "On the core twenty four Forth page, define abs, and try it.",
+          "text": "Try it on the COR24 Forth page, linked in the description.",
+          "heard": "it on the core 24/4 page linked in the description.",
+          "sent": "Try it on the core twenty four Forth page, linked in the description.",
           "start": 0.4,
-          "end": 3.931
+          "end": 4.025
         },
         {
-          "text": "Minus seven ABS, dot, prints seven.",
-          "heard": "Minus 7 abs dot print 7.",
-          "sent": "Minus seven abs, dot, prints seven.",
-          "start": 4.16,
-          "end": 7.3
+          "text": "Type the definition of ABS, and it answers ok.",
+          "heard": "Type the definition of abs and it answers OK. And",
+          "sent": "Type the definition of abs, and it answers okay.",
+          "start": 4.234,
+          "end": 8.241
+        },
+        {
+          "text": "And minus seven ABS, dot, prints seven.",
+          "heard": "minus 7 abs dot print 7.",
+          "sent": "And minus seven abs, dot, prints seven.",
+          "start": 8.449,
+          "end": 10.9
         }
       ]
     },
     {
       "id": "sum",
-      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways leave the stack the same.",
-      "seconds": 19.1,
+      "narration": "So, a comparison leaves a flag, minus one for true, zero for false. {AND|and}, {OR|or}, {XOR|ex or}, and {INVERT|invert} work on bits, and so on flags. {IF|if}, {ELSE|else}, and {THEN|then} choose, inside a definition. And both ways leave the same number of items.",
+      "seconds": 19.4,
       "sentences": [
         {
           "text": "So, a comparison leaves a flag, minus one for true, zero for false.",
-          "heard": "a comparison leaves a flag -1 for true, 0 for false,",
+          "heard": "a comparison leaves a flag -1 for true, 0 for false, and,",
           "sent": "So, a comparison leaves a flag, minus one for true, zero for false.",
           "start": 0.4,
-          "end": 5.265
+          "end": 6.084
         },
         {
           "text": "AND, OR, XOR, and INVERT work on bits, and so on flags.",
-          "heard": "and/or X or, and invert work on bits, and so on flags, if, else,",
+          "heard": "or, x, or, and invert work on bits, and so on flags,",
           "sent": "and, or, ex or, and invert work on bits, and so on flags.",
-          "start": 5.801,
-          "end": 12.798
+          "start": 6.213,
+          "end": 12.199
         },
         {
           "text": "IF, ELSE, and THEN choose, inside a definition.",
-          "heard": "else, and then choose inside a definition,",
+          "heard": "if, else, and then choose inside a definition,",
           "sent": "if, else, and then choose, inside a definition.",
-          "start": 13.138,
-          "end": 16.638
+          "start": 12.385,
+          "end": 16.008
         },
         {
-          "text": "And both ways leave the stack the same.",
-          "heard": "and both ways leave the stack the same.",
-          "sent": "And both ways leave the stack the same.",
-          "start": 16.759,
-          "end": 18.4
+          "text": "And both ways leave the same number of items.",
+          "heard": "and both ways leave the same number of items.",
+          "sent": "And both ways leave the same number of items.",
+          "start": 16.446,
+          "end": 18.7
         }
       ]
     },
