@@ -27,7 +27,7 @@
     {"track":"music-pipe-rs/work/video-beds/silent-snow.wav","used":["sl-01-stacks"],"planned":"Holiday, December"},
     {"track":"music-pipe-rs/work/video-beds/joy-brass.wav","used":["sl-02-words"],"planned":"Holiday, December"},
     {"track":"music-pipe-rs/work/video-beds/herald-choir.wav","used":["sl-03-flags"],"planned":"Holiday, December"},
-    {"track":"music-pipe-rs/work/video-beds/winter-greensleeves.wav","used":[],"planned":"Holiday, December"},
+    {"track":"music-pipe-rs/work/video-beds/winter-greensleeves.wav","used":["sl-04-loops"],"planned":"Holiday, December"},
     {"track":"music-pipe-rs/work/video-beds/holly-concerto.wav","used":[],"planned":"Holiday, December"},
     {"track":"music-pipe-rs/work/video-beds/comfort-and-joy.wav","used":[],"planned":"Holiday, December"},
     {"track":"music-pipe-rs/work/video-beds/blue-lamp.wav","used":[],"planned":"spare"},

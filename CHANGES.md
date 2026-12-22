@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-22
 
+- `lesson` sl-04-loops, Stack Languages episode 4, Loops and Recursion: the lesson (21 scenes: BEGIN UNTIL, BEGIN WHILE REPEAT with GCD a pass at a time, DO LOOP I, steps without +LOOP, ?DO, nested loops and J, LEAVE on Reva, UNLOOP EXIT, RECURSE, one to n three ways, balance, AGAIN), narrated (3:48); the author's recursive stacks title; winter-greensleeves music.
 - `docs` sl-04-loops, Stack Languages episode 4, Loops and Recursion: the outline for the blog, every line run (LEAVE on Reva; none of the three Forths has +LOOP).
 - `chore` saga: sl-03-flags done; sl-04-loops next.
 - `docs` README picture of the site, with Stack Languages episode 3 linked.
