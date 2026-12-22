@@ -22,6 +22,8 @@ RECURSE`
    : COUNTDOWN ( n -- ) BEGIN DUP . 1- DUP 0= UNTIL DROP ;      ok
    5 COUNTDOWN      5 4 3 2 1  ok
    ```
+   The stack of `3 COUNTDOWN`, a pass at a time: `3`, `2` (3 printed),
+   `1`, `0` (the flag is true), and `DROP` leaves the stack empty.
 2. **BEGIN WHILE REPEAT.** The test in the middle: `WHILE` takes a
    flag, true runs the rest and `REPEAT` goes back to `BEGIN`, false
    leaves the loop. The greatest common divisor, by Euclid:
@@ -72,12 +74,34 @@ RECURSE`
    ```
    The index and limit live on a second stack, the return stack
    (episode 7).
-9. **RECURSE.** A word can call itself with `RECURSE`. The factorial:
+9. **RECURSE.** A word can call itself with `RECURSE`. Every recursion
+   needs a base case, where it stops calling itself: here, a number of
+   one or less is left as it is. The factorial:
    ```
    : FACT ( n -- n! ) DUP 1 > IF DUP 1- RECURSE * THEN ;      ok
    5 FACT .      120  ok
    ```
-10. **The sum of 1 to n, three ways.** A loop, recursion, and Gauss's
+   The stack of `3 FACT`: `3`, `3 2`, `3 2 1` (the last call stops),
+   `3 2` (two times one), `6`.
+10. **Mutual recursion, with a trampoline.** A number is even when one
+    less is odd, and odd when one less is even; but a Forth word must be
+    defined before it is used, so the two cannot call each other
+    directly. (Forth can also call a word indirectly, through a variable
+    and `EXECUTE`, or with `DEFER` and `IS`: later episodes.) A
+    trampoline: each step does one piece of work and returns a tag
+    naming the next step, and one loop runs the step the tag names:
+    ```
+    : EVEN-STEP ( n -- n' tag ) DUP 0= IF DROP -1 0 ELSE 1- 2 THEN ;      ok
+    : ODD-STEP ( n -- n' tag ) DUP 0= IF DROP 0 0 ELSE 1- 1 THEN ;      ok
+    : BOUNCE ( n tag -- f ) BEGIN DUP WHILE 1 = IF EVEN-STEP ELSE ODD-STEP THEN REPEAT DROP ;      ok
+    : EVEN? ( n -- f ) 1 BOUNCE ;      ok
+    10 EVEN? .  7 EVEN? .      -1 0  ok
+    ```
+    The stack of `3 EVEN?`, a bounce at a time: `3 1`, `2 2`, `1 1`,
+    `0 2`, `0 0`, then `DROP` leaves 0 (false). With `RECURSE` each call
+    waits on the return stack; here no call waits. A full trampoline
+    returns the next word itself, which needs `EXECUTE`.
+11. **The sum of 1 to n, three ways.** A loop, recursion, and Gauss's
     formula:
     ```
     : SUMN ( n -- sum ) 0 SWAP 1+ 1 DO I + LOOP ;      ok
@@ -85,10 +109,16 @@ RECURSE`
     : SUMF ( n -- sum ) DUP 1+ * 2 / ;      ok
     100 SUMN .  100 SUMR .  100 SUMF .      5050 5050 5050  ok
     ```
-11. **A loop must balance.** Each pass must leave the stack as the loop
-    expects; Forth does not check it, as with the two ways of `IF`
-    (episode 3).
-12. **AGAIN.** `BEGIN AGAIN` never ends; `SEE` shows a branch back:
+12. **A loop must balance.** Each pass must leave the stack as the next
+    pass expects; Forth does not check it, as with the two ways of `IF`
+    (episode 3):
+    ```
+    : SUM3 ( -- n ) 0 3 0 DO I + LOOP ;      ok
+    SUM3 .S      <1 >3  ok
+    : BAD3 ( -- n ) 0 3 0 DO DUP I + LOOP ;      ok
+    BAD3 .S      <4 >0 0 1 3  ok
+    ```
+13. **AGAIN.** `BEGIN AGAIN` never ends; `SEE` shows a branch back:
     ```
     : FOREVER BEGIN AGAIN ;      ok
     SEE FOREVER      BRANCH -3 ;

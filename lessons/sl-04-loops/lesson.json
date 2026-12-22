@@ -133,6 +133,21 @@
       }
     },
     {
+      "id": "until-run",
+      "seconds": 18.1,
+      "heading": "Its stack",
+      "narration": "Here is three countdown, a pass at a time. Three is printed, and one less leaves two. Two is not zero, so the flag is false, and the loop goes around. Two is printed, and one, the same way. One less leaves zero, the flag is true, and the loop ends. {DROP|drop} clears the zero.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-4.svg"
+      ]
+    },
+    {
       "id": "while",
       "seconds": 12.8,
       "heading": "BEGIN WHILE REPEAT",
@@ -367,9 +382,9 @@
     },
     {
       "id": "recurse",
-      "seconds": 10.7,
+      "seconds": 18.5,
       "heading": "RECURSE",
-      "narration": "A word can call itself, with {RECURSE|re curse}. The factorial of a number is the number, times the factorial of one less. Five factorial is a hundred and twenty.",
+      "narration": "A word can call itself, with {RECURSE|re curse}. The factorial of a number is the number, times the factorial of one less. Every recursion needs a base case, where it stops calling itself. Here, a number of one or less is left as it is, and the calls end. Five factorial is a hundred and twenty.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -389,16 +404,128 @@
             0
           ],
           [
+            0
+          ],
+          [
+            0
+          ],
+          [
             1
           ]
         ]
       }
     },
     {
+      "id": "fact-run",
+      "seconds": 15.5,
+      "heading": "Its stack",
+      "narration": "Here is three {FACT|fact}, on the stack. It keeps three, and calls itself with two. That call keeps two, and calls itself with one. One is not over one, so the last call stops. Coming back, two times one is two. And three times two is six.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-5.svg"
+      ]
+    },
+    {
+      "id": "mutual",
+      "seconds": 27.4,
+      "heading": "Mutual recursion",
+      "narration": "Two words can call each other. A number is even when one less is odd, and odd when one less is even. But a Forth word must be defined before it is used, so the first word cannot call the second. Forth can also call a word indirectly, through a variable, or with {DEFER|defer} and {IS|is}, in later episodes. Here, a trampoline solves it. Each step does one piece of work, and returns a tag, naming the step to run next.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": EVEN-STEP ( n -- n' tag ) DUP 0= IF DROP -1 0 ELSE 1- 2 THEN ;      ok"
+          },
+          {
+            "code": ": ODD-STEP ( n -- n' tag ) DUP 0= IF DROP 0 0 ELSE 1- 1 THEN ;      ok"
+          },
+          {
+            "code": ": BOUNCE ( n tag -- f ) BEGIN DUP WHILE 1 = IF EVEN-STEP ELSE ODD-STEP THEN REPEAT DROP ;      ok"
+          },
+          {
+            "code": ": EVEN? ( n -- f ) 1 BOUNCE ;      ok"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bounce",
+      "seconds": 18.9,
+      "heading": "The trampoline",
+      "narration": "Bounce is the trampoline. While the tag is not zero, it runs the step the tag names. Tag one is the even step, tag two the odd step, and zero means done. Ten is even, and seven is not. A full trampoline returns the next word itself, which needs {EXECUTE|execute}, in a later episode.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": BOUNCE ( n tag -- f ) BEGIN DUP WHILE 1 = IF EVEN-STEP ELSE ODD-STEP THEN REPEAT DROP ;      ok"
+          },
+          {
+            "code": ": EVEN? ( n -- f ) 1 BOUNCE ;      ok"
+          },
+          {
+            "code": "10 EVEN? .  7 EVEN? .      -1 0  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bounce-run",
+      "seconds": 22.5,
+      "heading": "Its stack",
+      "narration": "Here is three even, a bounce at a time. The even step leaves two, and the tag for odd. The odd step leaves one, and the tag for even. At zero, the odd step leaves false, and tag zero ends the loop. With {RECURSE|re curse}, each call waits on the return stack. Here, no call waits.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-5.svg"
+      ]
+    },
+    {
       "id": "sum",
-      "seconds": 16,
+      "seconds": 15.7,
       "heading": "One to n, three ways",
-      "narration": "Here is the sum of one to a hundred, three ways. A counted loop adds each index. Recursion adds the number to the sum below it. And the formula of Gauss multiplies the number by one more, and halves it. All three give five thousand and fifty.",
+      "narration": "Here is the sum of one to a hundred, done three ways. A counted loop adds each index. Recursion adds the number to the sum below it. And the formula of Gauss multiplies the number by one more, and halves it. All three give five thousand and fifty.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -435,30 +562,40 @@
     },
     {
       "id": "balance",
-      "seconds": 12.5,
+      "seconds": 16,
       "heading": "A loop must balance",
-      "narration": "Each pass of a loop must leave the stack as the next pass expects. As with the two ways of {IF|if}, Forth does not check it. A stray item piles up, one more each pass.",
+      "narration": "Each pass of a loop must leave the stack as the next pass expects. Sum three adds each index to one total, and leaves one item. Bad three has a stray {DUP|dupe}, and leaves one more item each pass. As with the two ways of {IF|if}, Forth does not check it.",
       "lines": [],
-      "slide": {
-        "type": "points",
-        "steps": [
-          0,
-          1,
-          2
-        ],
-        "items": [
+      "panel": {
+        "type": "code",
+        "lines": [
           {
-            "text": "Each pass",
-            "sub": "leaves the stack as the next pass expects"
+            "code": ": SUM3 ( -- n ) 0 3 0 DO I + LOOP ;      ok"
           },
           {
-            "text": "Not checked",
-            "sub": "as with the two ways of IF"
+            "code": "SUM3 .S      <1 >3  ok"
           },
           {
-            "text": "A stray item",
-            "sub": "piles up, one more each pass"
+            "code": ": BAD3 ( -- n ) 0 3 0 DO DUP I + LOOP ;      ok"
+          },
+          {
+            "code": "BAD3 .S      <4 >0 0 1 3  ok"
           }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
         ]
       }
     },

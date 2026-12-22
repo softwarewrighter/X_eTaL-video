@@ -93,6 +93,55 @@
       ]
     },
     {
+      "id": "until-run",
+      "narration": "Here is three countdown, a pass at a time. Three is printed, and one less leaves two. Two is not zero, so the flag is false, and the loop goes around. Two is printed, and one, the same way. One less leaves zero, the flag is true, and the loop ends. {DROP|drop} clears the zero.",
+      "seconds": 18.1,
+      "sentences": [
+        {
+          "text": "Here is three countdown, a pass at a time.",
+          "heard": "is three countdown pass at a time three is",
+          "sent": "Here is three countdown, a pass at a time.",
+          "start": 0.4,
+          "end": 2.508
+        },
+        {
+          "text": "Three is printed, and one less leaves two.",
+          "heard": "printed and one less leaves two two is",
+          "sent": "Three is printed, and one less leaves two.",
+          "start": 2.974,
+          "end": 5.244
+        },
+        {
+          "text": "Two is not zero, so the flag is false, and the loop goes around.",
+          "heard": "not zero So the flag is false and the loop goes around",
+          "sent": "Two is not zero, so the flag is false, and the loop goes around.",
+          "start": 5.776,
+          "end": 9.267
+        },
+        {
+          "text": "Two is printed, and one, the same way.",
+          "heard": "Two is printed and one the same way one",
+          "sent": "Two is printed, and one, the same way.",
+          "start": 9.628,
+          "end": 12.391
+        },
+        {
+          "text": "One less leaves zero, the flag is true, and the loop ends.",
+          "heard": "less leaves zero the flag is true and the",
+          "sent": "One less leaves zero, the flag is true, and the loop ends.",
+          "start": 12.609,
+          "end": 15.391
+        },
+        {
+          "text": "DROP clears the zero.",
+          "heard": "loop ends drop clears the zero",
+          "sent": "drop clears the zero.",
+          "start": 15.52,
+          "end": 17.4
+        }
+      ]
+    },
+    {
       "id": "while",
       "narration": "{WHILE|while} puts the test in the middle. True runs the rest of the body, and {REPEAT|repeat} goes back to {BEGIN|begin}. False leaves the loop. Here is the greatest common divisor, by Euclid. Forty eight and eighteen give six.",
       "seconds": 12.8,
@@ -346,99 +395,309 @@
     },
     {
       "id": "recurse",
-      "narration": "A word can call itself, with {RECURSE|re curse}. The factorial of a number is the number, times the factorial of one less. Five factorial is a hundred and twenty.",
-      "seconds": 10.7,
+      "narration": "A word can call itself, with {RECURSE|re curse}. The factorial of a number is the number, times the factorial of one less. Every recursion needs a base case, where it stops calling itself. Here, a number of one or less is left as it is, and the calls end. Five factorial is a hundred and twenty.",
+      "seconds": 18.5,
       "sentences": [
         {
           "text": "A word can call itself, with RECURSE.",
-          "heard": "word can call itself with recurse factorial of",
+          "heard": "word can call itself with recurse.",
           "sent": "A word can call itself, with re curse.",
           "start": 0.4,
-          "end": 3.142
+          "end": 3.09
         },
         {
           "text": "The factorial of a number is the number, times the factorial of one less.",
-          "heard": "a number is the number times the factorial of one less five",
+          "heard": "The factorial of a number is the number times the factorial of one less.",
           "sent": "The factorial of a number is the number, times the factorial of one less.",
-          "start": 3.365,
-          "end": 9.2
+          "start": 3.212,
+          "end": 7.94
+        },
+        {
+          "text": "Every recursion needs a base case, where it stops calling itself.",
+          "heard": "Every recursion needs a base case where it stops calling itself.",
+          "sent": "Every recursion needs a base case, where it stops calling itself.",
+          "start": 8.327,
+          "end": 11.337
+        },
+        {
+          "text": "Here, a number of one or less is left as it is, and the calls end.",
+          "heard": "Here, a number of one or less is left as it is and the calls end.",
+          "sent": "Here, a number of one or less is left as it is, and the calls end.",
+          "start": 11.645,
+          "end": 15.416
         },
         {
           "text": "Five factorial is a hundred and twenty.",
-          "heard": "five factorial is a hundred and twenty",
+          "heard": "Five factorial is a hundred and twenty.",
           "sent": "Five factorial is a hundred and twenty.",
-          "start": 9.2,
-          "end": 10
+          "start": 15.755,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "id": "fact-run",
+      "narration": "Here is three {FACT|fact}, on the stack. It keeps three, and calls itself with two. That call keeps two, and calls itself with one. One is not over one, so the last call stops. Coming back, two times one is two. And three times two is six.",
+      "seconds": 15.5,
+      "sentences": [
+        {
+          "text": "Here is three FACT, on the stack.",
+          "heard": "Here is three fact on the stack",
+          "sent": "Here is three fact, on the stack.",
+          "start": 0.4,
+          "end": 1.761
+        },
+        {
+          "text": "It keeps three, and calls itself with two.",
+          "heard": "it keeps three and calls itself with two That",
+          "sent": "It keeps three, and calls itself with two.",
+          "start": 2.055,
+          "end": 4.212
+        },
+        {
+          "text": "That call keeps two, and calls itself with one.",
+          "heard": "call keeps two and calls itself with one One is",
+          "sent": "That call keeps two, and calls itself with one.",
+          "start": 4.751,
+          "end": 7.431
+        },
+        {
+          "text": "One is not over one, so the last call stops.",
+          "heard": "not over one so the last call stops coming",
+          "sent": "One is not over one, so the last call stops.",
+          "start": 8.274,
+          "end": 10.801
+        },
+        {
+          "text": "Coming back, two times one is two.",
+          "heard": "back two times one is two and three",
+          "sent": "Coming back, two times one is two.",
+          "start": 11.109,
+          "end": 13.017
+        },
+        {
+          "text": "And three times two is six.",
+          "heard": "times two is six",
+          "sent": "And three times two is six.",
+          "start": 13.48,
+          "end": 14.8
+        }
+      ]
+    },
+    {
+      "id": "mutual",
+      "narration": "Two words can call each other. A number is even when one less is odd, and odd when one less is even. But a Forth word must be defined before it is used, so the first word cannot call the second. Forth can also call a word indirectly, through a variable, or with {DEFER|defer} and {IS|is}, in later episodes. Here, a trampoline solves it. Each step does one piece of work, and returns a tag, naming the step to run next.",
+      "seconds": 27.4,
+      "sentences": [
+        {
+          "text": "Two words can call each other.",
+          "heard": "words can call each other a",
+          "sent": "Two words can call each other.",
+          "start": 0.4,
+          "end": 1.575
+        },
+        {
+          "text": "A number is even when one less is odd, and odd when one less is even.",
+          "heard": "number is even when one less is odd and odd when one less is even",
+          "sent": "A number is even when one less is odd, and odd when one less is even.",
+          "start": 2.505,
+          "end": 6.334
+        },
+        {
+          "text": "But a Forth word must be defined before it is used, so the first word cannot call the second.",
+          "heard": "But a fourth word must be defined before it is used So the first word cannot call the second",
+          "sent": "But a Forth word must be defined before it is used, so the first word cannot call the second.",
+          "start": 6.688,
+          "end": 11.875
+        },
+        {
+          "text": "Forth can also call a word indirectly, through a variable, or with DEFER and IS, in later episodes.",
+          "heard": "fourth can also call a word indirectly through a variable or with defer and is in later episodes Here",
+          "sent": "Forth can also call a word indirectly, through a variable, or with defer and is, in later episodes.",
+          "start": 12.285,
+          "end": 18.417
+        },
+        {
+          "text": "Here, a trampoline solves it.",
+          "heard": "Here a trampling solves it",
+          "sent": "Here, a trampoline solves it.",
+          "start": 19.002,
+          "end": 20.715
+        },
+        {
+          "text": "Each step does one piece of work, and returns a tag, naming the step to run next.",
+          "heard": "Each step does one piece of work and returns a tag naming the step to run next",
+          "sent": "Each step does one piece of work, and returns a tag, naming the step to run next.",
+          "start": 21.156,
+          "end": 26.7
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "narration": "Bounce is the trampoline. While the tag is not zero, it runs the step the tag names. Tag one is the even step, tag two the odd step, and zero means done. Ten is even, and seven is not. A full trampoline returns the next word itself, which needs {EXECUTE|execute}, in a later episode.",
+      "seconds": 18.9,
+      "sentences": [
+        {
+          "text": "Bounce is the trampoline.",
+          "heard": "bounce is the trampoline.",
+          "sent": "Bounce is the trampoline.",
+          "start": 0.4,
+          "end": 2.404
+        },
+        {
+          "text": "While the tag is not zero, it runs the step the tag names.",
+          "heard": "While the tag is not zero, it runs the step the tag names.",
+          "sent": "While the tag is not zero, it runs the step the tag names.",
+          "start": 2.606,
+          "end": 5.485
+        },
+        {
+          "text": "Tag one is the even step, tag two the odd step, and zero means done.",
+          "heard": "Tag one is the even step, tag two the odd step, and zero means done.",
+          "sent": "Tag one is the even step, tag two the odd step, and zero means done.",
+          "start": 6.428,
+          "end": 10.684
+        },
+        {
+          "text": "Ten is even, and seven is not.",
+          "heard": "Ten is even and seven is not. A",
+          "sent": "Ten is even, and seven is not.",
+          "start": 11.034,
+          "end": 12.848
+        },
+        {
+          "text": "A full trampoline returns the next word itself, which needs EXECUTE, in a later episode.",
+          "heard": "A full trampoline returns the next word itself, which needs execute, in a later episode.",
+          "sent": "A full trampoline returns the next word itself, which needs execute, in a later episode.",
+          "start": 13.735,
+          "end": 18.2
+        }
+      ]
+    },
+    {
+      "id": "bounce-run",
+      "narration": "Here is three even, a bounce at a time. The even step leaves two, and the tag for odd. The odd step leaves one, and the tag for even. At zero, the odd step leaves false, and tag zero ends the loop. With {RECURSE|re curse}, each call waits on the return stack. Here, no call waits.",
+      "seconds": 22.5,
+      "sentences": [
+        {
+          "text": "Here is three even, a bounce at a time.",
+          "heard": "Here is 3 even, a bounce at a time. The",
+          "sent": "Here is three even, a bounce at a time.",
+          "start": 0.4,
+          "end": 2.512
+        },
+        {
+          "text": "The even step leaves two, and the tag for odd.",
+          "heard": "even step leaves 2, and the tag for odd. The",
+          "sent": "The even step leaves two, and the tag for odd.",
+          "start": 3.549,
+          "end": 6.894
+        },
+        {
+          "text": "The odd step leaves one, and the tag for even.",
+          "heard": "odd step leaves 1, and the tag for even. At",
+          "sent": "The odd step leaves one, and the tag for even.",
+          "start": 7.391,
+          "end": 10.974
+        },
+        {
+          "text": "At zero, the odd step leaves false, and tag zero ends the loop.",
+          "heard": "0, the odd step leaves false, and tag 0 ends the loop. With recurse,",
+          "sent": "At zero, the odd step leaves false, and tag zero ends the loop.",
+          "start": 11.302,
+          "end": 16.261
+        },
+        {
+          "text": "With RECURSE, each call waits on the return stack.",
+          "heard": "each call waits on the return stack. Here,",
+          "sent": "With re curse, each call waits on the return stack.",
+          "start": 16.987,
+          "end": 20.014
+        },
+        {
+          "text": "Here, no call waits.",
+          "heard": "no call waits.",
+          "sent": "Here, no call waits.",
+          "start": 20.627,
+          "end": 21.8
         }
       ]
     },
     {
       "id": "sum",
-      "narration": "Here is the sum of one to a hundred, three ways. A counted loop adds each index. Recursion adds the number to the sum below it. And the formula of Gauss multiplies the number by one more, and halves it. All three give five thousand and fifty.",
-      "seconds": 16,
+      "narration": "Here is the sum of one to a hundred, done three ways. A counted loop adds each index. Recursion adds the number to the sum below it. And the formula of Gauss multiplies the number by one more, and halves it. All three give five thousand and fifty.",
+      "seconds": 15.7,
       "sentences": [
         {
-          "text": "Here is the sum of one to a hundred, three ways.",
-          "heard": "is the sum of 1 to 103 ways. A",
-          "sent": "Here is the sum of one to a hundred, three ways.",
+          "text": "Here is the sum of one to a hundred, done three ways.",
+          "heard": "Here is the sum of 1 to 100 done 3 ways. A",
+          "sent": "Here is the sum of one to a hundred, done three ways.",
           "start": 0.4,
-          "end": 2.553
+          "end": 2.895
         },
         {
           "text": "A counted loop adds each index.",
-          "heard": "counted loop adds each index.",
+          "heard": "counted loop adds each index. Recursion",
           "sent": "A counted loop adds each index.",
-          "start": 3.512,
-          "end": 5.271
+          "start": 3.469,
+          "end": 5.276
         },
         {
           "text": "Recursion adds the number to the sum below it.",
-          "heard": "Recursion adds the number to the sum below it. And",
+          "heard": "adds the number to the sum below it.",
           "sent": "Recursion adds the number to the sum below it.",
-          "start": 6.194,
-          "end": 8.916
+          "start": 5.908,
+          "end": 8.601
         },
         {
           "text": "And the formula of Gauss multiplies the number by one more, and halves it.",
-          "heard": "the formula of Gauss multiplies the number by one more and halves it. All",
+          "heard": "And the formula of Gauss multiplies the number by one more and halves it.",
           "sent": "And the formula of Gauss multiplies the number by one more, and halves it.",
-          "start": 9.273,
-          "end": 12.609
+          "start": 8.958,
+          "end": 12.908
         },
         {
           "text": "All three give five thousand and fifty.",
-          "heard": "All three give 5,050.",
+          "heard": "All three give 5050.",
           "sent": "All three give five thousand and fifty.",
-          "start": 13.223,
-          "end": 15.3
+          "start": 13.271,
+          "end": 15
         }
       ]
     },
     {
       "id": "balance",
-      "narration": "Each pass of a loop must leave the stack as the next pass expects. As with the two ways of {IF|if}, Forth does not check it. A stray item piles up, one more each pass.",
-      "seconds": 12.5,
+      "narration": "Each pass of a loop must leave the stack as the next pass expects. Sum three adds each index to one total, and leaves one item. Bad three has a stray {DUP|dupe}, and leaves one more item each pass. As with the two ways of {IF|if}, Forth does not check it.",
+      "seconds": 16,
       "sentences": [
         {
           "text": "Each pass of a loop must leave the stack as the next pass expects.",
-          "heard": "pass of a loop must leave the stack as the next pass expects.",
+          "heard": "pass of a loop must leave the stack as the next pass expects",
           "sent": "Each pass of a loop must leave the stack as the next pass expects.",
           "start": 0.4,
-          "end": 4.133
+          "end": 3.811
+        },
+        {
+          "text": "Sum three adds each index to one total, and leaves one item.",
+          "heard": "some three adds each index to one total and leaves one item bad",
+          "sent": "Sum three adds each index to one total, and leaves one item.",
+          "start": 4.621,
+          "end": 7.844
+        },
+        {
+          "text": "Bad three has a stray DUP, and leaves one more item each pass.",
+          "heard": "three has a stray dupe and leaves one more item each pass as with",
+          "sent": "Bad three has a stray dupe, and leaves one more item each pass.",
+          "start": 8.313,
+          "end": 12.29
         },
         {
           "text": "As with the two ways of IF, Forth does not check it.",
-          "heard": "As with the two ways of if, fourth does not check it.",
+          "heard": "the two ways of if fourth does not check it",
           "sent": "As with the two ways of if, Forth does not check it.",
-          "start": 4.355,
-          "end": 8.987
-        },
-        {
-          "text": "A stray item piles up, one more each pass.",
-          "heard": "A stray item piles up, one more each pass.",
-          "sent": "A stray item piles up, one more each pass.",
-          "start": 9.132,
-          "end": 11.8
+          "start": 12.614,
+          "end": 15.3
         }
       ]
     },
