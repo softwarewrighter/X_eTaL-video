@@ -1,0 +1,1 @@
+sl-04-loops (Stack Languages episode 4, Loops and Recursion): 25 scenes, 5:45, padded at the author's request (stack pictures, a trampoline, balance, the base case), scene 20 reworded for BEGIN; review page now marks words whisper heard that are not in the script; uploaded as WGztEMcdhZ4, linked, site published, screencapture retaken.
