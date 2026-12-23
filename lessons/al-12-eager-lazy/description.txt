@@ -1,0 +1,44 @@
+Array Languages, episode 12. When does an argument get worked out? X_eTaL is eager: before a call, every argument is worked out, right to left, as in APL. So an if written as a function works out both branches. A tilde before a parameter makes it lazy: its argument waits until the body uses it, and is worked out at most once, or never. Laziness belongs to the function, not to its type, and a lazy self is what makes the textbook Y combinator work. A guard is lazy in its branches, and a system macro writes one for you. Then how other languages choose (APL, J, K, BQN, Rust and JavaScript are eager; Haskell is lazy), and the two ways around it: lazy parameters, and macros. Last, macros that say "it": Common Lisp's classic anaphoric if (run here in SBCL), X_eTaL's x:w_ith< which binds "it" and says so in its doc comment, so a program that uses "it" as its own name is refused (shadows-anaphor), and a fresh name when a macro needs a name of its own. Every X_eTaL result is what X_eTaL itself prints. It ends with a look at episode 13: the tools for reading a program (format, box, and a debugger that can step back).
+
+Chapters:
+0:00 Eager and lazy
+0:08 Last time
+0:22 Eager, right to left
+0:35 An if, as a function
+0:49 Lazy, with a tilde
+0:59 Never, or once
+1:13 Not in the type
+1:24 The Y combinator
+1:35 A guard, and a macro
+1:51 Most languages are eager
+2:08 Two ways around it
+2:29 An anaphor
+2:44 With, in X_eTaL
+2:53 Declared
+3:05 A name of its own
+3:19 In short
+3:34 Next time: reading a program
+3:55 Before the next episode
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Learn X_eTaL in five minutes: https://github.com/softwarewrighter/X_eTaL/blob/main/docs/learn-xetal.md
+The syntax poster: https://softwarewrighter.github.io/X_eTaL/poster/
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+
+Episode 1, Why another programming language: https://youtu.be/NfdzVWjje2Y
+Episode 2, From scalar loops to array operations: https://youtu.be/YiJYDiD7xqc
+Episode 3, Shape, rank, axes and dimensions: https://youtu.be/JbKMtZZT6AY
+Episode 4, Broadcasting: when array shapes meet: https://youtu.be/-te7ZGCdIkE
+Episode 5, Array idioms: thinking without loops: https://youtu.be/YsfU6YFgkYo
+Episode 6, The array language family: https://youtu.be/q1LR7SaIg2g
+Episode 7, Reading and writing X_eTaL: https://youtu.be/Ffj80qgA6WI
+Episode 8, Bindings, values and immutability: https://youtu.be/niLIxzX04SM
+Episode 9, Functions as values: https://youtu.be/YuRpdA3Vl_I
+Episode 10, Pipelines and function composition: https://youtu.be/K4utz6nCSI0
+Episode 11, Check it: types and lints, before it runs: https://youtu.be/VHs4elhPJB4
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #APL #XeTaL #Programming #LazyEvaluation

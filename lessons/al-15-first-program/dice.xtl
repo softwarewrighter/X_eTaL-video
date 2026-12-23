@@ -1,0 +1,37 @@
+#!/usr/bin/env xetal
+## Two dice: a roll, animated; every sum, exact; ten thousand rolls,
+## simulated; and checks that the two agree.
+"p:" u_se< "Plot"
+"ch:" u_se< "Check"
+
+# The six faces of a die: 1 is a pip.
+faces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1
+
+# A roll: twelve tumbles of each die, the last one the throw.
+a := r_oll! 12 r_eshape 6
+b := r_oll! 12 r_eshape 6
+_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces
+
+## u:w_ays sums: how many of the sums make each total, 2 to 12.
+## >> u:w_ays 2 7 7 12
+## 1 0 0 0 0 2 0 0 0 0 1
+u:w_ays := { sums -> '{ s -> '+ r_/ s = sums } e_ach 1 + r_ange 11 }
+
+# Every sum of two dice, exact: an outer product.
+totals := 1 + r_ange 11
+ways := u:w_ays r_avel (r_ange 6) '+ t_able r_ange 6
+_ := p_rint! ('f_ormat m_ap totals) p:b_ars ways
+
+# Ten thousand rolls, simulated, against the exact counts.
+n := 10000
+seen := u:w_ays (r_oll! n r_eshape 6) + r_oll! n r_eshape 6
+exact := (f_loat n) * (f_loat ways) / 36.0
+u:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }
+_ := ("Two dice" "sum" "rolls" "exact" "simulated") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen
+
+# The program checks itself.
+c1 := "36 outcomes" ch:t_est 36 ch:i_s '+ r_/ ways
+c2 := "six ways to make 7" ch:t_est 6 ch:i_s 6 s_elect ways
+c3 := "symmetric" ch:t_est ways ch:i_s r_ev ways
+c4 := "7 is the most common" ch:t_est 7 ch:i_s f_irst (g_rade n_eg seen) s_elect totals
+ch:r_eport c1 ch:a_nd c2 ch:a_nd c3 ch:a_nd c4

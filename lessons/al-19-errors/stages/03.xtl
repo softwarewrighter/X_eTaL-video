@@ -1,0 +1,2 @@
+u:a_ge := { a -> a < 0 ? "bad-age" []S_IGNAL "an age is never negative"; a }
+u:a_ge -1

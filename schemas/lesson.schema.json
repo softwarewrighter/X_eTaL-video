@@ -17,10 +17,12 @@
     "order": { "description": "Where the lesson comes on the landing page (lower first).", "type": "integer", "minimum": 0 },
     "poster": { "description": "The frame used as the lesson's thumbnail (its middle if not given).", "type": "integer", "minimum": 0 },
     "youtube": { "description": "The video's YouTube id, once the author has uploaded it (just link SLUG URL); the site embeds it. Videos are hosted on YouTube, never in git.", "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
+    "published": { "description": "The date YouTube gives the video (Pacific, YYYY-MM-DD), shown on its card.", "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
     "stepFrames": { "description": "The frames a stepping board holds each step (15 if not given).", "type": "integer", "minimum": 1 },
     "kind": { "description": "'lesson' (the default: the Lesson composition, headings and lines over the schedule) or 'story' (the Story composition: full-frame pictures and recordings, a heading in the lower third, a title card and a closing segment), for a video that is not a lesson on X_eTaL.", "type": "string", "enum": ["lesson", "story"] },
     "brand": { "description": "A story's series name, shown on its title card (e.g. Throwback Thursday #15).", "type": "string", "minLength": 1 },
     "palette": { "description": "The video's colors (remotion/src/theme.ts): blue (the default; the array languages series), copper (the assembly cell), green, violet. X_eTaL's syntax colors are the same in each.", "type": "string", "enum": ["blue", "copper", "green", "violet"] },
+    "thumbnail": { "description": "The frame of the video its YouTube thumbnail is (scripts/youtube.mjs; default 90), when the lesson makes no thumbnail of its own.", "type": "integer", "minimum": 0 },
     "music": {
       "description": "A story's music, as in video-publishing: the track's start under the opening title, its end under the close, never under narration. The file is not tracked (an absolute path or one relative to the repository).",
       "type": "object",
@@ -69,6 +71,7 @@
             "additionalProperties": false,
             "properties": {
               "type": { "type": "string", "enum": ["points", "timeline", "flow", "table", "curry"] },
+              "columns": { "description": "A table's column names (default: From, Taken, Not taken); two names: two columns, text then sub.", "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 1 } },
               "steps": { "description": "A narrated slide shown a sentence at a time: for each sentence, how many items are shown (the newest marked); the last entry stays.", "type": "array", "items": { "type": "integer", "minimum": 0 } },
               "items": {
                 "type": "array",
@@ -124,17 +127,27 @@
             "additionalProperties": false,
             "properties": {
               "url": { "description": "Record this page instead of the lesson's demo (a story's other recordings).", "type": "string", "pattern": "^https://" },
+              "scale": { "description": "The page drawn this much larger (1.5: laid out at 1280 by 720, recorded at 1920 by 1080). On a recording's first scene.", "type": "number", "minimum": 1 },
+              "setup": { "description": "Actions (as in actions) done before the recording starts. On a recording's first scene.", "type": "array", "items": { "type": "object" } },
+              "cursor": { "description": "An arrow drawn where the mouse is (a headless browser draws none), for a scene whose point is where the mouse goes, a hover. On a recording's first scene.", "type": "boolean" },
+              "clock": { "description": "The page's clock fixed at this time (ISO 8601), for a page that seeds its randomness from the clock, so the recording is the same each time. On a recording's first scene.", "type": "string", "minLength": 1 },
               "recorder": { "description": "The recording is made by this script instead of scripts/capture.mjs (scripts/cell-live.mjs: the assembly cell, driven in real time).", "type": "string", "minLength": 1 },
               "actions": {
                 "type": "array",
                 "items": {
                   "oneOf": [
                     { "type": "object", "required": ["wait"], "additionalProperties": false, "properties": { "wait": { "description": "Seconds.", "type": "number", "minimum": 0 } } },
-                    { "type": "object", "required": ["click"], "additionalProperties": false, "properties": { "click": { "description": "A Playwright selector.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["click"], "additionalProperties": false, "properties": { "click": { "description": "A Playwright selector.", "type": "string", "minLength": 1 }, "at": { "description": "Where to click inside it: fractions of its width and height (0.5 0.5 is the center, the default).", "type": "array", "items": { "type": "number", "minimum": 0 }, "minItems": 2 } } },
                     { "type": "object", "required": ["scroll"], "additionalProperties": false, "properties": { "scroll": { "description": "A selector to bring to the top, or 'top'.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["type"], "additionalProperties": false, "properties": { "type": { "description": "A line typed into the page a character at a time, at a typist's pace, then Return.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["fill"], "additionalProperties": false, "properties": { "fill": { "description": "A text box's selector, then the text put in it.", "type": "array", "minItems": 2, "items": { "type": "string" } } } },
+                    { "type": "object", "required": ["hover"], "additionalProperties": false, "properties": { "hover": { "description": "A selector to point at.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["keys"], "additionalProperties": false, "properties": { "keys": { "description": "Text typed a key at a time.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["press"], "additionalProperties": false, "properties": { "press": { "description": "A key (Playwright's name for it).", "type": "string", "minLength": 1 } } },
-                    { "type": "object", "required": ["drag"], "additionalProperties": false, "properties": { "drag": { "description": "Drag from the middle of the page by x and y pixels over some seconds (turns a 3D model).", "type": "array", "minItems": 3, "items": { "type": "number" } } } },
+                    { "type": "object", "required": ["hold"], "additionalProperties": false, "properties": { "hold": { "description": "A key held down for some seconds (walking in a 3D page), with a drag of dx, dy pixels meanwhile if given: [key, seconds, dx, dy].", "type": "array", "minItems": 2, "items": { "oneOf": [{ "type": "string", "minLength": 1 }, { "type": "number" }] } } } },
+                    { "type": "object", "required": ["drag"], "additionalProperties": false, "properties": { "drag": { "description": "Drag from the middle of the page (or of the element on names) by x and y pixels over some seconds (turns a 3D model).", "type": "array", "minItems": 3, "items": { "type": "number" } }, "on": { "description": "A selector: the drag starts at the middle of this element.", "type": "string", "minLength": 1 } } },
+                    { "type": "object", "required": ["wheel"], "additionalProperties": false, "properties": { "wheel": { "description": "The scroll wheel over an element (zooms a 3D view): [selector, total dy pixels (negative zooms in), seconds].", "type": "array", "minItems": 3, "items": { "oneOf": [{ "type": "string", "minLength": 1 }, { "type": "number" }] } } } },
+                    { "type": "object", "required": ["replay"], "additionalProperties": false, "properties": { "replay": { "description": "A selector: the video it names played again from its start (it may have played while the page loaded), filling the frame, looping, without its controls.", "type": "string", "minLength": 1 } } },
                     { "type": "object", "required": ["select"], "additionalProperties": false, "properties": { "select": { "description": "A select's selector, then the option's label.", "type": "array", "minItems": 2, "items": { "type": "string" } } } }
                   ]
                 }

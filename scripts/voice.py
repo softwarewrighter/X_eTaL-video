@@ -555,10 +555,14 @@ def pauses(wav: Path) -> list[tuple[float, float]]:
 
 
 def heard(wav: Path, model: Path) -> str:
-    out = subprocess.run(
-        ["whisper-cli", "-m", str(model), "-f", str(wav), "--no-timestamps", "-np"],
-        check=True, capture_output=True, text=True,
-    ).stdout
+    # One whisper at a time: several narrate at once (shards), and whisper
+    # takes the whole GPU.
+    with open(ROOT / "work" / "whisper.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        out = subprocess.run(
+            ["whisper-cli", "-m", str(model), "-f", str(wav), "--no-timestamps", "-np"],
+            check=True, capture_output=True, text=True,
+        ).stdout
     return " ".join(out.split())
 
 

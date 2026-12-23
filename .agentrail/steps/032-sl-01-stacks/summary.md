@@ -1,0 +1,1 @@
+sl-01-stacks, Stack Languages episode 1 (4:30): lesson, narration, review, upload folder; linked https://youtu.be/PvKMSWGNJXw; site published; README picture retaken.

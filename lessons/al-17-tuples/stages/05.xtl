@@ -1,0 +1,4 @@
+server := (("host", "x.local"), ("port", 8080), ("tls", 1 = 0))
+((_, host), (_, port), (_, tls)) := server
+host
+port

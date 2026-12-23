@@ -1,0 +1,9 @@
+number = 26
+slug = "al-14e-script"
+status = "completed"
+description = "Episode 14e of the array languages series (YouTube #18): graphics. X_eTaL-gra..."
+role = "legacy"
+context_files = []
+created_at = "2026-12-14T18:28:19"
+completed_at = "2026-12-15T19:09:03"
+commits = ["5cdbe852910752c6389251575d3a206de55fd09f"]

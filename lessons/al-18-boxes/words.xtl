@@ -1,0 +1,20 @@
+#!/usr/bin/env xetal
+## words.xtl TEXT: how long each word of the text is, and the longest.
+
+## u:w_ords t: the words of the text t, one box each.
+## >> t_ally u:w_ords "arrays of arrays"
+## 3
+u:w_ords := { t -> (t != f_irst " ") p_artition t }
+
+## u:l_engths t: how many letters each word of the text t has.
+u:l_engths := { t -> '[t_ally d_isclose] e_ach u:w_ords t }
+
+## u:l_ongest t: the longest word of the text t (the first, if tied).
+u:l_ongest := { t ->
+  n := u:l_engths t
+  d_isclose (f_irst w_here n = 'm_ax r_/ n) s_elect u:w_ords t
+}
+
+t := d_isclose f_irst []ARGS
+u:l_engths t
+u:l_ongest t

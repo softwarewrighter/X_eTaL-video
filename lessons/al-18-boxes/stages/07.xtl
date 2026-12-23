@@ -1,0 +1,2 @@
+u:w_ords := { t -> (t != f_irst " ") p_artition t }
+u:w_ords "arrays of arrays are boxes"

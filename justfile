@@ -118,9 +118,9 @@ voice-preflight slug:
 youtube slug:
     scripts/youtube.mjs "$1"
 
-# Record a lesson's YouTube video (uploaded by hand from out/SLUG-youtube/) so the site embeds it: just link nbody https://youtube.com/shorts/ID
-link slug url:
-    scripts/link.mjs "$1" "$2"
+# Record a lesson's YouTube video (uploaded by hand from out/SLUG-youtube/) so the site embeds it: just link nbody https://youtube.com/shorts/ID [YYYY-MM-DD, the date YouTube gives it; today if not given]
+link slug url date="":
+    scripts/link.mjs "$1" "$2" $3
 
 # A lesson's review page (a card a scene: still, its stretch of the video, narration, audio, what whisper heard), served by just serve-pages
 review slug:
@@ -181,3 +181,15 @@ warnings *dirs:
 # After rustup update: move rust-toolchain.toml to the new stable (or VERSION) and run the warning check
 toolchain-bump *version:
     scripts/toolchain-bump.sh {{version}}
+
+# A lesson narrated by velvetvoice onto its review page scene by scene, in order, each complete (audio, whisper, picture or recording) before the next, then the whole video: just narrate-inorder al-14e-graphics
+narrate-inorder slug:
+    node scripts/velvet.mjs add "$1" && scripts/velvet-inorder.sh "$1"
+
+# An X_eTaL program as a colored picture, as the video draws it (for Markdown, which GitHub will not color): just xtl-png lessons/al-15-first-program/dice.xtl lessons/al-15-first-program/dice-xtl.png
+xtl-png file out:
+    node scripts/xtl-png.mjs "$1" "$2"
+
+# Run Forth on COR24 Forth (sw-cor24-forth, forth-from-forth): just forth '3 4 + .'
+forth text:
+    @printf '%s\n' "$1" | scripts/forth.sh

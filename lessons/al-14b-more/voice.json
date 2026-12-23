@@ -1,0 +1,824 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, why {X_eTaL|@xtl} was made, to study machine learning. Today, what else you can do with it.",
+      "seconds": 7.1,
+      "sentences": [
+        {
+          "text": "Last time, why X_eTaL was made, to study machine learning.",
+          "heard": "Last time YXTL was made to study machine learning.",
+          "sent": "Last time, why Ex-tee-ell was made, to study machine learning.",
+          "start": 0.4,
+          "end": 4.5
+        },
+        {
+          "text": "Today, what else you can do with it.",
+          "heard": "Today what else you can do with it?",
+          "sent": "Today, what else you can do with it.",
+          "start": 4.5,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "narration": "Demonstrations, games, extensions, three D models, and algorithms and data structures. Every page runs in your browser, and the links are in the description.",
+      "seconds": 9.3,
+      "sentences": [
+        {
+          "text": "Demonstrations, games, extensions, three D models, and algorithms and data structures.",
+          "heard": "Demonstrations, games, extensions, 3D models, and algorithms, and data structures.",
+          "sent": "Demonstrations, games, extensions, three D models, and algorithms and data structures.",
+          "start": 0.4,
+          "end": 5.364
+        },
+        {
+          "text": "Every page runs in your browser, and the links are in the description.",
+          "heard": "Every page runs in your browser, and the links are in the description.",
+          "sent": "Every page runs in your browser, and the links are in the description.",
+          "start": 5.685,
+          "end": 8.6
+        }
+      ]
+    },
+    {
+      "id": "demos",
+      "narration": "First, demonstrations. Each one is a small program, that makes something worth watching. And each page shows the program that ran.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "First, demonstrations.",
+          "heard": "First, demonstrations.",
+          "sent": "First, demonstrations.",
+          "start": 0.4,
+          "end": 2.77
+        },
+        {
+          "text": "Each one is a small program, that makes something worth watching.",
+          "heard": "Each one is a small program that makes something worth watching",
+          "sent": "Each one is a small program, that makes something worth watching.",
+          "start": 2.77,
+          "end": 6.4
+        },
+        {
+          "text": "And each page shows the program that ran.",
+          "heard": "and each page shows the program that ran.",
+          "sent": "And each page shows the program that ran.",
+          "start": 6.4,
+          "end": 8.6
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "narration": "The game of Life, by John Conway, is one line of {X_eTaL|@xtl}. The board is shifted nine ways. The nine copies are added up, and compared. That gives the next board. Pick a stage, to see every array that line builds.",
+      "seconds": 14.9,
+      "sentences": [
+        {
+          "text": "The game of Life, by John Conway, is one line of X_eTaL.",
+          "heard": "The Game of Life by John Conway is one line of XTL.",
+          "sent": "The game of Life, by John Conway, is one line of Ex-tee-ell.",
+          "start": 0.4,
+          "end": 4.384
+        },
+        {
+          "text": "The board is shifted nine ways.",
+          "heard": "The board is shifted nine ways.",
+          "sent": "The board is shifted nine ways.",
+          "start": 4.585,
+          "end": 6.801
+        },
+        {
+          "text": "The nine copies are added up, and compared.",
+          "heard": "ways. Nine copies are added up and compared.",
+          "sent": "The nine copies are added up, and compared.",
+          "start": 7.187,
+          "end": 9.425
+        },
+        {
+          "text": "That gives the next board.",
+          "heard": "That gives the next board.",
+          "sent": "That gives the next board.",
+          "start": 10.145,
+          "end": 11.047
+        },
+        {
+          "text": "Pick a stage, to see every array that line builds.",
+          "heard": "Pick a stage to see every array that line builds.",
+          "sent": "Pick a stage, to see every array that line builds.",
+          "start": 11.511,
+          "end": 14.2
+        }
+      ]
+    },
+    {
+      "id": "donut",
+      "narration": "The shifts wrap around. Off the right edge, you come back on the left. Off the top, you come back at the bottom. So the board is really the surface of a donut.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "The shifts wrap around.",
+          "heard": "The shifts wrap around.",
+          "sent": "The shifts wrap around.",
+          "start": 0.4,
+          "end": 1.859
+        },
+        {
+          "text": "Off the right edge, you come back on the left.",
+          "heard": "Off the right edge you come back on the left. Off",
+          "sent": "Off the right edge, you come back on the left.",
+          "start": 2.125,
+          "end": 4.126
+        },
+        {
+          "text": "Off the top, you come back at the bottom.",
+          "heard": "the top you come back at the bottom, so the",
+          "sent": "Off the top, you come back at the bottom.",
+          "start": 5.791,
+          "end": 7.566
+        },
+        {
+          "text": "So the board is really the surface of a donut.",
+          "heard": "the board is really the surface of a donut.",
+          "sent": "So the board is really the surface of a donut.",
+          "start": 7.893,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "id": "mandel",
+      "narration": "The Mandelbrot set. Every point of the picture is worked out at once, as one array. Click, and it zooms in, along the edge of the set.",
+      "seconds": 17,
+      "sentences": [
+        {
+          "text": "The Mandelbrot set.",
+          "heard": "The Mandelbrot set.",
+          "sent": "The Mandelbrot set.",
+          "start": 0.4,
+          "end": 1.865
+        },
+        {
+          "text": "Every point of the picture is worked out at once, as one array.",
+          "heard": "Every point of the picture is worked out at once as one array.",
+          "sent": "Every point of the picture is worked out at once, as one array.",
+          "start": 2.155,
+          "end": 5.361
+        },
+        {
+          "text": "Click, and it zooms in, along the edge of the set.",
+          "heard": "Click and it zooms in along the edge of the set.",
+          "sent": "Click, and it zooms in, along the edge of the set.",
+          "start": 5.56,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "id": "rd",
+      "narration": "Two chemicals on a grid, spreading, and reacting. A few array expressions a step, and mazes grow by themselves.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "Two chemicals on a grid, spreading, and reacting.",
+          "heard": "chemicals on a grid spreading and reacting, a",
+          "sent": "Two chemicals on a grid, spreading, and reacting.",
+          "start": 0.4,
+          "end": 2.587
+        },
+        {
+          "text": "A few array expressions a step, and mazes grow by themselves.",
+          "heard": "few array expressions a step, and mazes grow by themselves.",
+          "sent": "A few array expressions a step, and mazes grow by themselves.",
+          "start": 3.52,
+          "end": 7.4
+        }
+      ]
+    },
+    {
+      "id": "nbody",
+      "narration": "Gravity. Three equal masses chase each other round a figure eight. The pull of every pair is worked out at once.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "Gravity.",
+          "heard": "Gravity.",
+          "sent": "Gravity.",
+          "start": 0.4,
+          "end": 0.851
+        },
+        {
+          "text": "Three equal masses chase each other round a figure eight.",
+          "heard": "Three equal masses chase each other around a figure eight. The",
+          "sent": "Three equal masses chase each other round a figure eight.",
+          "start": 2.145,
+          "end": 4.762
+        },
+        {
+          "text": "The pull of every pair is worked out at once.",
+          "heard": "pull of every pair is worked out at once.",
+          "sent": "The pull of every pair is worked out at once.",
+          "start": 5.72,
+          "end": 7.7
+        }
+      ]
+    },
+    {
+      "id": "fourier",
+      "narration": "Circles on circles, each turning at its own speed, chained end to end. The tip of the last one draws the star. With two circles, it is a rough loop. Add more, and it gets closer to the star.",
+      "seconds": 12.8,
+      "sentences": [
+        {
+          "text": "Circles on circles, each turning at its own speed, chained end to end.",
+          "heard": "circles on circles each turning at its own speed chained end to end the",
+          "sent": "Circles on circles, each turning at its own speed, chained end to end.",
+          "start": 0.4,
+          "end": 4.198
+        },
+        {
+          "text": "The tip of the last one draws the star.",
+          "heard": "tip of the last one draws the star",
+          "sent": "The tip of the last one draws the star.",
+          "start": 4.807,
+          "end": 6.63
+        },
+        {
+          "text": "With two circles, it is a rough loop.",
+          "heard": "with two circles it is a rough loop add",
+          "sent": "With two circles, it is a rough loop.",
+          "start": 7.257,
+          "end": 9.336
+        },
+        {
+          "text": "Add more, and it gets closer to the star.",
+          "heard": "add more and it gets closer to the star",
+          "sent": "Add more, and it gets closer to the star.",
+          "start": 9.682,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "id": "sand",
+      "narration": "And a sandpile. Drop ten thousand grains in the middle. Every cell topples at once, until a pattern settles.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "And a sandpile.",
+          "heard": "and a sand pile.",
+          "sent": "And a sandpile.",
+          "start": 0.4,
+          "end": 1.561
+        },
+        {
+          "text": "Drop ten thousand grains in the middle.",
+          "heard": "Drop 10,000 grains in the middle.",
+          "sent": "Drop ten thousand grains in the middle.",
+          "start": 1.683,
+          "end": 3.473
+        },
+        {
+          "text": "Every cell topples at once, until a pattern settles.",
+          "heard": "Every cell topples at once until a pattern settles.",
+          "sent": "Every cell topples at once, until a pattern settles.",
+          "start": 4.077,
+          "end": 6.9
+        }
+      ]
+    },
+    {
+      "id": "pipes",
+      "narration": "Not everything is a picture. Here, small versions of the Unix tools cat, grep, sort, and head are written in {X_eTaL|@xtl}. They have only a few options, but on this sample, their output matches the real tools. This is sort.",
+      "seconds": 15.4,
+      "sentences": [
+        {
+          "text": "Not everything is a picture.",
+          "heard": "everything is a picture.",
+          "sent": "Not everything is a picture.",
+          "start": 0.4,
+          "end": 2.263
+        },
+        {
+          "text": "Here, small versions of the Unix tools cat, grep, sort, and head are written in X_eTaL.",
+          "heard": "Here, small versions of the Unix tools cat, grep, sort, and head are written in XTL. They",
+          "sent": "Here, small versions of the Unix tools cat, grep, sort, and head are written in Ex-tee-ell.",
+          "start": 2.424,
+          "end": 8.076
+        },
+        {
+          "text": "They have only a few options, but on this sample, their output matches the real tools.",
+          "heard": "They have only a few options, but on this sample, their output matches the real",
+          "sent": "They have only a few options, but on this sample, their output matches the real tools.",
+          "start": 8.24,
+          "end": 13.562
+        },
+        {
+          "text": "This is sort.",
+          "heard": "tools. This is sort.",
+          "sent": "This is sort.",
+          "start": 13.683,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "narration": "Next, games. Each one is written around one array idea. The rules are in {X_eTaL|@xtl}, and the page shows only what {X_eTaL|@xtl} prints.",
+      "seconds": 10,
+      "sentences": [
+        {
+          "text": "Next, games.",
+          "heard": "Next games.",
+          "sent": "Next, games.",
+          "start": 0.4,
+          "end": 1.287
+        },
+        {
+          "text": "Each one is written around one array idea.",
+          "heard": "Each one is written around one array idea.",
+          "sent": "Each one is written around one array idea.",
+          "start": 1.633,
+          "end": 3.998
+        },
+        {
+          "text": "The rules are in X_eTaL, and the page shows only what X_eTaL prints.",
+          "heard": "The rules are in XTL and the page shows only what XTL prints.",
+          "sent": "The rules are in Ex-tee-ell, and the page shows only what Ex-tee-ell prints.",
+          "start": 4.245,
+          "end": 8.8
+        }
+      ]
+    },
+    {
+      "id": "g2048",
+      "narration": "In twenty forty eight, a move left slides and merges every row at once. The other moves turn the board first, with reverse and transpose.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "In twenty forty eight, a move left slides and merges every row at once.",
+          "heard": "In 2048, a move left slides and merges every row at once.",
+          "sent": "In twenty forty eight, a move left slides and merges every row at once.",
+          "start": 0.4,
+          "end": 5.073
+        },
+        {
+          "text": "The other moves turn the board first, with reverse and transpose.",
+          "heard": "once. The other moves turn the board first with reverse and transpose.",
+          "sent": "The other moves turn the board first, with reverse and transpose.",
+          "start": 5.218,
+          "end": 8.6
+        }
+      ]
+    },
+    {
+      "id": "mines",
+      "narration": "Minesweeper counts the mines around each square the way Life counts neighbors. The board is shifted every way, and added up.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "Minesweeper counts the mines around each square the way Life counts neighbors.",
+          "heard": "minesweeper counts the mines around each square the way life counts neighbors.",
+          "sent": "Minesweeper counts the mines around each square the way Life counts neighbors.",
+          "start": 0.4,
+          "end": 4.021
+        },
+        {
+          "text": "The board is shifted every way, and added up.",
+          "heard": "The board is shifted every way and added up.",
+          "sent": "The board is shifted every way, and added up.",
+          "start": 4.724,
+          "end": 6.8
+        }
+      ]
+    },
+    {
+      "id": "ray",
+      "narration": "This one draws a maze in three D. There is one ray for every column of the picture, and all of them step through the maze together, until each one hits a wall.",
+      "seconds": 17,
+      "sentences": [
+        {
+          "text": "This one draws a maze in three D.",
+          "heard": "This one draws a maze in 3D.",
+          "sent": "This one draws a maze in three D.",
+          "start": 0.4,
+          "end": 2.673
+        },
+        {
+          "text": "There is one ray for every column of the picture, and all of them step through the maze together, until each one hits a wall.",
+          "heard": "There is one ray for every column of the picture and all of them step through the maze together until each one hits a wall.",
+          "sent": "There is one ray for every column of the picture, and all of them step through the maze together, until each one hits a wall.",
+          "start": 3.5,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "td",
+      "narration": "Tower defense. Every tower is checked against every creep, in one table. Each thing in the game is a row, and each system works on whole columns at once. The racer and the asteroids game are made the same way.",
+      "seconds": 14.2,
+      "sentences": [
+        {
+          "text": "Tower defense.",
+          "heard": "Tower defense.",
+          "sent": "Tower defense.",
+          "start": 0.4,
+          "end": 1.251
+        },
+        {
+          "text": "Every tower is checked against every creep, in one table.",
+          "heard": "Every tower is checked against every creep in one table. Each",
+          "sent": "Every tower is checked against every creep, in one table.",
+          "start": 1.935,
+          "end": 4.639
+        },
+        {
+          "text": "Each thing in the game is a row, and each system works on whole columns at once.",
+          "heard": "thing in the game is a row and each system works on whole columns at once. The",
+          "sent": "Each thing in the game is a row, and each system works on whole columns at once.",
+          "start": 5.77,
+          "end": 9.999
+        },
+        {
+          "text": "The racer and the asteroids game are made the same way.",
+          "heard": "The racer and the asteroids game are made the same way.",
+          "sent": "The racer and the asteroids game are made the same way.",
+          "start": 10.322,
+          "end": 13.5
+        }
+      ]
+    },
+    {
+      "id": "ext",
+      "narration": "Some things need more than {X_eTaL|@xtl}. A window, sound, a database, or the web. Extensions add them. They are written in Rust, and {X_eTaL|@xtl} calls them like any other function.",
+      "seconds": 12.2,
+      "sentences": [
+        {
+          "text": "Some things need more than X_eTaL.",
+          "heard": "Some things need more than XTL, a",
+          "sent": "Some things need more than Ex-tee-ell.",
+          "start": 0.4,
+          "end": 2.177
+        },
+        {
+          "text": "A window, sound, a database, or the web.",
+          "heard": "window, sound, a database, or the web.",
+          "sent": "A window, sound, a database, or the web.",
+          "start": 2.554,
+          "end": 4.99
+        },
+        {
+          "text": "Extensions add them.",
+          "heard": "Extensions add them. They",
+          "sent": "Extensions add them.",
+          "start": 5.823,
+          "end": 7.737
+        },
+        {
+          "text": "They are written in Rust, and X_eTaL calls them like any other function.",
+          "heard": "are written in Rust, and XTL calls them like any other function.",
+          "sent": "They are written in Rust, and Ex-tee-ell calls them like any other function.",
+          "start": 7.914,
+          "end": 11.5
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "narration": "Here is a music visualizer. Rust decodes, and plays the music. {X_eTaL|@xtl} works out the spectrum, with one product against tables of cosines and sines. Then it turns that into sixteen spokes. {Bass|base} is blue, the middle green, and high notes orange.",
+      "seconds": 14.9,
+      "sentences": [
+        {
+          "text": "Here is a music visualizer.",
+          "heard": "Here is a music visualizer.",
+          "sent": "Here is a music visualizer.",
+          "start": 0.4,
+          "end": 1.611
+        },
+        {
+          "text": "Rust decodes, and plays the music.",
+          "heard": "Rust decodes and plays the",
+          "sent": "Rust decodes, and plays the music.",
+          "start": 2,
+          "end": 3.457
+        },
+        {
+          "text": "X_eTaL works out the spectrum, with one product against tables of cosines and sines.",
+          "heard": "music. XTL works out the spectrum, with one product against tables of cosines and sines. Then",
+          "sent": "Ex-tee-ell works out the spectrum, with one product against tables of cosines and sines.",
+          "start": 3.878,
+          "end": 8.869
+        },
+        {
+          "text": "Then it turns that into sixteen spokes.",
+          "heard": "it turns that into 16 spokes. Vase",
+          "sent": "Then it turns that into sixteen spokes.",
+          "start": 9.234,
+          "end": 11.082
+        },
+        {
+          "text": "Bass is blue, the middle green, and high notes orange.",
+          "heard": "is blue, the middle green, and high notes orange.",
+          "sent": "base is blue, the middle green, and high notes orange.",
+          "start": 11.401,
+          "end": 14.2
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "narration": "This neon city is built by {X_eTaL|@xtl}, from a seed, running in your browser. A three D player draws it. Ride through it, fly, or walk.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "This neon city is built by X_eTaL, from a seed, running in your browser.",
+          "heard": "This neon city is built by XTL from a seed running in your browser. A",
+          "sent": "This neon city is built by Ex-tee-ell, from a seed, running in your browser.",
+          "start": 0.4,
+          "end": 4.716
+        },
+        {
+          "text": "A three D player draws it.",
+          "heard": "3D player draws it. Ride",
+          "sent": "A three D player draws it.",
+          "start": 5.329,
+          "end": 7
+        },
+        {
+          "text": "Ride through it, fly, or walk.",
+          "heard": "through it, fly or walk.",
+          "sent": "Ride through it, fly, or walk.",
+          "start": 7.256,
+          "end": 8.9
+        }
+      ]
+    },
+    {
+      "id": "city-2",
+      "narration": "Press another, and a new city is built.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "Press another, and a new city is built.",
+          "heard": "Press another and a new city is built.",
+          "sent": "Press another, and a new city is built.",
+          "start": 0.4,
+          "end": 2.4
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "narration": "And a robot assembly cell, simulated. Arms, tools, and a microscope build a small circuit in free air, one command at a time. This program builds a blinking light.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "And a robot assembly cell, simulated.",
+          "heard": "robot assembly cell simulated.",
+          "sent": "And a robot assembly cell, simulated.",
+          "start": 0.4,
+          "end": 2.254
+        },
+        {
+          "text": "Arms, tools, and a microscope build a small circuit in free air, one command at a time.",
+          "heard": "Arms, tools, and a microscope build a small circuit in free air, one command at a time. This",
+          "sent": "Arms, tools, and a microscope build a small circuit in free air, one command at a time.",
+          "start": 2.591,
+          "end": 7.625
+        },
+        {
+          "text": "This program builds a blinking light.",
+          "heard": "program builds a blinking light.",
+          "sent": "This program builds a blinking light.",
+          "start": 8.46,
+          "end": 9.9
+        }
+      ]
+    },
+    {
+      "id": "forma",
+      "narration": "Forma is a small three D modeling engine, written in Rust. Here, {X_eTaL|@xtl} works out the shapes as arrays, and writes the model for Forma to build. A castle, a matrix product, a dome, a robot arm, gears, and a goblin.",
+      "seconds": 17.2,
+      "sentences": [
+        {
+          "text": "Forma is a small three D modeling engine, written in Rust.",
+          "heard": "Forma is a small 3D modeling engine written in Rust.",
+          "sent": "Forma is a small three D modeling engine, written in Rust.",
+          "start": 0.4,
+          "end": 3.785
+        },
+        {
+          "text": "Here, X_eTaL works out the shapes as arrays, and writes the model for Forma to build.",
+          "heard": "Here, XTL works out the shapes as arrays and writes the model for Forma to build.",
+          "sent": "Here, Ex-tee-ell works out the shapes as arrays, and writes the model for Forma to build.",
+          "start": 4.075,
+          "end": 8.704
+        },
+        {
+          "text": "A castle, a matrix product, a dome, a robot arm, gears, and a goblin.",
+          "heard": "A castle, a matrix product, a dome, a robot arm, gears, and a goblin.",
+          "sent": "A castle, a matrix product, a dome, a robot arm, gears, and a goblin.",
+          "start": 9.034,
+          "end": 16.5
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "narration": "Algorithms, written out. Bubble sort, selection sort, and six more, each one traced, state by state, with its comparisons and swaps counted. Type your own numbers, and move the step.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "Algorithms, written out.",
+          "heard": "Algorithms written",
+          "sent": "Algorithms, written out.",
+          "start": 0.4,
+          "end": 1.396
+        },
+        {
+          "text": "Bubble sort, selection sort, and six more, each one traced, state by state, with its comparisons and swaps counted.",
+          "heard": "out. Bubble sort, selection sort, and six more. Each one traced state by state with its comparisons and swaps counted.",
+          "sent": "Bubble sort, selection sort, and six more, each one traced, state by state, with its comparisons and swaps counted.",
+          "start": 2,
+          "end": 8.608
+        },
+        {
+          "text": "Type your own numbers, and move the step.",
+          "heard": "Type your own numbers and move the steps.",
+          "sent": "Type your own numbers, and move the step.",
+          "start": 9.002,
+          "end": 10.6
+        }
+      ]
+    },
+    {
+      "id": "ds",
+      "narration": "And data structures. Stacks, queues, heaps, union find, and graphs. In {X_eTaL|@xtl}, values never change, so every structure is persistent. After a change, the old one is still there.",
+      "seconds": 14.1,
+      "sentences": [
+        {
+          "text": "And data structures.",
+          "heard": "and data structures.",
+          "sent": "And data structures.",
+          "start": 0.4,
+          "end": 1.997
+        },
+        {
+          "text": "Stacks, queues, heaps, union find, and graphs.",
+          "heard": "Stacks, queues, heaps, union, find, and graphs.",
+          "sent": "Stacks, queues, heaps, union find, and graphs.",
+          "start": 2.137,
+          "end": 5.41
+        },
+        {
+          "text": "In X_eTaL, values never change, so every structure is persistent.",
+          "heard": "In XTL, values never change, so every structure is persistent.",
+          "sent": "In Ex-tee-ell, values never change, so every structure is persistent.",
+          "start": 5.571,
+          "end": 9.983
+        },
+        {
+          "text": "After a change, the old one is still there.",
+          "heard": "After a change, the old one is still there.",
+          "sent": "After a change, the old one is still there.",
+          "start": 10.355,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "narration": "Here is where to find them all. Each one has a live page.",
+      "seconds": 4.1,
+      "sentences": [
+        {
+          "text": "Here is where to find them all.",
+          "heard": "Here is where to find them",
+          "sent": "Here is where to find them all.",
+          "start": 0.4,
+          "end": 1.516
+        },
+        {
+          "text": "Each one has a live page.",
+          "heard": "all. Each one has a live page.",
+          "sent": "Each one has a live page.",
+          "start": 2.015,
+          "end": 3.4
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, {X_eTaL|@xtl} is not only for machine learning. Pictures, games, sound, three D, and algorithms, all as arrays, and all of it you can run.",
+      "seconds": 11.2,
+      "sentences": [
+        {
+          "text": "So, X_eTaL is not only for machine learning.",
+          "heard": "XTL is not only for machine learning.",
+          "sent": "So, Ex-tee-ell is not only for machine learning.",
+          "start": 0.4,
+          "end": 4.192
+        },
+        {
+          "text": "Pictures, games, sound, three D, and algorithms, all as arrays, and all of it you can run.",
+          "heard": "Pictures, games, sound, 3D, and algorithms, all as arrays, and all of it you can run.",
+          "sent": "Pictures, games, sound, three D, and algorithms, all as arrays, and all of it you can run.",
+          "start": 4.316,
+          "end": 10.5
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, math. In future episodes, flow based programming, microservices, and graphics.",
+      "seconds": 7,
+      "sentences": [
+        {
+          "text": "Next time, math.",
+          "heard": "Next time, math.",
+          "sent": "Next time, math.",
+          "start": 0.4,
+          "end": 1.343
+        },
+        {
+          "text": "In future episodes, flow based programming, microservices, and graphics.",
+          "heard": "In future episodes, flow-based programming, microservices, and graphics.",
+          "sent": "In future episodes, flow based programming, microservices, and graphics.",
+          "start": 2.045,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": "next-math",
+      "narration": "A polynomial, written the way you write it in math. An equation, written as a paper prints it. Matrices, with solve, inverse, and determinant. Shapes, with areas and convex hulls. And graphs, with shortest paths.",
+      "seconds": 18.3,
+      "sentences": [
+        {
+          "text": "A polynomial, written the way you write it in math.",
+          "heard": "polynomial written the way you write it in math,",
+          "sent": "A polynomial, written the way you write it in math.",
+          "start": 0.4,
+          "end": 6.334
+        },
+        {
+          "text": "An equation, written as a paper prints it.",
+          "heard": "an equation written as a paper prints it.",
+          "sent": "An equation, written as a paper prints it.",
+          "start": 6.465,
+          "end": 8.801
+        },
+        {
+          "text": "Matrices, with solve, inverse, and determinant.",
+          "heard": "Metrices with solve, inverse, and determinant.",
+          "sent": "Matrices, with solve, inverse, and determinant.",
+          "start": 9.313,
+          "end": 12.544
+        },
+        {
+          "text": "Shapes, with areas and convex hulls.",
+          "heard": "Shapes with areas and convex",
+          "sent": "Shapes, with areas and convex hulls.",
+          "start": 12.948,
+          "end": 15.323
+        },
+        {
+          "text": "And graphs, with shortest paths.",
+          "heard": "hulls, and graphs with shortest paths.",
+          "sent": "And graphs, with shortest paths.",
+          "start": 15.474,
+          "end": 17.6
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the Life page, and put a glider near an edge. Watch it go off one side, and come back on the other. The links are in the description.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the Life page, and put a glider near an edge.",
+          "heard": "Before the next episode, open the life page and put a glider near an edge. Watch",
+          "sent": "Before the next episode, open the Life page, and put a glider near an edge.",
+          "start": 0.4,
+          "end": 4.727
+        },
+        {
+          "text": "Watch it go off one side, and come back on the other.",
+          "heard": "it go off one side and come back on the other.",
+          "sent": "Watch it go off one side, and come back on the other.",
+          "start": 5.418,
+          "end": 8.01
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 8.242,
+          "end": 10
+        }
+      ]
+    }
+  ]
+}

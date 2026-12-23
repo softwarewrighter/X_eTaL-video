@@ -1,0 +1,2 @@
+server = { host = "x.local", port = 8080, tls = false }
+users = ["ada", "grace", "ken"]

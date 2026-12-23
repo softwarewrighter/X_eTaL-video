@@ -1,0 +1,9 @@
+number = 29
+slug = "al-17-tuples"
+status = "completed"
+description = "Episode 21 (plan row 17): tuples and structured data, with .xtln files that h..."
+role = "legacy"
+context_files = []
+created_at = "2026-12-17T13:40:47"
+completed_at = "2026-12-18T15:23:44"
+commits = ["f2d7136e8ef2a248dbb59b3ef40faa22c2c3f32f"]

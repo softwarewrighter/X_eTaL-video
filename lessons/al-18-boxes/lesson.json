@@ -1,0 +1,1195 @@
+{
+  "slug": "al-18-boxes",
+  "kind": "story",
+  "title": "Arrays of Arrays in X_eTaL",
+  "summary": "Array languages: arrays of arrays in X_eTaL, boxes: how many and what one holds, d_isclose and e_nclose, e_ach with a train, m_ap for ragged results, m_ix and e_nlist, and p_artition into words; then words.xtl, the lengths of the words of a text and the longest.",
+  "order": 121,
+  "fps": 30,
+  "brand": "Array Languages: episode 22",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/bell-carol.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "youtube": "U_9_-nRSwvU",
+  "published": "2026-12-19",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Arrays of Arrays in X_eTaL",
+      "lines": [
+        "Boxes, and how",
+        "to open them"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al-18-boxes/title-escher.png"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 7.7,
+      "heading": "Last time",
+      "narration": "Last time, tuples, and files that hold only data. Today, arrays that hold other arrays. Boxes.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "tuples, and .xtln data files"
+          },
+          {
+            "text": "Today",
+            "sub": "arrays of arrays: boxes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 15.4,
+      "heading": "The plan",
+      "narration": "First, what a box is, and how to open one. Then a function on every box. Results of different lengths. A matrix from boxes, and one long list. And last, a program that splits a text into words, and finds the longest.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Boxes",
+            "sub": "an array as one item"
+          },
+          {
+            "text": "Each",
+            "sub": "a function on every box"
+          },
+          {
+            "text": "Ragged results",
+            "sub": "m_ap"
+          },
+          {
+            "text": "Back to flat",
+            "sub": "m_ix, e_nlist"
+          },
+          {
+            "text": "Words",
+            "sub": "p_artition, and the longest word"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "seconds": 12,
+      "heading": "A list of boxes",
+      "narration": "Three names, of different lengths. Each name is a list of letters, so the three are put in boxes. The frames show it. An arrow along the top, and a mark at the bottom, for boxes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "w"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "┌→────────────────────┐"
+          },
+          {
+            "code": "│ ┌→──┐ ┌→────┐ ┌→──┐ │"
+          },
+          {
+            "code": "│ │ada│ │grace│ │ken│ │"
+          },
+          {
+            "code": "│ └───┘ └─────┘ └───┘ │"
+          },
+          {
+            "code": "└∊────────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "seconds": 9.4,
+      "heading": "How many, and what is inside",
+      "narration": "Tally counts the boxes, three. Select takes the second box, and disclose opens it, grace. Inside, a tally counts the letters, five.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "t_ally w"
+          },
+          {
+            "xtl": "d_isclose 2 s_elect w"
+          },
+          {
+            "xtl": "t_ally d_isclose 2 s_elect w"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "3"
+          },
+          {
+            "code": "grace"
+          },
+          {
+            "code": "5"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02w",
+      "seconds": 9,
+      "heading": "One box at a time",
+      "narration": "The disclose function opens one box. Give it all three, and it says so. A shape of three, where one box was wanted.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "d_isclose w"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "error[rank]: d_isclose opens one box, got shape 3"
+          },
+          {
+            "code": "2 | d_isclose w"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "seconds": 9.1,
+      "heading": "Make a box",
+      "narration": "Enclose makes a box. Here, two lists of numbers, each enclosed, and joined with cat. The list holds two items, and each is a whole list.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "b := (e_nclose 1 2) c_at e_nclose 3 4 5"
+          },
+          {
+            "xtl": "b"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "┌→──────────────┐"
+          },
+          {
+            "code": "│ ┌→──┐ ┌→────┐ │"
+          },
+          {
+            "code": "│ │1 2│ │3 4 5│ │"
+          },
+          {
+            "code": "│ └~──┘ └~────┘ │"
+          },
+          {
+            "code": "└∊──────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "seconds": 10.2,
+      "heading": "Each",
+      "narration": "To open every box, use each. It applies a function to every item. Here, the function opens a box, and counts. Three, five, three.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "'[t_ally d_isclose] e_ach w"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "3 5 3"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "seconds": 13.2,
+      "heading": "Ragged results",
+      "narration": "Each wants one value from every item. When the results have different lengths, use map. It boxes every result. Here, range of one, two, and three. Three lists, of three lengths.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'r_ange m_ap 1 2 3"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "┌→──────────────────┐"
+          },
+          {
+            "code": "│ ┌→┐ ┌→──┐ ┌→────┐ │"
+          },
+          {
+            "code": "│ │1│ │1 2│ │1 2 3│ │"
+          },
+          {
+            "code": "│ └~┘ └~──┘ └~────┘ │"
+          },
+          {
+            "code": "└∊──────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "seconds": 8.4,
+      "heading": "Back to flat",
+      "narration": "Mix turns the boxes into a matrix, one row each. The shorter names are padded with spaces. Enlist joins them into one long text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "m_ix w"
+          },
+          {
+            "xtl": "e_nlist w"
+          },
+          {
+            "code": "$ xetal run boxes.xtl"
+          },
+          {
+            "code": "ada"
+          },
+          {
+            "code": "grace"
+          },
+          {
+            "code": "ken"
+          },
+          {
+            "code": "adagraceken"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            2,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06r",
+      "seconds": 7,
+      "heading": "Higher rank",
+      "narration": "Boxes can sit in a matrix too. Here, two rows of three, each box a range of a different length.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "┌→────────────────────────────────────┐"
+          },
+          {
+            "code": "↓ ┌→┐       ┌→──┐       ┌→────┐       │"
+          },
+          {
+            "code": "│ │1│       │1 2│       │1 2 3│       │"
+          },
+          {
+            "code": "│ └~┘       └~──┘       └~────┘       │"
+          },
+          {
+            "code": "│ ┌→──────┐ ┌→────────┐ ┌→──────────┐ │"
+          },
+          {
+            "code": "│ │1 2 3 4│ │1 2 3 4 5│ │1 2 3 4 5 6│ │"
+          },
+          {
+            "code": "│ └~──────┘ └~────────┘ └~──────────┘ │"
+          },
+          {
+            "code": "└∊────────────────────────────────────┘"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06m",
+      "seconds": 12,
+      "heading": "Mix raises the rank",
+      "narration": "The matrix of boxes has shape two by three. Mix makes it one array, of rank three. Two by three by six, for the longest range, and the shorter ones are padded with zeros.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "b := 2 3 r_eshape 'r_ange m_ap 1 2 3 4 5 6"
+          },
+          {
+            "xtl": "s_hape b"
+          },
+          {
+            "xtl": "s_hape m_ix b"
+          },
+          {
+            "code": "$ xetal run rank.xtl"
+          },
+          {
+            "code": "2 3"
+          },
+          {
+            "code": "2 3 6"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "seconds": 9.6,
+      "heading": "Words",
+      "narration": "Now a text. Partition cuts it into pieces, one box each. A mask marks the letters that are not spaces. Each run of ones is a word.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:w_ords := { t -> (t != f_irst \" \") p_artition t }"
+          },
+          {
+            "xtl": "u:w_ords \"arrays of arrays are boxes\""
+          },
+          {
+            "code": "$ xetal run words.xtl"
+          },
+          {
+            "code": "┌→─────────────────────────────────────┐"
+          },
+          {
+            "code": "│ ┌→─────┐ ┌→─┐ ┌→─────┐ ┌→──┐ ┌→────┐ │"
+          },
+          {
+            "code": "│ │arrays│ │of│ │arrays│ │are│ │boxes│ │"
+          },
+          {
+            "code": "│ └──────┘ └──┘ └──────┘ └───┘ └─────┘ │"
+          },
+          {
+            "code": "└∊─────────────────────────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "seconds": 7.4,
+      "heading": "Their lengths",
+      "narration": "Lengths is the train from before, on the words. And longest finds where the largest length is, and opens that word.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:l_engths := { t -> '[t_ally d_isclose] e_ach u:w_ords t }"
+          },
+          {
+            "xtl": "u:l_ongest := { t ->"
+          },
+          {
+            "xtl": "  n := u:l_engths t"
+          },
+          {
+            "xtl": "  d_isclose (f_irst w_here n = 'm_ax r_/ n) s_elect u:w_ords t"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s08r",
+      "seconds": 7.2,
+      "heading": "Run it",
+      "narration": "The text comes from the command line. Six, two, six, three, five. And the longest word is arrays, the first of the two.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "t := d_isclose f_irst []ARGS"
+          },
+          {
+            "xtl": "u:l_engths t"
+          },
+          {
+            "xtl": "u:l_ongest t"
+          },
+          {
+            "code": "$ ./words.xtl \"arrays of arrays are boxes\""
+          },
+          {
+            "code": "6 2 6 3 5"
+          },
+          {
+            "code": "arrays"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doctest",
+      "seconds": 5.7,
+      "heading": "Doc test",
+      "narration": "Words has an example in its comment. Doc, test, runs it, and it passes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal doc --test words.xtl"
+          },
+          {
+            "code": "doc tests in words.xtl: 1 example"
+          },
+          {
+            "code": "u:w_ords >> t_ally u:w_ords \"arrays of arrays\" ... ok"
+          },
+          {
+            "code": "doc test result: ok. 1 passed; 0 failed"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "seconds": 9.9,
+      "heading": "Types",
+      "narration": "And the types. Words takes a text, and gives boxed texts. Lengths gives whole numbers. Longest gives a text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type words.xtl"
+          },
+          {
+            "code": "u:w_ords : Char -> Box Char"
+          },
+          {
+            "code": "u:l_engths : Char -> Int"
+          },
+          {
+            "code": "u:l_ongest : Char -> Char"
+          },
+          {
+            "code": "t : Char"
+          },
+          {
+            "code": "Int"
+          },
+          {
+            "code": "Char"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f1",
+      "seconds": 11,
+      "heading": "A real file",
+      "narration": "Now a real file, the {README|reed me} of the {X_eTaL|@xtl} repository. Get gives the whole text. Partition on the newlines cuts it into lines, six hundred and fourteen with text in them.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "t := []N_GET \"README.md\""
+          },
+          {
+            "xtl": "l := (t != f_irst \"\\n\") p_artition t"
+          },
+          {
+            "xtl": "t_ally l"
+          },
+          {
+            "code": "$ xetal run lines.xtl"
+          },
+          {
+            "code": "614"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f2",
+      "seconds": 13.2,
+      "heading": "Boxes in boxes",
+      "narration": "Then map cuts every line into words. Each line becomes a box of word boxes, so the boxes are nested two deep. Here, one line, opened. Its words, without the commas, or the question mark.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "lw := '[u:w_ords d_isclose] m_ap l"
+          },
+          {
+            "xtl": "d_isclose 14 s_elect lw"
+          },
+          {
+            "code": "$ xetal run lines.xtl"
+          },
+          {
+            "code": "┌→───────────────────────────────────────────────────┐"
+          },
+          {
+            "code": "│ ┌→──────────┐ ┌→──────┐ ┌→──┐ ┌→──────┐ ┌→───────┐ │"
+          },
+          {
+            "code": "│ │readability│ │tooling│ │and│ │machine│ │learning│ │"
+          },
+          {
+            "code": "│ └───────────┘ └───────┘ └───┘ └───────┘ └────────┘ │"
+          },
+          {
+            "code": "└∊───────────────────────────────────────────────────┘"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f3",
+      "seconds": 9.6,
+      "heading": "A word, without punctuation",
+      "narration": "A word is now a run of letters, digits, and underscores. Member marks them, so commas and other punctuation fall away. Its example still passes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "letters := \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_\""
+          },
+          {
+            "xtl": "u:w_ords := { t -> (t m_ember? letters) p_artition t }"
+          },
+          {
+            "code": "$ xetal doc --test common.xtl"
+          },
+          {
+            "code": "doc tests in common.xtl: 1 example"
+          },
+          {
+            "code": "u:w_ords >> t_ally u:w_ords \"arrays, of arrays!\" ... ok"
+          },
+          {
+            "code": "doc test result: ok. 1 passed; 0 failed"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f4",
+      "seconds": 18,
+      "heading": "The most common words",
+      "narration": "All the words of the file, then only those longer than four letters. Unique gives each word once. Index of numbers every word by its place among them. Table, an outer product, compares every word with every number at once, and a sum counts them. Grade puts the counts in order, largest first.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := u:w_ords []N_GET d_isclose f_irst []ARGS"
+          },
+          {
+            "xtl": "t_ally w"
+          },
+          {
+            "xtl": "l := (w_here 4 < '[t_ally d_isclose] e_ach w) s_elect w"
+          },
+          {
+            "xtl": "u := u_nique l"
+          },
+          {
+            "xtl": "c := '+ r_/ (u i_ndexOf l) '= t_able r_ange t_ally u"
+          },
+          {
+            "xtl": "top := 8 t_ake g_rade n_eg c"
+          },
+          {
+            "xtl": "top s_elect u"
+          },
+          {
+            "xtl": "top s_elect c"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f5",
+      "seconds": 9.2,
+      "heading": "Run it on the README",
+      "narration": "Over six thousand words. The most common long ones are the name, in lower case, and as written. Then literate, and library.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ ./common.xtl README.md"
+          },
+          {
+            "code": "6135"
+          },
+          {
+            "code": "┌→───────────────────────────────────────────────────────────────────────────┐"
+          },
+          {
+            "code": "│ ┌→────┐ ┌→─────┐ ┌→───────┐ ┌→──────┐ ┌→────┐ ┌→────┐ ┌→─────┐ ┌→────────┐ │"
+          },
+          {
+            "code": "│ │xetal│ │X_eTaL│ │literate│ │library│ │https│ │every│ │github│ │decorated│ │"
+          },
+          {
+            "code": "│ └─────┘ └──────┘ └────────┘ └───────┘ └─────┘ └─────┘ └──────┘ └─────────┘ │"
+          },
+          {
+            "code": "└∊───────────────────────────────────────────────────────────────────────────┘"
+          },
+          {
+            "code": "52 43 40 32 31 31 22 21"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "f6",
+      "seconds": 8.7,
+      "heading": "All at once",
+      "narration": "Counting one word at a time, with each, took over twelve seconds here. The outer product does all of it at once, in a quarter of a second.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "One word at a time",
+            "sub": "'{ k -> '+ r_/ k = i } e_ach ...: 12.6 s"
+          },
+          {
+            "text": "All at once",
+            "sub": "'+ r_/ i '= t_able ...: 0.26 s, the same counts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 16.5,
+      "heading": "In short",
+      "narration": "So, a box holds a whole array as one item. Disclose opens one. Each applies a function to every item, and map keeps ragged results in boxes. Mix and enlist make it flat again. And partition cuts a text into words.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          {
+            "text": "Boxes",
+            "sub": "e_nclose makes one, d_isclose opens one"
+          },
+          {
+            "text": "Each",
+            "sub": "'[t_ally d_isclose] e_ach w"
+          },
+          {
+            "text": "Map",
+            "sub": "results of different lengths, boxed"
+          },
+          {
+            "text": "Flat again",
+            "sub": "m_ix (a matrix), e_nlist (one list)"
+          },
+          {
+            "text": "Words",
+            "sub": "p_artition"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 5.2,
+      "heading": "Next time",
+      "narration": "Next time, errors. How a program stops, and how it can catch an error and go on.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "errors, assertions, and Never"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-begin",
+      "seconds": 4.7,
+      "heading": "A program that stops",
+      "narration": "An age is never negative. Panic stops the program, with a message.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:a_ge := { a -> a < 0 ? []P_ANIC \"an age is never negative\"; a }"
+          },
+          {
+            "xtl": "u:a_ge 42"
+          },
+          {
+            "xtl": "u:a_ge -1"
+          },
+          {
+            "code": "$ xetal run begin.xtl"
+          },
+          {
+            "code": "42"
+          },
+          {
+            "code": "error[panic]: an age is never negative"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "next-end",
+      "seconds": 7,
+      "heading": "And one that goes on",
+      "narration": "A trap catches the error, and recovers with a value of its own.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "'{ @ -> []N_GET \"no/such/file\" } []T_RAP '{ e -> []R_ECOVER \"no file, so nothing\" }"
+          },
+          {
+            "code": "$ xetal run end.xtl"
+          },
+          {
+            "code": "no file, so nothing"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 8,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, change words to give the shortest word too, and the words sorted by length. The links are in the description.",
+      "lines": [
+        "start from words.xtl",
+        "add the shortest word",
+        "and the words sorted by length (g_rade)"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

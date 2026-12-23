@@ -1,0 +1,8 @@
+
+
+# Ten thousand rolls, simulated.
+n := 10000
+#---
+rolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6
+seen := '{ s -> '+ r_/ s = rolls } e_ach totals
+seen

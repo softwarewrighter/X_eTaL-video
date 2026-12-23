@@ -56,14 +56,26 @@ if (sources.length) {
   const names = [...new Set(sources.flatMap((s) => [...s.matchAll(/\{\{(\w+)\}\}/g)].map((m) => m[1])))];
   const stand = (k) => String(900000001 + k);
   const input = sources.map((s) => names.reduce((t, n, k) => t.split(`{{${n}}}`).join(stand(k)), s));
-  if (input.some((s) => s.includes("\n"))) fail("an xtl line holds a line break");
+  // A source with line breaks (a multi-line raw string, r"..." or r#"..."#) is rendered on its
+  // own, whole: its spans may cross lines, and the panel draws it as one entry of several rows.
+  const one = (i) => !input[i].includes("\n");
   const file = join(work, "xtl-lines.xtl");
-  writeFileSync(file, input.join("\n") + "\n");
-  const html = execFileSync(join(root, "bin", "xetal"), ["render", "--html", file], { encoding: "utf8" }).replace(/\n+$/, "").split("\n");
-  if (html.length !== sources.length) fail(`xetal render gave ${html.length} lines for ${sources.length}`);
+  const singles = input.filter((_, i) => one(i));
+  writeFileSync(file, singles.join("\n") + "\n");
+  const html = singles.length ? execFileSync(join(root, "bin", "xetal"), ["render", "--html", file], { encoding: "utf8" }).replace(/\n+$/, "").split("\n") : [];
+  if (html.length !== singles.length) fail(`xetal render gave ${html.length} lines for ${singles.length}`);
+  let j = 0;
   sources.forEach((s, i) => {
-    if (html[i].includes("c-error")) fail(`this xtl line does not lex as X_eTaL: ${s}`);
-    props.rendered[s] = names.reduce((t, n, k) => t.split(stand(k)).join(`{{${n}}}`), html[i]);
+    let h;
+    if (one(i)) h = html[j++];
+    else {
+      const block = join(work, "xtl-block.xtl");
+      writeFileSync(block, input[i] + "\n");
+      h = execFileSync(join(root, "bin", "xetal"), ["render", "--html", block], { encoding: "utf8" }).replace(/\n+$/, "");
+      if (h.split("\n").length !== input[i].split("\n").length) fail(`xetal render changed the line count of: ${s}`);
+    }
+    if (h.includes("c-error")) fail(`this xtl line does not lex as X_eTaL: ${s}`);
+    props.rendered[s] = names.reduce((t, n, k) => t.split(stand(k)).join(`{{${n}}}`), h);
   });
 }
 

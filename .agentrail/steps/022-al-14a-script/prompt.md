@@ -1,0 +1,1 @@
+Episode 14a of the array languages series, Why X_eTaL: machine learning study (docs/array-languages-video-series-plan.md, Episodes 14a-14e): script and review page first; narrated by velvetvoice; episode 13 previews it as machine learning, with X_eTaL.

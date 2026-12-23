@@ -1,0 +1,817 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, flags, and decisions with {IF|if}, {ELSE|else}, and {THEN|then}. Today, loops, and words that call themselves.",
+      "seconds": 7.9,
+      "sentences": [
+        {
+          "text": "Last time, flags, and decisions with IF, ELSE, and THEN.",
+          "heard": "time, flags and decisions with, if, else, and then.",
+          "sent": "Last time, flags, and decisions with if, else, and then.",
+          "start": 0.4,
+          "end": 3.863
+        },
+        {
+          "text": "Today, loops, and words that call themselves.",
+          "heard": "Today, loops and words that call themselves.",
+          "sent": "Today, loops, and words that call themselves.",
+          "start": 4.695,
+          "end": 7.2
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, loops that test a flag, {BEGIN|begin} with {UNTIL|until}, or with {WHILE|while} and {REPEAT|repeat}. Second, counted loops, {DO|do} and {LOOP|loop}. Third, leaving a loop early, and recursion. Like {IF|if}, these words work only inside a definition.",
+      "seconds": 15.4,
+      "sentences": [
+        {
+          "text": "First, loops that test a flag, BEGIN with UNTIL, or with WHILE and REPEAT.",
+          "heard": "first loops that test a flag begin with until or with while and repeat",
+          "sent": "First, loops that test a flag, begin with until, or with while and repeat.",
+          "start": 0.4,
+          "end": 5.439
+        },
+        {
+          "text": "Second, counted loops, DO and LOOP.",
+          "heard": "second counted loops do in loop",
+          "sent": "Second, counted loops, do and loop.",
+          "start": 5.753,
+          "end": 7.595
+        },
+        {
+          "text": "Third, leaving a loop early, and recursion.",
+          "heard": "third leaving a loop early and recursion",
+          "sent": "Third, leaving a loop early, and recursion.",
+          "start": 8.047,
+          "end": 10.475
+        },
+        {
+          "text": "Like IF, these words work only inside a definition.",
+          "heard": "like if these words work only inside a definition",
+          "sent": "Like if, these words work only inside a definition.",
+          "start": 10.871,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "id": "until",
+      "narration": "{BEGIN|begin} marks the top of a loop. The body runs, and {UNTIL|until} takes a flag. False goes around again, and true ends the loop. Countdown prints a number, takes one off, and stops at zero.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "BEGIN marks the top of a loop.",
+          "heard": "begin marks the top of a loop",
+          "sent": "begin marks the top of a loop.",
+          "start": 0.4,
+          "end": 1.735
+        },
+        {
+          "text": "The body runs, and UNTIL takes a flag.",
+          "heard": "loop the body runs and until takes a flag",
+          "sent": "The body runs, and until takes a flag.",
+          "start": 1.858,
+          "end": 4.843
+        },
+        {
+          "text": "False goes around again, and true ends the loop.",
+          "heard": "false goes around again and true ends the loop",
+          "sent": "False goes around again, and true ends the loop.",
+          "start": 5.598,
+          "end": 7.97
+        },
+        {
+          "text": "Countdown prints a number, takes one off, and stops at zero.",
+          "heard": "countdown prints a number takes one off and stops at zero",
+          "sent": "Countdown prints a number, takes one off, and stops at zero.",
+          "start": 8.313,
+          "end": 11.2
+        }
+      ]
+    },
+    {
+      "id": "until-run",
+      "narration": "Here is three countdown, a pass at a time. Three is printed, and one less leaves two. Two is not zero, so the flag is false, and the loop goes around. Two is printed, and one, the same way. One less leaves zero, the flag is true, and the loop ends. {DROP|drop} clears the zero.",
+      "seconds": 18.1,
+      "sentences": [
+        {
+          "text": "Here is three countdown, a pass at a time.",
+          "heard": "is three countdown pass at a time three is",
+          "sent": "Here is three countdown, a pass at a time.",
+          "start": 0.4,
+          "end": 2.508
+        },
+        {
+          "text": "Three is printed, and one less leaves two.",
+          "heard": "printed and one less leaves two two is",
+          "sent": "Three is printed, and one less leaves two.",
+          "start": 2.974,
+          "end": 5.244
+        },
+        {
+          "text": "Two is not zero, so the flag is false, and the loop goes around.",
+          "heard": "not zero So the flag is false and the loop goes around",
+          "sent": "Two is not zero, so the flag is false, and the loop goes around.",
+          "start": 5.776,
+          "end": 9.267
+        },
+        {
+          "text": "Two is printed, and one, the same way.",
+          "heard": "Two is printed and one the same way one",
+          "sent": "Two is printed, and one, the same way.",
+          "start": 9.628,
+          "end": 12.391
+        },
+        {
+          "text": "One less leaves zero, the flag is true, and the loop ends.",
+          "heard": "less leaves zero the flag is true and the",
+          "sent": "One less leaves zero, the flag is true, and the loop ends.",
+          "start": 12.609,
+          "end": 15.391
+        },
+        {
+          "text": "DROP clears the zero.",
+          "heard": "loop ends drop clears the zero",
+          "sent": "drop clears the zero.",
+          "start": 15.52,
+          "end": 17.4
+        }
+      ]
+    },
+    {
+      "id": "while",
+      "narration": "{WHILE|while} puts the test in the middle. True runs the rest of the body, and {REPEAT|repeat} goes back to {BEGIN|begin}. False leaves the loop. Here is the greatest common divisor, by Euclid. Forty eight and eighteen give six.",
+      "seconds": 12.8,
+      "sentences": [
+        {
+          "text": "WHILE puts the test in the middle.",
+          "heard": "while puts the test in the middle.",
+          "sent": "while puts the test in the middle.",
+          "start": 0.4,
+          "end": 2.308
+        },
+        {
+          "text": "True runs the rest of the body, and REPEAT goes back to BEGIN.",
+          "heard": "True runs the rest of the body and repeat goes back to begin.",
+          "sent": "True runs the rest of the body, and repeat goes back to begin.",
+          "start": 2.443,
+          "end": 6
+        },
+        {
+          "text": "False leaves the loop.",
+          "heard": "False leaves the loop. Here",
+          "sent": "False leaves the loop.",
+          "start": 6.162,
+          "end": 7.948
+        },
+        {
+          "text": "Here is the greatest common divisor, by Euclid.",
+          "heard": "is the greatest common divisor by",
+          "sent": "Here is the greatest common divisor, by Euclid.",
+          "start": 8.11,
+          "end": 10.2
+        },
+        {
+          "text": "Forty eight and eighteen give six.",
+          "heard": "Euclid. 48 and 18 give 6.",
+          "sent": "Forty eight and eighteen give six.",
+          "start": 10.404,
+          "end": 12.1
+        }
+      ]
+    },
+    {
+      "id": "gcd-run",
+      "narration": "Here is its stack, a pass at a time. Forty eight and eighteen. {TUCK|tuck} and {MOD|mod} leave eighteen and twelve. Next, twelve and six. Next, six and zero. The zero ends the loop, and {DROP|drop} leaves six.",
+      "seconds": 14.6,
+      "sentences": [
+        {
+          "text": "Here is its stack, a pass at a time.",
+          "heard": "Here is its stack, a pass at a time.",
+          "sent": "Here is its stack, a pass at a time.",
+          "start": 0.4,
+          "end": 2.485
+        },
+        {
+          "text": "Forty eight and eighteen.",
+          "heard": "",
+          "sent": "Forty eight and eighteen.",
+          "start": 2.963,
+          "end": 2.99
+        },
+        {
+          "text": "TUCK and MOD leave eighteen and twelve.",
+          "heard": "48 and 18 tuck and mod leave 18 and 12.",
+          "sent": "tuck and mod leave eighteen and twelve.",
+          "start": 2.99,
+          "end": 6.18
+        },
+        {
+          "text": "Next, twelve and six.",
+          "heard": "Next 12 and 6.",
+          "sent": "Next, twelve and six.",
+          "start": 6.556,
+          "end": 7.93
+        },
+        {
+          "text": "Next, six and zero.",
+          "heard": "Next 6 and 0.",
+          "sent": "Next, six and zero.",
+          "start": 8.154,
+          "end": 9.937
+        },
+        {
+          "text": "The zero ends the loop, and DROP leaves six.",
+          "heard": "The 0 ends the loop and drop leaves 6.",
+          "sent": "The zero ends the loop, and drop leaves six.",
+          "start": 10.333,
+          "end": 13.9
+        }
+      ]
+    },
+    {
+      "id": "do",
+      "narration": "{DO|do} takes a limit, and a start, from the stack. {I|eye} is the index, and {LOOP|loop} adds one to it. The loop stops before the limit. Squares prints the squares of one to five.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "DO takes a limit, and a start, from the stack.",
+          "heard": "takes a limit, and a start",
+          "sent": "do takes a limit, and a start, from the stack.",
+          "start": 0.4,
+          "end": 2.639
+        },
+        {
+          "text": "I is the index, and LOOP adds one to it.",
+          "heard": "from the stack I is the index, and loop adds 1 to it. The loop",
+          "sent": "eye is the index, and loop adds one to it.",
+          "start": 2.768,
+          "end": 5.949
+        },
+        {
+          "text": "The loop stops before the limit.",
+          "heard": "stops before the limit. Squares",
+          "sent": "The loop stops before the limit.",
+          "start": 6.556,
+          "end": 7.792
+        },
+        {
+          "text": "Squares prints the squares of one to five.",
+          "heard": "Squares prints the squares of 1 to 5.",
+          "sent": "Squares prints the squares of one to five.",
+          "start": 8.233,
+          "end": 10.2
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "narration": "Standard Forth has {+LOOP|plus loop}, which adds a step to the index. None of the three Forths of this series has it. A {WHILE|while} loop does the same. Evens counts by two.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "Standard Forth has +LOOP, which adds a step to the index.",
+          "heard": "standard fourth has plus loop which adds a step to the index.",
+          "sent": "Standard Forth has plus loop, which adds a step to the index.",
+          "start": 0.4,
+          "end": 4.019
+        },
+        {
+          "text": "None of the three Forths of this series has it.",
+          "heard": "None of the three-fourths of this series has it.",
+          "sent": "None of the three Forths of this series has it.",
+          "start": 4.277,
+          "end": 6.138
+        },
+        {
+          "text": "A WHILE loop does the same.",
+          "heard": "A while loop does the same.",
+          "sent": "A while loop does the same.",
+          "start": 6.967,
+          "end": 8.162
+        },
+        {
+          "text": "Evens counts by two.",
+          "heard": "Evens counts by two.",
+          "sent": "Evens counts by two.",
+          "start": 8.858,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "qdo",
+      "narration": "{DO|do} always runs its body at least once. {?DO|question do} skips the loop when the limit and the start are equal. None prints nothing.",
+      "seconds": 8.1,
+      "sentences": [
+        {
+          "text": "DO always runs its body at least once.",
+          "heard": "always runs its body at least once.",
+          "sent": "do always runs its body at least once.",
+          "start": 0.4,
+          "end": 3.12
+        },
+        {
+          "text": "?",
+          "heard": "Question Doux skips the loop when the limit and the start are equal.",
+          "sent": "question do skips the loop when the limit and the start are equal.",
+          "start": 3.12,
+          "end": 6.13
+        },
+        {
+          "text": "DO skips the loop when the limit and the start are equal.",
+          "heard": "None prints nothing.",
+          "sent": "None prints nothing.",
+          "start": 6.13,
+          "end": 7.4
+        }
+      ]
+    },
+    {
+      "id": "nested",
+      "narration": "Loops can nest. In the inner loop, {I|eye} is its own index, and {J|jay} is the index of the outer one. Table prints a small multiplication table.",
+      "seconds": 10.8,
+      "sentences": [
+        {
+          "text": "Loops can nest.",
+          "heard": "Loops can nest.",
+          "sent": "Loops can nest.",
+          "start": 0.4,
+          "end": 2.13
+        },
+        {
+          "text": "In the inner loop, I is its own index, and J is the index of the outer one.",
+          "heard": "In the inner loop, i is its own index and j is the index of the outer one.",
+          "sent": "In the inner loop, eye is its own index, and jay is the index of the outer one.",
+          "start": 2.13,
+          "end": 7.631
+        },
+        {
+          "text": "Table prints a small multiplication table.",
+          "heard": "Table prints, small multiplication table.",
+          "sent": "Table prints a small multiplication table.",
+          "start": 7.866,
+          "end": 10.1
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "narration": "{LEAVE|leave} ends a loop at once. {COR24|core twenty four} Forth does not have it, so here it runs on Reva, in lower case. To leave the whole word, {UNLOOP|un loop} drops the loop index and limit, and {EXIT|exit} returns. They are kept on a second stack, the return stack, which comes in a later episode.",
+      "seconds": 17.3,
+      "sentences": [
+        {
+          "text": "LEAVE ends a loop at once.",
+          "heard": "leave ends a loop at once",
+          "sent": "leave ends a loop at once.",
+          "start": 0.4,
+          "end": 2.17
+        },
+        {
+          "text": "COR24 Forth does not have it, so here it runs on Reva, in lower case.",
+          "heard": "core 24 fourth does not have it so here it runs on Riva in lowercase to",
+          "sent": "core twenty four Forth does not have it, so here it runs on Reva, in lower case.",
+          "start": 2.17,
+          "end": 6.211
+        },
+        {
+          "text": "To leave the whole word, UNLOOP drops the loop index and limit, and EXIT returns.",
+          "heard": "leave the whole word unloop drops the loop index and limit and exit returns they",
+          "sent": "To leave the whole word, un loop drops the loop index and limit, and exit returns.",
+          "start": 6.482,
+          "end": 11.814
+        },
+        {
+          "text": "They are kept on a second stack, the return stack, which comes in a later episode.",
+          "heard": "are kept on a second stack the return stack which comes in a later episode",
+          "sent": "They are kept on a second stack, the return stack, which comes in a later episode.",
+          "start": 12.053,
+          "end": 16.6
+        }
+      ]
+    },
+    {
+      "id": "recurse",
+      "narration": "A word can call itself, with {RECURSE|re curse}. The factorial of a number is the number, times the factorial of one less. Every recursion needs a base case, where it stops calling itself. Here, a number of one or less is left as it is, and the calls end. Five factorial is a hundred and twenty.",
+      "seconds": 18.5,
+      "sentences": [
+        {
+          "text": "A word can call itself, with RECURSE.",
+          "heard": "word can call itself with recurse.",
+          "sent": "A word can call itself, with re curse.",
+          "start": 0.4,
+          "end": 3.09
+        },
+        {
+          "text": "The factorial of a number is the number, times the factorial of one less.",
+          "heard": "The factorial of a number is the number times the factorial of one less.",
+          "sent": "The factorial of a number is the number, times the factorial of one less.",
+          "start": 3.212,
+          "end": 7.94
+        },
+        {
+          "text": "Every recursion needs a base case, where it stops calling itself.",
+          "heard": "Every recursion needs a base case where it stops calling itself.",
+          "sent": "Every recursion needs a base case, where it stops calling itself.",
+          "start": 8.327,
+          "end": 11.337
+        },
+        {
+          "text": "Here, a number of one or less is left as it is, and the calls end.",
+          "heard": "Here, a number of one or less is left as it is and the calls end.",
+          "sent": "Here, a number of one or less is left as it is, and the calls end.",
+          "start": 11.645,
+          "end": 15.416
+        },
+        {
+          "text": "Five factorial is a hundred and twenty.",
+          "heard": "Five factorial is a hundred and twenty.",
+          "sent": "Five factorial is a hundred and twenty.",
+          "start": 15.755,
+          "end": 17.8
+        }
+      ]
+    },
+    {
+      "id": "fact-run",
+      "narration": "Here is three {FACT|fact}, on the stack. It keeps three, and calls itself with two. That call keeps two, and calls itself with one. One is not over one, so the last call stops. Coming back, two times one is two. And three times two is six.",
+      "seconds": 15.5,
+      "sentences": [
+        {
+          "text": "Here is three FACT, on the stack.",
+          "heard": "Here is three fact on the stack",
+          "sent": "Here is three fact, on the stack.",
+          "start": 0.4,
+          "end": 1.761
+        },
+        {
+          "text": "It keeps three, and calls itself with two.",
+          "heard": "it keeps three and calls itself with two That",
+          "sent": "It keeps three, and calls itself with two.",
+          "start": 2.055,
+          "end": 4.212
+        },
+        {
+          "text": "That call keeps two, and calls itself with one.",
+          "heard": "call keeps two and calls itself with one One is",
+          "sent": "That call keeps two, and calls itself with one.",
+          "start": 4.751,
+          "end": 7.431
+        },
+        {
+          "text": "One is not over one, so the last call stops.",
+          "heard": "not over one so the last call stops coming",
+          "sent": "One is not over one, so the last call stops.",
+          "start": 8.274,
+          "end": 10.801
+        },
+        {
+          "text": "Coming back, two times one is two.",
+          "heard": "back two times one is two and three",
+          "sent": "Coming back, two times one is two.",
+          "start": 11.109,
+          "end": 13.017
+        },
+        {
+          "text": "And three times two is six.",
+          "heard": "times two is six",
+          "sent": "And three times two is six.",
+          "start": 13.48,
+          "end": 14.8
+        }
+      ]
+    },
+    {
+      "id": "mutual",
+      "narration": "Two words can call each other. A number is even when one less is odd, and odd when one less is even. But a Forth word must be defined before it is used, so the first word cannot call the second. Forth can also call a word indirectly, through a variable, or with {DEFER|defer} and {IS|is}, in later episodes. Here, a trampoline solves it. Each step does one piece of work, and returns a tag, naming the step to run next.",
+      "seconds": 27.4,
+      "sentences": [
+        {
+          "text": "Two words can call each other.",
+          "heard": "words can call each other a",
+          "sent": "Two words can call each other.",
+          "start": 0.4,
+          "end": 1.575
+        },
+        {
+          "text": "A number is even when one less is odd, and odd when one less is even.",
+          "heard": "number is even when one less is odd and odd when one less is even",
+          "sent": "A number is even when one less is odd, and odd when one less is even.",
+          "start": 2.505,
+          "end": 6.334
+        },
+        {
+          "text": "But a Forth word must be defined before it is used, so the first word cannot call the second.",
+          "heard": "But a fourth word must be defined before it is used So the first word cannot call the second",
+          "sent": "But a Forth word must be defined before it is used, so the first word cannot call the second.",
+          "start": 6.688,
+          "end": 11.875
+        },
+        {
+          "text": "Forth can also call a word indirectly, through a variable, or with DEFER and IS, in later episodes.",
+          "heard": "fourth can also call a word indirectly through a variable or with defer and is in later episodes Here",
+          "sent": "Forth can also call a word indirectly, through a variable, or with defer and is, in later episodes.",
+          "start": 12.285,
+          "end": 18.417
+        },
+        {
+          "text": "Here, a trampoline solves it.",
+          "heard": "Here a trampling solves it",
+          "sent": "Here, a trampoline solves it.",
+          "start": 19.002,
+          "end": 20.715
+        },
+        {
+          "text": "Each step does one piece of work, and returns a tag, naming the step to run next.",
+          "heard": "Each step does one piece of work and returns a tag naming the step to run next",
+          "sent": "Each step does one piece of work, and returns a tag, naming the step to run next.",
+          "start": 21.156,
+          "end": 26.7
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "narration": "Bounce is the trampoline. While the tag is not zero, it runs the step the tag names. Tag one is the even step, tag two the odd step, and zero means done. Ten is even, and seven is not. A full trampoline returns the next word itself, which needs {EXECUTE|execute}, in a later episode.",
+      "seconds": 18.9,
+      "sentences": [
+        {
+          "text": "Bounce is the trampoline.",
+          "heard": "bounce is the trampoline.",
+          "sent": "Bounce is the trampoline.",
+          "start": 0.4,
+          "end": 2.404
+        },
+        {
+          "text": "While the tag is not zero, it runs the step the tag names.",
+          "heard": "While the tag is not zero, it runs the step the tag names.",
+          "sent": "While the tag is not zero, it runs the step the tag names.",
+          "start": 2.606,
+          "end": 5.485
+        },
+        {
+          "text": "Tag one is the even step, tag two the odd step, and zero means done.",
+          "heard": "Tag one is the even step, tag two the odd step, and zero means done.",
+          "sent": "Tag one is the even step, tag two the odd step, and zero means done.",
+          "start": 6.428,
+          "end": 10.684
+        },
+        {
+          "text": "Ten is even, and seven is not.",
+          "heard": "Ten is even and seven is not. A",
+          "sent": "Ten is even, and seven is not.",
+          "start": 11.034,
+          "end": 12.848
+        },
+        {
+          "text": "A full trampoline returns the next word itself, which needs EXECUTE, in a later episode.",
+          "heard": "A full trampoline returns the next word itself, which needs execute, in a later episode.",
+          "sent": "A full trampoline returns the next word itself, which needs execute, in a later episode.",
+          "start": 13.735,
+          "end": 18.2
+        }
+      ]
+    },
+    {
+      "id": "bounce-run",
+      "narration": "Here is three even, a bounce at a time. The even step leaves two, and the tag for odd. The odd step leaves one, and the tag for even. At zero, the odd step leaves false, and tag zero ends the loop. With {RECURSE|re curse}, each call waits on the return stack. Here, no call waits.",
+      "seconds": 22.5,
+      "sentences": [
+        {
+          "text": "Here is three even, a bounce at a time.",
+          "heard": "Here is 3 even, a bounce at a time. The",
+          "sent": "Here is three even, a bounce at a time.",
+          "start": 0.4,
+          "end": 2.512
+        },
+        {
+          "text": "The even step leaves two, and the tag for odd.",
+          "heard": "even step leaves 2, and the tag for odd. The",
+          "sent": "The even step leaves two, and the tag for odd.",
+          "start": 3.549,
+          "end": 6.894
+        },
+        {
+          "text": "The odd step leaves one, and the tag for even.",
+          "heard": "odd step leaves 1, and the tag for even. At",
+          "sent": "The odd step leaves one, and the tag for even.",
+          "start": 7.391,
+          "end": 10.974
+        },
+        {
+          "text": "At zero, the odd step leaves false, and tag zero ends the loop.",
+          "heard": "0, the odd step leaves false, and tag 0 ends the loop. With recurse,",
+          "sent": "At zero, the odd step leaves false, and tag zero ends the loop.",
+          "start": 11.302,
+          "end": 16.261
+        },
+        {
+          "text": "With RECURSE, each call waits on the return stack.",
+          "heard": "each call waits on the return stack. Here,",
+          "sent": "With re curse, each call waits on the return stack.",
+          "start": 16.987,
+          "end": 20.014
+        },
+        {
+          "text": "Here, no call waits.",
+          "heard": "no call waits.",
+          "sent": "Here, no call waits.",
+          "start": 20.627,
+          "end": 21.8
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "Here is the sum of one to a hundred, done three ways. A counted loop adds each index. Recursion adds the number to the sum below it. And the formula of Gauss multiplies the number by one more, and halves it. All three give five thousand and fifty.",
+      "seconds": 15.7,
+      "sentences": [
+        {
+          "text": "Here is the sum of one to a hundred, done three ways.",
+          "heard": "Here is the sum of 1 to 100 done 3 ways. A",
+          "sent": "Here is the sum of one to a hundred, done three ways.",
+          "start": 0.4,
+          "end": 2.895
+        },
+        {
+          "text": "A counted loop adds each index.",
+          "heard": "counted loop adds each index. Recursion",
+          "sent": "A counted loop adds each index.",
+          "start": 3.469,
+          "end": 5.276
+        },
+        {
+          "text": "Recursion adds the number to the sum below it.",
+          "heard": "adds the number to the sum below it.",
+          "sent": "Recursion adds the number to the sum below it.",
+          "start": 5.908,
+          "end": 8.601
+        },
+        {
+          "text": "And the formula of Gauss multiplies the number by one more, and halves it.",
+          "heard": "And the formula of Gauss multiplies the number by one more and halves it.",
+          "sent": "And the formula of Gauss multiplies the number by one more, and halves it.",
+          "start": 8.958,
+          "end": 12.908
+        },
+        {
+          "text": "All three give five thousand and fifty.",
+          "heard": "All three give 5050.",
+          "sent": "All three give five thousand and fifty.",
+          "start": 13.271,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "balance",
+      "narration": "Each pass of a loop must leave the stack as the next pass expects. Sum three adds each index to one total, and leaves one item. Bad three has a stray {DUP|dupe}, and leaves one more item each pass. As with the two ways of {IF|if}, Forth does not check it.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "Each pass of a loop must leave the stack as the next pass expects.",
+          "heard": "pass of a loop must leave the stack as the next pass expects",
+          "sent": "Each pass of a loop must leave the stack as the next pass expects.",
+          "start": 0.4,
+          "end": 3.811
+        },
+        {
+          "text": "Sum three adds each index to one total, and leaves one item.",
+          "heard": "some three adds each index to one total and leaves one item bad",
+          "sent": "Sum three adds each index to one total, and leaves one item.",
+          "start": 4.621,
+          "end": 7.844
+        },
+        {
+          "text": "Bad three has a stray DUP, and leaves one more item each pass.",
+          "heard": "three has a stray dupe and leaves one more item each pass as with",
+          "sent": "Bad three has a stray dupe, and leaves one more item each pass.",
+          "start": 8.313,
+          "end": 12.29
+        },
+        {
+          "text": "As with the two ways of IF, Forth does not check it.",
+          "heard": "the two ways of if fourth does not check it",
+          "sent": "As with the two ways of if, Forth does not check it.",
+          "start": 12.614,
+          "end": 15.3
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "narration": "The Forth word {BEGIN|begin}, with {AGAIN|again}, loops forever. {SEE|see} shows a branch back to the start. The interpreter, which takes each line you type, is such a loop.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "The Forth word BEGIN, with AGAIN, loops forever.",
+          "heard": "The fourth word begin with again loops forever",
+          "sent": "The Forth word begin, with again, loops forever.",
+          "start": 0.4,
+          "end": 3.99
+        },
+        {
+          "text": "SEE shows a branch back to the start.",
+          "heard": "C shows a branch back to the start. The interpreter",
+          "sent": "see shows a branch back to the start.",
+          "start": 3.99,
+          "end": 7.551
+        },
+        {
+          "text": "The interpreter, which takes each line you type, is such a loop.",
+          "heard": "which takes each line you type is such a loop.",
+          "sent": "The interpreter, which takes each line you type, is such a loop.",
+          "start": 7.683,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "narration": "So, {BEGIN|begin} loops test a flag, with {UNTIL|until} at the end, or {WHILE|while} in the middle. {DO|do} and {LOOP|loop} count, with {I|eye} and {J|jay} as the indexes. {LEAVE|leave} and {UNLOOP|un loop} get out early. And {RECURSE|re curse} lets a word call itself.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "So, BEGIN loops test a flag, with UNTIL at the end, or WHILE in the middle.",
+          "heard": "begin loops test a flag with until at the end or while in the",
+          "sent": "So, begin loops test a flag, with until at the end, or while in the middle.",
+          "start": 0.4,
+          "end": 4.4
+        },
+        {
+          "text": "DO and LOOP count, with I and J as the indexes.",
+          "heard": "the middle do a loop count with I and J as the",
+          "sent": "do and loop count, with eye and jay as the indexes.",
+          "start": 4.4,
+          "end": 6.86
+        },
+        {
+          "text": "LEAVE and UNLOOP get out early.",
+          "heard": "indexes leave and unloop get out",
+          "sent": "leave and un loop get out early.",
+          "start": 6.86,
+          "end": 8.999
+        },
+        {
+          "text": "And RECURSE lets a word call itself.",
+          "heard": "early and recurse lets a word call itself.",
+          "sent": "And re curse lets a word call itself.",
+          "start": 9.233,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, memory and data. {VARIABLE|variable}, {CONSTANT|constant}, fetch, and store.",
+      "seconds": 5.8,
+      "sentences": [
+        {
+          "text": "Next time, memory and data.",
+          "heard": "Next time, memory and data,",
+          "sent": "Next time, memory and data.",
+          "start": 0.4,
+          "end": 2.589
+        },
+        {
+          "text": "VARIABLE, CONSTANT, fetch, and store.",
+          "heard": "variable, constant, fetch, and store.",
+          "sent": "variable, constant, fetch, and store.",
+          "start": 2.832,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, define Collatz. While the number is over one, halve it when it is even, or make it three times it, plus one, when it is odd, and count the steps. Six Collatz, dot, should print eight.",
+      "seconds": 13.6,
+      "sentences": [
+        {
+          "text": "Before the next episode, define Collatz.",
+          "heard": "Before the next episode, define colats.",
+          "sent": "Before the next episode, define Collatz.",
+          "start": 0.4,
+          "end": 3.259
+        },
+        {
+          "text": "While the number is over one, halve it when it is even, or make it three times it, plus one, when it is odd, and count the steps.",
+          "heard": "While the number is over one, have it when it is even or make it three times it, plus one when it is odd, and count the steps.",
+          "sent": "While the number is over one, halve it when it is even, or make it three times it, plus one, when it is odd, and count the steps.",
+          "start": 3.782,
+          "end": 10.186
+        },
+        {
+          "text": "Six Collatz, dot, should print eight.",
+          "heard": "Six colats dot should print eight.",
+          "sent": "Six Collatz, dot, should print eight.",
+          "start": 10.618,
+          "end": 12.9
+        }
+      ]
+    }
+  ]
+}

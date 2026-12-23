@@ -1,0 +1,2 @@
+'{ @ -> "bad-age" []S_IGNAL "an age is never negative" } []T_RAP '{ e ->
+  []R_ECOVER ([]E_CODE e) c_at ": " c_at []E_MESSAGE e }

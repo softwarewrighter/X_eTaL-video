@@ -1,0 +1,817 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, a command line tool, head. Today, tuples, and files that hold only data, written in {X_eTaL|@xtl} itself.",
+      "seconds": 8.2,
+      "sentences": [
+        {
+          "text": "Last time, a command line tool, head.",
+          "heard": "Last time, a command line tool head.",
+          "sent": "Last time, a command line tool, head.",
+          "start": 0.4,
+          "end": 3.01
+        },
+        {
+          "text": "Today, tuples, and files that hold only data, written in X_eTaL itself.",
+          "heard": "Today, tuples and files that hold only data, written in XTL itself.",
+          "sent": "Today, tuples, and files that hold only data, written in Ex-tee-ell itself.",
+          "start": 3.182,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, tuples. A few values of different types, held together. Then a data file, its values and their types. And last, a small tool that opens the file, and changes it.",
+      "seconds": 13.4,
+      "sentences": [
+        {
+          "text": "First, tuples.",
+          "heard": "First, tuples. A few",
+          "sent": "First, tuples.",
+          "start": 0.4,
+          "end": 1.441
+        },
+        {
+          "text": "A few values of different types, held together.",
+          "heard": "values of different types held together. Then a",
+          "sent": "A few values of different types, held together.",
+          "start": 2.729,
+          "end": 4.796
+        },
+        {
+          "text": "Then a data file, its values and their types.",
+          "heard": "a data file, its values and their types. And",
+          "sent": "Then a data file, its values and their types.",
+          "start": 5.742,
+          "end": 8.726
+        },
+        {
+          "text": "And last, a small tool that opens the file, and changes it.",
+          "heard": "last, a small tool that opens the file and changes it.",
+          "sent": "And last, a small tool that opens the file, and changes it.",
+          "start": 8.967,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "narration": "A tuple is values in parentheses, separated by commas. This one is a pair. A name, and a number. Its type says so. A text, then a whole number.",
+      "seconds": 13.7,
+      "sentences": [
+        {
+          "text": "A tuple is values in parentheses, separated by commas.",
+          "heard": "tuple is values in parentheses, separated by commas.",
+          "sent": "A tuple is values in parentheses, separated by commas.",
+          "start": 0.4,
+          "end": 5.239
+        },
+        {
+          "text": "This one is a pair.",
+          "heard": "This one is a pair, a",
+          "sent": "This one is a pair.",
+          "start": 5.73,
+          "end": 6.704
+        },
+        {
+          "text": "A name, and a number.",
+          "heard": "name, and a number.",
+          "sent": "A name, and a number.",
+          "start": 7.256,
+          "end": 8.881
+        },
+        {
+          "text": "Its type says so.",
+          "heard": "Its type says so.",
+          "sent": "Its type says so.",
+          "start": 9.358,
+          "end": 10.242
+        },
+        {
+          "text": "A text, then a whole number.",
+          "heard": "Text, then a whole number.",
+          "sent": "A text, then a whole number.",
+          "start": 11.102,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "narration": "A pattern takes the pair apart. Name gets the first part, port the second. Each part keeps its own type, so port plus one is a number.",
+      "seconds": 11.1,
+      "sentences": [
+        {
+          "text": "A pattern takes the pair apart.",
+          "heard": "The pattern takes the pair apart.",
+          "sent": "A pattern takes the pair apart.",
+          "start": 0.4,
+          "end": 4.811
+        },
+        {
+          "text": "Name gets the first part, port the second.",
+          "heard": "Name gets the first part, port the second.",
+          "sent": "Name gets the first part, port the second.",
+          "start": 4.933,
+          "end": 7.051
+        },
+        {
+          "text": "Each part keeps its own type, so port plus one is a number.",
+          "heard": "Each part keeps its own type, so port +1 is a number.",
+          "sent": "Each part keeps its own type, so port plus one is a number.",
+          "start": 7.258,
+          "end": 10.4
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "narration": "A function can give back a tuple. Span gives the smallest and the largest, as a pair. A pattern takes them apart again, into low and high.",
+      "seconds": 8.6,
+      "sentences": [
+        {
+          "text": "A function can give back a tuple.",
+          "heard": "Function can give back a tuple.",
+          "sent": "A function can give back a tuple.",
+          "start": 0.4,
+          "end": 2.282
+        },
+        {
+          "text": "Span gives the smallest and the largest, as a pair.",
+          "heard": "Span gives the smallest and the largest as a pair. Pattern",
+          "sent": "Span gives the smallest and the largest, as a pair.",
+          "start": 2.511,
+          "end": 4.756
+        },
+        {
+          "text": "A pattern takes them apart again, into low and high.",
+          "heard": "takes them apart again into low and high.",
+          "sent": "A pattern takes them apart again, into low and high.",
+          "start": 5.564,
+          "end": 7.9
+        }
+      ]
+    },
+    {
+      "id": "s03t",
+      "narration": "Its type was worked out. Span takes numbers, and gives a pair of the same kind of number.",
+      "seconds": 6.4,
+      "sentences": [
+        {
+          "text": "Its type was worked out.",
+          "heard": "type was worked out. SPAN",
+          "sent": "Its type was worked out.",
+          "start": 0.4,
+          "end": 2.135
+        },
+        {
+          "text": "Span takes numbers, and gives a pair of the same kind of number.",
+          "heard": "takes numbers and gives a pair of the same kind of numbers.",
+          "sent": "Span takes numbers, and gives a pair of the same kind of number.",
+          "start": 2.667,
+          "end": 5.7
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "narration": "But a tuple is not an array. Add one to it, and the program does not run. The types say why. Plus wants an array, and found a tuple.",
+      "seconds": 10.2,
+      "sentences": [
+        {
+          "text": "But a tuple is not an array.",
+          "heard": "a tuple is not an array.",
+          "sent": "But a tuple is not an array.",
+          "start": 0.4,
+          "end": 1.918
+        },
+        {
+          "text": "Add one to it, and the program does not run.",
+          "heard": "Add one to it and the program does not run. The",
+          "sent": "Add one to it, and the program does not run.",
+          "start": 2.462,
+          "end": 4.903
+        },
+        {
+          "text": "The types say why.",
+          "heard": "The types say why.",
+          "sent": "The types say why.",
+          "start": 5.462,
+          "end": 7.414
+        },
+        {
+          "text": "Plus wants an array, and found a tuple.",
+          "heard": "Plus wants an array and found a tuple.",
+          "sent": "Plus wants an array, and found a tuple.",
+          "start": 7.618,
+          "end": 9.5
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "narration": "Pairs of a name and a value make a {record|record}. Here, a server. A host, a port, and whether it uses encryption. A pattern of the same shape takes out the values, and an underscore skips each name.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "Pairs of a name and a value make a record.",
+          "heard": "of a name and a value make a record.",
+          "sent": "Pairs of a name and a value make a record.",
+          "start": 0.4,
+          "end": 2.504
+        },
+        {
+          "text": "Here, a server.",
+          "heard": "Here, a server. A",
+          "sent": "Here, a server.",
+          "start": 2.807,
+          "end": 3.721
+        },
+        {
+          "text": "A host, a port, and whether it uses encryption.",
+          "heard": "A host, a port, and whether it uses encryption.",
+          "sent": "A host, a port, and whether it uses encryption.",
+          "start": 4.102,
+          "end": 6.732
+        },
+        {
+          "text": "A pattern of the same shape takes out the values, and an underscore skips each name.",
+          "heard": "A pattern of the same shape takes out the values, and an underscore skips each name.",
+          "sent": "A pattern of the same shape takes out the values, and an underscore skips each name.",
+          "start": 7.192,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "s05t",
+      "narration": "Its type is the shape. Three pairs, each a name and a value. The last value is true or false.",
+      "seconds": 8.3,
+      "sentences": [
+        {
+          "text": "Its type is the shape.",
+          "heard": "Its type is the shape.",
+          "sent": "Its type is the shape.",
+          "start": 0.4,
+          "end": 2.274
+        },
+        {
+          "text": "Three pairs, each a name and a value.",
+          "heard": "Three pairs, each",
+          "sent": "Three pairs, each a name and a value.",
+          "start": 2.482,
+          "end": 6.4
+        },
+        {
+          "text": "The last value is true or false.",
+          "heard": "a name and a value. The last value is true or false.",
+          "sent": "The last value is true or false.",
+          "start": 6.4,
+          "end": 7.6
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "narration": "Now put the settings in a file of their own. The file type, ex tee el en, stands for {X_eTaL|@xtl} notation. It holds only data, written as {X_eTaL|@xtl} values, with comments. A server, and a list of users. Data prints every value.",
+      "seconds": 17.9,
+      "sentences": [
+        {
+          "text": "Now put the settings in a file of their own.",
+          "heard": "put the settings in a file of their own.",
+          "sent": "Now put the settings in a file of their own.",
+          "start": 0.4,
+          "end": 3.28
+        },
+        {
+          "text": "The file type, ex tee el en, stands for X_eTaL notation.",
+          "heard": "The file type XTLN stands for XTL notation.",
+          "sent": "The file type, ex tee el en, stands for Ex-tee-ell notation.",
+          "start": 3.607,
+          "end": 8.647
+        },
+        {
+          "text": "It holds only data, written as X_eTaL values, with comments.",
+          "heard": "It holds only data written as XTL values with comments, a server,",
+          "sent": "It holds only data, written as Ex-tee-ell values, with comments.",
+          "start": 8.92,
+          "end": 13.781
+        },
+        {
+          "text": "A server, and a list of users.",
+          "heard": "and a list of users.",
+          "sent": "A server, and a list of users.",
+          "start": 14.033,
+          "end": 15.619
+        },
+        {
+          "text": "Data prints every value.",
+          "heard": "Data prints every value.",
+          "sent": "Data prints every value.",
+          "start": 15.849,
+          "end": 17.2
+        }
+      ]
+    },
+    {
+      "id": "s06b",
+      "narration": "The users are a list of texts, each in a box.",
+      "seconds": 4.7,
+      "sentences": [
+        {
+          "text": "The users are a list of texts, each in a box.",
+          "heard": "users are a list of texts, each in a box.",
+          "sent": "The users are a list of texts, each in a box.",
+          "start": 0.4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "s06t",
+      "narration": "With types, data gives the type of each value, worked out. And with {JSON|jay, son}, the same values as {JSON|jay, son}, for any other program.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "With types, data gives the type of each value, worked out.",
+          "heard": "types, data gives the type of each value worked out.",
+          "sent": "With types, data gives the type of each value, worked out.",
+          "start": 0.4,
+          "end": 3.12
+        },
+        {
+          "text": "And with JSON, the same values as JSON, for any other program.",
+          "heard": "And with Json, the same values as Json for any other program.",
+          "sent": "And with jay, son, the same values as jay, son, for any other program.",
+          "start": 3.945,
+          "end": 7.8
+        }
+      ]
+    },
+    {
+      "id": "conv",
+      "narration": "{X_eTaL|@xtl} comes with a demonstration program that changes data from one form to another. It takes {JSON|jay, son}, {TOML|tom, el}, {YAML|yam, el}, or {X_eTaL|@xtl} data, and writes all four. From the {JSON|jay, son} of the settings, here they are as {TOML|tom, el}.",
+      "seconds": 15.5,
+      "sentences": [
+        {
+          "text": "X_eTaL comes with a demonstration program that changes data from one form to another.",
+          "heard": "comes with a demonstration program that changes data from one form to another.",
+          "sent": "Ex-tee-ell comes with a demonstration program that changes data from one form to another.",
+          "start": 0.4,
+          "end": 4.907
+        },
+        {
+          "text": "It takes JSON, TOML, YAML, or X_eTaL data, and writes all four.",
+          "heard": "It takes J, Sun, Tom, L, Yam, L, or XTL data and writes all four.",
+          "sent": "It takes jay, son, tom, el, yam, el, or Ex-tee-ell data, and writes all four.",
+          "start": 5.124,
+          "end": 10.645
+        },
+        {
+          "text": "From the JSON of the settings, here they are as TOML.",
+          "heard": "From the J, Sun of the settings, here they are as Tom, L, Sun, and Tom.",
+          "sent": "From the jay, son of the settings, here they are as tom, el.",
+          "start": 11.038,
+          "end": 14.8
+        }
+      ]
+    },
+    {
+      "id": "conv-yaml",
+      "narration": "And as {YAML|yam, el}. The same values, written another way.",
+      "seconds": 4.7,
+      "sentences": [
+        {
+          "text": "And as YAML.",
+          "heard": "And as yam, l,",
+          "sent": "And as yam, el.",
+          "start": 0.4,
+          "end": 1.14
+        },
+        {
+          "text": "The same values, written another way.",
+          "heard": "the same values written another way.",
+          "sent": "The same values, written another way.",
+          "start": 1.599,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "conv-back",
+      "narration": "Each form is checked by converting it back. All four come out the same. But on the way, the values have no types. Each is only text, with its kind.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "Each form is checked by converting it back.",
+          "heard": "form is checked by converting it back.",
+          "sent": "Each form is checked by converting it back.",
+          "start": 0.4,
+          "end": 2.987
+        },
+        {
+          "text": "All four come out the same.",
+          "heard": "All four come out the same.",
+          "sent": "All four come out the same.",
+          "start": 3.147,
+          "end": 5
+        },
+        {
+          "text": "But on the way, the values have no types.",
+          "heard": "But on the way the values have no types.",
+          "sent": "But on the way, the values have no types.",
+          "start": 5,
+          "end": 6.732
+        },
+        {
+          "text": "Each is only text, with its kind.",
+          "heard": "Each is only text with its kind.",
+          "sent": "Each is only text, with its kind.",
+          "start": 7.012,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "toml",
+      "narration": "A {TOML|tom, el} list of texts goes straight in. List gives the users, as boxed texts. Three of them.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "A TOML list of texts goes straight in.",
+          "heard": "Tom L list of texts go straight in",
+          "sent": "A tom, el list of texts goes straight in.",
+          "start": 0.4,
+          "end": 4.397
+        },
+        {
+          "text": "List gives the users, as boxed texts.",
+          "heard": "list gives the users as box texts",
+          "sent": "List gives the users, as boxed texts.",
+          "start": 4.593,
+          "end": 7.304
+        },
+        {
+          "text": "Three of them.",
+          "heard": "three of them",
+          "sent": "Three of them.",
+          "start": 7.73,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "serde",
+      "narration": "In Rust, the {serde|sir, dee} crate turns typed values into many formats, and back. Here, data files keep their types, both ways. {JSON|jay, son}, {TOML|tom, el}, and {YAML|yam, el} work too, but for now without types. Typed {JSON|jay, son} is the next step, asked of {X_eTaL|@xtl}.",
+      "seconds": 16.8,
+      "sentences": [
+        {
+          "text": "In Rust, the serde crate turns typed values into many formats, and back.",
+          "heard": "Rust the Ser, Decrake turns typed values into many formats and back.",
+          "sent": "In Rust, the sir, dee crate turns typed values into many formats, and back.",
+          "start": 0.4,
+          "end": 4.978
+        },
+        {
+          "text": "Here, data files keep their types, both ways.",
+          "heard": "Here data files keep their types, both",
+          "sent": "Here, data files keep their types, both ways.",
+          "start": 5.172,
+          "end": 6.723
+        },
+        {
+          "text": "JSON, TOML, and YAML work too, but for now without types.",
+          "heard": "ways. J, Sun, Tom, L, and YAM will work too, but for now without types. Type",
+          "sent": "jay, son, tom, el, and yam, el work too, but for now without types.",
+          "start": 6.851,
+          "end": 12.408
+        },
+        {
+          "text": "Typed JSON is the next step, asked of X_eTaL.",
+          "heard": "Type J, Sun is the next step, asked of XTL.",
+          "sent": "Typed jay, son is the next step, asked of Ex-tee-ell.",
+          "start": 13.216,
+          "end": 16.1
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "narration": "A program brings in the file with a prefix, as it would a library. Field takes one part of the {record|record} by its name. The port, eight zero eight zero. And the users are three.",
+      "seconds": 15.4,
+      "sentences": [
+        {
+          "text": "A program brings in the file with a prefix, as it would a library.",
+          "heard": "program brings in the file with a prefix, as it would a library.",
+          "sent": "A program brings in the file with a prefix, as it would a library.",
+          "start": 0.4,
+          "end": 7.009
+        },
+        {
+          "text": "Field takes one part of the record by its name.",
+          "heard": "Field takes one part of the record by its name,",
+          "sent": "Field takes one part of the record by its name.",
+          "start": 7.275,
+          "end": 9.355
+        },
+        {
+          "text": "The port, eight zero eight zero.",
+          "heard": "port 8080,",
+          "sent": "The port, eight zero eight zero.",
+          "start": 10.451,
+          "end": 13.233
+        },
+        {
+          "text": "And the users are three.",
+          "heard": "and the users are three.",
+          "sent": "And the users are three.",
+          "start": 13.665,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "narration": "Or get one entry while the program runs. The get function takes the file, the name of the entry, and an example of the type you expect. Here, a list of texts. It finds three.",
+      "seconds": 13.7,
+      "sentences": [
+        {
+          "text": "Or get one entry while the program runs.",
+          "heard": "get one entry while the program runs.",
+          "sent": "Or get one entry while the program runs.",
+          "start": 0.4,
+          "end": 2.99
+        },
+        {
+          "text": "The get function takes the file, the name of the entry, and an example of the type you expect.",
+          "heard": "The get function takes the file, the name of the entry, and an example of the type you expect.",
+          "sent": "The get function takes the file, the name of the entry, and an example of the type you expect.",
+          "start": 2.99,
+          "end": 8.658
+        },
+        {
+          "text": "Here, a list of texts.",
+          "heard": "Here, a list of texts.",
+          "sent": "Here, a list of texts.",
+          "start": 8.809,
+          "end": 12.17
+        },
+        {
+          "text": "It finds three.",
+          "heard": "It finds three.",
+          "sent": "It finds three.",
+          "start": 12.17,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "s08w",
+      "narration": "Ask for a number instead, and get refuses. The file holds a list of texts, and the program asks for a number. Nothing wrong gets in.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "Ask for a number instead, and get refuses.",
+          "heard": "for a number instead, and Git refuses. The",
+          "sent": "Ask for a number instead, and get refuses.",
+          "start": 0.4,
+          "end": 2.77
+        },
+        {
+          "text": "The file holds a list of texts, and the program asks for a number.",
+          "heard": "file holds a list of texts, and the program asks for a number.",
+          "sent": "The file holds a list of texts, and the program asks for a number.",
+          "start": 3.401,
+          "end": 6.908
+        },
+        {
+          "text": "Nothing wrong gets in.",
+          "heard": "Nothing wrong gets in.",
+          "sent": "Nothing wrong gets in.",
+          "start": 7.252,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "narration": "Now a tool that adds a user. It wants exactly one name. It gets the users, typed. A name already there is a mistake. Otherwise, put writes the list back, with the new name at the end.",
+      "seconds": 12.4,
+      "sentences": [
+        {
+          "text": "Now a tool that adds a user.",
+          "heard": "a tool that adds a user. It",
+          "sent": "Now a tool that adds a user.",
+          "start": 0.4,
+          "end": 1.958
+        },
+        {
+          "text": "It wants exactly one name.",
+          "heard": "wants exactly one name. It",
+          "sent": "It wants exactly one name.",
+          "start": 2.405,
+          "end": 3.892
+        },
+        {
+          "text": "It gets the users, typed.",
+          "heard": "gets the users typed.",
+          "sent": "It gets the users, typed.",
+          "start": 4.279,
+          "end": 5.626
+        },
+        {
+          "text": "A name already there is a mistake.",
+          "heard": "A name already there is a mistake.",
+          "sent": "A name already there is a mistake.",
+          "start": 6.014,
+          "end": 7.756
+        },
+        {
+          "text": "Otherwise, put writes the list back, with the new name at the end.",
+          "heard": "Otherwise, put rights to list back with the new name at the end.",
+          "sent": "Otherwise, put writes the list back, with the new name at the end.",
+          "start": 8.129,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "id": "s09r",
+      "narration": "Add linus, and the file now ends with four users. Add linus again, and the tool refuses. The exit code is one, so a script can tell.",
+      "seconds": 11.6,
+      "sentences": [
+        {
+          "text": "Add linus, and the file now ends with four users.",
+          "heard": "add Linus and the file now ends with four users. Add",
+          "sent": "Add linus, and the file now ends with four users.",
+          "start": 0.4,
+          "end": 3.837
+        },
+        {
+          "text": "Add linus again, and the tool refuses.",
+          "heard": "Linus again and the tool refuses.",
+          "sent": "Add linus again, and the tool refuses.",
+          "start": 4.865,
+          "end": 7.492
+        },
+        {
+          "text": "The exit code is one, so a script can tell.",
+          "heard": "The exit code is one so a script can tell.",
+          "sent": "The exit code is one, so a script can tell.",
+          "start": 8.395,
+          "end": 10.9
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "narration": "And its types, all worked out. The file name is a text. Add takes the boxed words, and gives a text.",
+      "seconds": 8.7,
+      "sentences": [
+        {
+          "text": "And its types, all worked out.",
+          "heard": "And its types all worked out.",
+          "sent": "And its types, all worked out.",
+          "start": 0.4,
+          "end": 2.872
+        },
+        {
+          "text": "The file name is a text.",
+          "heard": "The file name is a text, add takes",
+          "sent": "The file name is a text.",
+          "start": 3.091,
+          "end": 4.388
+        },
+        {
+          "text": "Add takes the boxed words, and gives a text.",
+          "heard": "the boxed words and gives a text.",
+          "sent": "Add takes the boxed words, and gives a text.",
+          "start": 5.9,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, tuples hold values of different types together. Patterns take them apart. A {record|record} is pairs of a name and a value. And an ex tee el en file holds only data, loaded and saved with its types checked.",
+      "seconds": 13.4,
+      "sentences": [
+        {
+          "text": "So, tuples hold values of different types together.",
+          "heard": "tuples hold values of different types together.",
+          "sent": "So, tuples hold values of different types together.",
+          "start": 0.4,
+          "end": 2.715
+        },
+        {
+          "text": "Patterns take them apart.",
+          "heard": "Patterns take them apart. A",
+          "sent": "Patterns take them apart.",
+          "start": 3.507,
+          "end": 4.911
+        },
+        {
+          "text": "A record is pairs of a name and a value.",
+          "heard": "record is pairs of a name and a value.",
+          "sent": "A record is pairs of a name and a value.",
+          "start": 5.169,
+          "end": 7.704
+        },
+        {
+          "text": "And an ex tee el en file holds only data, loaded and saved with its types checked.",
+          "heard": "And an X, T, L in file holds only data, loaded and saved with its types checked.",
+          "sent": "And an ex tee el en file holds only data, loaded and saved with its types checked.",
+          "start": 7.969,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, arrays of arrays. Boxes, and how to open them.",
+      "seconds": 5.6,
+      "sentences": [
+        {
+          "text": "Next time, arrays of arrays.",
+          "heard": "Next time, arrays of arrays,",
+          "sent": "Next time, arrays of arrays.",
+          "start": 0.4,
+          "end": 3.27
+        },
+        {
+          "text": "Boxes, and how to open them.",
+          "heard": "boxes, and how to open them.",
+          "sent": "Boxes, and how to open them.",
+          "start": 3.27,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "id": "next-begin",
+      "narration": "The users were a list of boxes, each holding a text.",
+      "seconds": 4.6,
+      "sentences": [
+        {
+          "text": "The users were a list of boxes, each holding a text.",
+          "heard": "users were a list of boxes, each holding a text.",
+          "sent": "The users were a list of boxes, each holding a text.",
+          "start": 0.4,
+          "end": 3.9
+        }
+      ]
+    },
+    {
+      "id": "next-end",
+      "narration": "Open each box, and count the letters in each name. Ada has three, grace has five, and ken has three.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "Open each box, and count the letters in each name.",
+          "heard": "Open each box and count the letters in each name.",
+          "sent": "Open each box, and count the letters in each name.",
+          "start": 0.4,
+          "end": 6.196
+        },
+        {
+          "text": "Ada has three, grace has five, and ken has three.",
+          "heard": "Ada has three, Grace has five, and Ken has three.",
+          "sent": "Ada has three, grace has five, and ken has three.",
+          "start": 6.508,
+          "end": 11.2
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write the opposite tool. It removes a user, and refuses a name that is not there. The links are in the description.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "Before the next episode, write the opposite tool.",
+          "heard": "Before the next episode, write the opposite tool.",
+          "sent": "Before the next episode, write the opposite tool.",
+          "start": 0.4,
+          "end": 2.55
+        },
+        {
+          "text": "It removes a user, and refuses a name that is not there.",
+          "heard": "It removes a user and refuses a name that is not there. The links",
+          "sent": "It removes a user, and refuses a name that is not there.",
+          "start": 3.192,
+          "end": 5.899
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "are in the description.",
+          "sent": "The links are in the description.",
+          "start": 6.57,
+          "end": 7.8
+        }
+      ]
+    }
+  ]
+}

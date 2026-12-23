@@ -1,0 +1,1162 @@
+{
+  "slug": "al-17-tuples",
+  "kind": "story",
+  "title": "Tuples and Data Files in X_eTaL",
+  "summary": "Array languages: tuples in X_eTaL, a pair, patterns that take it apart, a function that gives two values, and a record of name-value pairs; then the same record in a .xtln data file, shown by xetal data, imported with d_ata< and f_ield<, read with a typed []X_GET, and written by a small tool with []X_PUT.",
+  "order": 120,
+  "fps": 30,
+  "brand": "Array Languages: episode 21",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/merry-waltz.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "youtube": "KyMOgbmSgB4",
+  "published": "2026-12-18",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Tuples and Data Files in X_eTaL",
+      "lines": [
+        "Values that belong together,",
+        "and files that hold only data"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al-17-tuples/block-notations.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 8.2,
+      "heading": "Last time",
+      "narration": "Last time, a command line tool, head. Today, tuples, and files that hold only data, written in {X_eTaL|@xtl} itself.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "a command-line tool: head"
+          },
+          {
+            "text": "Today",
+            "sub": "tuples, and .xtln data files"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 13.4,
+      "heading": "The plan",
+      "narration": "First, tuples. A few values of different types, held together. Then a data file, its values and their types. And last, a small tool that opens the file, and changes it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Tuples",
+            "sub": "values of different types, together"
+          },
+          {
+            "text": "A data file",
+            "sub": ".xtln: values, and their types"
+          },
+          {
+            "text": "A tool",
+            "sub": "reads the file, and writes it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s01",
+      "seconds": 13.7,
+      "heading": "A pair",
+      "narration": "A tuple is values in parentheses, separated by commas. This one is a pair. A name, and a number. Its type says so. A text, then a whole number.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "p := (\"port\", 8080)"
+          },
+          {
+            "xtl": "p"
+          },
+          {
+            "code": "$ xetal run pair.xtl"
+          },
+          {
+            "code": "(\"port\", 8080)"
+          },
+          {
+            "code": "$ xetal type pair.xtl"
+          },
+          {
+            "code": "p : (Char, Int)"
+          },
+          {
+            "code": "(Char, Int)"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "seconds": 11.1,
+      "heading": "Take it apart",
+      "narration": "A pattern takes the pair apart. Name gets the first part, port the second. Each part keeps its own type, so port plus one is a number.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "p := (\"port\", 8080)"
+          },
+          {
+            "xtl": "(name, port) := p"
+          },
+          {
+            "xtl": "name"
+          },
+          {
+            "xtl": "port + 1"
+          },
+          {
+            "code": "$ xetal run pair.xtl"
+          },
+          {
+            "code": "port"
+          },
+          {
+            "code": "8081"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "seconds": 8.6,
+      "heading": "Two values back",
+      "narration": "A function can give back a tuple. Span gives the smallest and the largest, as a pair. A pattern takes them apart again, into low and high.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:s_pan := { x -> ('m_in r_/ x, 'm_ax r_/ x) }"
+          },
+          {
+            "xtl": "u:s_pan 3 1 4 1 5 9 2 6"
+          },
+          {
+            "xtl": "(lo, hi) := u:s_pan 3 1 4 1 5 9 2 6"
+          },
+          {
+            "xtl": "hi - lo"
+          },
+          {
+            "code": "$ xetal run span.xtl"
+          },
+          {
+            "code": "(1, 9)"
+          },
+          {
+            "code": "8"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03t",
+      "seconds": 6.4,
+      "heading": "Its type",
+      "narration": "Its type was worked out. Span takes numbers, and gives a pair of the same kind of number.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type span.xtl"
+          },
+          {
+            "code": "u:s_pan : Num a => a -> (a, a)"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "seconds": 10.2,
+      "heading": "A tuple is not an array",
+      "narration": "But a tuple is not an array. Add one to it, and the program does not run. The types say why. Plus wants an array, and found a tuple.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "p := (\"port\", 8080)"
+          },
+          {
+            "xtl": "p + 1"
+          },
+          {
+            "code": "$ xetal run pair.xtl"
+          },
+          {
+            "code": "error[type-mismatch]: expected an array, found a tuple"
+          },
+          {
+            "code": "2 | p + 1"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "seconds": 13.1,
+      "heading": "A record",
+      "narration": "Pairs of a name and a value make a {record|record}. Here, a server. A host, a port, and whether it uses encryption. A pattern of the same shape takes out the values, and an underscore skips each name.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "server := ((\"host\", \"x.local\"), (\"port\", 8080), (\"tls\", 1 = 0))"
+          },
+          {
+            "xtl": "((_, host), (_, port), (_, tls)) := server"
+          },
+          {
+            "xtl": "host"
+          },
+          {
+            "xtl": "port"
+          },
+          {
+            "code": "$ xetal run server.xtl"
+          },
+          {
+            "code": "x.local"
+          },
+          {
+            "code": "8080"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05t",
+      "seconds": 8.3,
+      "heading": "Its type",
+      "narration": "Its type is the shape. Three pairs, each a name and a value. The last value is true or false.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type server.xtl"
+          },
+          {
+            "code": "server : ((Char, Char), (Char, Int), (Char, Bool))"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "seconds": 17.9,
+      "heading": "A data file",
+      "narration": "Now put the settings in a file of their own. The file type, ex tee el en, stands for {X_eTaL|@xtl} notation. It holds only data, written as {X_eTaL|@xtl} values, with comments. A server, and a list of users. Data prints every value.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "server := ((\"host\", \"x.local\"), (\"port\", 8080), (\"tls\", 1 = 0))"
+          },
+          {
+            "xtl": "users := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "code": "$ xetal data settings.xtln"
+          },
+          {
+            "code": "server"
+          },
+          {
+            "code": "((\"host\", \"x.local\"), (\"port\", 8080), (\"tls\", 0))"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06b",
+      "seconds": 4.7,
+      "heading": "Its values",
+      "narration": "The users are a list of texts, each in a box.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "users"
+          },
+          {
+            "code": "┌→────────────────────┐"
+          },
+          {
+            "code": "│ ┌→──┐ ┌→────┐ ┌→──┐ │"
+          },
+          {
+            "code": "│ │ada│ │grace│ │ken│ │"
+          },
+          {
+            "code": "│ └───┘ └─────┘ └───┘ │"
+          },
+          {
+            "code": "└∊────────────────────┘"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "s06t",
+      "seconds": 8.5,
+      "heading": "Types and JSON",
+      "narration": "With types, data gives the type of each value, worked out. And with {JSON|jay, son}, the same values as {JSON|jay, son}, for any other program.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal data --types settings.xtln"
+          },
+          {
+            "code": "server : ((Char, Char), (Char, Int), (Char, Bool))"
+          },
+          {
+            "code": "users : Box Char"
+          },
+          {
+            "code": "$ xetal data --json settings.xtln"
+          },
+          {
+            "code": "  \"server\": {\"host\": \"x.local\", \"port\": 8080, \"tls\": false},"
+          },
+          {
+            "code": "  \"users\": [\"ada\", \"grace\", \"ken\"]"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conv",
+      "seconds": 15.5,
+      "heading": "Other formats",
+      "narration": "{X_eTaL|@xtl} comes with a demonstration program that changes data from one form to another. It takes {JSON|jay, son}, {TOML|tom, el}, {YAML|yam, el}, or {X_eTaL|@xtl} data, and writes all four. From the {JSON|jay, son} of the settings, here they are as {TOML|tom, el}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal data --json settings.xtln > settings.json"
+          },
+          {
+            "code": "$ xetal run roundtrip.xtl settings.json | grep -A2 '^== toml'"
+          },
+          {
+            "code": "== toml"
+          },
+          {
+            "code": "server = { host = \"x.local\", port = 8080, tls = false }"
+          },
+          {
+            "code": "users = [\"ada\", \"grace\", \"ken\"]"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conv-yaml",
+      "seconds": 4.7,
+      "heading": "As YAML",
+      "narration": "And as {YAML|yam, el}. The same values, written another way.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run roundtrip.xtl settings.json | grep -A5 '^== yaml'"
+          },
+          {
+            "code": "== yaml"
+          },
+          {
+            "code": "server:"
+          },
+          {
+            "code": "  host: \"x.local\""
+          },
+          {
+            "code": "  port: 8080"
+          },
+          {
+            "code": "  tls: false"
+          },
+          {
+            "code": "users: [\"ada\", \"grace\", \"ken\"]"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "conv-back",
+      "seconds": 9.2,
+      "heading": "Checked both ways",
+      "narration": "Each form is checked by converting it back. All four come out the same. But on the way, the values have no types. Each is only text, with its kind.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal run roundtrip.xtl settings.json | tail -5"
+          },
+          {
+            "code": "== read back"
+          },
+          {
+            "code": "json: same"
+          },
+          {
+            "code": "toml: same"
+          },
+          {
+            "code": "yaml: same"
+          },
+          {
+            "code": "xtln: same"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "toml",
+      "seconds": 8.9,
+      "heading": "A TOML list",
+      "narration": "A {TOML|tom, el} list of texts goes straight in. List gives the users, as boxed texts. Three of them.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ cat settings.toml"
+          },
+          {
+            "code": "server = { host = \"x.local\", port = 8080, tls = false }"
+          },
+          {
+            "code": "users = [\"ada\", \"grace\", \"ken\"]"
+          },
+          {
+            "xtl": "users := \"settings.toml\" []L_IST \"users\""
+          },
+          {
+            "xtl": "t_ally users"
+          },
+          {
+            "code": "$ xetal run toml.xtl"
+          },
+          {
+            "code": "3"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "serde",
+      "seconds": 16.8,
+      "heading": "Compared with serde",
+      "narration": "In Rust, the {serde|sir, dee} crate turns typed values into many formats, and back. Here, data files keep their types, both ways. {JSON|jay, son}, {TOML|tom, el}, and {YAML|yam, el} work too, but for now without types. Typed {JSON|jay, son} is the next step, asked of {X_eTaL|@xtl}.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Rust: serde",
+            "sub": "typed values to and from many formats"
+          },
+          {
+            "text": ".xtln",
+            "sub": "typed both ways: d_ata<, []X_GET, []X_PUT"
+          },
+          {
+            "text": "JSON, TOML, YAML",
+            "sub": "converted, untyped: demos/xtln/roundtrip.xtl"
+          },
+          {
+            "text": "Next",
+            "sub": "JSON straight to a typed value (asked)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "seconds": 15.4,
+      "heading": "Bring it in",
+      "narration": "A program brings in the file with a prefix, as it would a library. Field takes one part of the {record|record} by its name. The port, eight zero eight zero. And the users are three.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "\"d:\" d_ata< \"settings.xtln\""
+          },
+          {
+            "xtl": "\"port\" f_ield< \"d:server\""
+          },
+          {
+            "xtl": "t_ally d:users"
+          },
+          {
+            "code": "$ xetal run read.xtl"
+          },
+          {
+            "code": "8080"
+          },
+          {
+            "code": "3"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "seconds": 13.7,
+      "heading": "Read it, typed",
+      "narration": "Or get one entry while the program runs. The get function takes the file, the name of the entry, and an example of the type you expect. Here, a list of texts. It finds three.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "users := (\"settings.xtln\", \"users\") []X_GET 0 r_eshape e_nclose \"\""
+          },
+          {
+            "xtl": "t_ally users"
+          },
+          {
+            "code": "$ xetal run read.xtl"
+          },
+          {
+            "code": "3"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s08w",
+      "seconds": 8.9,
+      "heading": "The wrong type",
+      "narration": "Ask for a number instead, and get refuses. The file holds a list of texts, and the program asks for a number. Nothing wrong gets in.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "users := (\"settings.xtln\", \"users\") []X_GET 0"
+          },
+          {
+            "xtl": "t_ally users"
+          },
+          {
+            "code": "$ xetal run read.xtl"
+          },
+          {
+            "code": "error[xtln-type]: settings.xtln: entry `users`: the file has type Box Char, the program reads Int"
+          },
+          {
+            "code": "1 | users := (\"settings.xtln\", \"users\") []X_GET 0"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "seconds": 12.4,
+      "heading": "A tool that writes",
+      "narration": "Now a tool that adds a user. It wants exactly one name. It gets the users, typed. A name already there is a mistake. Otherwise, put writes the list back, with the new name at the end.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "u:a_dd := { w ->"
+          },
+          {
+            "xtl": "  1 != t_ally w ? []P_ANIC \"adduser.xtl: give one name\""
+          },
+          {
+            "xtl": "  users := (file, \"users\") []X_GET 0 r_eshape e_nclose \"\""
+          },
+          {
+            "xtl": "  (f_irst w) m_ember? users ? []P_ANIC \"adduser.xtl: already a user\""
+          },
+          {
+            "xtl": "  _ := file []X_PUT (\"users\", users c_at w)"
+          },
+          {
+            "xtl": "  \"added \" c_at d_isclose f_irst w"
+          },
+          {
+            "xtl": "}"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            6
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s09r",
+      "seconds": 11.6,
+      "heading": "Run it",
+      "narration": "Add linus, and the file now ends with four users. Add linus again, and the tool refuses. The exit code is one, so a script can tell.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ ./adduser.xtl linus"
+          },
+          {
+            "code": "added linus"
+          },
+          {
+            "code": "$ tail -1 settings.xtln"
+          },
+          {
+            "code": "users := \"ada\" \"grace\" \"ken\" \"linus\""
+          },
+          {
+            "code": "$ ./adduser.xtl linus"
+          },
+          {
+            "code": "error[panic]: adduser.xtl: already a user"
+          },
+          {
+            "code": "$ ./adduser.xtl linus 2>/dev/null; echo $?"
+          },
+          {
+            "code": "1"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "types",
+      "seconds": 8.7,
+      "heading": "Types",
+      "narration": "And its types, all worked out. The file name is a text. Add takes the boxed words, and gives a text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "$ xetal type adduser.xtl"
+          },
+          {
+            "code": "file : Char"
+          },
+          {
+            "code": "u:a_dd : Box Char -> Char"
+          },
+          {
+            "code": "Char"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 13.4,
+      "heading": "In short",
+      "narration": "So, tuples hold values of different types together. Patterns take them apart. A {record|record} is pairs of a name and a value. And an ex tee el en file holds only data, loaded and saved with its types checked.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Tuples",
+            "sub": "(\"port\", 8080) : (Char, Int)"
+          },
+          {
+            "text": "Patterns",
+            "sub": "(name, port) := p"
+          },
+          {
+            "text": "Records",
+            "sub": "pairs of a name and a value"
+          },
+          {
+            "text": ".xtln files",
+            "sub": "data only: d_ata<, []X_GET, []X_PUT, xetal data"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 5.6,
+      "heading": "Next time",
+      "narration": "Next time, arrays of arrays. Boxes, and how to open them.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "arrays of arrays: boxes, d_isclose, e_ach"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next-begin",
+      "seconds": 4.6,
+      "heading": "Boxes",
+      "narration": "The users were a list of boxes, each holding a text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "w"
+          },
+          {
+            "code": "$ xetal run begin.xtl"
+          },
+          {
+            "code": "┌→────────────────────┐"
+          },
+          {
+            "code": "│ ┌→──┐ ┌→────┐ ┌→──┐ │"
+          },
+          {
+            "code": "│ │ada│ │grace│ │ken│ │"
+          },
+          {
+            "code": "│ └───┘ └─────┘ └───┘ │"
+          },
+          {
+            "code": "└∊────────────────────┘"
+          }
+        ],
+        "focus": [
+          []
+        ]
+      }
+    },
+    {
+      "id": "next-end",
+      "seconds": 11.9,
+      "heading": "Each, opened",
+      "narration": "Open each box, and count the letters in each name. Ada has three, grace has five, and ken has three.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "w := \"ada\" \"grace\" \"ken\""
+          },
+          {
+            "xtl": "'[t_ally d_isclose] e_ach w"
+          },
+          {
+            "code": "$ xetal run end.xtl"
+          },
+          {
+            "code": "3 5 3"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 8.5,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, write the opposite tool. It removes a user, and refuses a name that is not there. The links are in the description.",
+      "lines": [
+        "start from adduser.xtl",
+        "write deluser.xtl NAME: remove a user from settings.xtln",
+        "refuse a name that is not there, with a failing exit code"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

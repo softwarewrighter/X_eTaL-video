@@ -5,6 +5,10 @@
 // scrubbed. Nothing to install. Also serves the review pages
 // (scripts/review.mjs) from out/review/ under /X_eTaL-video/review/:
 // they hold videos, so they are never part of pages/ or published.
+// And, under /X_eTaL-video/local/, a lesson's rendered video from out/
+// (SLUG-FORMAT-remotion.mp4 only), which the experiments page plays
+// when it is served here: those videos are not on YouTube, and are
+// never in git or on the published site (the author, 2026-12-13).
 //   scripts/serve-pages.mjs [PORT]
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
@@ -12,7 +16,8 @@ import { dirname, extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const pages = join(dirname(fileURLToPath(import.meta.url)), "..", "pages");
-const reviews = join(dirname(fileURLToPath(import.meta.url)), "..", "out", "review");
+const outDir = join(dirname(fileURLToPath(import.meta.url)), "..", "out");
+const reviews = join(outDir, "review");
 const port = Number(process.argv[2] || 8427);
 const base = "/X_eTaL-video/";
 const types = { ".html": "text/html; charset=utf-8", ".mp4": "video/mp4", ".jpg": "image/jpeg", ".png": "image/png", ".ico": "image/x-icon", ".wav": "audio/wav", ".webp": "image/webp", ".json": "application/json" };
@@ -20,9 +25,11 @@ const types = { ".html": "text/html; charset=utf-8", ".mp4": "video/mp4", ".jpg"
 createServer((req, res) => {
   const path = decodeURIComponent(new URL(req.url, "http://x").pathname);
   if (!path.startsWith(base)) { res.writeHead(302, { Location: base }).end(); return; }
+  const local = /^local\/([a-z0-9-]+-(?:portrait|landscape)-remotion\.mp4)$/.exec(path.slice(base.length));
+  if (path.startsWith(base + "local/") && !local) { res.writeHead(404).end("not found"); return; }
   const review = path.startsWith(base + "review/");
-  const from = review ? reviews : pages;
-  let file = normalize(join(from, path.slice(base.length + (review ? "review/".length : 0))));
+  const from = local ? outDir : review ? reviews : pages;
+  let file = local ? join(outDir, local[1]) : normalize(join(from, path.slice(base.length + (review ? "review/".length : 0))));
   if (!file.startsWith(from)) { res.writeHead(403).end(); return; }
   if (existsSync(file) && statSync(file).isDirectory()) file = join(file, "index.html");
   if (!existsSync(file)) { res.writeHead(404).end("not found"); return; }

@@ -1,0 +1,656 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "plan",
+      "narration": "This is a new series, on stack languages. First, what a stack is, and the order a stack language writes in. Then the first words of Forth. A little history. And last, {COR24|core twenty four} Forth, running in the browser.",
+      "seconds": 15,
+      "sentences": [
+        {
+          "text": "This is a new series, on stack languages.",
+          "heard": "is a new series on Stack Languages.",
+          "sent": "This is a new series, on stack languages.",
+          "start": 0.4,
+          "end": 2.754
+        },
+        {
+          "text": "First, what a stack is, and the order a stack language writes in.",
+          "heard": "First, what a stack is, and the order a stack language writes in. Then the",
+          "sent": "First, what a stack is, and the order a stack language writes in.",
+          "start": 2.908,
+          "end": 6.617
+        },
+        {
+          "text": "Then the first words of Forth.",
+          "heard": "first words a fourth, a little history. And",
+          "sent": "Then the first words of Forth.",
+          "start": 7.618,
+          "end": 11.11
+        },
+        {
+          "text": "A little history.",
+          "heard": "",
+          "sent": "A little history.",
+          "start": 11.395,
+          "end": 11
+        },
+        {
+          "text": "And last, COR24 Forth, running in the browser.",
+          "heard": "And last, core24 fourth, running in the browser.",
+          "sent": "And last, core twenty four Forth, running in the browser.",
+          "start": 11,
+          "end": 14.3
+        }
+      ]
+    },
+    {
+      "id": "pile",
+      "narration": "A stack is a pile of values. One goes on. Two goes on top of it. Then three. The last one on is the first one off.",
+      "seconds": 8,
+      "sentences": [
+        {
+          "text": "A stack is a pile of values.",
+          "heard": "stack is a pile of values.",
+          "sent": "A stack is a pile of values.",
+          "start": 0.4,
+          "end": 1.89
+        },
+        {
+          "text": "One goes on.",
+          "heard": "One goes on.",
+          "sent": "One goes on.",
+          "start": 2.136,
+          "end": 2.756
+        },
+        {
+          "text": "Two goes on top of it.",
+          "heard": "Two goes on top of it. Then",
+          "sent": "Two goes on top of it.",
+          "start": 2.941,
+          "end": 3.737
+        },
+        {
+          "text": "Then three.",
+          "heard": "three.",
+          "sent": "Then three.",
+          "start": 4.638,
+          "end": 5.603
+        },
+        {
+          "text": "The last one on is the first one off.",
+          "heard": "The last one on is the first one on.",
+          "sent": "The last one on is the first one off.",
+          "start": 5.802,
+          "end": 7.3
+        }
+      ]
+    },
+    {
+      "id": "postfix",
+      "narration": "Most languages write three plus four, with the plus between its operands. That is infix. A stack language writes three, four, plus. The operator comes after its operands. That is postfix, also called reverse {Polish|Pole ish} notation.",
+      "seconds": 16.3,
+      "sentences": [
+        {
+          "text": "Most languages write three plus four, with the plus between its operands.",
+          "heard": "Most languages write 3+4 with the + between its operands. That",
+          "sent": "Most languages write three plus four, with the plus between its operands.",
+          "start": 0.4,
+          "end": 4.468
+        },
+        {
+          "text": "That is infix.",
+          "heard": "That is infix.",
+          "sent": "That is infix.",
+          "start": 4.928,
+          "end": 5.697
+        },
+        {
+          "text": "A stack language writes three, four, plus.",
+          "heard": "A stack language writes 3+4+. The",
+          "sent": "A stack language writes three, four, plus.",
+          "start": 6.08,
+          "end": 8.96
+        },
+        {
+          "text": "The operator comes after its operands.",
+          "heard": "operator comes after its operands. That",
+          "sent": "The operator comes after its operands.",
+          "start": 9.312,
+          "end": 11.088
+        },
+        {
+          "text": "That is postfix, also called reverse Polish notation.",
+          "heard": "is postfix, also called reverse pole-ish notation.",
+          "sent": "That is postfix, also called reverse Pole ish notation.",
+          "start": 11.439,
+          "end": 15.6
+        }
+      ]
+    },
+    {
+      "id": "polish",
+      "narration": "{Polish|Pole ish} notation, from a {Polish|Pole ish} logician in the nineteen twenties, puts the operator first. Reverse {Polish|Pole ish} puts it last.",
+      "seconds": 8.2,
+      "sentences": [
+        {
+          "text": "Polish notation, from a Polish logician in the nineteen twenties, puts the operator first.",
+          "heard": "Pole-ish notation from a Pole-ish logician in the 1920s puts the operator first.",
+          "sent": "Pole ish notation, from a Pole ish logician in the nineteen twenties, puts the operator first.",
+          "start": 0.4,
+          "end": 5.2
+        },
+        {
+          "text": "Reverse Polish puts it last.",
+          "heard": "Reverse Pole-ish puts it last.",
+          "sent": "Reverse Pole ish puts it last.",
+          "start": 5.2,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": "r347",
+      "narration": "Here is three four plus dot, one word at a time. Three goes on the stack. Four goes on top of it. Plus takes the top two, adds them, and puts back seven. And dot takes the seven off, and prints it.",
+      "seconds": 13.5,
+      "sentences": [
+        {
+          "text": "Here is three four plus dot, one word at a time.",
+          "heard": "is three four plus dot one word at a time three",
+          "sent": "Here is three four plus dot, one word at a time.",
+          "start": 0.4,
+          "end": 2.863
+        },
+        {
+          "text": "Three goes on the stack.",
+          "heard": "goes on the stack",
+          "sent": "Three goes on the stack.",
+          "start": 3.204,
+          "end": 4.123
+        },
+        {
+          "text": "Four goes on top of it.",
+          "heard": "four goes on top of it plus takes",
+          "sent": "Four goes on top of it.",
+          "start": 4.541,
+          "end": 5.889
+        },
+        {
+          "text": "Plus takes the top two, adds them, and puts back seven.",
+          "heard": "the top two adds them and puts back seven and",
+          "sent": "Plus takes the top two, adds them, and puts back seven.",
+          "start": 6.51,
+          "end": 9.606
+        },
+        {
+          "text": "And dot takes the seven off, and prints it.",
+          "heard": "Dot takes the seven off and prints it",
+          "sent": "And dot takes the seven off, and prints it.",
+          "start": 10.015,
+          "end": 12.8
+        }
+      ]
+    },
+    {
+      "id": "forth",
+      "narration": "In Forth, that one line is the whole program. It prints seven, and then {ok|okay}, ready for the next line.",
+      "seconds": 6.8,
+      "sentences": [
+        {
+          "text": "In Forth, that one line is the whole program.",
+          "heard": "fourth, that one line is the whole program.",
+          "sent": "In Forth, that one line is the whole program.",
+          "start": 0.4,
+          "end": 2.542
+        },
+        {
+          "text": "It prints seven, and then ok, ready for the next line.",
+          "heard": "It prints 7, and then OK, ready for the next line.",
+          "sent": "It prints seven, and then okay, ready for the next line.",
+          "start": 2.798,
+          "end": 6.1
+        }
+      ]
+    },
+    {
+      "id": "parens",
+      "narration": "There are no parentheses to write. Two plus three, times four, is two three plus, four times. Two plus three times four is two three four times, plus. The order of the words is the order of the work.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "There are no parentheses to write.",
+          "heard": "There are no parentheses to write.",
+          "sent": "There are no parentheses to write.",
+          "start": 0.4,
+          "end": 1.64
+        },
+        {
+          "text": "Two plus three, times four, is two three plus, four times.",
+          "heard": "Two plus three times four is two three plus four times. Two plus three",
+          "sent": "Two plus three, times four, is two three plus, four times.",
+          "start": 2.076,
+          "end": 5.542
+        },
+        {
+          "text": "Two plus three times four is two three four times, plus.",
+          "heard": "three times four is two three four times plus.",
+          "sent": "Two plus three times four is two three four times, plus.",
+          "start": 6.306,
+          "end": 8.838
+        },
+        {
+          "text": "The order of the words is the order of the work.",
+          "heard": "The order of the words is the order of the work.",
+          "sent": "The order of the words is the order of the work.",
+          "start": 9.004,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "narration": "For minus and divide, order matters. The value on top is the second operand. Ten three minus is seven. Seven two divide is three, and seven two mod is the remainder, one.",
+      "seconds": 12.1,
+      "sentences": [
+        {
+          "text": "For minus and divide, order matters.",
+          "heard": "minus and divide, order matters.",
+          "sent": "For minus and divide, order matters.",
+          "start": 0.4,
+          "end": 2.114
+        },
+        {
+          "text": "The value on top is the second operand.",
+          "heard": "The value on top is the second operand, 10",
+          "sent": "The value on top is the second operand.",
+          "start": 2.823,
+          "end": 4.619
+        },
+        {
+          "text": "Ten three minus is seven.",
+          "heard": "3 minus is 7,",
+          "sent": "Ten three minus is seven.",
+          "start": 5.71,
+          "end": 6.886
+        },
+        {
+          "text": "Seven two divide is three, and seven two mod is the remainder, one.",
+          "heard": "7 2 divide is 3, and 7 2 mod is the remainder one.",
+          "sent": "Seven two divide is three, and seven two mod is the remainder, one.",
+          "start": 7.318,
+          "end": 11.4
+        }
+      ]
+    },
+    {
+      "id": "dots",
+      "narration": "{.S|dot, ess} shows the stack, without changing it. First the depth, three, then the items, with the top on the right.",
+      "seconds": 7.3,
+      "sentences": [
+        {
+          "text": "S shows the stack, without changing it.",
+          "heard": "as shows the stack without changing",
+          "sent": "dot, ess shows the stack, without changing it.",
+          "start": 0.4,
+          "end": 2.599
+        },
+        {
+          "text": "First the depth, three, then the items, with the top on the right.",
+          "heard": "it. First the depth three, then the items with the top on the right.",
+          "sent": "First the depth, three, then the items, with the top on the right.",
+          "start": 2.804,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "id": "shuffle",
+      "narration": "Four words move values on the stack. Dup copies the top. Drop throws the top away. Swap trades the top two. And over copies the second one, over the top.",
+      "seconds": 10.6,
+      "sentences": [
+        {
+          "text": "Four words move values on the stack.",
+          "heard": "words move values on the stack,",
+          "sent": "Four words move values on the stack.",
+          "start": 0.4,
+          "end": 2.225
+        },
+        {
+          "text": "Dup copies the top.",
+          "heard": "dupe copies the top,",
+          "sent": "Dup copies the top.",
+          "start": 2.753,
+          "end": 3.93
+        },
+        {
+          "text": "Drop throws the top away.",
+          "heard": "drop throws the top away, swap",
+          "sent": "Drop throws the top away.",
+          "start": 4.123,
+          "end": 5.266
+        },
+        {
+          "text": "Swap trades the top two.",
+          "heard": "trades the top two,",
+          "sent": "Swap trades the top two.",
+          "start": 5.802,
+          "end": 7.522
+        },
+        {
+          "text": "And over copies the second one, over the top.",
+          "heard": "and over copies the second one over the top.",
+          "sent": "And over copies the second one, over the top.",
+          "start": 7.769,
+          "end": 9.9
+        }
+      ]
+    },
+    {
+      "id": "shuffle-run",
+      "narration": "Here they are in Forth, each followed by dot, ess. And five dup times multiplies five by itself, twenty five.",
+      "seconds": 7.1,
+      "sentences": [
+        {
+          "text": "Here they are in Forth, each followed by dot, ess.",
+          "heard": "they are in fourth, each followed by dot, s, and",
+          "sent": "Here they are in Forth, each followed by dot, ess.",
+          "start": 0.4,
+          "end": 2.949
+        },
+        {
+          "text": "And five dup times multiplies five by itself, twenty five.",
+          "heard": "5 dupe times multiplies 5 by itself, 25.",
+          "sent": "And five dup times multiplies five by itself, twenty five.",
+          "start": 3.487,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "narration": "Every Forth word takes its inputs from the stack, and leaves its outputs there. Its stack effect says which, before and after the dashes. Values pass from word to word on the stack, with nothing between the words but spaces.",
+      "seconds": 13.4,
+      "sentences": [
+        {
+          "text": "Every Forth word takes its inputs from the stack, and leaves its outputs there.",
+          "heard": "Every fourth word takes its inputs from the stack and leaves its outputs there. Its stack",
+          "sent": "Every Forth word takes its inputs from the stack, and leaves its outputs there.",
+          "start": 0.4,
+          "end": 4.146
+        },
+        {
+          "text": "Its stack effect says which, before and after the dashes.",
+          "heard": "effect says which before and after the dashes. The",
+          "sent": "Its stack effect says which, before and after the dashes.",
+          "start": 5.13,
+          "end": 8.21
+        },
+        {
+          "text": "Values pass from word to word on the stack, with nothing between the words but spaces.",
+          "heard": "values pass from word to word on the stack, with nothing between the words but spaces.",
+          "sent": "Values pass from word to word on the stack, with nothing between the words but spaces.",
+          "start": 8.553,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "id": "others",
+      "narration": "Forth is not the only stack language. Hewlett Packard calculators take reverse {Polish|Pole ish}. PostScript, the page language of printers, is one. So is {dc|dee, see}, the Unix desk calculator, and Joy, and Factor. {Uiua|wee, wah} is a stack language with arrays, from the {APL|eh, pee, elle} family. And the machines under Java and WebAssembly run on a stack.",
+      "seconds": 20.9,
+      "sentences": [
+        {
+          "text": "Forth is not the only stack language.",
+          "heard": "Fourth is not the only stack language. Hewlett",
+          "sent": "Forth is not the only stack language.",
+          "start": 0.4,
+          "end": 2.309
+        },
+        {
+          "text": "Hewlett Packard calculators take reverse Polish.",
+          "heard": "Packard calculators take reverse polish.",
+          "sent": "Hewlett Packard calculators take reverse Pole ish.",
+          "start": 2.724,
+          "end": 5.061
+        },
+        {
+          "text": "PostScript, the page language of printers, is one.",
+          "heard": "PostScript, the page language of printers, is one. So is",
+          "sent": "PostScript, the page language of printers, is one.",
+          "start": 5.239,
+          "end": 7.641
+        },
+        {
+          "text": "So is dc, the Unix desk calculator, and Joy, and Factor.",
+          "heard": "DEC, the Unix desk calculator, and Joy and Factor.",
+          "sent": "So is dee, see, the Unix desk calculator, and Joy, and Factor.",
+          "start": 8.28,
+          "end": 11.506
+        },
+        {
+          "text": "Uiua is a stack language with arrays, from the APL family.",
+          "heard": "WEE-WA is a stack language with arrays from the APL family,",
+          "sent": "wee, wah is a stack language with arrays, from the eh, pee, elle family.",
+          "start": 11.918,
+          "end": 16.397
+        },
+        {
+          "text": "And the machines under Java and WebAssembly run on a stack.",
+          "heard": "and the machines under Java and WebAssembly run on a stack.",
+          "sent": "And the machines under Java and WebAssembly run on a stack.",
+          "start": 16.679,
+          "end": 20.2
+        }
+      ]
+    },
+    {
+      "id": "h1968",
+      "narration": "Forth was made by Chuck Moore. He wrote the first one at Mohasco Industries, on an {IBM|@ibm} eleven thirty, in nineteen sixty eight. He meant it as fourth generation software. But that computer kept file names to five letters, so fourth lost its {u|you}.",
+      "seconds": 15.6,
+      "sentences": [
+        {
+          "text": "Forth was made by Chuck Moore.",
+          "heard": "Fourth was made by Chuck Moore.",
+          "sent": "Forth was made by Chuck Moore.",
+          "start": 0.4,
+          "end": 1.955
+        },
+        {
+          "text": "He wrote the first one at Mohasco Industries, on an IBM eleven thirty, in nineteen sixty eight.",
+          "heard": "He wrote the first one at Mohasco Industries on an IBM 1130 in 1968.",
+          "sent": "He wrote the first one at Mohasco Industries, on an IBM eleven thirty, in nineteen sixty eight.",
+          "start": 2.078,
+          "end": 7.442
+        },
+        {
+          "text": "He meant it as fourth generation software.",
+          "heard": "He meant it as fourth generation software but that",
+          "sent": "He meant it as fourth generation software.",
+          "start": 7.602,
+          "end": 10.263
+        },
+        {
+          "text": "But that computer kept file names to five letters, so fourth lost its u.",
+          "heard": "computer kept file names to five letters so fourth lost its use.",
+          "sent": "But that computer kept file names to five letters, so fourth lost its you.",
+          "start": 11.006,
+          "end": 14.9
+        }
+      ]
+    },
+    {
+      "id": "h1971",
+      "narration": "In nineteen seventy one he moved to the National Radio Astronomy Observatory. There Forth ran the radio telescope at Kitt Peak, in Arizona. A company followed, Forth Incorporated, and then standards, in seventy nine, eighty three, and ninety four.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "In nineteen seventy one he moved to the National Radio Astronomy Observatory.",
+          "heard": "In 1971, he moved to the National Radio Astronomy Observatory.",
+          "sent": "In nineteen seventy one he moved to the National Radio Astronomy Observatory.",
+          "start": 0.4,
+          "end": 5.041
+        },
+        {
+          "text": "There Forth ran the radio telescope at Kitt Peak, in Arizona.",
+          "heard": "Thereforth ran the radio telescope at Kitt Peak in Arizona.",
+          "sent": "There Forth ran the radio telescope at Kitt Peak, in Arizona.",
+          "start": 5.209,
+          "end": 8.787
+        },
+        {
+          "text": "A company followed, Forth Incorporated, and then standards, in seventy nine, eighty three, and ninety four.",
+          "heard": "The company followed, forth incorporated, and then standards, in '79, '83, and '94.",
+          "sent": "A company followed, Forth Incorporated, and then standards, in seventy nine, eighty three, and ninety four.",
+          "start": 8.96,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "cor24",
+      "narration": "This series starts with {COR24|core twenty four} Forth. {COR24|core twenty four} is a twenty four bit {RISC|risk} processor, designed by MakerLisp, made to run on an {FPGA|eff, pee, gee, eh}. {COR24|core twenty four} Forth is my Forth for it. Then come Reva, and Forthlet.",
+      "seconds": 15.5,
+      "sentences": [
+        {
+          "text": "This series starts with COR24 Forth.",
+          "heard": "This series starts with core 24/4.",
+          "sent": "This series starts with core twenty four Forth.",
+          "start": 0.4,
+          "end": 3.253
+        },
+        {
+          "text": "COR24 is a twenty four bit RISC processor, designed by MakerLisp, made to run on an FPGA.",
+          "heard": "Core 24 is a 24-bit RISC processor designed by MakerLISP, made to run on an FPGA.",
+          "sent": "core twenty four is a twenty four bit risk processor, designed by MakerLisp, made to run on an eff, pee, gee, eh.",
+          "start": 3.596,
+          "end": 10.504
+        },
+        {
+          "text": "COR24 Forth is my Forth for it.",
+          "heard": "Core 24/4 is my fourth for it.",
+          "sent": "core twenty four Forth is my Forth for it.",
+          "start": 10.633,
+          "end": 12.88
+        },
+        {
+          "text": "Then come Reva, and Forthlet.",
+          "heard": "Then come Riva and Forthlet.",
+          "sent": "Then come Reva, and Forthlet.",
+          "start": 13.08,
+          "end": 14.8
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "narration": "And it runs in the browser. The page runs the {COR24|core twenty four} emulator, built for WebAssembly, with Forth on it. Type three four plus dot, and it prints seven. Then one two three, dot, ess, shows the stack.",
+      "seconds": 13.2,
+      "sentences": [
+        {
+          "text": "And it runs in the browser.",
+          "heard": "it runs in the browser.",
+          "sent": "And it runs in the browser.",
+          "start": 0.4,
+          "end": 1.518
+        },
+        {
+          "text": "The page runs the COR24 emulator, built for WebAssembly, with Forth on it.",
+          "heard": "The page runs the Core 24 emulator built for WebAssembly with 4th on it. Type",
+          "sent": "The page runs the core twenty four emulator, built for WebAssembly, with Forth on it.",
+          "start": 2.173,
+          "end": 5.798
+        },
+        {
+          "text": "Type three four plus dot, and it prints seven.",
+          "heard": "Type 34 plus dot and it prints 7. Then",
+          "sent": "Type three four plus dot, and it prints seven.",
+          "start": 6.248,
+          "end": 8.932
+        },
+        {
+          "text": "Then one two three, dot, ess, shows the stack.",
+          "heard": "123.s shows the stack.",
+          "sent": "Then one two three, dot, ess, shows the stack.",
+          "start": 9.858,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, a stack language passes values on a stack. It writes the operator after its operands, so it needs no parentheses. Dot prints, and dot, ess shows the stack. And dup, drop, swap and over move what is on it.",
+      "seconds": 14.6,
+      "sentences": [
+        {
+          "text": "So, a stack language passes values on a stack.",
+          "heard": "a stack language passes values on a stack.",
+          "sent": "So, a stack language passes values on a stack.",
+          "start": 0.4,
+          "end": 3.583
+        },
+        {
+          "text": "It writes the operator after its operands, so it needs no parentheses.",
+          "heard": "It writes the operator after its operands, so it needs no parentheses.",
+          "sent": "It writes the operator after its operands, so it needs no parentheses.",
+          "start": 4.129,
+          "end": 7.49
+        },
+        {
+          "text": "Dot prints, and dot, ess shows the stack.",
+          "heard": "Dot prints, and dot s shows the stack.",
+          "sent": "Dot prints, and dot, ess shows the stack.",
+          "start": 7.83,
+          "end": 10.967
+        },
+        {
+          "text": "And dup, drop, swap and over move what is on it.",
+          "heard": "And do drop, swap and over move what is on it.",
+          "sent": "And dup, drop, swap and over move what is on it.",
+          "start": 11.206,
+          "end": 13.9
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, words. Listing the words Forth knows, and defining new ones.",
+      "seconds": 5.9,
+      "sentences": [
+        {
+          "text": "Next time, words.",
+          "heard": "Next time words",
+          "sent": "Next time, words.",
+          "start": 0.4,
+          "end": 2.08
+        },
+        {
+          "text": "Listing the words Forth knows, and defining new ones.",
+          "heard": "listing the words fourth nose and defining new ones.",
+          "sent": "Listing the words Forth knows, and defining new ones.",
+          "start": 2.209,
+          "end": 5.2
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, write two plus three, times four minus one, in postfix, and run it in the browser. The link is in the description.",
+      "seconds": 9.1,
+      "sentences": [
+        {
+          "text": "Before the next episode, write two plus three, times four minus one, in postfix, and run it in the browser.",
+          "heard": "Before the next episode, write 2 + 3 * 4 - 1 in Postfix and run it in the browser.",
+          "sent": "Before the next episode, write two plus three, times four minus one, in postfix, and run it in the browser.",
+          "start": 0.4,
+          "end": 6.933
+        },
+        {
+          "text": "The link is in the description.",
+          "heard": "The link is in the description.",
+          "sent": "The link is in the description.",
+          "start": 7.167,
+          "end": 8.4
+        }
+      ]
+    }
+  ]
+}

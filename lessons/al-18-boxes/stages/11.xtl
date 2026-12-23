@@ -1,0 +1,6 @@
+letters := "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_"
+u:w_ords := { t -> (t m_ember? letters) p_artition t }
+t := []N_GET "README.md"
+l := (t != f_irst "\n") p_artition t
+lw := '[u:w_ords d_isclose] m_ap l
+d_isclose 14 s_elect lw

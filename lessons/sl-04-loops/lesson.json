@@ -1,0 +1,728 @@
+{
+  "slug": "sl-04-loops",
+  "kind": "story",
+  "title": "Loops and Recursion",
+  "summary": "Stack languages: loops and recursion in Forth. BEGIN UNTIL, BEGIN WHILE REPEAT (GCD), DO LOOP and I, steps without +LOOP, ?DO, nested loops and J, LEAVE, UNLOOP EXIT, RECURSE (factorial), the sum of 1 to n three ways, balance, and AGAIN.",
+  "order": 203,
+  "fps": 30,
+  "brand": "Stack Languages: episode 4",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/winter-greensleeves.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "youtube": "WGztEMcdhZ4",
+  "published": "2026-12-23",
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Loops and Recursion",
+      "lines": [
+        "BEGIN UNTIL, DO LOOP,",
+        "and words that call themselves"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/title.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 7.9,
+      "heading": "Last time",
+      "narration": "Last time, flags, and decisions with {IF|if}, {ELSE|else}, and {THEN|then}. Today, loops, and words that call themselves.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Last time: flags and decisions",
+            "sub": "= < > 0=  AND OR  IF ELSE THEN"
+          },
+          {
+            "text": "Today: loops and recursion",
+            "sub": "BEGIN UNTIL  DO LOOP  RECURSE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 15.4,
+      "heading": "The plan",
+      "narration": "First, loops that test a flag, {BEGIN|begin} with {UNTIL|until}, or with {WHILE|while} and {REPEAT|repeat}. Second, counted loops, {DO|do} and {LOOP|loop}. Third, leaving a loop early, and recursion. Like {IF|if}, these words work only inside a definition.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Loops on a flag",
+            "sub": "BEGIN UNTIL  BEGIN WHILE REPEAT"
+          },
+          {
+            "text": "Counted loops",
+            "sub": "DO LOOP I J ?DO"
+          },
+          {
+            "text": "Leaving, and recursion",
+            "sub": "LEAVE UNLOOP EXIT RECURSE"
+          },
+          {
+            "text": "Inside a definition",
+            "sub": "like IF"
+          }
+        ]
+      }
+    },
+    {
+      "id": "until",
+      "seconds": 11.9,
+      "heading": "BEGIN UNTIL",
+      "narration": "{BEGIN|begin} marks the top of a loop. The body runs, and {UNTIL|until} takes a flag. False goes around again, and true ends the loop. Countdown prints a number, takes one off, and stops at zero.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": COUNTDOWN ( n -- ) BEGIN DUP . 1- DUP 0= UNTIL DROP ;      ok"
+          },
+          {
+            "code": "5 COUNTDOWN      5 4 3 2 1  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "until-run",
+      "seconds": 18.1,
+      "heading": "Its stack",
+      "narration": "Here is three countdown, a pass at a time. Three is printed, and one less leaves two. Two is not zero, so the flag is false, and the loop goes around. Two is printed, and one, the same way. One less leaves zero, the flag is true, and the loop ends. {DROP|drop} clears the zero.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/cd-4.svg"
+      ]
+    },
+    {
+      "id": "while",
+      "seconds": 12.8,
+      "heading": "BEGIN WHILE REPEAT",
+      "narration": "{WHILE|while} puts the test in the middle. True runs the rest of the body, and {REPEAT|repeat} goes back to {BEGIN|begin}. False leaves the loop. Here is the greatest common divisor, by Euclid. Forty eight and eighteen give six.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": GCD ( a b -- gcd ) BEGIN DUP WHILE TUCK MOD REPEAT DROP ;      ok"
+          },
+          {
+            "code": "48 18 GCD .      6  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gcd-run",
+      "seconds": 14.6,
+      "heading": "Its stack",
+      "narration": "Here is its stack, a pass at a time. Forty eight and eighteen. {TUCK|tuck} and {MOD|mod} leave eighteen and twelve. Next, twelve and six. Next, six and zero. The zero ends the loop, and {DROP|drop} leaves six.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/gcd-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/gcd-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/gcd-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/gcd-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/gcd-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/gcd-4.svg"
+      ]
+    },
+    {
+      "id": "do",
+      "seconds": 10.9,
+      "heading": "DO LOOP and I",
+      "narration": "{DO|do} takes a limit, and a start, from the stack. {I|eye} is the index, and {LOOP|loop} adds one to it. The loop stops before the limit. Squares prints the squares of one to five.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SQUARES ( n -- ) 1+ 1 DO I DUP * . LOOP ;      ok"
+          },
+          {
+            "code": "5 SQUARES      1 4 9 16 25  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "steps",
+      "seconds": 10.7,
+      "heading": "Steps",
+      "narration": "Standard Forth has {+LOOP|plus loop}, which adds a step to the index. None of the three Forths of this series has it. A {WHILE|while} loop does the same. Evens counts by two.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ standard: 10 0 DO I . 2 +LOOP"
+          },
+          {
+            "code": ": EVENS ( -- ) 0 BEGIN DUP 10 < WHILE DUP . 2 + REPEAT DROP ;      ok"
+          },
+          {
+            "code": "EVENS      0 2 4 6 8  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "qdo",
+      "seconds": 8.1,
+      "heading": "?DO",
+      "narration": "{DO|do} always runs its body at least once. {?DO|question do} skips the loop when the limit and the start are equal. None prints nothing.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": NONE ( -- ) 0 0 ?DO I . LOOP ;      ok"
+          },
+          {
+            "code": "NONE      ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nested",
+      "seconds": 10.8,
+      "heading": "Nested loops and J",
+      "narration": "Loops can nest. In the inner loop, {I|eye} is its own index, and {J|jay} is the index of the outer one. Table prints a small multiplication table.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": TABLE ( -- ) 4 1 DO 4 1 DO I J * . LOOP CR LOOP ;      ok"
+          },
+          {
+            "code": "TABLE"
+          },
+          {
+            "code": "  1 2 3"
+          },
+          {
+            "code": "  2 4 6"
+          },
+          {
+            "code": "  3 6 9"
+          },
+          {
+            "code": "  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "leave",
+      "seconds": 17.3,
+      "heading": "Leaving early",
+      "narration": "{LEAVE|leave} ends a loop at once. {COR24|core twenty four} Forth does not have it, so here it runs on Reva, in lower case. To leave the whole word, {UNLOOP|un loop} drops the loop index and limit, and {EXIT|exit} returns. They are kept on a second stack, the return stack, which comes in a later episode.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Reva"
+          },
+          {
+            "code": ": l 10 0 do i dup . 4 = if leave then loop ;  l      0 1 2 3 4"
+          },
+          {
+            "code": ": FIND5 ( -- ) 10 0 DO I 5 = IF I . UNLOOP EXIT THEN LOOP ;      ok"
+          },
+          {
+            "code": "FIND5      5  ok"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "recurse",
+      "seconds": 18.5,
+      "heading": "RECURSE",
+      "narration": "A word can call itself, with {RECURSE|re curse}. The factorial of a number is the number, times the factorial of one less. Every recursion needs a base case, where it stops calling itself. Here, a number of one or less is left as it is, and the calls end. Five factorial is a hundred and twenty.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": FACT ( n -- n! ) DUP 1 > IF DUP 1- RECURSE * THEN ;      ok"
+          },
+          {
+            "code": "5 FACT .      120  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fact-run",
+      "seconds": 15.5,
+      "heading": "Its stack",
+      "narration": "Here is three {FACT|fact}, on the stack. It keeps three, and calls itself with two. That call keeps two, and calls itself with one. One is not over one, so the last call stops. Coming back, two times one is two. And three times two is six.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/fact-5.svg"
+      ]
+    },
+    {
+      "id": "mutual",
+      "seconds": 27.4,
+      "heading": "Mutual recursion",
+      "narration": "Two words can call each other. A number is even when one less is odd, and odd when one less is even. But a Forth word must be defined before it is used, so the first word cannot call the second. Forth can also call a word indirectly, through a variable, or with {DEFER|defer} and {IS|is}, in later episodes. Here, a trampoline solves it. Each step does one piece of work, and returns a tag, naming the step to run next.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": EVEN-STEP ( n -- n' tag ) DUP 0= IF DROP -1 0 ELSE 1- 2 THEN ;      ok"
+          },
+          {
+            "code": ": ODD-STEP ( n -- n' tag ) DUP 0= IF DROP 0 0 ELSE 1- 1 THEN ;      ok"
+          },
+          {
+            "code": ": BOUNCE ( n tag -- f ) BEGIN DUP WHILE 1 = IF EVEN-STEP ELSE ODD-STEP THEN REPEAT DROP ;      ok"
+          },
+          {
+            "code": ": EVEN? ( n -- f ) 1 BOUNCE ;      ok"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bounce",
+      "seconds": 18.9,
+      "heading": "The trampoline",
+      "narration": "Bounce is the trampoline. While the tag is not zero, it runs the step the tag names. Tag one is the even step, tag two the odd step, and zero means done. Ten is even, and seven is not. A full trampoline returns the next word itself, which needs {EXECUTE|execute}, in a later episode.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": BOUNCE ( n tag -- f ) BEGIN DUP WHILE 1 = IF EVEN-STEP ELSE ODD-STEP THEN REPEAT DROP ;      ok"
+          },
+          {
+            "code": ": EVEN? ( n -- f ) 1 BOUNCE ;      ok"
+          },
+          {
+            "code": "10 EVEN? .  7 EVEN? .      -1 0  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bounce-run",
+      "seconds": 22.5,
+      "heading": "Its stack",
+      "narration": "Here is three even, a bounce at a time. The even step leaves two, and the tag for odd. The odd step leaves one, and the tag for even. At zero, the odd step leaves false, and tag zero ends the loop. With {RECURSE|re curse}, each call waits on the return stack. Here, no call waits.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-04-loops/pics/bounce-5.svg"
+      ]
+    },
+    {
+      "id": "sum",
+      "seconds": 15.7,
+      "heading": "One to n, three ways",
+      "narration": "Here is the sum of one to a hundred, done three ways. A counted loop adds each index. Recursion adds the number to the sum below it. And the formula of Gauss multiplies the number by one more, and halves it. All three give five thousand and fifty.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SUMN ( n -- sum ) 0 SWAP 1+ 1 DO I + LOOP ;      ok"
+          },
+          {
+            "code": ": SUMR ( n -- sum ) DUP IF DUP 1- RECURSE + THEN ;      ok"
+          },
+          {
+            "code": ": SUMF ( n -- sum ) DUP 1+ * 2 / ;      ok"
+          },
+          {
+            "code": "100 SUMN .  100 SUMR .  100 SUMF .      5050 5050 5050  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "balance",
+      "seconds": 16,
+      "heading": "A loop must balance",
+      "narration": "Each pass of a loop must leave the stack as the next pass expects. Sum three adds each index to one total, and leaves one item. Bad three has a stray {DUP|dupe}, and leaves one more item each pass. As with the two ways of {IF|if}, Forth does not check it.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": SUM3 ( -- n ) 0 3 0 DO I + LOOP ;      ok"
+          },
+          {
+            "code": "SUM3 .S      <1 >3  ok"
+          },
+          {
+            "code": ": BAD3 ( -- n ) 0 3 0 DO DUP I + LOOP ;      ok"
+          },
+          {
+            "code": "BAD3 .S      <4 >0 0 1 3  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "again",
+      "seconds": 10.7,
+      "heading": "AGAIN",
+      "narration": "The Forth word {BEGIN|begin}, with {AGAIN|again}, loops forever. {SEE|see} shows a branch back to the start. The interpreter, which takes each line you type, is such a loop.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": FOREVER BEGIN AGAIN ;      ok"
+          },
+          {
+            "code": "SEE FOREVER      BRANCH -3 ;   ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "short",
+      "seconds": 12.7,
+      "heading": "In short",
+      "narration": "So, {BEGIN|begin} loops test a flag, with {UNTIL|until} at the end, or {WHILE|while} in the middle. {DO|do} and {LOOP|loop} count, with {I|eye} and {J|jay} as the indexes. {LEAVE|leave} and {UNLOOP|un loop} get out early. And {RECURSE|re curse} lets a word call itself.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "BEGIN UNTIL, BEGIN WHILE REPEAT",
+            "sub": "loops on a flag"
+          },
+          {
+            "text": "DO LOOP, ?DO, I, J",
+            "sub": "counted loops"
+          },
+          {
+            "text": "LEAVE, UNLOOP EXIT",
+            "sub": "out early"
+          },
+          {
+            "text": "RECURSE",
+            "sub": "a word that calls itself"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 5.8,
+      "heading": "Next time",
+      "narration": "Next time, memory and data. {VARIABLE|variable}, {CONSTANT|constant}, fetch, and store.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0
+        ],
+        "items": [
+          {
+            "text": "Next time: memory and data",
+            "sub": "VARIABLE CONSTANT @ ! HERE , ALLOT CREATE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 13.6,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, define Collatz. While the number is over one, halve it when it is even, or make it three times it, plus one, when it is odd, and count the steps. Six Collatz, dot, should print eight.",
+      "lines": [
+        ": COLLATZ ( n -- steps ) ... ;",
+        "6 COLLATZ .   \\ 8",
+        "try it at sw-embed.github.io/web-sw-cor24-forth"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

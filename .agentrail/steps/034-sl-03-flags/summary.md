@@ -1,0 +1,1 @@
+sl-03-flags, Stack Languages episode 3, Flags and Decisions (4:57): outline, lesson, narration with the author's fixes (ANS Forth, fewer thens, BIG? leaves nothing, should and not checked, scene 19 as a panel), upload folder; linked https://youtu.be/OLVGui9NxAs; site published; README picture retaken.

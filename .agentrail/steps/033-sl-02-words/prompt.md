@@ -1,0 +1,1 @@
+lessons/sl-02-words/: Stack Languages episode 2, listing and defining words in COR24 Forth (WORDS, colon definitions, stack effects), per docs/stack-languages-video-series-plan.md; every Forth line run with just forth; the stack shown; an unused holiday music track; narrate through the queue, review, then the upload folder and link.

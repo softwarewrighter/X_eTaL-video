@@ -1,0 +1,1 @@
+Episode 14, Why X_eTaL: machine learning (lessons/al-14a-ml, 9:58), narrated by velvetvoice and uploaded unlisted (https://youtu.be/eS9DqAVtQYE): 21 live pages recorded, the array algebra run, a table of the ML repositories; X_eTaL said Ex-tee-ell (the author's pick); docs/music.json and check-music (one track a video); title picture and thumbnail.

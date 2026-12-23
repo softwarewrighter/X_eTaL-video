@@ -1,0 +1,684 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, eager and lazy, and macros that say it. Today, the tools that help you understand a program.",
+      "seconds": 7,
+      "sentences": [
+        {
+          "text": "Last time, eager and lazy, and macros that say it.",
+          "heard": "Last time eager and lazy and macros that say it.",
+          "sent": "Last time, eager and lazy, and macros that say it.",
+          "start": 0.4,
+          "end": 3.878
+        },
+        {
+          "text": "Today, the tools that help you understand a program.",
+          "heard": "Today the tools that help you understand a program.",
+          "sent": "Today, the tools that help you understand a program.",
+          "start": 4,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": "program",
+      "narration": "Here is a small program. First, scores. Two students, and three quizzes. Next, a function for the mean. Then, which scores are high, and how many on each quiz. Last, a macro, and a call of the mean.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "Here is a small program.",
+          "heard": "Here is a small program.",
+          "sent": "Here is a small program.",
+          "start": 0.4,
+          "end": 1.622
+        },
+        {
+          "text": "First, scores.",
+          "heard": "First scores.",
+          "sent": "First, scores.",
+          "start": 1.748,
+          "end": 3.11
+        },
+        {
+          "text": "Two students, and three quizzes.",
+          "heard": "Two students and three quizzes.",
+          "sent": "Two students, and three quizzes.",
+          "start": 3.398,
+          "end": 4.858
+        },
+        {
+          "text": "Next, a function for the mean.",
+          "heard": "Next, a function for the mean.",
+          "sent": "Next, a function for the mean.",
+          "start": 5.443,
+          "end": 7.189
+        },
+        {
+          "text": "Then, which scores are high, and how many on each quiz.",
+          "heard": "Then, which scores are high and how many on each quiz.",
+          "sent": "Then, which scores are high, and how many on each quiz.",
+          "start": 8.162,
+          "end": 11.673
+        },
+        {
+          "text": "Last, a macro, and a call of the mean.",
+          "heard": "Last, a macro and a call of the mean.",
+          "sent": "Last, a macro, and a call of the mean.",
+          "start": 11.969,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "narration": "Run it, and it prints three results. But not which line printed each one, or why. So we will take it through every tool.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "Run it, and it prints three results.",
+          "heard": "Run it and it prints three results,",
+          "sent": "Run it, and it prints three results.",
+          "start": 0.4,
+          "end": 2.532
+        },
+        {
+          "text": "But not which line printed each one, or why.",
+          "heard": "but not which line printed each one or why. So we will",
+          "sent": "But not which line printed each one, or why.",
+          "start": 3.285,
+          "end": 5.592
+        },
+        {
+          "text": "So we will take it through every tool.",
+          "heard": "take it through every tool.",
+          "sent": "So we will take it through every tool.",
+          "start": 6.391,
+          "end": 7.8
+        }
+      ]
+    },
+    {
+      "id": "pp",
+      "narration": "Pretty print draws a file, decorated and in color. Functions, numbers, and strings each have a color. An error is shown in red.",
+      "seconds": 8.8,
+      "sentences": [
+        {
+          "text": "Pretty print draws a file, decorated and in color.",
+          "heard": "PrettyPrint draws a file, decorated, and in color.",
+          "sent": "Pretty print draws a file, decorated and in color.",
+          "start": 0.4,
+          "end": 3.185
+        },
+        {
+          "text": "Functions, numbers, and strings each have a color.",
+          "heard": "Functions, numbers, and strings each have a color.",
+          "sent": "Functions, numbers, and strings each have a color.",
+          "start": 3.314,
+          "end": 7.39
+        },
+        {
+          "text": "An error is shown in red.",
+          "heard": "An error is shown in red.",
+          "sent": "An error is shown in red.",
+          "start": 7.39,
+          "end": 8.1
+        }
+      ]
+    },
+    {
+      "id": "fmt",
+      "narration": "Format writes every bracket out. So you can see what each function takes. The sum, divided by the tally.",
+      "seconds": 6.9,
+      "sentences": [
+        {
+          "text": "Format writes every bracket out.",
+          "heard": "format writes every bracket out so",
+          "sent": "Format writes every bracket out.",
+          "start": 0.4,
+          "end": 1.869
+        },
+        {
+          "text": "So you can see what each function takes.",
+          "heard": "you can see what each function takes, the",
+          "sent": "So you can see what each function takes.",
+          "start": 2.236,
+          "end": 4.051
+        },
+        {
+          "text": "The sum, divided by the tally.",
+          "heard": "sum divided by the tally.",
+          "sent": "The sum, divided by the tally.",
+          "start": 4.641,
+          "end": 6.2
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "narration": "Box draws an array in a frame. Two rows, and three columns. An arrow marks each axis. So you see the shape, not only the numbers.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "Box draws an array in a frame.",
+          "heard": "draws an array in a frame two",
+          "sent": "Box draws an array in a frame.",
+          "start": 0.4,
+          "end": 1.977
+        },
+        {
+          "text": "Two rows, and three columns.",
+          "heard": "two rows and three columns",
+          "sent": "Two rows, and three columns.",
+          "start": 2.116,
+          "end": 3.592
+        },
+        {
+          "text": "An arrow marks each axis.",
+          "heard": "an arrow marks each axis so you",
+          "sent": "An arrow marks each axis.",
+          "start": 3.862,
+          "end": 5.638
+        },
+        {
+          "text": "So you see the shape, not only the numbers.",
+          "heard": "see the shape not only the numbers",
+          "sent": "So you see the shape, not only the numbers.",
+          "start": 6.268,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "repl",
+      "narration": "In a session, you type a line, and see its result. Names stay, so each line can build on the last. A mistake loses only that line.",
+      "seconds": 8.8,
+      "sentences": [
+        {
+          "text": "In a session, you type a line, and see its result.",
+          "heard": "session you type a line and see its result names",
+          "sent": "In a session, you type a line, and see its result.",
+          "start": 0.4,
+          "end": 2.853
+        },
+        {
+          "text": "Names stay, so each line can build on the last.",
+          "heard": "stay so each line can build on the last. A",
+          "sent": "Names stay, so each line can build on the last.",
+          "start": 3.293,
+          "end": 6.051
+        },
+        {
+          "text": "A mistake loses only that line.",
+          "heard": "mistake loses only that line.",
+          "sent": "A mistake loses only that line.",
+          "start": 6.383,
+          "end": 8.1
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "narration": "Show runs a whole file, as a notebook. Each line is drawn, with what it printed under it. Now you know which line printed what.",
+      "seconds": 7.2,
+      "sentences": [
+        {
+          "text": "Show runs a whole file, as a notebook.",
+          "heard": "show runs a whole file as a notebook.",
+          "sent": "Show runs a whole file, as a notebook.",
+          "start": 0.4,
+          "end": 2.51
+        },
+        {
+          "text": "Each line is drawn, with what it printed under it.",
+          "heard": "Each line is drawn with what it printed under it.",
+          "sent": "Each line is drawn, with what it printed under it.",
+          "start": 2.752,
+          "end": 4.639
+        },
+        {
+          "text": "Now you know which line printed what.",
+          "heard": "Now you know which line printed what.",
+          "sent": "Now you know which line printed what.",
+          "start": 4.946,
+          "end": 6.5
+        }
+      ]
+    },
+    {
+      "id": "notebook",
+      "narration": "The browser editor has a notebook too. One button runs the whole program. Step runs one line at a time. And boxed draws every array in its frame.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "The browser editor has a notebook too.",
+          "heard": "browser editor has a notebook, too.",
+          "sent": "The browser editor has a notebook too.",
+          "start": 0.4,
+          "end": 2.425
+        },
+        {
+          "text": "One button runs the whole program.",
+          "heard": "One button runs the whole program.",
+          "sent": "One button runs the whole program.",
+          "start": 2.653,
+          "end": 4.657
+        },
+        {
+          "text": "Step runs one line at a time.",
+          "heard": "Step runs one line at a time.",
+          "sent": "Step runs one line at a time.",
+          "start": 4.802,
+          "end": 6.285
+        },
+        {
+          "text": "And boxed draws every array in its frame.",
+          "heard": "And Box draws every array in its frame.",
+          "sent": "And boxed draws every array in its frame.",
+          "start": 6.965,
+          "end": 8.9
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "narration": "Type says what each name is. The mean takes whole numbers, and gives a decimal. Lint looks for mistakes, and finds none here. We saw both in an earlier video.",
+      "seconds": 11,
+      "sentences": [
+        {
+          "text": "Type says what each name is.",
+          "heard": "Type says what each name is. The",
+          "sent": "Type says what each name is.",
+          "start": 0.4,
+          "end": 1.869
+        },
+        {
+          "text": "The mean takes whole numbers, and gives a decimal.",
+          "heard": "mean takes whole numbers and gives a decimal. Lint",
+          "sent": "The mean takes whole numbers, and gives a decimal.",
+          "start": 2.582,
+          "end": 4.827
+        },
+        {
+          "text": "Lint looks for mistakes, and finds none here.",
+          "heard": "looks for mistakes and finds none here. We",
+          "sent": "Lint looks for mistakes, and finds none here.",
+          "start": 5.313,
+          "end": 7.899
+        },
+        {
+          "text": "We saw both in an earlier video.",
+          "heard": "saw both in an earlier video.",
+          "sent": "We saw both in an earlier video.",
+          "start": 8.7,
+          "end": 10.3
+        }
+      ]
+    },
+    {
+      "id": "lint-web",
+      "narration": "The browser has a lint button. When it can fix what it found, the button says fix. Press it again, and the code is changed.",
+      "seconds": 11,
+      "sentences": [
+        {
+          "text": "The browser has a lint button.",
+          "heard": "browser has a lint button. When",
+          "sent": "The browser has a lint button.",
+          "start": 0.4,
+          "end": 1.637
+        },
+        {
+          "text": "When it can fix what it found, the button says fix.",
+          "heard": "When it can fix what it found, the button says Fix. Press it",
+          "sent": "When it can fix what it found, the button says fix.",
+          "start": 2.582,
+          "end": 5.01
+        },
+        {
+          "text": "Press it again, and the code is changed.",
+          "heard": "again, and the code is changed.",
+          "sent": "Press it again, and the code is changed.",
+          "start": 5.762,
+          "end": 8.1
+        }
+      ]
+    },
+    {
+      "id": "expand",
+      "narration": "A macro writes code for you. Expand shows what it wrote. Here, a name called it, for three plus four. Then, it times it.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "A macro writes code for you.",
+          "heard": "Macro writes code for you.",
+          "sent": "A macro writes code for you.",
+          "start": 0.4,
+          "end": 5.12
+        },
+        {
+          "text": "Expand shows what it wrote.",
+          "heard": "Expand shows what it wrote.",
+          "sent": "Expand shows what it wrote.",
+          "start": 5.12,
+          "end": 6.084
+        },
+        {
+          "text": "Here, a name called it, for three plus four.",
+          "heard": "Here, a name called it for 3+4.",
+          "sent": "Here, a name called it, for three plus four.",
+          "start": 6.497,
+          "end": 8.389
+        },
+        {
+          "text": "Then, it times it.",
+          "heard": "Then, times it.",
+          "sent": "Then, it times it.",
+          "start": 9.273,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "explore",
+      "narration": "Explore runs a program, and keeps the value of every part. Put the cursor on a part, and it shows the type and the value. Or draw the parts as a tree.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "Explore runs a program, and keeps the value of every part.",
+          "heard": "Explore runs a program and keeps the value of every part.",
+          "sent": "Explore runs a program, and keeps the value of every part.",
+          "start": 0.4,
+          "end": 3.525
+        },
+        {
+          "text": "Put the cursor on a part, and it shows the type and the value.",
+          "heard": "Put the cursor on a part and it shows the type and the",
+          "sent": "Put the cursor on a part, and it shows the type and the value.",
+          "start": 3.665,
+          "end": 6.829
+        },
+        {
+          "text": "Or draw the parts as a tree.",
+          "heard": "value or draw the parts as a tree.",
+          "sent": "Or draw the parts as a tree.",
+          "start": 7.026,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "id": "explore-web",
+      "narration": "The browser has an explore button. Point at the tally, and it is four. Point at the last line, and the mean is four. Tree draws the parts, each with the value it had.",
+      "seconds": 14,
+      "sentences": [
+        {
+          "text": "The browser has an explore button.",
+          "heard": "browser has an explore button.",
+          "sent": "The browser has an explore button.",
+          "start": 0.4,
+          "end": 1.755
+        },
+        {
+          "text": "Point at the tally, and it is four.",
+          "heard": "Point at the tally and it is 4.",
+          "sent": "Point at the tally, and it is four.",
+          "start": 2.113,
+          "end": 3.778
+        },
+        {
+          "text": "Point at the last line, and the mean is four.",
+          "heard": "Point at the last line and the mean is 4.",
+          "sent": "Point at the last line, and the mean is four.",
+          "start": 4.348,
+          "end": 6.513
+        },
+        {
+          "text": "Tree draws the parts, each with the value it had.",
+          "heard": "The tree draws the parts, each with the value it has.",
+          "sent": "Tree draws the parts, each with the value it had.",
+          "start": 6.909,
+          "end": 9.7
+        }
+      ]
+    },
+    {
+      "id": "debug",
+      "narration": "The debugger runs a program one step at a time. Step over runs a line. Step in goes inside a call. And back goes to the line before.",
+      "seconds": 7.9,
+      "sentences": [
+        {
+          "text": "The debugger runs a program one step at a time.",
+          "heard": "debugger runs a program one step at a time.",
+          "sent": "The debugger runs a program one step at a time.",
+          "start": 0.4,
+          "end": 2.478
+        },
+        {
+          "text": "Step over runs a line.",
+          "heard": "Stepover runs a line.",
+          "sent": "Step over runs a line.",
+          "start": 2.735,
+          "end": 3.865
+        },
+        {
+          "text": "Step in goes inside a call.",
+          "heard": "Stepping goes inside a call. And back",
+          "sent": "Step in goes inside a call.",
+          "start": 4.023,
+          "end": 5.255
+        },
+        {
+          "text": "And back goes to the line before.",
+          "heard": "goes to the line before.",
+          "sent": "And back goes to the line before.",
+          "start": 5.774,
+          "end": 7.2
+        }
+      ]
+    },
+    {
+      "id": "debug-web",
+      "narration": "In the browser, it is the debug button. Step over, and each variable appears as it is made. Type a watch, and it follows along. Go back, and high is not made yet. And the expanded tab shows what the macro wrote.",
+      "seconds": 18,
+      "sentences": [
+        {
+          "text": "In the browser, it is the debug button.",
+          "heard": "browser, it is the debug button.",
+          "sent": "In the browser, it is the debug button.",
+          "start": 0.4,
+          "end": 2.057
+        },
+        {
+          "text": "Step over, and each variable appears as it is made.",
+          "heard": "Step over and each variable appears as it is made. Type a watch",
+          "sent": "Step over, and each variable appears as it is made.",
+          "start": 2.41,
+          "end": 5.084
+        },
+        {
+          "text": "Type a watch, and it follows along.",
+          "heard": "and it follows along.",
+          "sent": "Type a watch, and it follows along.",
+          "start": 5.886,
+          "end": 7.577
+        },
+        {
+          "text": "Go back, and high is not made yet.",
+          "heard": "Go back, and \"Hi\" is not made yet, and the",
+          "sent": "Go back, and high is not made yet.",
+          "start": 8.016,
+          "end": 10.977
+        },
+        {
+          "text": "And the expanded tab shows what the macro wrote.",
+          "heard": "expanded tab shows what the macro wrote.",
+          "sent": "And the expanded tab shows what the macro wrote.",
+          "start": 11.329,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "narration": "And you can understand a line as you write it. The editor has your text on the left, drawn on the right, and types below. It works in a terminal, and here in the browser.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "And you can understand a line as you write it.",
+          "heard": "you can understand a line as you write it.",
+          "sent": "And you can understand a line as you write it.",
+          "start": 0.4,
+          "end": 3.38
+        },
+        {
+          "text": "The editor has your text on the left, drawn on the right, and types below.",
+          "heard": "The editor has your text on the left, drawn on the right, and types below. It",
+          "sent": "The editor has your text on the left, drawn on the right, and types below.",
+          "start": 3.38,
+          "end": 7.73
+        },
+        {
+          "text": "It works in a terminal, and here in the browser.",
+          "heard": "It works in a terminal and here in the browser.",
+          "sent": "It works in a terminal, and here in the browser.",
+          "start": 8.014,
+          "end": 10.4
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "narration": "So, which tool, when. Format, for the grouping. Box, for the shape. Show, for each result. Expand, for a macro. Explore, for one part. And debug, for each step.",
+      "seconds": 14.5,
+      "sentences": [
+        {
+          "text": "So, which tool, when.",
+          "heard": "So, which tool, when,",
+          "sent": "So, which tool, when.",
+          "start": 0.4,
+          "end": 2.84
+        },
+        {
+          "text": "Format, for the grouping.",
+          "heard": "format for the grouping,",
+          "sent": "Format, for the grouping.",
+          "start": 2.84,
+          "end": 4.345
+        },
+        {
+          "text": "Box, for the shape.",
+          "heard": "box for the",
+          "sent": "Box, for the shape.",
+          "start": 4.56,
+          "end": 5.633
+        },
+        {
+          "text": "Show, for each result.",
+          "heard": "shape, show for each result,",
+          "sent": "Show, for each result.",
+          "start": 5.84,
+          "end": 8.105
+        },
+        {
+          "text": "Expand, for a macro.",
+          "heard": "expand for a macro,",
+          "sent": "Expand, for a macro.",
+          "start": 8.249,
+          "end": 9.921
+        },
+        {
+          "text": "Explore, for one part.",
+          "heard": "explore for one part,",
+          "sent": "Explore, for one part.",
+          "start": 10.064,
+          "end": 11.75
+        },
+        {
+          "text": "And debug, for each step.",
+          "heard": "and debug for each step?",
+          "sent": "And debug, for each step.",
+          "start": 11.75,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "narration": "There is more. A documentation tool, which we will use later. And your own editor can drive the debugger.",
+      "seconds": 9,
+      "sentences": [
+        {
+          "text": "There is more.",
+          "heard": "There is more, a",
+          "sent": "There is more.",
+          "start": 0.4,
+          "end": 2.512
+        },
+        {
+          "text": "A documentation tool, which we will use later.",
+          "heard": "documentation tool which we will use later, and",
+          "sent": "A documentation tool, which we will use later.",
+          "start": 2.752,
+          "end": 6.024
+        },
+        {
+          "text": "And your own editor can drive the debugger.",
+          "heard": "your own editor can drive the debugger.",
+          "sent": "And your own editor can drive the debugger.",
+          "start": 6.169,
+          "end": 8.3
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, machine learning, with {X_eTaL|@xtl}. In future episodes, demos and games, math, flow based programming, microservices, and graphics.",
+      "seconds": 10.1,
+      "sentences": [
+        {
+          "text": "Next time, machine learning, with X_eTaL.",
+          "heard": "Next time machine learning with XTL. In",
+          "sent": "Next time, machine learning, with Ex, tee, el.",
+          "start": 0.4,
+          "end": 3.473
+        },
+        {
+          "text": "In future episodes, demos and games, math, flow based programming, microservices, and graphics.",
+          "heard": "future episodes, demos and games, math, flow-based programming, microservices, and graphics.",
+          "sent": "In future episodes, demos and games, math, flow based programming, microservices, and graphics.",
+          "start": 3.65,
+          "end": 9.4
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the browser editor, and pick a demo. Explore one line, until you know the value of every part. The links are in the description.",
+      "seconds": 10.6,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the browser editor, and pick a demo.",
+          "heard": "Before the next episode, open the browser editor and pick a demo.",
+          "sent": "Before the next episode, open the browser editor, and pick a demo.",
+          "start": 0.4,
+          "end": 4.093
+        },
+        {
+          "text": "Explore one line, until you know the value of every part.",
+          "heard": "Explore one line until you know the value of every part. The links",
+          "sent": "Explore one line, until you know the value of every part.",
+          "start": 5.183,
+          "end": 7.896
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "are in the description.",
+          "sent": "The links are in the description.",
+          "start": 8.697,
+          "end": 9.9
+        }
+      ]
+    }
+  ]
+}

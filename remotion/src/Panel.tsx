@@ -114,14 +114,17 @@ export const Panel: React.FC<Props> = ({ panel, media, heading, brand, show, loc
             // A result as xetal --box draws it: one block, its lines set
             // tight (1.1) so the frame's characters join; the same font size.
             const box = "box" in l;
+            // A multi-line X_eTaL source (a raw string, scripts/props.mjs): one entry, several rows.
+            const multi = box || (xtl && l.xtl.includes("\n"));
             return (
               <div
                 key={j}
                 style={{
                   display: "flex",
                   alignItems: "center",
-                  height: box ? undefined : 84,
-                  padding: box ? "10px 0" : undefined,
+                  height: multi ? undefined : 84,
+                  paddingTop: multi ? 10 : undefined,
+                  paddingBottom: multi ? 10 : undefined,
                   paddingLeft: 34,
                   borderLeft: `8px solid ${on && focus.length ? theme.hot : on ? theme.accent : "transparent"}`,
                   background: on && focus.length ? theme.focus : undefined,

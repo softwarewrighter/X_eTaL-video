@@ -1,0 +1,962 @@
+{
+  "slug": "al-14e-graphics",
+  "kind": "story",
+  "title": "Graphics in X_eTaL",
+  "summary": "Array languages: graphics in X_eTaL. A Rust renderer drawing an X_eTaL scene on Metal, Vulkan, Direct3D 12 or WebGPU (a cube, a level and a maze, a hundred thousand cubes, rooms of lights and shadows), ray tracing with the RayTrace and Glass libraries and on GPUs with X_eTaL-gpu, 3D models computed as arrays for Sculta (a staircase, castles, an animated goblin), and old machines rebuilt in Blender.",
+  "order": 117,
+  "fps": 30,
+  "brand": "Array Languages: episode 18",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/aurora.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "poster": 200,
+  "youtube": "7Btm-ihegBo",
+  "published": "2026-12-15",
+  "thumbnail": 200,
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Graphics in X_eTaL",
+      "lines": [
+        "The GPU, ray tracing,",
+        "and 3D models"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/al-14e-graphics/title-rt.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 7.5,
+      "heading": "Last time",
+      "narration": "Last time, flow based programming, and microservices, in {X_eTaL|@xtl}. Today, graphics.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Last time",
+            "sub": "flow-based programming and microservices"
+          },
+          {
+            "text": "Today",
+            "sub": "graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour",
+      "seconds": 11.3,
+      "heading": "Today",
+      "narration": "First, drawing on the graphics card. Then, ray tracing. Then, {3D|three dee} models, built from arrays. Every page runs in your browser, and the links are in the description.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Drawing on the GPU",
+            "sub": "Metal, Vulkan, Direct3D 12, WebGPU"
+          },
+          {
+            "text": "Ray tracing",
+            "sub": "the RayTrace and Glass libraries, X_eTaL-gpu"
+          },
+          {
+            "text": "3D models",
+            "sub": "Sculta, and Blender"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gfx",
+      "seconds": 16,
+      "atLeast": 16,
+      "heading": "Drawing on the GPU",
+      "narration": "This is a small renderer, written in Rust. An {X_eTaL|@xtl} program describes a scene as arrays, and it is drawn on Metal, Vulkan, {Direct3D|direct three dee} twelve, or {WebGPU|web, gee, pee, you}. Here, it runs in your browser.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-graphics/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 5
+          },
+          {
+            "click": "button:text-is('Cube')"
+          },
+          {
+            "wait": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "walk",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Walk through a level",
+      "narration": "Walk through a small level, with textures. Or, through a maze, where the walls stop you.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-graphics/#walk",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "hold": [
+              "w",
+              2,
+              60,
+              0
+            ]
+          },
+          {
+            "drag": [
+              -260,
+              0,
+              3
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button:text-is('Maze')"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "hold": [
+              "w",
+              1.2,
+              0,
+              0
+            ]
+          },
+          {
+            "drag": [
+              230,
+              0,
+              2.5
+            ]
+          },
+          {
+            "hold": [
+              "w",
+              0.8,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "inst",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "A hundred thousand cubes",
+      "narration": "A field of moving cubes, all drawn at once. A hundred, then a thousand, then ten thousand, then a hundred thousand.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-graphics/#instancing",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1.5
+          },
+          {
+            "press": "2"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "press": "3"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "press": "4"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "rooms",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Lights and shadows",
+      "narration": "Rooms, lit by up to a thousand moving lights. Then shadows. Then the finishing touches, a glow, and soft shading.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-graphics/#rooms",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "press": "4"
+          },
+          {
+            "hold": [
+              "w",
+              2.5,
+              120,
+              0
+            ]
+          },
+          {
+            "press": "h"
+          },
+          {
+            "hold": [
+              "s",
+              2.5,
+              -140,
+              0
+            ]
+          },
+          {
+            "press": "f"
+          },
+          {
+            "hold": [
+              "w",
+              3,
+              100,
+              0
+            ]
+          },
+          {
+            "wait": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-rt",
+      "seconds": 2.9,
+      "heading": "Ray tracing",
+      "narration": "Now, ray tracing.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "Ray tracing",
+            "sub": "a ray for every pixel, all at once"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rt",
+      "seconds": 14,
+      "atLeast": 14,
+      "heading": "The RayTrace library",
+      "narration": "Ray tracing, in {X_eTaL|@xtl}. A ray for every pixel, lit by a point light, with hard shadows, and one mirror reflection. Here is the reference picture, and a small test, run in the page.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#RayTrace/sphere",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "div.pictures"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "glass",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Glass",
+      "narration": "Glass. Light bends as it passes through, by the laws of optics. A glass sphere, a bright panel above it, and soft shadows.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Glass/example",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "div.pictures"
+          },
+          {
+            "wait": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpu",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "On the GPU",
+      "narration": "The same array programs can run on graphics cards, old ones and new, as thousands of threads at once. Every answer is checked against {X_eTaL|@xtl} itself. Here, a fly through, ray traced on the {GPU|gee, pee, you}.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-gpu/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "scroll": "h2:has-text('Ray tracing')"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "text=Pipe fly-through"
+          },
+          {
+            "wait": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "break-3d",
+      "seconds": 3.4,
+      "heading": "3D models",
+      "narration": "Now, {3D|three dee} models.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "items": [
+          {
+            "text": "3D models",
+            "sub": "computed as arrays"
+          }
+        ]
+      }
+    },
+    {
+      "id": "forma",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "Sculta",
+      "narration": "{Sculta|skull tah} is a small modeling engine, written in Rust. Here, {X_eTaL|@xtl} programs work out the shapes as arrays, and write the model for {Sculta|skull tah} to build. Each one has its program, a picture, a blueprint, and a view you can turn.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/try-sculta/xetal.html",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "h2:text-is('staircase')"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button:text-is('3D') >> nth=1"
+          },
+          {
+            "wait": 7
+          }
+        ]
+      }
+    },
+    {
+      "id": "castles",
+      "seconds": 13,
+      "atLeast": 13,
+      "heading": "Castles",
+      "narration": "Larger models too. Two castles, computed the same way. Each one can be turned, and zoomed, in {3D|three dee}.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/try-sculta/xetal.html",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": "button:has-text('Castles')"
+          },
+          {
+            "click": "#castle_coast button:text-is('3D')"
+          },
+          {
+            "scroll": "#castle_coast model-viewer"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "drag": [
+              320,
+              0,
+              2.2
+            ],
+            "on": "#castle_coast model-viewer"
+          },
+          {
+            "wheel": [
+              "#castle_coast model-viewer",
+              -500,
+              1.2
+            ]
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "#castle_plains button:text-is('3D')"
+          },
+          {
+            "scroll": "#castle_plains model-viewer"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "drag": [
+              320,
+              0,
+              2.2
+            ],
+            "on": "#castle_plains model-viewer"
+          },
+          {
+            "wheel": [
+              "#castle_plains model-viewer",
+              -500,
+              1.2
+            ]
+          },
+          {
+            "wait": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "anim",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Animation",
+      "narration": "They can move. This goblin follows your pointer, and reaches where you click. {X_eTaL|@xtl} works out each pose, running in the page.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/try-sculta/anim.html",
+        "scale": 1.5,
+        "cursor": true,
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "scroll": "h2 >> nth=1"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "hover": "canvas >> nth=1"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "canvas >> nth=1",
+            "at": [
+              0.3,
+              0.4
+            ]
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "canvas >> nth=1",
+            "at": [
+              0.7,
+              0.5
+            ]
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "blender",
+      "seconds": 16,
+      "atLeast": 16,
+      "heading": "Old machines, in Blender",
+      "narration": "Old machines, rebuilt in {3D|three dee}. These models are written through the Blender extension of {X_eTaL|@xtl}. The {IBM|eye, bee, em} twenty seven forty one terminal, the {console|console} printer, and more.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/console-3D/live/",
+        "scale": 1.5,
+        "actions": [
+          {
+            "wait": 3
+          },
+          {
+            "drag": [
+              200,
+              0,
+              3
+            ]
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:text-is('IBM 1053 console printer')"
+          },
+          {
+            "wait": 3
+          },
+          {
+            "click": "button:text-is('IBM 029 keypunch')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "models",
+      "seconds": 6.7,
+      "heading": "More models",
+      "narration": "A whole computer room. And a rack of servers.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/s1130-3D/images/ibm1130-3d-render.png",
+        "/Users/mike/github/softwarewrighter/lucy-3D/images/lucy-later.png"
+      ]
+    },
+    {
+      "id": "voxels",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "A world of voxels",
+      "narration": "A world of voxels, from the extensions of {X_eTaL|@xtl}. An island of thirty two chunks. {X_eTaL|@xtl} builds it from noise, plants the trees, and finds the faces to draw. Rust draws them.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/scene/voxels-world.webm",
+        "scale": 1.5,
+        "actions": [
+          {
+            "replay": "video"
+          },
+          {
+            "wait": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "fly",
+      "seconds": 10,
+      "atLeast": 10,
+      "heading": "An endless world",
+      "narration": "Then, an endless world, made a column at a time, as you go. Walk on it, or fly over it.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/scene/voxels-fly.webm",
+        "scale": 1.5,
+        "actions": [
+          {
+            "replay": "video"
+          },
+          {
+            "wait": 12
+          }
+        ]
+      }
+    },
+    {
+      "id": "rubik",
+      "seconds": 10.3,
+      "atLeast": 10,
+      "heading": "A Rubik cube of voxels",
+      "narration": "A Rubik cube, made of voxels. The cube itself is arrays. Its fifty four stickers, and each quarter turn, a permutation of them.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/scene/voxels-rubik.webm",
+        "scale": 1.5,
+        "actions": [
+          {
+            "replay": "video"
+          },
+          {
+            "wait": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "solve",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Scrambled, and solved",
+      "narration": "Scramble it, and solve it. The {Eigencube|eye ken cube} library holds the cube as rotation matrices, and finds the turns by search. Then, each turn is played on the cube.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-extensions/scene/voxels-rubik-solve.webm",
+        "scale": 1.5,
+        "actions": [
+          {
+            "replay": "video"
+          },
+          {
+            "wait": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "shaders",
+      "seconds": 18.4,
+      "heading": "Still to come: shaders",
+      "narration": "Still to come, shaders. A new repository, {X_eTaL|@xtl} shaders, has just started. It is to compile ordinary {X_eTaL|@xtl} array functions into shaders for the graphics card. The same function also runs in {X_eTaL|@xtl} itself, so it can be tested without a graphics card.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "X_eTaL-shaders",
+            "sub": "a new repository, just started"
+          },
+          {
+            "text": "Array functions, compiled to shaders",
+            "sub": "to WGSL, then Metal, Vulkan, Direct3D, OpenGL"
+          },
+          {
+            "text": "Tested without a GPU",
+            "sub": "the same function runs in X_eTaL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shader-light",
+      "seconds": 9.2,
+      "heading": "A shader, as array code",
+      "narration": "For example, the light on a surface. A color, times the sum of the normal times the light direction, never below zero. No vector types to declare.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "xtl": "c * 0.0 m_ax '+ r_/ n * l"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sum",
+      "seconds": 12.4,
+      "heading": "In short",
+      "narration": "So, in {X_eTaL|@xtl}, a picture is arrays. Drawn on the graphics card, ray traced pixel by pixel, or built as a solid model. And most of it runs in your browser.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "Drawn",
+            "sub": "on the GPU, through WebGPU"
+          },
+          {
+            "text": "Ray traced",
+            "sub": "every pixel at once"
+          },
+          {
+            "text": "Built",
+            "sub": "solid models from arrays"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 5.4,
+      "heading": "Next time",
+      "narration": "Next time, your first complete {X_eTaL|@xtl} program, built step by step. Two dice.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          1
+        ],
+        "items": [
+          {
+            "text": "Next time",
+            "sub": "your first complete program, step by step"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dice-1",
+      "seconds": 15,
+      "atLeast": 15,
+      "heading": "Step one: a roll",
+      "narration": "First, the six faces of a die, each a grid of ones and zeros. Then a roll, drawn as frames, so the dice tumble.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "setup": [
+          {
+            "click": "button:text-is('Edit')"
+          }
+        ],
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice. Step 1: the faces, and a roll, animated.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n"
+            ]
+          },
+          {
+            "keys": "_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "dice-2",
+      "seconds": 12,
+      "atLeast": 12,
+      "heading": "Step two: every sum",
+      "narration": "Then every sum of two dice, exact, from one outer product. Seven can be made six ways. Two, and twelve, only one way.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice. Step 1: the faces, and a roll, animated.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Step 2: every sum, exact, from one outer product.\n\"p:\" u_se< \"Plot\"\nsums := (r_ange 6) '+ t_able r_ange 6\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n"
+            ]
+          },
+          {
+            "keys": "_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre.out"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "dice-3",
+      "seconds": 18,
+      "atLeast": 18,
+      "heading": "Step three: simulate",
+      "narration": "Then ten thousand rolls, simulated, and charted against the exact counts. They agree closely.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice. Step 1: the faces, and a roll, animated.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Step 2: every sum, exact, from one outer product.\n\"p:\" u_se< \"Plot\"\nsums := (r_ange 6) '+ t_able r_ange 6\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways\n\n# Step 3: ten thousand rolls, simulated, against the exact counts.\nn := 10000\nrolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6\nseen := '{ s -> '+ r_/ s = rolls } e_ach totals\nexact := (f_loat n) * (f_loat ways) / 36.0\nu:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }\n"
+            ]
+          },
+          {
+            "keys": "_ := (\"Two dice\" \"sum\" \"rolls\" \"exact\" \"simulated\") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "svg:has-text('Two dice')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "dice-4",
+      "seconds": 11,
+      "atLeast": 11,
+      "heading": "Step four: checks",
+      "narration": "Last, the program checks itself. Four checks, all passed.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL-libraries/#Check/grading",
+        "scale": 1.5,
+        "actions": [
+          {
+            "fill": [
+              "textarea.editor",
+              "# Two dice. Step 1: the faces, and a roll, animated.\nfaces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1\na := r_oll! 12 r_eshape 6\nb := r_oll! 12 r_eshape 6\n_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces\n\n# Step 2: every sum, exact, from one outer product.\n\"p:\" u_se< \"Plot\"\nsums := (r_ange 6) '+ t_able r_ange 6\ntotals := 1 + r_ange 11\nways := '{ s -> '+ r_/ r_avel s = sums } e_ach totals\n_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways\n\n# Step 3: ten thousand rolls, simulated, against the exact counts.\nn := 10000\nrolls := (r_oll! n r_eshape 6) + r_oll! n r_eshape 6\nseen := '{ s -> '+ r_/ s = rolls } e_ach totals\nexact := (f_loat n) * (f_loat ways) / 36.0\nu:p_oints := { y -> e_nclose 2 11 r_eshape (f_loat totals) c_at y }\n_ := (\"Two dice\" \"sum\" \"rolls\" \"exact\" \"simulated\") p:f_unctionChart! (u:p_oints exact) c_at u:p_oints f_loat seen\n\n# Step 4: the program checks itself.\n\"ch:\" u_se< \"Check\"\nc1 := \"36 outcomes\" ch:t_est 36 ch:i_s '+ r_/ ways\nc2 := \"six ways to make 7\" ch:t_est 6 ch:i_s 6 s_elect ways\nc3 := \"symmetric\" ch:t_est ways ch:i_s r_ev ways\nc4 := \"7 is the most common\" ch:t_est 7 ch:i_s f_irst (g_rade n_eg seen) s_elect totals\n"
+            ]
+          },
+          {
+            "keys": "ch:r_eport c1 ch:a_nd c2 ch:a_nd c3 ch:a_nd c4"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "click": "button.run"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "scroll": "pre:has-text('4 checks, all passed')"
+          },
+          {
+            "wait": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 9.6,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, open the graphics page. Try the rooms, and press the keys one to four. The links are in the description.",
+      "lines": [
+        "open the X_eTaL graphics page",
+        "choose Rooms",
+        "press 1 to 4, h and f"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

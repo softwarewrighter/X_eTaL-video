@@ -1,0 +1,9 @@
+number = 33
+slug = "sl-02-words"
+status = "completed"
+description = "lessons/sl-02-words/: Stack Languages episode 2, listing and defining words i..."
+role = "production"
+context_files = []
+created_at = "2026-12-21T09:34:07"
+completed_at = "2026-12-21T12:32:47"
+commits = ["bbd7e5d27cc765d318efe27d0e3cc865bf85bd2b"]

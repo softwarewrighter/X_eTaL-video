@@ -1,0 +1,7 @@
+
+
+# A roll: twelve tumbles of each die, the last one the throw.
+a := r_oll! 12 r_eshape 6
+b := r_oll! 12 r_eshape 6
+#---
+_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces

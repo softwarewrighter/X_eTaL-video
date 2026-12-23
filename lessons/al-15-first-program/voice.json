@@ -1,0 +1,642 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, graphics in {X_eTaL|@xtl}. Today, your first complete program, built step by step.",
+      "seconds": 5.7,
+      "sentences": [
+        {
+          "text": "Last time, graphics in X_eTaL.",
+          "heard": "Last time, graphics in XTL.",
+          "sent": "Last time, graphics in Ex-tee-ell.",
+          "start": 0.4,
+          "end": 2.144
+        },
+        {
+          "text": "Today, your first complete program, built step by step.",
+          "heard": "Today, your first complete program built step-by-step.",
+          "sent": "Today, your first complete program, built step by step.",
+          "start": 2.436,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "The program is about two dice. A roll, animated. Every sum, worked out exactly. Ten thousand rolls, simulated. And at the end, the program checks itself.",
+      "seconds": 11.2,
+      "sentences": [
+        {
+          "text": "The program is about two dice.",
+          "heard": "program is about two dice, a roll animated.",
+          "sent": "The program is about two dice.",
+          "start": 0.4,
+          "end": 3.334
+        },
+        {
+          "text": "A roll, animated.",
+          "heard": "Every sum",
+          "sent": "A roll, animated.",
+          "start": 3.87,
+          "end": 4.468
+        },
+        {
+          "text": "Every sum, worked out exactly.",
+          "heard": "worked out exactly.",
+          "sent": "Every sum, worked out exactly.",
+          "start": 4.604,
+          "end": 5.457
+        },
+        {
+          "text": "Ten thousand rolls, simulated.",
+          "heard": "10,000 rolls simulated.",
+          "sent": "Ten thousand rolls, simulated.",
+          "start": 6.18,
+          "end": 7.67
+        },
+        {
+          "text": "And at the end, the program checks itself.",
+          "heard": "And at the end, the program checks itself.",
+          "sent": "And at the end, the program checks itself.",
+          "start": 8.312,
+          "end": 10.5
+        }
+      ]
+    },
+    {
+      "id": "editor",
+      "narration": "We write it in the browser, on the {X_eTaL|@xtl} libraries page. Press edit. Type on the left, in plain text. On the right, the same program is drawn decorated. Run runs it.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "We write it in the browser, on the X_eTaL libraries page.",
+          "heard": "write it in the browser on the XTL libraries page.",
+          "sent": "We write it in the browser, on the Ex-tee-ell libraries page.",
+          "start": 0.4,
+          "end": 3.693
+        },
+        {
+          "text": "Press edit.",
+          "heard": "Press edit. Type",
+          "sent": "Press edit.",
+          "start": 4.229,
+          "end": 4.72
+        },
+        {
+          "text": "Type on the left, in plain text.",
+          "heard": "on the left in plain text. On the right",
+          "sent": "Type on the left, in plain text.",
+          "start": 5.763,
+          "end": 8.022
+        },
+        {
+          "text": "On the right, the same program is drawn decorated.",
+          "heard": "right the same program is drawn decorated.",
+          "sent": "On the right, the same program is drawn decorated.",
+          "start": 8.569,
+          "end": 10.394
+        },
+        {
+          "text": "Run runs it.",
+          "heard": "Run runs it.",
+          "sent": "Run runs it.",
+          "start": 10.698,
+          "end": 11.2
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "narration": "First, the faces. A face is a three by three grid, with a one for each pip. Six faces make one array, six by three by three. Drawn as a grid, a stack of grids is shown as frames, one after another.",
+      "seconds": 14.3,
+      "sentences": [
+        {
+          "text": "First, the faces.",
+          "heard": "First faces. A face",
+          "sent": "First, the faces.",
+          "start": 0.4,
+          "end": 1.51
+        },
+        {
+          "text": "A face is a three by three grid, with a one for each pip.",
+          "heard": "is a three by three grid with a one for each pit. Six",
+          "sent": "A face is a three by three grid, with a one for each pip.",
+          "start": 2.71,
+          "end": 5.265
+        },
+        {
+          "text": "Six faces make one array, six by three by three.",
+          "heard": "Six faces make one array six by three by three.",
+          "sent": "Six faces make one array, six by three by three.",
+          "start": 6.405,
+          "end": 8.841
+        },
+        {
+          "text": "Drawn as a grid, a stack of grids is shown as frames, one after another.",
+          "heard": "Drawn as a grid, stack of grids is shown as frames one after another.",
+          "sent": "Drawn as a grid, a stack of grids is shown as frames, one after another.",
+          "start": 9.278,
+          "end": 13.6
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "narration": "Now a roll. Roll gives twelve random faces for each die. Select those faces, join the two dice side by side, and draw them. The dice tumble, and land. The animation is just an array.",
+      "seconds": 17,
+      "sentences": [
+        {
+          "text": "Now a roll.",
+          "heard": "a roll. Roll",
+          "sent": "Now a roll.",
+          "start": 0.4,
+          "end": 1.079
+        },
+        {
+          "text": "Roll gives twelve random faces for each die.",
+          "heard": "gives 12 random faces for each die.",
+          "sent": "Roll gives twelve random faces for each die.",
+          "start": 1.48,
+          "end": 3.607
+        },
+        {
+          "text": "Select those faces, join the two dice side by side, and draw them.",
+          "heard": "Select those faces, join the two dice side by side, and draw them. The",
+          "sent": "Select those faces, join the two dice side by side, and draw them.",
+          "start": 4.048,
+          "end": 6.933
+        },
+        {
+          "text": "The dice tumble, and land.",
+          "heard": "dice tumble and land.",
+          "sent": "The dice tumble, and land.",
+          "start": 7.624,
+          "end": 9.089
+        },
+        {
+          "text": "The animation is just an array.",
+          "heard": "The animation is just an array.",
+          "sent": "The animation is just an array.",
+          "start": 9.263,
+          "end": 11.3
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "narration": "Every sum of two dice. Table, with plus, pairs every number from one to six with every other. One line, and all thirty six sums.",
+      "seconds": 11,
+      "sentences": [
+        {
+          "text": "Every sum of two dice.",
+          "heard": "Every sum of two dice,",
+          "sent": "Every sum of two dice.",
+          "start": 0.4,
+          "end": 1.511
+        },
+        {
+          "text": "Table, with plus, pairs every number from one to six with every other.",
+          "heard": "table with plus, pairs every number from one to six with every other. One",
+          "sent": "Table, with plus, pairs every number from one to six with every other.",
+          "start": 2.049,
+          "end": 6.015
+        },
+        {
+          "text": "One line, and all thirty six sums.",
+          "heard": "line and all 36 sums.",
+          "sent": "One line, and all thirty six sums.",
+          "start": 6.255,
+          "end": 8.4
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "narration": "Next, count the ways to make each total, from two to twelve. Written with map, it does not run. The type checker says ways holds boxes, where numbers were expected, and shows where that type came from.",
+      "seconds": 19,
+      "sentences": [
+        {
+          "text": "Next, count the ways to make each total, from two to twelve.",
+          "heard": "count the ways to make each total, from 2 to 12. Written with",
+          "sent": "Next, count the ways to make each total, from two to twelve.",
+          "start": 0.4,
+          "end": 4.846
+        },
+        {
+          "text": "Written with map, it does not run.",
+          "heard": "map, it does not run.",
+          "sent": "Written with map, it does not run.",
+          "start": 5.17,
+          "end": 5.862
+        },
+        {
+          "text": "The type checker says ways holds boxes, where numbers were expected, and shows where that type came from.",
+          "heard": "The type checker says \"Ways Holds Boxes\" where numbers were expected, and shows where that type came from.",
+          "sent": "The type checker says ways holds boxes, where numbers were expected, and shows where that type came from.",
+          "start": 6.261,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "narration": "Each, instead of map, keeps plain numbers. Now the bars. One way to make two, six ways to make seven. Seven is the most likely sum.",
+      "seconds": 9.8,
+      "sentences": [
+        {
+          "text": "Each, instead of map, keeps plain numbers.",
+          "heard": "Each, instead of Mac, keeps plain numbers.",
+          "sent": "Each, instead of map, keeps plain numbers.",
+          "start": 0.4,
+          "end": 3.281
+        },
+        {
+          "text": "Now the bars.",
+          "heard": "Now the bars.",
+          "sent": "Now the bars.",
+          "start": 3.446,
+          "end": 4.561
+        },
+        {
+          "text": "One way to make two, six ways to make seven.",
+          "heard": "One way to make two six ways to make seven.",
+          "sent": "One way to make two, six ways to make seven.",
+          "start": 4.839,
+          "end": 6.814
+        },
+        {
+          "text": "Seven is the most likely sum.",
+          "heard": "Seven is the most likely sum.",
+          "sent": "Seven is the most likely sum.",
+          "start": 7.678,
+          "end": 9.1
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "narration": "Now ten thousand rolls of two dice, added, and counted the same way.",
+      "seconds": 19,
+      "sentences": [
+        {
+          "text": "Now ten thousand rolls of two dice, added, and counted the same way.",
+          "heard": "Now 10,000 rolls of two dice added and counted the same way.",
+          "sent": "Now ten thousand rolls of two dice, added, and counted the same way.",
+          "start": 0.4,
+          "end": 4.4
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "narration": "The exact counts and the simulated ones, on one chart, with the sums along the bottom. The two lines nearly agree.",
+      "seconds": 20,
+      "sentences": [
+        {
+          "text": "The exact counts and the simulated ones, on one chart, with the sums along the bottom.",
+          "heard": "exact counts and the simulated ones on one chart with the sums along the",
+          "sent": "The exact counts and the simulated ones, on one chart, with the sums along the bottom.",
+          "start": 0.4,
+          "end": 5.789
+        },
+        {
+          "text": "The two lines nearly agree.",
+          "heard": "bottom. The two lines nearly agree.",
+          "sent": "The two lines nearly agree.",
+          "start": 5.921,
+          "end": 7.9
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "narration": "Now the program checks itself, with the check library. Thirty six outcomes. Six ways to make seven. The counts are symmetric. And seven is the most common. One check is wrong on purpose. The report says what was expected, and what came out.",
+      "seconds": 19,
+      "sentences": [
+        {
+          "text": "Now the program checks itself, with the check library.",
+          "heard": "the program checks itself with the check library.",
+          "sent": "Now the program checks itself, with the check library.",
+          "start": 0.4,
+          "end": 2.939
+        },
+        {
+          "text": "Thirty six outcomes.",
+          "heard": "Thirty-six outcomes. Six",
+          "sent": "Thirty six outcomes.",
+          "start": 4.015,
+          "end": 5.527
+        },
+        {
+          "text": "Six ways to make seven.",
+          "heard": "Six ways to make seven. The counts",
+          "sent": "Six ways to make seven.",
+          "start": 5.769,
+          "end": 6.86
+        },
+        {
+          "text": "The counts are symmetric.",
+          "heard": "are symmetric and seven",
+          "sent": "The counts are symmetric.",
+          "start": 7.391,
+          "end": 8.643
+        },
+        {
+          "text": "And seven is the most common.",
+          "heard": "is the most common.",
+          "sent": "And seven is the most common.",
+          "start": 9.183,
+          "end": 10.636
+        },
+        {
+          "text": "One check is wrong on purpose.",
+          "heard": "One check is wrong on purpose. The",
+          "sent": "One check is wrong on purpose.",
+          "start": 10.939,
+          "end": 13.574
+        },
+        {
+          "text": "The report says what was expected, and what came out.",
+          "heard": "The report says what was expected and what came out.",
+          "sent": "The report says what was expected, and what came out.",
+          "start": 13.776,
+          "end": 16.6
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "narration": "Fix the check, and run again. Four checks, all passed.",
+      "seconds": 6,
+      "sentences": [
+        {
+          "text": "Fix the check, and run again.",
+          "heard": "the check and run again.",
+          "sent": "Fix the check, and run again.",
+          "start": 0.4,
+          "end": 2.26
+        },
+        {
+          "text": "Four checks, all passed.",
+          "heard": "Four checks, all passed.",
+          "sent": "Four checks, all passed.",
+          "start": 2.26,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "id": "file",
+      "narration": "The finished program, saved as a file. Counting the ways is now a function, with a comment that says what it does, and an example of it, with the answer.",
+      "seconds": 9.6,
+      "sentences": [
+        {
+          "text": "The finished program, saved as a file.",
+          "heard": "Finish program saved as a file.",
+          "sent": "The finished program, saved as a file.",
+          "start": 0.4,
+          "end": 2.853
+        },
+        {
+          "text": "Counting the ways is now a function, with a comment that says what it does, and an example of it, with the answer.",
+          "heard": "Counting the ways is now a function with a comment that says what it does and an example of it with the answer.",
+          "sent": "Counting the ways is now a function, with a comment that says what it does, and an example of it, with the answer.",
+          "start": 3.056,
+          "end": 8.9
+        }
+      ]
+    },
+    {
+      "id": "doctest",
+      "narration": "That example is a test. Doc, test, runs every example in the file, and compares the answers. One passed.",
+      "seconds": 7.8,
+      "sentences": [
+        {
+          "text": "That example is a test.",
+          "heard": "that example is a test",
+          "sent": "That example is a test.",
+          "start": 0.4,
+          "end": 1.99
+        },
+        {
+          "text": "Doc, test, runs every example in the file, and compares the answers.",
+          "heard": "doc test runs every example in the file and compares the",
+          "sent": "Doc, test, runs every example in the file, and compares the answers.",
+          "start": 1.99,
+          "end": 6.259
+        },
+        {
+          "text": "One passed.",
+          "heard": "answers one pass",
+          "sent": "One passed.",
+          "start": 6.401,
+          "end": 7.1
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "narration": "Type lists the type of every definition. Ways takes whole numbers, and gives whole numbers. Exact is a list of decimals. None of these types was written. All were worked out.",
+      "seconds": 11.7,
+      "sentences": [
+        {
+          "text": "Type lists the type of every definition.",
+          "heard": "lists the type of every definition. Waze",
+          "sent": "Type lists the type of every definition.",
+          "start": 0.4,
+          "end": 2.139
+        },
+        {
+          "text": "Ways takes whole numbers, and gives whole numbers.",
+          "heard": "takes whole numbers and gives whole numbers.",
+          "sent": "Ways takes whole numbers, and gives whole numbers.",
+          "start": 2.792,
+          "end": 5.228
+        },
+        {
+          "text": "Exact is a list of decimals.",
+          "heard": "Exact is a list of decimals. None",
+          "sent": "Exact is a list of decimals.",
+          "start": 5.866,
+          "end": 7.343
+        },
+        {
+          "text": "None of these types was written.",
+          "heard": "None of these types was written.",
+          "sent": "None of these types was written.",
+          "start": 8.024,
+          "end": 9.167
+        },
+        {
+          "text": "All were worked out.",
+          "heard": "All were worked out.",
+          "sent": "All were worked out.",
+          "start": 10.192,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "lint",
+      "narration": "Lint looks for code that could be simpler. In the draft, a lambda only passes its argument on to format. Lint says to quote format instead. The finished file has no findings.",
+      "seconds": 12.4,
+      "sentences": [
+        {
+          "text": "Lint looks for code that could be simpler.",
+          "heard": "looks for code that could be simpler.",
+          "sent": "Lint looks for code that could be simpler.",
+          "start": 0.4,
+          "end": 2.145
+        },
+        {
+          "text": "In the draft, a lambda only passes its argument on to format.",
+          "heard": "In the draft, the lambda only passes its argument onto format.",
+          "sent": "In the draft, a lambda only passes its argument on to format.",
+          "start": 3.158,
+          "end": 7.045
+        },
+        {
+          "text": "Lint says to quote format instead.",
+          "heard": "Lint says to quote format instead.",
+          "sent": "Lint says to quote format instead.",
+          "start": 7.29,
+          "end": 9.801
+        },
+        {
+          "text": "The finished file has no findings.",
+          "heard": "The finished file has no findings.",
+          "sent": "The finished file has no findings.",
+          "start": 10.102,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, a first {X_eTaL|@xtl} program. Built a few lines at a time, and run after every step. Types caught a mistake before it ran. Checks, doc tests, and lints, keep it right.",
+      "seconds": 12.6,
+      "sentences": [
+        {
+          "text": "So, a first X_eTaL program.",
+          "heard": "So, a first XTL program.",
+          "sent": "So, a first Ex-tee-ell program.",
+          "start": 0.4,
+          "end": 4
+        },
+        {
+          "text": "Built a few lines at a time, and run after every step.",
+          "heard": "Built a few lines at a time and run after every step. Types caught",
+          "sent": "Built a few lines at a time, and run after every step.",
+          "start": 4.192,
+          "end": 6.52
+        },
+        {
+          "text": "Types caught a mistake before it ran.",
+          "heard": "a mistake before it ran.",
+          "sent": "Types caught a mistake before it ran.",
+          "start": 7.245,
+          "end": 8.96
+        },
+        {
+          "text": "Checks, doc tests, and lints, keep it right.",
+          "heard": "Checks, doc tests, and lints keep it right.",
+          "sent": "Checks, doc tests, and lints, keep it right.",
+          "start": 9.196,
+          "end": 11.9
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, a second program. A small command line tool, with the arguments library.",
+      "seconds": 6.4,
+      "sentences": [
+        {
+          "text": "Next time, a second program.",
+          "heard": "Next time, a second program,",
+          "sent": "Next time, a second program.",
+          "start": 0.4,
+          "end": 2.353
+        },
+        {
+          "text": "A small command line tool, with the arguments library.",
+          "heard": "a small command line tool with the arguments library.",
+          "sent": "A small command line tool, with the arguments library.",
+          "start": 2.585,
+          "end": 5.7
+        }
+      ]
+    },
+    {
+      "id": "next-begin",
+      "narration": "It starts with one line. The words given on the command line, as a list of boxed texts.",
+      "seconds": 6.7,
+      "sentences": [
+        {
+          "text": "It starts with one line.",
+          "heard": "starts with one line. The words",
+          "sent": "It starts with one line.",
+          "start": 0.4,
+          "end": 2.144
+        },
+        {
+          "text": "The words given on the command line, as a list of boxed texts.",
+          "heard": "given on the command line as a list of boxed texts.",
+          "sent": "The words given on the command line, as a list of boxed texts.",
+          "start": 2.753,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "next-end",
+      "narration": "And it ends as a real tool. The first lines of a file. It takes a count, prints its help, and stops with a clear message when no file is given.",
+      "seconds": 9.8,
+      "sentences": [
+        {
+          "text": "And it ends as a real tool.",
+          "heard": "it ends as a real tool.",
+          "sent": "And it ends as a real tool.",
+          "start": 0.4,
+          "end": 2.37
+        },
+        {
+          "text": "The first lines of a file.",
+          "heard": "The first lines of a file. It takes a count, prints",
+          "sent": "The first lines of a file.",
+          "start": 2.37,
+          "end": 5.623
+        },
+        {
+          "text": "It takes a count, prints its help, and stops with a clear message when no file is given.",
+          "heard": "prints its help, and stops with a clear message when no file is given.",
+          "sent": "It takes a count, prints its help, and stops with a clear message when no file is given.",
+          "start": 5.784,
+          "end": 9.1
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, open the libraries page, and change the program to three dice, and find which sums are now the most common. The links are in the description.",
+      "seconds": 10.5,
+      "sentences": [
+        {
+          "text": "Before the next episode, open the libraries page, and change the program to three dice, and find which sums are now the most common.",
+          "heard": "Before the next episode, open the library's page and change the program to 3 dice and find which sums are now the most common. The links",
+          "sent": "Before the next episode, open the libraries page, and change the program to three dice, and find which sums are now the most common.",
+          "start": 0.4,
+          "end": 7.652
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "are in the description.",
+          "sent": "The links are in the description.",
+          "start": 8.623,
+          "end": 9.8
+        }
+      ]
+    }
+  ]
+}

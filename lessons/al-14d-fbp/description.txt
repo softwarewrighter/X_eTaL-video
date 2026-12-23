@@ -1,0 +1,58 @@
+Array Languages, episode 17. Last time, math in X_eTaL. Today, flow-based programming and microservices. First, J. Paul Morrison's classical flow-based programming, written in X_eTaL: processes passing information packets through bounded connections, backpressure in numbers, a network written as text and checked by the compiler (one misspelled port stops it), the deterministic scheduler, the Classical FBP Explorer and its bottleneck, composite components, and records as packets. Then microservices, built on it: a topology as data, load balancing, a canary release rolled back, a bad version withdrawn automatically, and the studio, a distributed application checked and run in your browser. Every page shown runs X_eTaL in your browser. Next time: graphics.
+
+Chapters:
+0:00 Flow-Based Programming and Microservices
+0:08 Last time
+0:17 Today
+0:35 Flow-based programming
+0:49 The network, apart from its parts
+0:59 Backpressure
+1:16 A network, written as text
+1:36 The scheduler
+1:54 The classical explorer
+2:08 Where the bottleneck is
+2:22 Composite components
+2:34 Packets of data
+2:48 Microservices
+2:53 A distributed system, as data
+3:07 Topology
+3:25 Load balancing
+3:39 A canary release
+3:57 A bad version, withdrawn
+4:15 The studio
+4:43 In short
+4:56 Next time
+5:17 Before the next episode
+
+The pages shown:
+Flow-based programming: https://softwarewrighter.github.io/X_eTaL-FBP/
+Components, a pipeline: https://softwarewrighter.github.io/X_eTaL-FBP/#Components/pipeline
+Backpressure: https://softwarewrighter.github.io/X_eTaL-FBP/#Connections/backpressure
+A network as text: https://softwarewrighter.github.io/X_eTaL-FBP/#Networks/notation
+The scheduler: https://softwarewrighter.github.io/X_eTaL-FBP/#Scheduler/blocked
+Composites: https://softwarewrighter.github.io/X_eTaL-FBP/#Networks/composites
+Records: https://softwarewrighter.github.io/X_eTaL-FBP/#Records/payroll
+Microservices: https://softwarewrighter.github.io/X_eTaL-microservices/
+Topology: https://softwarewrighter.github.io/X_eTaL-microservices/#Topology/orders
+Load balancing: https://softwarewrighter.github.io/X_eTaL-microservices/#Balance/compare
+Deployment simulator: https://softwarewrighter.github.io/X_eTaL-microservices/#simulator
+Proof of concept: https://softwarewrighter.github.io/X_eTaL-microservices/#poc
+Studio: https://softwarewrighter.github.io/X_eTaL-microservices/#studio
+Graphics: https://softwarewrighter.github.io/X_eTaL-graphics/
+Forma: https://softwarewrighter.github.io/try-forma/
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-FBP: https://github.com/softwarewrighter/X_eTaL-FBP
+X_eTaL-microservices: https://github.com/softwarewrighter/X_eTaL-microservices
+X_eTaL-graphics: https://github.com/softwarewrighter/X_eTaL-graphics
+try-forma: https://github.com/softwarewrighter/try-forma
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 16, Math in X_eTaL: https://youtu.be/8QTpAPzRZxw
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #FlowBasedProgramming #Microservices

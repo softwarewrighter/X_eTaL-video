@@ -1,0 +1,6 @@
+
+
+# Every sum of two dice: an outer product.
+#---
+sums := (r_ange 6) '+ t_able r_ange 6
+sums

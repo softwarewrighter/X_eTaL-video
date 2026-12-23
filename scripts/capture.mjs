@@ -6,7 +6,8 @@
 // published pages, or any page by its URL (demo.url, or a scene's
 // capture.url). Scenes with a capture that follow one another on the
 // same page are one recording (a "run"); a lesson may have several.
-// Each scene's actions (click, select, scroll, type, press, drag, wait)
+// Each scene's actions (click, at a point inside with "at", hover (a drawn pointer with "cursor"), fill, keys, select, scroll,
+// type, press, replay (a video from its start, filling the frame, looping), wheel (over an element, to zoom), hold (a key held for some seconds, turning by a drag meanwhile), drag, wait)
 // run when the scene starts, and a recording lasts as long as its
 // scenes do, so it lines up with the schedule X_eTaL computes.
 //
@@ -16,11 +17,12 @@
 // mixed into a WAV of the recording's length: the page's own sound,
 // since a headless recording has none.
 //   scripts/capture.mjs SLUG [landscape|portrait]...   # default: the lesson's format (scripts/format.sh)
+// CAPTURE_FROM=N records only runs N and after; CAPTURE_RUNS="2 8" only those runs.
 // Writes remotion/public/captures/SLUG-FORMAT.mp4 for the first run,
 // SLUG-FORMAT-2.mp4 and on for the others, each with a .wav beside it
 // when the page played sound (not tracked).
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -55,6 +57,16 @@ for (const r of runs) if (!pageOf(r.scenes[0])) { console.error(`capture: ${slug
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, Math.max(0, ms)));
 
+// An arrow that follows the mouse (capture.cursor), drawn above the page and ignored by it.
+const CURSOR = () => {
+  addEventListener("DOMContentLoaded", () => {
+    const c = document.createElement("div");
+    c.innerHTML = '<svg width="28" height="28" viewBox="0 0 28 28"><path d="M3 2 L3 22 L8.5 16.5 L12.5 25 L16 23.5 L12 15 L19.5 15 Z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+    Object.assign(c.style, { position: "fixed", left: "-40px", top: "-40px", zIndex: 2147483647, pointerEvents: "none" });
+    document.documentElement.appendChild(c);
+    addEventListener("mousemove", (e) => { c.style.left = e.clientX - 3 + "px"; c.style.top = e.clientY - 2 + "px"; }, true);
+  });
+};
 // Logs every sample the page starts through Web Audio, with the sample
 // itself (once), its rate and the gain node it plays into.
 const LISTEN = () => {
@@ -101,16 +113,44 @@ async function type(page, text) {
 
 async function act(page, action) {
   if (action.wait !== undefined) await sleep(action.wait * 1000);
+  else if (action.click && action.at) { const e = page.locator(action.click).first(); await e.waitFor({ state: "visible" }); const b = await e.boundingBox(); await page.mouse.click(b.x + b.width * action.at[0], b.y + b.height * action.at[1]); }
   else if (action.click) await page.locator(action.click).first().click();
   else if (action.select) await page.locator(action.select[0]).first().selectOption({ label: action.select[1] });
   else if (action.scroll === "top") await page.evaluate(() => window.scrollTo({ top: 0, behavior: "smooth" }));
   else if (action.scroll) await page.locator(action.scroll).first().evaluate((e) => e.scrollIntoView({ behavior: "smooth", block: "start" }));
   else if (action.type !== undefined) await type(page, action.type);
+  else if (action.fill) await page.locator(action.fill[0]).first().fill(action.fill[1]);
+  else if (action.hover) await page.locator(action.hover).first().hover();
+  else if (action.keys !== undefined) await page.keyboard.type(action.keys, { delay: 110 });
   else if (action.press) await page.keyboard.press(action.press);
+  else if (action.replay) {
+    // a video on the page from its start (it may have played while the page loaded), filling the frame, looping, without its controls
+    await page.locator(action.replay).first().evaluate((v) => {
+      Object.assign(v.style, { position: "fixed", inset: "0", width: "100vw", height: "100vh", objectFit: "contain", background: "#000" });
+      v.controls = false; v.loop = true; v.muted = true; v.currentTime = 0; return v.play();
+    });
+  }
+  else if (action.wheel) {
+    // the scroll wheel over an element (zooms a 3D view): dy in all, over secs
+    const [sel, dy, secs] = action.wheel;
+    const b = await page.locator(sel).first().boundingBox();
+    await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
+    const n = Math.max(1, Math.round(secs * 20));
+    for (let i = 0; i < n; i++) { await page.mouse.wheel(0, dy / n); await sleep((secs * 1000) / n); }
+  }
+  else if (action.hold) {
+    // a key held down for secs (walking in a 3D page), the view turned by a drag of dx, dy meanwhile if given
+    const [key, secs, dx = 0, dy = 0] = action.hold;
+    await page.keyboard.down(key);
+    if (dx || dy) await act(page, { drag: [dx, dy, secs] }); else await sleep(secs * 1000);
+    await page.keyboard.up(key);
+  }
   else if (action.drag) {
+    // from the middle of the page, or of the element action.on names (a 3D view in a page)
     const [dx, dy, secs] = action.drag;
     const { width, height } = page.viewportSize();
-    const [x, y] = [width / 2, height / 2];
+    let [x, y] = [width / 2, height / 2];
+    if (action.on) { const b = await page.locator(action.on).first().boundingBox(); [x, y] = [b.x + b.width / 2, b.y + b.height / 2]; }
     await page.mouse.move(x, y);
     await page.mouse.down();
     const n = Math.max(1, Math.round(secs * 30));
@@ -153,19 +193,50 @@ function mix(sound, t0, seconds, file) {
 for (const format of formats.length ? formats : Object.keys(AREAS)) {
   const [width, height] = (story ? FULL : AREAS)[format];
   for (const [k, run] of runs.entries()) {
+    if (k + 1 < Number(process.env.CAPTURE_FROM || 1)) continue;   // CAPTURE_FROM=N: only runs N and after (a failed run redone)
+    if (process.env.CAPTURE_RUNS && !process.env.CAPTURE_RUNS.split(/[ ,]+/).includes(String(k + 1))) continue;   // CAPTURE_RUNS="2 8": only those
     const dir = join(root, "work", slug, "capture", `${format}${k ? `-${k + 1}` : ""}`);
     rmSync(dir, { recursive: true, force: true });
     mkdirSync(dir, { recursive: true });
     // A GPU, for pages that draw with WebGL (a 3D model).
     const browser = await chromium.launch({ args: ["--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist"] });
-    const context = await browser.newContext({ viewport: { width, height }, recordVideo: { dir, size: { width, height } } });
+    // capture.scale (the run's first scene): the page laid out that much
+    // smaller and drawn that much larger, sharp. Playwright's recorder has
+    // one pixel a CSS pixel, so these frames come from the browser's own
+    // screencast, at the full size, and are numbered at the video's rate.
+    const scale = run.scenes[0].capture.scale || 1;
+    const context = await browser.newContext(scale === 1
+      ? { viewport: { width, height }, recordVideo: { dir, size: { width, height } } }
+      : { viewport: { width: Math.round(width / scale), height: Math.round(height / scale) }, deviceScaleFactor: scale });
     await context.addInitScript(LISTEN);
+    // capture.clock (the run's first scene): the page's clock fixed at that time, for a page that
+    // seeds its randomness from the clock (a game's maze), so every recording is the same.
+    if (run.scenes[0].capture.clock) await context.clock.setFixedTime(new Date(run.scenes[0].capture.clock));
+    // capture.cursor (the run's first scene): an arrow drawn where the mouse is, since a headless
+    // browser draws none, for a scene whose point is where the mouse goes (a hover).
+    if (run.scenes[0].capture.cursor) await context.addInitScript(CURSOR);
     const began = Date.now();              // the recording starts with the context
     const page = await context.newPage();
     await page.goto(pageOf(run.scenes[0]));
-    await page.waitForLoadState("networkidle");
+    // a page that streams (a video opened by itself) never goes quiet: loaded is enough after 3 s
+    await page.waitForLoadState("networkidle", { timeout: 3000 }).catch(() => {});
     await sleep(1500);                     // the page has run
     if (lesson.demo?.start) { await page.locator(lesson.demo.start).first().click(); await sleep(1500); }
+    // capture.setup: what is done to the page before the recording starts.
+    for (const action of run.scenes[0].capture.setup || []) await act(page, action);
+    const shots = [];
+    let cast = null;
+    if (scale !== 1) {
+      cast = await context.newCDPSession(page);
+      cast.on("Page.screencastFrame", (f) => {
+        const file = join(dir, `shot-${String(shots.length).padStart(6, "0")}.jpg`);
+        writeFileSync(file, Buffer.from(f.data, "base64"));
+        shots.push({ t: f.metadata.timestamp * 1000, file });
+        cast.send("Page.screencastFrameAck", { sessionId: f.sessionId }).catch(() => {});
+      });
+      await cast.send("Page.startScreencast", { format: "jpeg", quality: 95, maxWidth: width, maxHeight: height });
+      await sleep(500);
+    }
     const lead = (Date.now() - began) / 1000;   // cut from the front afterwards
     const t0 = Date.now();
     let due = 0;
@@ -180,12 +251,22 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     await sleep(300);
     await context.close();                 // the recording is written on close
     await browser.close();
-    const webm = join(dir, readdirSync(dir).find((f) => f.endsWith(".webm")));
     const name = captureName(slug, format, k);
     const out = join(root, "remotion", "public", `${name}.mp4`);
     mkdirSync(dirname(out), { recursive: true });
     // The page-load lead cut off, a constant frame rate, the length the scenes have.
-    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", lead.toFixed(3), "-i", webm, "-t", String(due / 1000), "-r", String(lesson.fps), "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out]);
+    if (cast) {
+      if (!shots.length) throw new Error(`capture: ${name}: the browser sent no frames`);
+      const n = Math.round((due / 1000) * lesson.fps);
+      for (let f = 0, s = 0; f < n; f++) {
+        while (s + 1 < shots.length && shots[s + 1].t <= t0 + (f * 1000) / lesson.fps) s++;
+        symlinkSync(shots[s].file, join(dir, `f-${String(f).padStart(6, "0")}.jpg`));
+      }
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-framerate", String(lesson.fps), "-i", join(dir, "f-%06d.jpg"), "-vf", `scale=${width}:${height}`, "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out]);
+    } else {
+      const webm = join(dir, readdirSync(dir).find((f) => f.endsWith(".webm")));
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", lead.toFixed(3), "-i", webm, "-t", String(due / 1000), "-r", String(lesson.fps), "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", out]);
+    }
     rmSync(join(root, "remotion", "public", `${name}.wav`), { force: true });
     if (sound?.played.length) {
       writeFileSync(join(dir, "sound.json"), JSON.stringify({ t0, played: sound.played }));

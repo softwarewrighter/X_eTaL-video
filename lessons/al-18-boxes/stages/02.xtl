@@ -1,0 +1,4 @@
+w := "ada" "grace" "ken"
+t_ally w
+d_isclose 2 s_elect w
+t_ally d_isclose 2 s_elect w

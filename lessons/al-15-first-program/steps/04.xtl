@@ -1,0 +1,8 @@
+
+
+# How many ways to make each total, 2 to 12.
+"p:" u_se< "Plot"
+totals := 1 + r_ange 11
+#---
+ways := '{ s -> '+ r_/ r_avel s = sums } m_ap totals
+_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways

@@ -11,9 +11,176 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-23
+
+- `lesson` sl-04-loops linked: YouTube WGztEMcdhZ4, published 2026-12-23.
+- `lesson` sl-04-loops: scene 20 says "The Forth word BEGIN, with AGAIN, loops forever" (BEGIN was heard as being); re-rendered (5:45); its YouTube title and description, with chapters.
+- `fix` review page: what whisper heard of a scene is compared with its narration word by word (scripts/heard-diff.mjs; numbers either way, either side of a mark, a few sound-alikes), and a word not in the script is orange, with the words never heard; the velvetvoice path had marked nothing.
+
+## 2026-12-22
+
+- `lesson` sl-04-loops padded to 5:41 (the author): stack pictures for COUNTDOWN and FACT, mutual recursion with a trampoline (tags; DEFER and a variable named in passing), the stack of 3 EVEN?, a loop must balance shown with .S (SUM3, BAD3), the base case of recursion; the outline matched.
+- `lesson` sl-04-loops, Stack Languages episode 4, Loops and Recursion: the lesson (21 scenes: BEGIN UNTIL, BEGIN WHILE REPEAT with GCD a pass at a time, DO LOOP I, steps without +LOOP, ?DO, nested loops and J, LEAVE on Reva, UNLOOP EXIT, RECURSE, one to n three ways, balance, AGAIN), narrated (3:48); the author's recursive stacks title; winter-greensleeves music.
+- `docs` sl-04-loops, Stack Languages episode 4, Loops and Recursion: the outline for the blog, every line run (LEAVE on Reva; none of the three Forths has +LOOP).
+- `chore` saga: sl-03-flags done; sl-04-loops next.
+- `docs` README picture of the site, with Stack Languages episode 3 linked.
+- `lesson` sl-03-flags linked, https://youtu.be/OLVGui9NxAs (published 2026-12-22).
+- `lesson` sl-03-flags: In short says both ways should leave the same number of items, and Forth does not check it (the author); chapters moved; the full video 4:57.
+- `lesson` sl-03-flags: scene 14 says what each branch leaves (BIG? as a whole leaves nothing); MAX says remains; scene 19 is a panel of the typed lines and their answers, not the page recording (the page shows no typed lines); the upload title and description; the full video 4:56.
+- `lesson` sl-03-flags narrated (4:46): scene 5 names ANS Forth (kept -1, named TRUE and FALSE); the plan says first, second, third, and MAX says last, so then is said only as THEN (the author); voice.json tracked.
+- `lesson` sl-03-flags, Stack Languages episode 3, Flags and Decisions: the outline for the blog, the lesson (24 scenes: a flag, true as all ones, the comparisons, U< on Reva, TRUE and FALSE defined, AND OR XOR INVERT, IF THEN with ." on Forthlet, ABS with its stack, IF ELSE THEN, MAX, flags as numbers, SIGNUM, SEE THEN), Forth words in capitals in the captions; the author's Forth blocks title; herald-choir music; the review page.
+
+
+## 2026-12-21
+
+- `chore` saga: sl-02-words done; sl-03-flags next.
+- `docs` README picture of the site, with Stack Languages episode 2 linked.
+- `fix` sl-02-words linked to the right video, https://youtu.be/B0ollnRcz8Q (the id m8__YY0QyX4 was wrong).
+- `lesson` sl-02-words linked, https://youtu.be/m8__YY0QyX4 (published 2026-12-21).
+- `lesson` sl-02-words, the upload: title and description (chapters, the words of the episode, lines to try, the exercise, links to COR24 Forth and episode 1); the full video 4:32.
+- `lesson` sl-02-words: scene 17, Fixing a word (define it again; FORGET and MARKER named, which COR24 Forth lacks; Reva hide in passing; keep words in a file); ROT said wrote; the outline matched (SUMSQ, item 13).
+- `lesson` sl-02-words narrated (4:08): the title picture is the author's mahjong tiles (transparent); SEE and redefining re-voiced (if kept, dup said dupe); voice.json tracked.
+- `lesson` sl-02-words, Stack Languages episode 2, Words: the outline for the blog, the lesson (22 scenes, 5:33 estimated: WORDS, : ;, comments and stack effects, SEE, ROT NIP TUCK PICK ?DUP, the pairs, small arithmetic, factoring, SUMSQ drawn a word at a time, redefining, interpreting and compiling, the live page), every Forth line run on COR24 Forth, with 2SWAP 2OVER 2* 2/ on Forthlet; joy-brass music; the review page.
+- `plan` Array Languages episode 21 planned for January 2027, after episode 20: Tacit vs Pointed Programming, from demos/tacit.xtl of the X_eTaL repository (plan row 21, saga step al-21-tacit).
+
+## 2026-12-20
+
+- `chore` saga: sl-01-stacks done; sl-02-words next.
+- `docs` README picture of the site, with Stack Languages episode 1 linked.
+- `lesson` sl-01-stacks linked, https://youtu.be/PvKMSWGNJXw (published 2026-12-20).
+- `lesson` sl-01-stacks, the upload: title and description (chapters, the words of the episode, links to COR24 Forth in the browser and its repositories, the Forth history sources); scene 7 says okay; the capture types with key presses at scale 1.5; voice.json tracked; the full video 4:30.
+
+## 2026-12-19
+
+- `lesson` sl-01-stacks, the lesson: 23 scenes (5:47 estimated), stack pictures drawn as SVG, every Forth line run on COR24 Forth, the live page recorded (typed with key presses), title picture keyed from green, green palette, silent-snow music; the review page.
+- `docs` the Stack Languages series plan (docs/stack-languages-video-series-plan.md): 20 episodes of 5 to 6 minutes in three sections (COR24 Forth, Reva and reva-fork, Forthlet), each scene planned; the classic Forth words woven in by group, with the CORE and CORE EXT words each of the three Forths has; the series rules (the stack in every episode, no repeats; the author); Forth's history checked against Moore and HOPL II.
+- `tool` scripts/forth.sh and just forth: run Forth on COR24 Forth (forth-from-forth) for the Stack Languages lessons.
+- `site` a Stack Languages section on the live page.
+- `lesson` sl-01-stacks, Stack Languages episode 1, What Is a Stack Language?: the outline, for the blog.
+- `docs` the README picture of the site, with episode 23.
+- `chore` saga: al-19-errors done; al-20-strings (strings and glyphs) added for 2027, not begun: the series pauses for Stack Languages (the author).
+- `lesson` al-19-errors linked: uploaded as https://youtu.be/3X-2Z4vrxYw (2026-12-19), embedded on the site.
+- `lesson` al-19-errors, Array Languages episode 23, Errors in X_eTaL (4:44), the last of 2026: the macros scene teaches t_ry<, c_atch< and f_inally< with nested code strings (checked by lint, drawn decorated; the author), the remark about this episode's choices dropped; ensure narrated as the ensure function; title, description and chapters for the upload.
+- `lesson` al-19-errors: the lesson (26 scenes), narration and slides, the review page; the title picture block-bosch-chutes (the author); the music evergreen-box (Holiday).
+- `lesson` al-19-errors (episode 23, draft): the outline for the blog and thirteen steps run at the pin: panic, Never, []S_IGNAL, []E_XIT, c_heck< and a_ssert<, then try, catch and finally ([]T_RAP, catch by []E_CODE, []H_ALT, []E_MESSAGE, []E_NSURE, []R_ETRY, t_ry< and f_inally<), and ages.xtl using them all. docs/array-languages-video-series-plan.md: episode 23 is the last of 2026; strings and glyphs (row 20) resume in 2027, after a Stack Languages series (the author).
+- `docs` the README picture of the site, with episode 22.
+- `chore` saga: al-18-boxes done, al-19-errors (episode 23, errors, assertions, and Never) begun.
+- `lesson` al-18-boxes linked: uploaded as https://youtu.be/U_9_-nRSwvU (2026-12-19), embedded on the site.
+- `lesson` al-18-boxes (4:53): https left on screen, not spoken (the author); the chapters and description redone for the longer video.
+- `lesson` al-18-boxes, longer (the author): a 2 by 3 matrix of boxes mixed to rank 3 (shape 2 3 6); a real file, X_eTaL's README, cut into lines and each line into words (boxes nested two deep); common.xtl, its most common long words, punctuation stripped, counted all at once with an outer product (0.26 s, against 12.6 s one word at a time with e_ach). outline.md updated for the blog.
+- `lesson` al-18-boxes, Array Languages episode 22, Arrays of Arrays in X_eTaL (3:24): boxes, d_isclose (and its rank error), e_nclose, e_ach with a train, m_ap, m_ix and e_nlist, p_artition into words; words.xtl, the lengths of the words of a text and the longest, with a doc test. Every step run at the pin; outline.md for the blog; narrated by velvetvoice in order; the music bell-carol (Holiday); the title picture a transparent Escher-style cube of boxes (the author). Title, description and chapters for the upload.
+- `chore` saga: al-17-tuples done, al-18-boxes (episode 22) begun.
+
+## 2026-12-18
+
+- `docs` the README picture of the site, with episode 21.
+- `lesson` al-17-tuples linked: uploaded as https://youtu.be/KyMOgbmSgB4 (2026-12-18), embedded on the site.
+- `lesson` al-17-tuples, Array Languages episode 21 (5:23): narrated by velvetvoice, built scene by scene in order; .xtln said as letters run together ("The file type, ex tee el en, stands for X_eTaL notation", the author); the next-time line reworded after the voice reached its length limit. Title, description and chapters for the upload.
+- `lesson` al-17-tuples: other formats, five scenes: the demos/xtln round trip of the settings to TOML and YAML and back (all four the same, untyped), a TOML list read with []L_IST, and a comparison with Rust serde. docs/xetal-asks.md: the in-memory .xtln ask (read and write text with the checks of []X_GET and []X_PUT, for typed JSON), with the file workaround checked.
+
+## 2026-12-17
+
+- `lesson` al-17-tuples, Array Languages episode 21, Tuples and Data Files in X_eTaL (draft for review): a pair, patterns, a function giving two values, the tuple type error, a record; then settings.xtln shown by xetal data (--types, --json), imported with d_ata< and f_ield<, read with a typed []X_GET (and the xtln-type error), and adduser.xtl writing it with []X_PUT. Every step run at the pinned X_eTaL; outline.md for the blog; the music merry-waltz (Holiday); the title picture block-notations.
+- `docs` docs/xetal-asks.md: the needless-apply lint (X_eTaL 2c48b28b, V5) and the reduce along the last axis (the rank form, no change needed, V3) marked landed.
+- `chore` saga: al-16-args-tool done, al-17-tuples (episode 21, tuples and .xtln) begun.
+- `docs` the README picture of the site, with episode 20.
+- `lesson` al-16-args-tool linked: uploaded as https://youtu.be/wdnYm4t_FjM (2026-12-17), embedded on the site.
+- `lesson` al-16-args-tool, Array Languages episode 20, A Command-Line Tool in X_eTaL (4:46): head built in eleven steps, each run in the shell at the pinned X_eTaL (every output on screen is the shell output lesson.mjs records); help on four lines as a raw string with quotes inside; focus moved sentence by sentence; panels checked to fit eight rows. Narrated by velvetvoice, built scene by scene in order; the music sleigh-swing (Holiday); the title picture the blog dark-background glass prompt. Title, description and chapters for the upload.
+- `fix` remotion/src/Panel.tsx: a multi-line entry keeps the left indent of the other lines.
+- `lesson` al-16-args-tool/notes.txt: each line names its ordinal (first line to twelfth line), and the file ends without a final newline, so no output on screen ends with an empty line (the author).
+- `lesson` al-16-args-tool stages reordered and extended (the author): help first as a one-line string, mistakes, standard input (pipes and redirection), then help on several lines as a raw string r#"..."# holding quotes of its own, and a one-line version; head.xtl is 41 lines; the outline follows.
+- `feat` scripts/props.mjs and remotion/src/Panel.tsx: a multi-line X_eTaL source (a raw string) is rendered whole and drawn as one panel entry of several rows.
+- `vendor` X_eTaL pinned at 530594b8 (from dec771ee): standard input from a pipe read again (dfa83942, the ask filed for head), the underline on a later letter an error (d9d711ce), and 115 more commits. The gate, the three library baselines and all 35 lessons pass unchanged; dice.xtl and head.xtl run, doc-test and lint clean.
+- `docs` docs/xetal-asks.md: the pipe ask filed (head in a pipe, with the xetal installed after dec771ee) and landed.
+- `feat` remotion/src/Story.tsx: a .png or .webp title picture (often transparent) is shown whole and unframed, with a glow that follows its outline; other pictures still fill a framed square.
+- `lesson` al-16-args-tool (work in progress): head, the command-line tool of episode 20, step by step with the Args library: the whole program after each step (stages/), the finished head.xtl and notes.txt, the next episode example (next/: a tuple, settings.xtln read by d_ata< and f_ield<), and the outline for the blog (outline.md).
+- `docs` docs/music.json: the ten Holiday tracks of music-pipe-rs, one for each video still to come this month (the author, 2026-12-17): sleigh-swing for al-16-args-tool, then merry-waltz, bell-carol, evergreen-box; the tracks planned before are spares.
+
+## 2026-12-16
+
+- `chore` saga: al-15-first-program done, al-16-args-tool (episode 20, head with Args) begun.
+- `docs` the README picture of the site, with episode 19.
+- `chore` saga: al-15-first-program in progress (recorded before publishing the site).
+- `lesson` al-15-first-program linked: uploaded as https://youtu.be/jBNMhoGnNcQ (2026-12-16), embedded on the site.
+- `lesson` al-15-first-program, Array Languages episode 19, Your First X_eTaL Program (4:40): the two-dice program typed into the libraries page editor in nine steps and run after each (faces, a roll, every sum, a type error fixed, a simulation, a chart, checks), then the file from the command line (doc tests, types, lints); next time, a head tool with the Args library (begin and end slides from the program, built and run). Narrated by velvetvoice, built scene by scene in order; the music first-light; the title image the glass dice. Title, description and chapters for the upload.
+
+## 2026-12-15
+
+- `build` scripts/xtl-png.mjs and `just xtl-png FILE OUT`: an X_eTaL program as a colored picture (render --html, the colors of remotion/src/theme.ts, JuliaMono), since GitHub does not color Markdown; dice-xtl.png shown in dice-xtl-rendered.md.
+- `lesson` al-15-first-program/dice-xtl-rendered.md: the finished program as X_eTaL draws it (xetal render), for the blog to link; Unicode in a code block, outside the ASCII-only docs.
+- `lesson` al-15-first-program/stages/: the whole two-dice program after each of its nine steps, each run at the pinned X_eTaL (04 stops at its type error and 08 reports its failing check, as in the video), linked from the outline for the blog.
+- `fix` docs/music.json: first-light recorded as used by al-15-first-program (the gate failed on it after 8137c4e, which was committed with the gate failing).
+- `lesson` al-15-first-program (work in progress): the two-dice program of episode 19, one file (dice.xtl), the steps as typed in the editor (steps/), the draft lint reads (draft.xtl) and the outline for the blog (outline.md).
+- `fix` scripts/velvet.mjs: swap --partial before any audio is made (a title scene first) no longer fails.
+- `chore` saga: al-14e-script done, al-15-first-program next.
+- `docs` the README picture of the site, with episode 18.
+- `lesson` al-14e-graphics, Array Languages episode 18, Graphics in X_eTaL (6:09): X_eTaL-graphics (the cube, a level and a maze walked through, a hundred thousand instanced cubes, rooms of lights and shadows), ray tracing (RayTrace, Glass, X_eTaL-gpu), 3D models for Sculta (the staircase, two castles turned and zoomed, the goblin), the Blender machines, the voxel world and Rubik cube of X_eTaL-extensions, X_eTaL-shaders as just started; next time, the two-dice program typed and run step by step in the libraries page editor (dice/). Narrated by velvetvoice, built scene by scene in order; the music aurora; the title image the ray-traced cube and pyramid. Uploaded as https://youtu.be/7Btm-ihegBo and linked.
+- `build` scripts/capture.mjs: hold (a key held while dragging), wheel (zoom a 3D view), drag on an element, replay (a video from its start, filling the frame, looping); a page that streams is recorded after 3 s without waiting for the network to go quiet. The lesson schema takes them.
+- `build` scripts/velvet-inorder.sh and `just narrate-inorder SLUG`: each scene complete on the review page (audio, whisper, picture) in order, page recordings run by run, then the full render.
+
+## 2026-12-14
+
+- `docs` the README picture of the site, with episode 17.
+
+- `lesson` al-14d-fbp, Array Languages episode 17, Flow-Based Programming and Microservices in X_eTaL (5:50): X_eTaL-FBP (what it is, the Components pipeline, backpressure, a network as text with one port misspelled live, the scheduler, the Classical FBP Explorer and its bottleneck, composites, records) and X_eTaL-microservices (topology, load balancing, a canary rolled back, the proof of concept, the studio and its X_eTaL description); next time, graphics. Narrated by velvetvoice, uploaded as https://youtu.be/-TVyYnnAfXQ and linked; the music spring-court.
+- `build` scripts/capture.mjs: CAPTURE_FROM=N and CAPTURE_RUNS="2 8" record only some runs again, so one broken page step no longer means recording every page.
+
+## 2026-12-13
+
+- `docs` the README picture of the site, in its two groups.
+- `feat` the site in two groups, About X_eTaL (Array Languages, the assembly cell) and Built using X_eTaL (Throwback Thursday), with an intro that says so. The videos not on YouTube are other experiments, not coming to YouTube: they move to a page of their own, experiments.html, as thumbnails; the local preview server plays them from out/ (under /X_eTaL-video/local/), never in git or published.
+- `lesson` cell-555 and tbt-2741 linked to their YouTube videos (GStCitdYkNo, 2026-11-27; z1GM6FI9Mc0, 2026-11-19), found by searching the channel since September; cell-555 gets a poster line.
+- `docs` the README picture of the site, with its series sections and dates.
+- `feat` the site: cards grouped by series (Array Languages, numbered; short demonstrations; the assembly cell; Throwback Thursday), each linked video with the date YouTube gives it (`published`, Pacific; in the schema; `just link SLUG URL [DATE]` records it), and only committed lessons shown. The dates were read from YouTube for all 17 linked videos, and every id was checked against the Array Languages playlist (all 16 episodes match). Episodes 15 and 16 are public: the site is published.
+- `lesson` al-14c-math: episode 16, Math in X_eTaL (5:24), narrated by velvetvoice, uploaded (https://youtu.be/8QTpAPzRZxw): the libraries page live (a polynomial and its roots typed in; equations as a paper prints them; a line fit; a matrix, its determinant, inverse and the identity, typed and run; a convex hull around forty trees, then the trees as a table; trigonometry; graphs), then linear algebra (the dot product, unit vectors, a shape rotated and sheared by matrices, Eigencube, the transpose), and a look ahead at flow-based programming and microservices; music odd-hours; upload files.
+- `fix` youtube.mjs: a sentence whisper heard as part of the one before it joins that caption, instead of failing the captions.
+- `build` capture.mjs: `cursor`, an arrow drawn where the mouse is, since a headless browser draws none (in the lesson schema).
+
+## 2026-12-12
+
+- `lesson` al-14b-more uploaded, unlisted, public soon (https://youtu.be/cWPbl2BHC1c): its YouTube id and poster; the site is published once it is public. Forma is covered with graphics (14e).
+
+- `lesson` al-14b-more: episode 15, What else you can do with X_eTaL (6:46), narrated by velvetvoice: 18 live pages recorded while running (demonstrations, games, extensions, the data structures, sorting), Life on a board that wraps like a donut, the Mandelbrot set zoomed by clicks at real speed, a maze walked around corners, towers placed and creeps destroyed, the robot cell running; the music visualizer recorded playing this episode music, harbor-bossa; small versions of cat, grep, sort and head checked against the real tools; Forma models; the math to come; upload files.
+- `build` capture.mjs: a click at a point inside an element (`at`), and a fixed page clock (`clock`) so a game that seeds from the clock records the same every time.
+
+## 2026-12-11
+
+- `lesson` al-12-eager-lazy: its YouTube id (https://youtu.be/iJ-KiYzKKgs) and poster; episodes 12 to 14 public, the site published with them.
+- `fix` Captions: YouTube refused al-14a-ml.srt (a cue ending before it started, line 633). velvet.mjs took the silence after the last word for a pause between sentences, and whisper had put a word past the end of the take; both ruled out, ret-2 timed again. youtube.mjs makes every cue end after it starts and before the next, or stops.
+- `lesson` al-14a-ml uploaded, unlisted, public soon (https://youtu.be/eS9DqAVtQYE): its YouTube id and poster; the site is published once it is public.
+- `lesson` al-14a-ml: episode 14, Why X_eTaL: machine learning (9:58), narrated by velvetvoice: the author on why; a layer, softmax and attention run; 21 live pages recorded (X_eTaL-ML, among them the arena and pipelines of equations; fine-tuning, manifolds, circuits, RSI, RET); the machine learning repositories as a table; WSP, just begun; upload files. Music canon-garden; the title and thumbnail carry the author's picture on the right.
+- `build` velvetvoice says X_eTaL as Ex-tee-ell, take 6 of ten the author heard (out/review/xtl-test/); table slides take their own columns; a story title shows its picture on the right; a lesson names its thumbnail frame; the review page shows the thumbnail.
+- `build` docs/music.json, every music track with the videos that use it and the ones it is planned for, and scripts/check-music.mjs in the gate: a track is used in one video only (the author). `plan` The machine learning episode: weight space programming, the recent work, its links and its music.
+- `plan` The machine learning episode's outline, for the author's review; RET is live, no longer a plan; narration says demonstrations, not demos.
+
+## 2026-12-10
+
+- `lesson` al-13-read uploaded, unlisted, public soon (https://youtu.be/NRn5s3FZ0VA): its YouTube id and poster; the site is published once it is public.
+- `fix` velvetvoice says demos wrong (DEE-moze): recorded in docs/voice-words.json, and velvet.mjs refuses to send a word recorded there as wrong (the author, for future videos; episode 13 is uploaded as it is).
+- `lesson` al-13-read: episode 13, Read and understand it (4:22), narrated by velvetvoice and rendered: one program through pp, fmt, --box, repl, show, Notebook and Step, type, lint and Fix, expand, explore, debug with Back, edit; five browser recordings; upload files. Ends with machine learning next.
+- `build` velvetvoice: scripts/velvetq.sh (its queue, one request at a time on large12.local, started by the author), velvet.mjs (a lesson narrated by it, beside VoxCPM) and velvet-follow.sh (the review page kept current as clips arrive); one whisper at a time; the review page plays both voices.
+- `build` capture.mjs: fill, hover and keys actions, a setup before the recording, and a scale (a page laid out smaller and recorded sharp at full size); a heading over a recorded page is on the right, off its output.
+- `docs` series plan: episode 13 started, its outline: one small program taken through every reading tool, at the command line and in the live demo; the live demo shows an expansion in its Debug page (checked).
+
+
+## 2026-12-08
+
+- `lesson` al-12-eager-lazy: a bolder thumbnail design (solid panel, larger and heavier title) that still reads in the 480-pixel copy YouTube player shows full screen; out/ keeps the uploaded one as thumbnail.jpg.
+- `lesson` al-12-eager-lazy: the thumbnail is drawn at 2560 by 1440 (the photo as an image, not a canvas the browser scaled softly), for large screens.
+- `docs` series plan, 14a: sw-MLPL was the first attempt; its ML part was bundled and did not scale, X_eTaL is extensible (the author).
+- `docs` series plan, 14a: why X_eTaL was made, in the author's words; if 14a runs past 15 minutes the GPU and FPGA become their own part.
+- `docs` series plan, 14a-14e (the author): train-xetal and the idiom finder left out (future tools), math short, ray tracing moved to graphics (14e), Forma in 14b and/or 14e.
+- `docs` series plan: episodes 14a-14e inserted after 13 (the author): why X_eTaL, to study machine learning (the ML research repositories, GPU, FPGA); what else (demos, games, extensions); math; FBP and microservices; graphics (X_eTaL-graphics, Forma, Blender). Later episodes renumbered 15-19.
+- `docs` series plan: episode 13 widened to every reading tool (the author): sections for render, pp, fmt, --box, repl, eval, notebook and Step, type and lint, expand, explore, debug, edit and the Terminal page, doc; episode 12 rendered.
+- `lesson` al-12-eager-lazy: upload files: title.txt, description.txt (chapters, links, episode 11 added to the list), thumbnail.mjs (the author's beaver and sloth photo, block-eager-lazy.jpg, full height on the right; a photo, so no green-screen keying).
+
 ## 2026-12-07
 
 - `docs` xetal-asks.md: a new section, At the next pin move, with X_eTaL's breaking change to the Combinators birds (step 270: Smullyan's order at the use site) and the one line it changes here, al-10-pipelines' psi scene, written for the new order and checked at X_eTaL 777a1e71.
+- `lesson` al-12-eager-lazy: music is the author's new bed, music-pipe-rs video-beds/abercairney-drift.wav; rendered again and every review clip rebuilt.
+- `lesson` al-12-eager-lazy: episode 12, Eager by default, lazy on request, and macros that say it (4:27), drafted from the blog draft Rabbit-hole #10, narrated and rendered for the author's review: right to left, an if as a function, a ~ parameter (never used, once used twice), not in the type, the Y combinator, a guard and i_f<, other languages, Common Lisp aif (run by SBCL), x:w_ith< and ## binds: it, shadows-anaphor, a fresh name in x:t_wice<; a preview of episode 13. Word clips: APL remade (Eh-pea-elle; whisper had heard APEL), y and t (heard as why and tea, homophones the author accepts), javascript.
+- `lesson` al-11-check uploaded, public 2026-12-08 (https://youtu.be/VHs4elhPJB4): its YouTube id and poster (reading the error, frame 2250); the site is published once the video is public. The series plan marks episode 12 next.
+- `lesson` al-11-check: episode 11, Check it: types and lints (4:06), narrated and rendered. xetal type (you never write a type: lang-choices T4), a type variable and its rule, a type names the item not the shape (T7), a type error before anything runs (nothing printed), reading it, a missing quote, shapes at run time and the shape lint first; 35 lint checks in six groups, four findings, --explain, --fix, warn/allow/deny, # lint: allow; a preview of episode 12 (eager, a ~ parameter, x:w_ith< binding it). Every type, error and finding from the pinned xetal; long printed text wrapped at 50 columns. Thumbnail from the author's block-roller-checklist (green screen keyed out); puzzle-A music; title and description with chapters.
 - `plan` a new episode 12, Eager by default, lazy on request, and macros that say it (the author, from the blog draft Rabbit-hole #10), after episode 11, whose preview it becomes; episodes 12 to 17 become 13 to 18; stale repin notes cleared (dec771ee has explore, []ARGS, .xtln); saga steps al-11-script and al-12-script.
 - `lesson` al-10-pipelines published (https://youtu.be/K4utz6nCSI0): its YouTube id and poster (the fork, frame 7350); the series plan marks episode 10 published and 11 next.
 - `lesson` al-10-pipelines: the compose slide draws each socket where its argument is written (two functions on the left, the nearer first; the value on the right), the narration says so, and the compose scene shows the two functions swapped; the left-and-right scene adds the swapped tacks and the two lambdas; narrated and rendered (7:42); title and description with chapters for YouTube. Remotion: a curry box takes `left`, how many sockets are written on its left.

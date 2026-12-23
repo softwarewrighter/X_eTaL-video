@@ -40,11 +40,17 @@ lesson.scenes.forEach((s, i) => {
   const v = voice.scenes.find((x) => x.id === s.id);
   if (!v || v.narration !== s.narration) fail(`scene ${s.id}: its narration changed since it was spoken (just voice ${slug})`);
   const start = timing.starts[i] / timing.fps;
+  let prev = null;
   for (const t of v.sentences) {
     if (t.start === undefined) fail(`voice.json has no sentence times (just voice ${slug})`);
-    cues.push({ from: start + t.start, to: start + t.end, text: t.text });
+    // A sentence whisper heard as part of the one before it has no time of its own: it joins that caption.
+    if (prev && !(t.end > t.start)) { prev.text += " " + t.text; continue; }
+    prev = { from: start + t.start, to: start + t.end, text: t.text };
+    cues.push(prev);
   }
 });
+// A cue ends after it starts and before the next one starts (YouTube refuses the file otherwise).
+cues.forEach((c, k) => { const next = cues[k + 1]?.from ?? Infinity; c.to = Math.min(Math.max(c.to, c.from + 0.8), next - 0.001); if (!(c.to > c.from)) fail(`caption ${k + 1} (${c.text}): it ends at ${c.to.toFixed(3)} s, before it starts at ${c.from.toFixed(3)} s`); });
 const srt = cues.map((c, k) => `${k + 1}\n${stamp(c.from)} --> ${stamp(c.to)}\n${c.text}\n`).join("\n");
 
 const out = join(root, "out", `${slug}-youtube`);

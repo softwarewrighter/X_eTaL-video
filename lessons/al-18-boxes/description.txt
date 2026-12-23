@@ -1,0 +1,52 @@
+Array Languages, episode 22. Last time, tuples and files that hold only data. Today, arrays that hold other arrays: boxes. How many boxes there are and what one holds, disclose to open one box (and the error when given many), enclose to make a box, each with a train to open and count every box, map for results of different lengths, mix and enlist to make it flat again, and a matrix of boxes mixed into a rank-3 array. Partition cuts a text into words, and a program, words.xtl, finds how long each word is, and the longest. Then a real file, the X_eTaL README: its lines as boxes, each line's words as boxes inside them, and its most common long words, counted all at once with an outer product, in a quarter of a second instead of twelve. Next time: errors, assertions, and Never.
+
+Chapters:
+0:00 Arrays of Arrays in X_eTaL
+0:08 Last time
+0:15 The plan
+0:31 A list of boxes
+0:43 How many, and what is inside
+0:52 One box at a time
+1:01 Make a box
+1:10 Each
+1:20 Ragged results
+1:34 Back to flat
+1:42 Higher rank
+1:49 Mix raises the rank
+2:01 Words
+2:11 Their lengths
+2:18 Run it
+2:25 Doc test
+2:31 Types
+2:41 A real file
+2:52 Boxes in boxes
+3:05 A word, without punctuation
+3:15 The most common words
+3:33 Run it on the README
+3:42 All at once
+3:50 In short
+4:07 Next time
+4:24 Before the next episode
+
+The program:
+The finished file, words.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-18-boxes/words.xtl
+The README analysis, common.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-18-boxes/common.xtl
+Each step: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-18-boxes/stages
+
+Run it:
+./words.xtl "arrays of arrays are boxes"
+./common.xtl README.md
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-video: https://github.com/softwarewrighter/X_eTaL-video
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 21, Tuples and Data Files in X_eTaL: https://youtu.be/KyMOgbmSgB4
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #APL #Programming #Tutorial

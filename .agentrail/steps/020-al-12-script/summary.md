@@ -1,0 +1,1 @@
+Episode 12 (al-12-eager-lazy) drafted, narrated with the abercairney-drift music, rendered; upload files in out/al-12-eager-lazy-youtube/. Its YouTube link is still to be recorded with just link.

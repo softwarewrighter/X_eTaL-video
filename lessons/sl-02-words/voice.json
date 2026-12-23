@@ -1,0 +1,705 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, the stack, postfix, and the first words of Forth. Today, words. Listing the words Forth knows, and defining new ones.",
+      "seconds": 9.9,
+      "sentences": [
+        {
+          "text": "Last time, the stack, postfix, and the first words of Forth.",
+          "heard": "Last time the stack, postfix, and the first words of fourth.",
+          "sent": "Last time, the stack, postfix, and the first words of Forth.",
+          "start": 0.4,
+          "end": 4.048
+        },
+        {
+          "text": "Today, words.",
+          "heard": "Today, words.",
+          "sent": "Today, words.",
+          "start": 4.48,
+          "end": 5.677
+        },
+        {
+          "text": "Listing the words Forth knows, and defining new ones.",
+          "heard": "Listing the words fourth knows and defining new ones.",
+          "sent": "Listing the words Forth knows, and defining new ones.",
+          "start": 5.885,
+          "end": 9.2
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, the dictionary, and a word of our own. Then more words that move the stack, and small arithmetic. Then how to build words from words, and what happens when a word is defined.",
+      "seconds": 12,
+      "sentences": [
+        {
+          "text": "First, the dictionary, and a word of our own.",
+          "heard": "First the dictionary and a word of our own. Then",
+          "sent": "First, the dictionary, and a word of our own.",
+          "start": 0.4,
+          "end": 3.544
+        },
+        {
+          "text": "Then more words that move the stack, and small arithmetic.",
+          "heard": "more words that move the stack and small arithmetic.",
+          "sent": "Then more words that move the stack, and small arithmetic.",
+          "start": 3.741,
+          "end": 6.542
+        },
+        {
+          "text": "Then how to build words from words, and what happens when a word is defined.",
+          "heard": "Then how to build words from words and what happens when a word is defined.",
+          "sent": "Then how to build words from words, and what happens when a word is defined.",
+          "start": 6.8,
+          "end": 11.3
+        }
+      ]
+    },
+    {
+      "id": "dictionary",
+      "narration": "Forth keeps its words in a dictionary. The word, words, lists them, the newest first. Everything in Forth is a word, even colon, and if. A word it does not know, it answers with a question mark.",
+      "seconds": 14.2,
+      "sentences": [
+        {
+          "text": "Forth keeps its words in a dictionary.",
+          "heard": "fourth keeps its words in a dictionary.",
+          "sent": "Forth keeps its words in a dictionary.",
+          "start": 0.4,
+          "end": 2.53
+        },
+        {
+          "text": "The word, words, lists them, the newest first.",
+          "heard": "The word \"words\" lists them, the newest first.",
+          "sent": "The word, words, lists them, the newest first.",
+          "start": 2.753,
+          "end": 6.188
+        },
+        {
+          "text": "Everything in Forth is a word, even colon, and if.",
+          "heard": "Everything in fourth is a word, even colon, and if,",
+          "sent": "Everything in Forth is a word, even colon, and if.",
+          "start": 6.469,
+          "end": 10.557
+        },
+        {
+          "text": "A word it does not know, it answers with a question mark.",
+          "heard": "a word it does not know, it answers with a question mark.",
+          "sent": "A word it does not know, it answers with a question mark.",
+          "start": 10.895,
+          "end": 13.5
+        }
+      ]
+    },
+    {
+      "id": "define",
+      "narration": "A colon starts a new word. Then its name, square, and the words it runs, dup and times. A semicolon ends it. Now square is used like any other word. Five square, dot, prints twenty five. And words now lists square first.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "A colon starts a new word.",
+          "heard": "colon starts a new word,",
+          "sent": "A colon starts a new word.",
+          "start": 0.4,
+          "end": 1.671
+        },
+        {
+          "text": "Then its name, square, and the words it runs, dup and times.",
+          "heard": "then its name, square, and the words it runs, dupe and times. A",
+          "sent": "Then its name, square, and the words it runs, dup and times.",
+          "start": 2.158,
+          "end": 5.999
+        },
+        {
+          "text": "A semicolon ends it.",
+          "heard": "",
+          "sent": "A semicolon ends it.",
+          "start": 6.679,
+          "end": 6.24
+        },
+        {
+          "text": "Now square is used like any other word.",
+          "heard": "A semi-colon ends it, now square is used like any other word, five",
+          "sent": "Now square is used like any other word.",
+          "start": 6.24,
+          "end": 10.138
+        },
+        {
+          "text": "Five square, dot, prints twenty five.",
+          "heard": "five square dot prints twenty-five.",
+          "sent": "Five square, dot, prints twenty five.",
+          "start": 10.501,
+          "end": 12.65
+        },
+        {
+          "text": "And words now lists square first.",
+          "heard": "And words now list square first.",
+          "sent": "And words now lists square first.",
+          "start": 13.451,
+          "end": 15.3
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "narration": "A word in parentheses is a comment. By custom it gives the stack effect, what the word takes, and what it leaves. Square takes one number, and leaves its square. A backslash comments to the end of the line.",
+      "seconds": 12.3,
+      "sentences": [
+        {
+          "text": "A word in parentheses is a comment.",
+          "heard": "word in parentheses is a comment.",
+          "sent": "A word in parentheses is a comment.",
+          "start": 0.4,
+          "end": 2.155
+        },
+        {
+          "text": "By custom it gives the stack effect, what the word takes, and what it leaves.",
+          "heard": "By custom, it gives the stack effect what the word takes and what it leaves.",
+          "sent": "By custom it gives the stack effect, what the word takes, and what it leaves.",
+          "start": 2.824,
+          "end": 6.526
+        },
+        {
+          "text": "Square takes one number, and leaves its square.",
+          "heard": "Square takes one number and leaves it square.",
+          "sent": "Square takes one number, and leaves its square.",
+          "start": 6.804,
+          "end": 8.978
+        },
+        {
+          "text": "A backslash comments to the end of the line.",
+          "heard": "A backslash comments to the end of the line.",
+          "sent": "A backslash comments to the end of the line.",
+          "start": 9.714,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "narration": "See shows what a word was compiled from. See square shows {dup|dupe}, times. Tried on if, it shows that if is a Forth word too, written in Forth.",
+      "seconds": 8.4,
+      "sentences": [
+        {
+          "text": "See shows what a word was compiled from.",
+          "heard": "shows what a word was compiled from. C",
+          "sent": "See shows what a word was compiled from.",
+          "start": 0.4,
+          "end": 2.116
+        },
+        {
+          "text": "See square shows dup, times.",
+          "heard": "C square shows Duke times. Tried",
+          "sent": "See square shows dupe, times.",
+          "start": 2.443,
+          "end": 4.022
+        },
+        {
+          "text": "Tried on if, it shows that if is a Forth word too, written in Forth.",
+          "heard": "on if it shows that if is a fourth word too written in fourth.",
+          "sent": "Tried on if, it shows that if is a Forth word too, written in Forth.",
+          "start": 4.466,
+          "end": 7.7
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "narration": "Three more words move items on the stack. {Rot|wrote} brings the third item up to the top. Nip drops the second item. And tuck copies the top under the second.",
+      "seconds": 10.3,
+      "sentences": [
+        {
+          "text": "Three more words move items on the stack.",
+          "heard": "more words move items on the stack.",
+          "sent": "Three more words move items on the stack.",
+          "start": 0.4,
+          "end": 3.22
+        },
+        {
+          "text": "Rot brings the third item up to the top.",
+          "heard": "Rope brings the third item up to the top.",
+          "sent": "wrote brings the third item up to the top.",
+          "start": 3.22,
+          "end": 5.689
+        },
+        {
+          "text": "Nip drops the second item.",
+          "heard": "Nip drops the second item.",
+          "sent": "Nip drops the second item.",
+          "start": 5.855,
+          "end": 7.529
+        },
+        {
+          "text": "And tuck copies the top under the second.",
+          "heard": "And tuck copies the top under the second.",
+          "sent": "And tuck copies the top under the second.",
+          "start": 7.759,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "id": "three-run",
+      "narration": "Here they are in Forth, each followed by {.S|dot, ess}, with the top on the right.",
+      "seconds": 4.7,
+      "sentences": [
+        {
+          "text": "Here they are in Forth, each followed by .",
+          "heard": "they are in fourth, each followed by dot S with the top on the right.",
+          "sent": "Here they are in Forth, each followed by dot, ess, with the top on the right.",
+          "start": 0.4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "narration": "Pick copies an item from further down. Zero pick is the top, so two pick copies the third, ten. Question dup copies the top only when it is not zero.",
+      "seconds": 9.9,
+      "sentences": [
+        {
+          "text": "Pick copies an item from further down.",
+          "heard": "copies an item from further down.",
+          "sent": "Pick copies an item from further down.",
+          "start": 0.4,
+          "end": 2.159
+        },
+        {
+          "text": "Zero pick is the top, so two pick copies the third, ten.",
+          "heard": "0 pick is the top, so 2 pick copies the third 10.",
+          "sent": "Zero pick is the top, so two pick copies the third, ten.",
+          "start": 2.796,
+          "end": 5.759
+        },
+        {
+          "text": "Question dup copies the top only when it is not zero.",
+          "heard": "Question dupe copies the top only when it is not 0.",
+          "sent": "Question dup copies the top only when it is not zero.",
+          "start": 6.243,
+          "end": 9.2
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "narration": "The two words treat two items as one. Two dup copies a pair, and two drop drops one. Two swap and two over are run here on Forthlet, the third Forth of this series. {COR24|core twenty four} Forth gives them in another order today.",
+      "seconds": 14.5,
+      "sentences": [
+        {
+          "text": "The two words treat two items as one.",
+          "heard": "two words treat two items as one.",
+          "sent": "The two words treat two items as one.",
+          "start": 0.4,
+          "end": 3.233
+        },
+        {
+          "text": "Two dup copies a pair, and two drop drops one.",
+          "heard": "Two dupe copies a pair and two drop-drops one. Two",
+          "sent": "Two dup copies a pair, and two drop drops one.",
+          "start": 3.379,
+          "end": 6.046
+        },
+        {
+          "text": "Two swap and two over are run here on Forthlet, the third Forth of this series.",
+          "heard": "swap and two over are run here on fourthlet, the third fourth of this series. Core",
+          "sent": "Two swap and two over are run here on Forthlet, the third Forth of this series.",
+          "start": 6.273,
+          "end": 10.795
+        },
+        {
+          "text": "COR24 Forth gives them in another order today.",
+          "heard": "24/4 gives them in another order today.",
+          "sent": "core twenty four Forth gives them in another order today.",
+          "start": 10.961,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "id": "arith",
+      "narration": "Short words do common steps. One plus, and one minus. Negate, and the absolute value. Max and min. Slash mod leaves the remainder, and the quotient on top. And two star doubles, and two slash halves, here on Forthlet.",
+      "seconds": 16,
+      "sentences": [
+        {
+          "text": "Short words do common steps.",
+          "heard": "short words do common steps",
+          "sent": "Short words do common steps.",
+          "start": 0.4,
+          "end": 2.003
+        },
+        {
+          "text": "One plus, and one minus.",
+          "heard": "one plus and one minus",
+          "sent": "One plus, and one minus.",
+          "start": 2.166,
+          "end": 4.697
+        },
+        {
+          "text": "Negate, and the absolute value.",
+          "heard": "negate and the absolute value max and",
+          "sent": "Negate, and the absolute value.",
+          "start": 4.936,
+          "end": 6.87
+        },
+        {
+          "text": "Max and min.",
+          "heard": "and min slash mod leaves",
+          "sent": "Max and min.",
+          "start": 7.245,
+          "end": 8.126
+        },
+        {
+          "text": "Slash mod leaves the remainder, and the quotient on top.",
+          "heard": "the remainder and the quotient on top and",
+          "sent": "Slash mod leaves the remainder, and the quotient on top.",
+          "start": 8.472,
+          "end": 11.215
+        },
+        {
+          "text": "And two star doubles, and two slash halves, here on Forthlet.",
+          "heard": "two star doubles and two slash halves here on fourth leg",
+          "sent": "And two star doubles, and two slash halves, here on Forthlet.",
+          "start": 11.393,
+          "end": 15.3
+        }
+      ]
+    },
+    {
+      "id": "factor",
+      "narration": "Words are built from words. Cube is dup, then square, then times. Three cube prints twenty seven. That is the Forth way. Many small words, each keeping two or three items on the stack.",
+      "seconds": 13.2,
+      "sentences": [
+        {
+          "text": "Words are built from words.",
+          "heard": "words are built from words",
+          "sent": "Words are built from words.",
+          "start": 0.4,
+          "end": 1.76
+        },
+        {
+          "text": "Cube is dup, then square, then times.",
+          "heard": "cube is dupe then square then times",
+          "sent": "Cube is dup, then square, then times.",
+          "start": 2.139,
+          "end": 4.712
+        },
+        {
+          "text": "Three cube prints twenty seven.",
+          "heard": "three cube prints 27 that is",
+          "sent": "Three cube prints twenty seven.",
+          "start": 5.322,
+          "end": 7.278
+        },
+        {
+          "text": "That is the Forth way.",
+          "heard": "the fourth way many",
+          "sent": "That is the Forth way.",
+          "start": 8.294,
+          "end": 9.094
+        },
+        {
+          "text": "Many small words, each keeping two or three items on the stack.",
+          "heard": "many small words each keeping two or three items on the stack",
+          "sent": "Many small words, each keeping two or three items on the stack.",
+          "start": 9.52,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "sumsq",
+      "narration": "A word can be a formula. This one adds the squares of two numbers. Three four, sum square, prints twenty five.",
+      "seconds": 7.1,
+      "sentences": [
+        {
+          "text": "A word can be a formula.",
+          "heard": "word can be a formula.",
+          "sent": "A word can be a formula.",
+          "start": 0.4,
+          "end": 2
+        },
+        {
+          "text": "This one adds the squares of two numbers.",
+          "heard": "This one adds the squares of two",
+          "sent": "This one adds the squares of two numbers.",
+          "start": 2,
+          "end": 3.45
+        },
+        {
+          "text": "Three four, sum square, prints twenty five.",
+          "heard": "numbers; three four, some square, prints 25.",
+          "sent": "Three four, sum square, prints twenty five.",
+          "start": 3.45,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "id": "sumsq-run",
+      "narration": "Here is its stack, a word at a time. Three, and four. Square makes sixteen. Swap brings the three up. Square makes nine. And plus leaves twenty five.",
+      "seconds": 12.1,
+      "sentences": [
+        {
+          "text": "Here is its stack, a word at a time.",
+          "heard": "Here is its stack a word",
+          "sent": "Here is its stack, a word at a time.",
+          "start": 0.4,
+          "end": 1.245
+        },
+        {
+          "text": "Three, and four.",
+          "heard": "at a time three and",
+          "sent": "Three, and four.",
+          "start": 1.557,
+          "end": 3.243
+        },
+        {
+          "text": "Square makes sixteen.",
+          "heard": "four",
+          "sent": "Square makes sixteen.",
+          "start": 3.537,
+          "end": 4.847
+        },
+        {
+          "text": "Swap brings the three up.",
+          "heard": "square makes 16 Swap brings the three up",
+          "sent": "Swap brings the three up.",
+          "start": 5.069,
+          "end": 8.188
+        },
+        {
+          "text": "Square makes nine.",
+          "heard": "square makes nine and plus",
+          "sent": "Square makes nine.",
+          "start": 8.581,
+          "end": 9.539
+        },
+        {
+          "text": "And plus leaves twenty five.",
+          "heard": "leaves 25",
+          "sent": "And plus leaves twenty five.",
+          "start": 10.212,
+          "end": 11.4
+        }
+      ]
+    },
+    {
+      "id": "redefine",
+      "narration": "Define square again, wrongly, as {dup|dupe} plus. Now three square is six. But cube still prints twenty seven. Cube was compiled with the old square, and keeps it.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "Define square again, wrongly, as dup plus.",
+          "heard": "square again wrongly as Duke plus.",
+          "sent": "Define square again, wrongly, as dupe plus.",
+          "start": 0.4,
+          "end": 3.299
+        },
+        {
+          "text": "Now three square is six.",
+          "heard": "Now 3 square is 6, but",
+          "sent": "Now three square is six.",
+          "start": 3.537,
+          "end": 4.882
+        },
+        {
+          "text": "But cube still prints twenty seven.",
+          "heard": "cube still prints 27.",
+          "sent": "But cube still prints twenty seven.",
+          "start": 5.366,
+          "end": 7.229
+        },
+        {
+          "text": "Cube was compiled with the old square, and keeps it.",
+          "heard": "Cube was compiled with the old square and keeps it.",
+          "sent": "Cube was compiled with the old square, and keeps it.",
+          "start": 7.725,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "narration": "To fix a word, define it again, correctly. Now three square is nine. The newest definition wins, and the wrong one stays in the dictionary, hidden. Standard Forth can also remove words, with forget, or with a marker, but {COR24|core twenty four} Forth does not have them. Reva has hide, which brings the old one back. The best habit is to keep words in a file, fix the file, and load it again.",
+      "seconds": 23.4,
+      "sentences": [
+        {
+          "text": "To fix a word, define it again, correctly.",
+          "heard": "fix a word, define it again correctly. Now",
+          "sent": "To fix a word, define it again, correctly.",
+          "start": 0.4,
+          "end": 2.448
+        },
+        {
+          "text": "Now three square is nine.",
+          "heard": "Now 3 square is 9.",
+          "sent": "Now three square is nine.",
+          "start": 3.22,
+          "end": 4.364
+        },
+        {
+          "text": "The newest definition wins, and the wrong one stays in the dictionary, hidden.",
+          "heard": "The newest definition wins, and the wrong one stays in the dictionary, hidden.",
+          "sent": "The newest definition wins, and the wrong one stays in the dictionary, hidden.",
+          "start": 5.246,
+          "end": 8.696
+        },
+        {
+          "text": "Standard Forth can also remove words, with forget, or with a marker, but COR24 Forth does not have them.",
+          "heard": "Standard 4th can also remove words with forget or with a marker, but core 24 4th does not have them. Rivet",
+          "sent": "Standard Forth can also remove words, with forget, or with a marker, but core twenty four Forth does not have them.",
+          "start": 9.123,
+          "end": 14.727
+        },
+        {
+          "text": "Reva has hide, which brings the old one back.",
+          "heard": "has hide, which brings the old one back. The",
+          "sent": "Reva has hide, which brings the old one back.",
+          "start": 15.525,
+          "end": 17.914
+        },
+        {
+          "text": "The best habit is to keep words in a file, fix the file, and load it again.",
+          "heard": "The best habit is to keep words in a file, fix the file, and load it again.",
+          "sent": "The best habit is to keep words in a file, fix the file, and load it again.",
+          "start": 18.25,
+          "end": 22.7
+        }
+      ]
+    },
+    {
+      "id": "compile",
+      "narration": "Typed at the prompt, words run at once. Two three plus, dot, prints five. Between a colon and a semicolon, the same words are compiled, to run later. See five shows them, with each number as a literal.",
+      "seconds": 13.4,
+      "sentences": [
+        {
+          "text": "Typed at the prompt, words run at once.",
+          "heard": "at the prompt, words run at once.",
+          "sent": "Typed at the prompt, words run at once.",
+          "start": 0.4,
+          "end": 2.303
+        },
+        {
+          "text": "Two three plus, dot, prints five.",
+          "heard": "Two three plus dot prints five.",
+          "sent": "Two three plus, dot, prints five.",
+          "start": 2.756,
+          "end": 5.515
+        },
+        {
+          "text": "Between a colon and a semicolon, the same words are compiled, to run later.",
+          "heard": "Between a colon and a semicolon, the same words are compiled to run later.",
+          "sent": "Between a colon and a semicolon, the same words are compiled, to run later.",
+          "start": 5.807,
+          "end": 9.315
+        },
+        {
+          "text": "See five shows them, with each number as a literal.",
+          "heard": "C5 shows them with each number as a literal.",
+          "sent": "See five shows them, with each number as a literal.",
+          "start": 9.746,
+          "end": 12.7
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "narration": "On the {COR24|core twenty four} Forth page, define square, and use it. Five square, dot, prints twenty five.",
+      "seconds": 7.4,
+      "sentences": [
+        {
+          "text": "On the COR24 Forth page, define square, and use it.",
+          "heard": "the core 24/4 page, define square and use it.",
+          "sent": "On the core twenty four Forth page, define square, and use it.",
+          "start": 0.4,
+          "end": 4.14
+        },
+        {
+          "text": "Five square, dot, prints twenty five.",
+          "heard": "5 square dot prints 25.",
+          "sent": "Five square, dot, prints twenty five.",
+          "start": 4.14,
+          "end": 6.7
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, Forth keeps its words in a dictionary, and words lists them. Colon and semicolon define a new one, and see shows it. A comment gives the stack effect. And short words, built from short words, are the Forth way.",
+      "seconds": 13.8,
+      "sentences": [
+        {
+          "text": "So, Forth keeps its words in a dictionary, and words lists them.",
+          "heard": "So forth keeps its words in a dictionary and words list them.",
+          "sent": "So, Forth keeps its words in a dictionary, and words lists them.",
+          "start": 0.4,
+          "end": 4.425
+        },
+        {
+          "text": "Colon and semicolon define a new one, and see shows it.",
+          "heard": "Colon and semicolon define a new one and C shows it.",
+          "sent": "Colon and semicolon define a new one, and see shows it.",
+          "start": 4.557,
+          "end": 7.904
+        },
+        {
+          "text": "A comment gives the stack effect.",
+          "heard": "Comment gives the stack effect",
+          "sent": "A comment gives the stack effect.",
+          "start": 8.329,
+          "end": 10.11
+        },
+        {
+          "text": "And short words, built from short words, are the Forth way.",
+          "heard": "and short words built from short words are the fourth way.",
+          "sent": "And short words, built from short words, are the Forth way.",
+          "start": 10.11,
+          "end": 13.1
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, flags and decisions. Comparisons, true and false, and if, else, then.",
+      "seconds": 5.9,
+      "sentences": [
+        {
+          "text": "Next time, flags and decisions.",
+          "heard": "time, flags and decisions.",
+          "sent": "Next time, flags and decisions.",
+          "start": 0.4,
+          "end": 2.138
+        },
+        {
+          "text": "Comparisons, true and false, and if, else, then.",
+          "heard": "Comparisons true and false, and if else then.",
+          "sent": "Comparisons, true and false, and if, else, then.",
+          "start": 2.396,
+          "end": 5.2
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, define average, which takes two numbers and leaves their average. Four ten average, dot, should print seven.",
+      "seconds": 8,
+      "sentences": [
+        {
+          "text": "Before the next episode, define average, which takes two numbers and leaves their average.",
+          "heard": "Before the next episode define average which takes two numbers and leaves their average for",
+          "sent": "Before the next episode, define average, which takes two numbers and leaves their average.",
+          "start": 0.4,
+          "end": 4.526
+        },
+        {
+          "text": "Four ten average, dot, should print seven.",
+          "heard": "10 average dot should print 7",
+          "sent": "Four ten average, dot, should print seven.",
+          "start": 4.732,
+          "end": 7.3
+        }
+      ]
+    }
+  ]
+}

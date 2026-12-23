@@ -12,9 +12,9 @@ set -euo pipefail
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 cd "$root"
 rm -rf pages; mkdir -p pages out
-for d in lessons/*/; do
+# Only committed lessons (a draft never shows), as on the landing page.
+for d in $(git ls-files "lessons/*/lesson.json" | xargs -n1 dirname); do
   slug="$(basename "$d")"
-  [ -f "$d/lesson.json" ] || continue
   mkdir -p "pages/$slug"
   read -r poster captures < <(node -e '
     const l = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));

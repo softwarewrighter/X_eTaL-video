@@ -1,0 +1,18 @@
+# Two dice, step by step. The six faces of a die: 1 is a pip.
+faces := 6 3 3 r_eshape 0 0 0 0 1 0 0 0 0  1 0 0 0 0 0 0 0 1  1 0 0 0 1 0 0 0 1  1 0 1 0 0 0 1 0 1  1 0 1 0 1 0 1 0 1  1 0 1 1 0 1 1 0 1
+_ := []S_HOW []G_RID faces
+
+# A roll: twelve tumbles of each die, the last one the throw.
+a := r_oll! 12 r_eshape 6
+b := r_oll! 12 r_eshape 6
+_ := []S_HOW []G_RID (a s_elect faces) c_at_3 (12 3 1 r_eshape 0) c_at_3 b s_elect faces
+
+# Every sum of two dice: an outer product.
+sums := (r_ange 6) '+ t_able r_ange 6
+sums
+
+# How many ways to make each total, 2 to 12.
+"p:" u_se< "Plot"
+totals := 1 + r_ange 11
+ways := '{ s -> '+ r_/ r_avel s = sums } m_ap totals
+_ := p_rint! ('{ s -> f_ormat s } m_ap totals) p:b_ars ways

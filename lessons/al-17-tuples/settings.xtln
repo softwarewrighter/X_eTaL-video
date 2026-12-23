@@ -1,0 +1,7 @@
+## The settings of a small server.
+
+## Where it listens.
+server := (("host", "x.local"), ("port", 8080), ("tls", 1 = 0))
+
+## Who may sign in.
+users := "ada" "grace" "ken"

@@ -56,6 +56,8 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
     </div>
   );
 
+  // a table: its own column names (two columns: no third), rows closer when there are many
+  const cols = slide.columns?.length === 2 ? "420px 1fr" : "220px 1fr 1fr", many = slide.items.length > 6;
   return (
     <AbsoluteFill
       style={{
@@ -155,11 +157,9 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
       ) : null}
 
       {slide.type === "table" ? (
-        <div style={{ position: "absolute", left: 120, right: 120, top: 330, background: theme.panel, borderRadius: 12, padding: "18px 36px", boxShadow: `0 0 40px ${theme.glow}`, opacity: show }}>
-          <div style={{ display: "grid", gridTemplateColumns: "220px 1fr 1fr", columnGap: 36, color: theme.dim, fontSize: 24, fontWeight: 700, letterSpacing: 2, padding: "12px 0", borderBottom: `2px solid ${theme.rule}` }}>
-            <div>FROM</div>
-            <div>TAKEN</div>
-            <div>NOT TAKEN</div>
+        <div style={{ position: "absolute", left: 120, right: 120, top: many ? 250 : 330, background: theme.panel, borderRadius: 12, padding: "18px 36px", boxShadow: `0 0 40px ${theme.glow}`, opacity: show }}>
+          <div style={{ display: "grid", gridTemplateColumns: cols, columnGap: 36, color: theme.dim, fontSize: 24, fontWeight: 700, letterSpacing: 2, padding: "12px 0", borderBottom: `2px solid ${theme.rule}` }}>
+            {(slide.columns ?? ["From", "Taken", "Not taken"]).map((c, k) => <div key={k}>{c.toUpperCase()}</div>)}
           </div>
           {slide.items.map((it, j) => (
             <div
@@ -167,19 +167,19 @@ export const Slide: React.FC<Props> = ({ slide, heading, brand, show, reveal, pr
               style={{
                 ...enter(j),
                 display: "grid",
-                gridTemplateColumns: "220px 1fr 1fr",
+                gridTemplateColumns: cols,
                 columnGap: 36,
                 alignItems: "baseline",
-                padding: "22px 0",
+                padding: many ? "9px 0" : "22px 0",
                 borderBottom: j < slide.items.length - 1 ? `1px solid ${theme.rule}` : undefined,
                 borderLeft: `6px solid ${marked(j) ? theme.hot : "transparent"}`,
                 paddingLeft: 14,
                 marginLeft: -20,
               }}
             >
-              <div style={{ color: theme.accent, fontSize: 38, fontWeight: 700 }}>{it.text}</div>
-              <div style={{ color: "#7ee787", fontSize: 32 }}>{it.sub}</div>
-              <div style={{ color: "#ff7b72", fontSize: 32 }}>{it.not}</div>
+              <div style={{ color: theme.accent, fontSize: many ? 32 : 38, fontWeight: 700 }}>{it.text}</div>
+              <div style={{ color: slide.columns ? theme.ink : "#7ee787", fontSize: many ? 30 : 32 }}>{it.sub}</div>
+              {slide.columns?.length === 2 ? null : <div style={{ color: "#ff7b72", fontSize: 32 }}>{it.not}</div>}
             </div>
           ))}
         </div>

@@ -1,0 +1,50 @@
+Array Languages, episode 23, the last episode of the series for this year. Last time, arrays of arrays and boxes. Today, errors: how a program stops, with a panic, an error of its own, or an exit status, and the type of what never returns, Never. Checks that report and assertions that stop. Then error handling in full, try, catch and finally: a trap that recovers, catches by error code and lets every other error go on, reads the error's code and message, retries, and cleans up whatever happens; and the System macros that write the same, with nested code strings. Then a program, ages.xtl, the mean of the ages in a file, using every part. The series resumes next year with strings, glyphs, and more.
+
+Chapters:
+0:00 Errors in X_eTaL
+0:08 Last time
+0:16 The plan
+0:32 A panic
+0:46 Never
+0:57 An error of your own
+1:06 An exit status
+1:12 A check
+1:23 An assertion
+1:27 Try and catch
+1:38 Catch by code
+1:50 Caught, and not caught
+1:59 What went wrong
+2:05 Finally
+2:18 Retry
+2:32 The macros
+2:52 A program: the mean age
+3:04 Try, catch and finally
+3:17 Run it
+3:29 And again
+3:37 Types
+3:46 In short
+4:07 Next time
+4:14 Before the next episode
+
+The program:
+The finished file, ages.xtl: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/al-19-errors/ages.xtl
+Each step: https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-19-errors/stages
+The test files (ages.txt, bad.txt, old.txt): https://github.com/softwarewrighter/X_eTaL-video/tree/main/lessons/al-19-errors
+
+Run it:
+./ages.xtl ages.txt
+./ages.xtl bad.txt
+
+The repositories:
+X_eTaL: https://github.com/softwarewrighter/X_eTaL
+X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
+X_eTaL-video: https://github.com/softwarewrighter/X_eTaL-video
+
+Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+Episode 22, Arrays of Arrays in X_eTaL: https://youtu.be/U_9_-nRSwvU
+The Array Languages blog series: https://blog.softwarewrighter.com/series/#array-languages
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#ArrayProgramming #XeTaL #Rust #ErrorHandling #Programming #Tutorial

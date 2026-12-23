@@ -1,0 +1,1 @@
+Episode 17 (al-14d-fbp, 5:50): FBP and microservices scripted from the live pages, narrated by velvetvoice, recorded, rendered, uploaded by the author (-TVyYnnAfXQ), linked, site published. capture.mjs gained CAPTURE_FROM and CAPTURE_RUNS. Next, as planned (the author, 2026-12-14): 14e graphics.

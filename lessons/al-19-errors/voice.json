@@ -1,0 +1,705 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, arrays of arrays, and boxes. Today, errors. How a program stops, and how it can catch an error, and go on.",
+      "seconds": 8.9,
+      "sentences": [
+        {
+          "text": "Last time, arrays of arrays, and boxes.",
+          "heard": "Last time arrays of arrays in boxes.",
+          "sent": "Last time, arrays of arrays, and boxes.",
+          "start": 0.4,
+          "end": 2.929
+        },
+        {
+          "text": "Today, errors.",
+          "heard": "Today errors.",
+          "sent": "Today, errors.",
+          "start": 3.102,
+          "end": 3.958
+        },
+        {
+          "text": "How a program stops, and how it can catch an error, and go on.",
+          "heard": "How a program stops and how it can catch an error and go on.",
+          "sent": "How a program stops, and how it can catch an error, and go on.",
+          "start": 4.199,
+          "end": 8.2
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, the ways a program stops, and the type of what never returns. Then checks, and assertions. Then catching errors, with try, catch, and finally. And last, a program that uses them all.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "First, the ways a program stops, and the type of what never returns.",
+          "heard": "First, the ways a program stops and the type of what never returns,",
+          "sent": "First, the ways a program stops, and the type of what never returns.",
+          "start": 0.4,
+          "end": 4.686
+        },
+        {
+          "text": "Then checks, and assertions.",
+          "heard": "then checks, and assertions,",
+          "sent": "Then checks, and assertions.",
+          "start": 4.933,
+          "end": 7.622
+        },
+        {
+          "text": "Then catching errors, with try, catch, and finally.",
+          "heard": "then catching errors with try, catch, and finally.",
+          "sent": "Then catching errors, with try, catch, and finally.",
+          "start": 7.838,
+          "end": 11.701
+        },
+        {
+          "text": "And last, a program that uses them all.",
+          "heard": "And last, a program that uses them all.",
+          "sent": "And last, a program that uses them all.",
+          "start": 11.948,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "narration": "A panic stops the program. The guard asks whether the age is negative. Forty two passes. Minus one stops, with the message, and the place.",
+      "seconds": 14.7,
+      "sentences": [
+        {
+          "text": "A panic stops the program.",
+          "heard": "panic stops the program.",
+          "sent": "A panic stops the program.",
+          "start": 0.4,
+          "end": 4.042
+        },
+        {
+          "text": "The guard asks whether the age is negative.",
+          "heard": "The guard asks whether the age is negative.",
+          "sent": "The guard asks whether the age is negative.",
+          "start": 4.921,
+          "end": 7.889
+        },
+        {
+          "text": "Forty two passes.",
+          "heard": "Forty-two passes.",
+          "sent": "Forty two passes.",
+          "start": 9.355,
+          "end": 10.369
+        },
+        {
+          "text": "Minus one stops, with the message, and the place.",
+          "heard": "Minus one stops with the message and the place.",
+          "sent": "Minus one stops, with the message, and the place.",
+          "start": 11.424,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "narration": "The type of a panic is Never, because it never gives a value. So a function that only panics gives Never. And age still gives a number, because Never fits beside any type.",
+      "seconds": 10.8,
+      "sentences": [
+        {
+          "text": "The type of a panic is Never, because it never gives a value.",
+          "heard": "type of a panic is never because it never gives a value, so",
+          "sent": "The type of a panic is Never, because it never gives a value.",
+          "start": 0.4,
+          "end": 3.041
+        },
+        {
+          "text": "So a function that only panics gives Never.",
+          "heard": "a function that only panics gives never. And",
+          "sent": "So a function that only panics gives Never.",
+          "start": 3.846,
+          "end": 5.905
+        },
+        {
+          "text": "And age still gives a number, because Never fits beside any type.",
+          "heard": "And age still gives a number because never fits beside any type.",
+          "sent": "And age still gives a number, because Never fits beside any type.",
+          "start": 6.239,
+          "end": 10.1
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "narration": "Signal stops with an error of your own. The code on the left, bad age, names the kind of error. So a handler can tell it from the others.",
+      "seconds": 8.7,
+      "sentences": [
+        {
+          "text": "Signal stops with an error of your own.",
+          "heard": "Signal stops with an error of your own. The",
+          "sent": "Signal stops with an error of your own.",
+          "start": 0.4,
+          "end": 2.255
+        },
+        {
+          "text": "The code on the left, bad age, names the kind of error.",
+          "heard": "code on the left, bad age, names the kind of error,",
+          "sent": "The code on the left, bad age, names the kind of error.",
+          "start": 2.758,
+          "end": 5.939
+        },
+        {
+          "text": "So a handler can tell it from the others.",
+          "heard": "so a handler can tell it from the others.",
+          "sent": "So a handler can tell it from the others.",
+          "start": 6.379,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "narration": "Exit stops quietly, with a status for the shell. Nothing is printed. An exit is not an error.",
+      "seconds": 6.7,
+      "sentences": [
+        {
+          "text": "Exit stops quietly, with a status for the shell.",
+          "heard": "stops quietly with a status for the shell.",
+          "sent": "Exit stops quietly, with a status for the shell.",
+          "start": 0.4,
+          "end": 2.643
+        },
+        {
+          "text": "Nothing is printed.",
+          "heard": "Nothing is printed. An",
+          "sent": "Nothing is printed.",
+          "start": 3.304,
+          "end": 4.083
+        },
+        {
+          "text": "An exit is not an error.",
+          "heard": "exit is not an error.",
+          "sent": "An exit is not an error.",
+          "start": 4.719,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "narration": "A check tests a condition. When it fails, it reports it, with the place, and the program goes on.",
+      "seconds": 10.7,
+      "sentences": [
+        {
+          "text": "A check tests a condition.",
+          "heard": "check tests a condition.",
+          "sent": "A check tests a condition.",
+          "start": 0.4,
+          "end": 5.614
+        },
+        {
+          "text": "When it fails, it reports it, with the place, and the program goes on.",
+          "heard": "When it fails, it reports it with the place and the program goes on.",
+          "sent": "When it fails, it reports it, with the place, and the program goes on.",
+          "start": 5.846,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "narration": "An assertion stops instead, as assert does in Rust.",
+      "seconds": 3.8,
+      "sentences": [
+        {
+          "text": "An assertion stops instead, as assert does in Rust.",
+          "heard": "assertion stops instead, as assert does in Rust.",
+          "sent": "An assertion stops instead, as assert does in Rust.",
+          "start": 0.4,
+          "end": 3.1
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "narration": "Now, catching errors. A trap runs a body, the try. If it stops with an error, the handler gets the error, and answers. Here, recover, with a value of its own.",
+      "seconds": 11.1,
+      "sentences": [
+        {
+          "text": "Now, catching errors.",
+          "heard": "Now catching errors.",
+          "sent": "Now, catching errors.",
+          "start": 0.4,
+          "end": 1.678
+        },
+        {
+          "text": "A trap runs a body, the try.",
+          "heard": "A trap runs a body, the trie. If it",
+          "sent": "A trap runs a body, the try.",
+          "start": 2.183,
+          "end": 3.692
+        },
+        {
+          "text": "If it stops with an error, the handler gets the error, and answers.",
+          "heard": "stops with an error, the handler gets the error and answers.",
+          "sent": "If it stops with an error, the handler gets the error, and answers.",
+          "start": 4.334,
+          "end": 7.53
+        },
+        {
+          "text": "Here, recover, with a value of its own.",
+          "heard": "Here recover with a value of its own.",
+          "sent": "Here, recover, with a value of its own.",
+          "start": 7.864,
+          "end": 10.4
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "narration": "The load function catches only one kind of error. When the code is {io|eye, oh}, it recovers, with no text. Any other error goes on, as it was. Halt is a rethrow.",
+      "seconds": 11.7,
+      "sentences": [
+        {
+          "text": "The load function catches only one kind of error.",
+          "heard": "load function catches only one kind of error,",
+          "sent": "The load function catches only one kind of error.",
+          "start": 0.4,
+          "end": 3.229
+        },
+        {
+          "text": "When the code is io, it recovers, with no text.",
+          "heard": "when the code is \"I\", \"O\" it recovers with no text. Any other error",
+          "sent": "When the code is eye, oh, it recovers, with no text.",
+          "start": 4.13,
+          "end": 7.221
+        },
+        {
+          "text": "Any other error goes on, as it was.",
+          "heard": "goes on as it was. Halt is a",
+          "sent": "Any other error goes on, as it was.",
+          "start": 8.033,
+          "end": 9.729
+        },
+        {
+          "text": "Halt is a rethrow.",
+          "heard": "re-throw.",
+          "sent": "Halt is a rethrow.",
+          "start": 9.993,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "t8r",
+      "narration": "A missing file gives no text, so the tally is zero. But a division by zero is not caught, and it still stops the program.",
+      "seconds": 9.2,
+      "sentences": [
+        {
+          "text": "A missing file gives no text, so the tally is zero.",
+          "heard": "missing file gives no text, so the tally is zero.",
+          "sent": "A missing file gives no text, so the tally is zero.",
+          "start": 0.4,
+          "end": 4.551
+        },
+        {
+          "text": "But a division by zero is not caught, and it still stops the program.",
+          "heard": "But a division by zero is not caught, and it still stops the program.",
+          "sent": "But a division by zero is not caught, and it still stops the program.",
+          "start": 4.715,
+          "end": 8.5
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "narration": "The error carries a code, and a message. Here, the handler joins them into a text.",
+      "seconds": 6.3,
+      "sentences": [
+        {
+          "text": "The error carries a code, and a message.",
+          "heard": "error carries a code and a message.",
+          "sent": "The error carries a code, and a message.",
+          "start": 0.4,
+          "end": 3.2
+        },
+        {
+          "text": "Here, the handler joins them into a text.",
+          "heard": "Here, the handler joins them into a text.",
+          "sent": "Here, the handler joins them into a text.",
+          "start": 3.715,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "narration": "The ensure function is finally. The cleanup runs after the body, whatever happens. A value, two, after cleaning up. And for a division by zero, it cleans up, and then the error goes on.",
+      "seconds": 12.7,
+      "sentences": [
+        {
+          "text": "The ensure function is finally.",
+          "heard": "ensure function is finally.",
+          "sent": "The ensure function is finally.",
+          "start": 0.4,
+          "end": 2.8
+        },
+        {
+          "text": "The cleanup runs after the body, whatever happens.",
+          "heard": "The cleanup runs after the body, whatever happens,",
+          "sent": "The cleanup runs after the body, whatever happens.",
+          "start": 2.8,
+          "end": 5.029
+        },
+        {
+          "text": "A value, two, after cleaning up.",
+          "heard": "a value 2 after cleaning up. And",
+          "sent": "A value, two, after cleaning up.",
+          "start": 5.166,
+          "end": 7.258
+        },
+        {
+          "text": "And for a division by zero, it cleans up, and then the error goes on.",
+          "heard": "for a division by zero, it cleans up, and then the error goes on.",
+          "sent": "And for a division by zero, it cleans up, and then the error goes on.",
+          "start": 7.441,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "narration": "A handler can also retry. This body fails twice, while it is busy. The third time, it is done. After a thousand tries, a trap gives up.",
+      "seconds": 13.8,
+      "sentences": [
+        {
+          "text": "A handler can also retry.",
+          "heard": "handler can also retry.",
+          "sent": "A handler can also retry.",
+          "start": 0.4,
+          "end": 4.147
+        },
+        {
+          "text": "This body fails twice, while it is busy.",
+          "heard": "This body fails twice while it is busy. The",
+          "sent": "This body fails twice, while it is busy.",
+          "start": 4.931,
+          "end": 7.094
+        },
+        {
+          "text": "The third time, it is done.",
+          "heard": "third time it is done.",
+          "sent": "The third time, it is done.",
+          "start": 7.929,
+          "end": 8.924
+        },
+        {
+          "text": "After a thousand tries, a trap gives up.",
+          "heard": "After a thousand tries, a trap gives up.",
+          "sent": "After a thousand tries, a trap gives up.",
+          "start": 10.603,
+          "end": 13.1
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "narration": "System macros write the same traps, shorter. Try, with recover. Catch, by the code of the error. And finally. Each macro takes its code as a code string. A code string inside another one takes one more hash, so the quotes inside need no escapes. And the code inside is checked before the program runs, like the rest.",
+      "seconds": 20.6,
+      "sentences": [
+        {
+          "text": "System macros write the same traps, shorter.",
+          "heard": "System macros write the same traps shorter,",
+          "sent": "System macros write the same traps, shorter.",
+          "start": 0.4,
+          "end": 2.438
+        },
+        {
+          "text": "Try, with recover.",
+          "heard": "try with recover,",
+          "sent": "Try, with recover.",
+          "start": 2.76,
+          "end": 3.558
+        },
+        {
+          "text": "Catch, by the code of the error.",
+          "heard": "catch by the code of the error, and finally. Each macro",
+          "sent": "Catch, by the code of the error.",
+          "start": 4.092,
+          "end": 7.046
+        },
+        {
+          "text": "And finally.",
+          "heard": "",
+          "sent": "And finally.",
+          "start": 7.805,
+          "end": 7
+        },
+        {
+          "text": "Each macro takes its code as a code string.",
+          "heard": "Each macro takes its code as a code string. A code string",
+          "sent": "Each macro takes its code as a code string.",
+          "start": 7,
+          "end": 9.927
+        },
+        {
+          "text": "A code string inside another one takes one more hash, so the quotes inside need no escapes.",
+          "heard": "inside another one takes one more hash, so the quotes inside need no escapes.",
+          "sent": "A code string inside another one takes one more hash, so the quotes inside need no escapes.",
+          "start": 10.88,
+          "end": 15.935
+        },
+        {
+          "text": "And the code inside is checked before the program runs, like the rest.",
+          "heard": "And the code inside is checked before the program runs, like the rest.",
+          "sent": "And the code inside is checked before the program runs, like the rest.",
+          "start": 16.095,
+          "end": 19.9
+        }
+      ]
+    },
+    {
+      "id": "a13",
+      "narration": "Now a program, ages. The mean function turns the text into numbers, and checks each age. It checks for an age over one hundred and twenty. And it divides the sum by the count, as decimals.",
+      "seconds": 12.1,
+      "sentences": [
+        {
+          "text": "Now a program, ages.",
+          "heard": "Now a program ages.",
+          "sent": "Now a program, ages.",
+          "start": 0.4,
+          "end": 1.707
+        },
+        {
+          "text": "The mean function turns the text into numbers, and checks each age.",
+          "heard": "The mean function turns the text into numbers and checks each age.",
+          "sent": "The mean function turns the text into numbers, and checks each age.",
+          "start": 2.108,
+          "end": 5.604
+        },
+        {
+          "text": "It checks for an age over one hundred and twenty.",
+          "heard": "It checks for an age over 120 and it",
+          "sent": "It checks for an age over one hundred and twenty.",
+          "start": 5.839,
+          "end": 8.291
+        },
+        {
+          "text": "And it divides the sum by the count, as decimals.",
+          "heard": "divides the sum by the count as decimals.",
+          "sent": "And it divides the sum by the count, as decimals.",
+          "start": 8.465,
+          "end": 11.4
+        }
+      ]
+    },
+    {
+      "id": "a14",
+      "narration": "The main function is try, catch, and finally. It catches a bad age, and tells it. Any other error goes on. And finally prints checked, whatever happens. The exclamation mark marks a function with an effect.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "The main function is try, catch, and finally.",
+          "heard": "main function is try, catch and finally,",
+          "sent": "The main function is try, catch, and finally.",
+          "start": 0.4,
+          "end": 2.583
+        },
+        {
+          "text": "It catches a bad age, and tells it.",
+          "heard": "it catches a bad age and tells it,",
+          "sent": "It catches a bad age, and tells it.",
+          "start": 3.032,
+          "end": 4.884
+        },
+        {
+          "text": "Any other error goes on.",
+          "heard": "any other error goes on,",
+          "sent": "Any other error goes on.",
+          "start": 5.173,
+          "end": 6.271
+        },
+        {
+          "text": "And finally prints checked, whatever happens.",
+          "heard": "and finally prints checked, whatever happens.",
+          "sent": "And finally prints checked, whatever happens.",
+          "start": 7.112,
+          "end": 9.108
+        },
+        {
+          "text": "The exclamation mark marks a function with an effect.",
+          "heard": "The exclamation mark marks a function with an effect.",
+          "sent": "The exclamation mark marks a function with an effect.",
+          "start": 9.423,
+          "end": 12.3
+        }
+      ]
+    },
+    {
+      "id": "a15",
+      "narration": "A good file gives thirty five. Checked comes first, because finally runs before the answer is printed. And a bad age is caught, and told.",
+      "seconds": 11.9,
+      "sentences": [
+        {
+          "text": "A good file gives thirty five.",
+          "heard": "good file gives 35.",
+          "sent": "A good file gives thirty five.",
+          "start": 0.4,
+          "end": 5.615
+        },
+        {
+          "text": "Checked comes first, because finally runs before the answer is printed.",
+          "heard": "Check comes first because finally runs before the answer is printed and a",
+          "sent": "Checked comes first, because finally runs before the answer is printed.",
+          "start": 5.81,
+          "end": 8.945
+        },
+        {
+          "text": "And a bad age is caught, and told.",
+          "heard": "bad age is caught and told.",
+          "sent": "And a bad age is caught, and told.",
+          "start": 9.592,
+          "end": 11.2
+        }
+      ]
+    },
+    {
+      "id": "a16",
+      "narration": "An age over a hundred and twenty is reported, and the mean is still given. And a missing file has no ages.",
+      "seconds": 7.2,
+      "sentences": [
+        {
+          "text": "An age over a hundred and twenty is reported, and the mean is still given.",
+          "heard": "age over 120 is reported and the mean is still given and",
+          "sent": "An age over a hundred and twenty is reported, and the mean is still given.",
+          "start": 0.4,
+          "end": 4.72
+        },
+        {
+          "text": "And a missing file has no ages.",
+          "heard": "a missing file has no ages.",
+          "sent": "And a missing file has no ages.",
+          "start": 4.72,
+          "end": 6.5
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "narration": "And the types. Age keeps the type of its number. Load and mean give texts. And the main function takes the boxed words.",
+      "seconds": 9.3,
+      "sentences": [
+        {
+          "text": "And the types.",
+          "heard": "and the types.",
+          "sent": "And the types.",
+          "start": 0.4,
+          "end": 2.073
+        },
+        {
+          "text": "Age keeps the type of its number.",
+          "heard": "Age keeps the type of its number.",
+          "sent": "Age keeps the type of its number.",
+          "start": 2.195,
+          "end": 3.874
+        },
+        {
+          "text": "Load and mean give texts.",
+          "heard": "Load and mean give texts",
+          "sent": "Load and mean give texts.",
+          "start": 4.005,
+          "end": 6.67
+        },
+        {
+          "text": "And the main function takes the boxed words.",
+          "heard": "and the main function takes the boxed words.",
+          "sent": "And the main function takes the boxed words.",
+          "start": 6.67,
+          "end": 8.6
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "narration": "So, a program stops with a panic, a signal of its own, or an exit, and what never returns has the type Never. A check reports, and an assertion stops. And a trap is try and catch. It can recover, catch by code, halt, or retry. And the ensure function is finally.",
+      "seconds": 21.2,
+      "sentences": [
+        {
+          "text": "So, a program stops with a panic, a signal of its own, or an exit, and what never returns has the type Never.",
+          "heard": "program stops with a panic, signal of its own, or an exit, and what never returns has the type never.",
+          "sent": "So, a program stops with a panic, a signal of its own, or an exit, and what never returns has the type Never.",
+          "start": 0.4,
+          "end": 8.303
+        },
+        {
+          "text": "A check reports, and an assertion stops.",
+          "heard": "A check reports and an assertion stops,",
+          "sent": "A check reports, and an assertion stops.",
+          "start": 9.113,
+          "end": 11.903
+        },
+        {
+          "text": "And a trap is try and catch.",
+          "heard": "and a trap is try and catch.",
+          "sent": "And a trap is try and catch.",
+          "start": 12.255,
+          "end": 13.662
+        },
+        {
+          "text": "It can recover, catch by code, halt, or retry.",
+          "heard": "It can recover, catch by code, halt, or retray.",
+          "sent": "It can recover, catch by code, halt, or retry.",
+          "start": 14.376,
+          "end": 18.638
+        },
+        {
+          "text": "And the ensure function is finally.",
+          "heard": "And the ensure function is finally.",
+          "sent": "And the ensure function is finally.",
+          "start": 18.963,
+          "end": 20.5
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "This is the last video in this series, this year. The series comes back next year, with strings, glyphs, and more.",
+      "seconds": 7.3,
+      "sentences": [
+        {
+          "text": "This is the last video in this series, this year.",
+          "heard": "This is the last video in this series this year.",
+          "sent": "This is the last video in this series, this year.",
+          "start": 0.4,
+          "end": 3.199
+        },
+        {
+          "text": "The series comes back next year, with strings, glyphs, and more.",
+          "heard": "The series comes back next year with strings, glyphs, and more.",
+          "sent": "The series comes back next year, with strings, glyphs, and more.",
+          "start": 3.36,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, make ages exit with status two on a bad age, after telling it, and still print checked. The links are in the description.",
+      "seconds": 8.5,
+      "sentences": [
+        {
+          "text": "Before the next episode, make ages exit with status two on a bad age, after telling it, and still print checked.",
+          "heard": "Before the next episode, make ages exit with status 2 on a bad age after telling it and still print checked.",
+          "sent": "Before the next episode, make ages exit with status two on a bad age, after telling it, and still print checked.",
+          "start": 0.4,
+          "end": 6.448
+        },
+        {
+          "text": "The links are in the description.",
+          "heard": "The links are in the description.",
+          "sent": "The links are in the description.",
+          "start": 6.648,
+          "end": 7.8
+        }
+      ]
+    }
+  ]
+}

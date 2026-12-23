@@ -1,0 +1,1 @@
+Episode 16 (al-14c-math), Math in X_eTaL, 5:24, velvetvoice, odd-hours; libraries page live, linear algebra, FBP and microservices previews; upload folder built; uploaded as 8QTpAPzRZxw and linked (site not published until 15 and 16 are public). Caption builder joins a sentence whisper heard inside the previous one; capture cursor option.

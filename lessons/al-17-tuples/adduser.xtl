@@ -1,0 +1,14 @@
+#!/usr/bin/env xetal
+## adduser.xtl NAME: add a user to settings.xtln, once.
+file := "settings.xtln"
+
+## u:a_dd w: add the one user the words w name, unless already there.
+u:a_dd := { w ->
+  1 != t_ally w ? []P_ANIC "adduser.xtl: give one name"
+  users := (file, "users") []X_GET 0 r_eshape e_nclose ""
+  (f_irst w) m_ember? users ? []P_ANIC "adduser.xtl: already a user"
+  _ := file []X_PUT ("users", users c_at w)
+  "added " c_at d_isclose f_irst w
+}
+
+u:a_dd []ARGS

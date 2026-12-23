@@ -1,0 +1,7 @@
+u:l_oad := { f ->
+  '{ @ -> []N_GET f } []T_RAP '{ e ->
+    ([]E_CODE e) m_atch "io" ? []R_ECOVER ""
+    []H_ALT e }
+}
+t_ally u:l_oad "no/such/file"
+'{ @ -> 1 d_iv 0 } []T_RAP '{ e -> ([]E_CODE e) m_atch "io" ? []R_ECOVER 0; []H_ALT e }
