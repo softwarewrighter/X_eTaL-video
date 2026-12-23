@@ -157,6 +157,6 @@ const scenes = [
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/winter-greensleeves.wav" };
-const lesson = { ...h, slug: "sl-04-loops", title: "Loops and Recursion", summary: "Stack languages: loops and recursion in Forth. BEGIN UNTIL, BEGIN WHILE REPEAT (GCD), DO LOOP and I, steps without +LOOP, ?DO, nested loops and J, LEAVE, UNLOOP EXIT, RECURSE (factorial), the sum of 1 to n three ways, balance, and AGAIN.", order: 203, palette: "green", brand: "Stack Languages: episode 4", scenes };
+const lesson = { ...h, slug: "sl-04-loops", title: "Loops and Recursion", summary: "Stack languages: loops and recursion in Forth. BEGIN UNTIL, BEGIN WHILE REPEAT (GCD), DO LOOP and I, steps without +LOOP, ?DO, nested loops and J, LEAVE, UNLOOP EXIT, RECURSE (factorial), the sum of 1 to n three ways, balance, and AGAIN.", order: 203, youtube: "WGztEMcdhZ4", published: "2026-12-23", palette: "green", brand: "Stack Languages: episode 4", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));
