@@ -1,6 +1,6 @@
 // lessons/al-14e-graphics/lesson.json from this file: node lessons/al-14e-graphics/lesson.mjs (from the repository root).
 // Graphics (docs/array-languages-video-series-plan.md, 14e): X_eTaL-graphics (a Rust renderer on wgpu, WebGPU in the
-// browser), ray tracing (the RayTrace and Glass libraries, X_eTaL-gpu's renders), 3D models with Sculta (try-sculta), and
+// browser), ray tracing (the RayTrace and Glass libraries, X_eTaL-gpu's renders), 3D models with Sculta (try-3D-modelling-engines), and
 // the Blender models (console-3D live; s1130-3D and lucy-3D pictures). Every page is recorded live
 // (scripts/capture.mjs, with a GPU for WebGPU). Claims are the pages' own words or their repositories' READMEs.
 import { readFileSync, writeFileSync } from "node:fs";
@@ -17,7 +17,7 @@ const site = "https://softwarewrighter.github.io/", scale = 1.5, w = (s) => ({ w
 const cap = (path, actions, setup, cursor) => ({ url: site + path, scale, ...(cursor ? { cursor } : {}), ...(setup ? { setup } : {}), actions });
 const G = "X_eTaL-graphics/", L = "X_eTaL-libraries/#";
 const btn = (t) => ({ click: `button:text-is('${t}')` });
-// a try-sculta model in its 3D view: shown, turned, zoomed in
+// a try-3D-modelling-engines model in its 3D view: shown, turned, zoomed in
 const castle = (id) => [{ click: `#${id} button:text-is('3D')` }, { scroll: `#${id} model-viewer` }, w(1), { drag: [320, 0, 2.2], on: `#${id} model-viewer` }, { wheel: [`#${id} model-viewer`, -500, 1.2] }, w(0.5)];
 // an X_eTaL-extensions demo: the video of it the extensions page shows (scene/NAME.webm), opened by itself so it fills the frame
 const ext = (id, secs) => cap("X_eTaL-extensions/scene/" + id.replace(/^scene-/, "") + ".webm", [{ replay: "video" }, w(secs)]);
@@ -51,14 +51,14 @@ const scenes = [
   { id: "gpu", seconds: 22, atLeast: 18, heading: "On the GPU", narration: `The same array programs can run on graphics cards, old ones and new, as thousands of threads at once. Every answer is checked against ${XTL} itself. Here, a fly through, ray traced on the {GPU|gee, pee, you}.`, lines: [], capture: cap("X_eTaL-gpu/", [w(3), { scroll: "h2:has-text('Ray tracing')" }, w(2), { click: "text=Pipe fly-through" }, w(10)]) },
 
   { id: "break-3d", seconds: 5, heading: "3D models", narration: "Now, {3D|three dee} models.", lines: [], slide: pts(null, ["3D models", "computed as arrays"]) },
-  // try-sculta README: "Sculta, a small pure-Rust headless 3D modeling engine"; "Most models are written as X_eTaL programs
+  // try-3D-modelling-engines README: "Sculta, a small pure-Rust headless 3D modeling engine"; "Most models are written as X_eTaL programs
   // that compute the geometry as arrays and print Sculta-Pipe"; the page: program, generated Sculta-Pipe, render, blueprint, 3D
-  { id: "forma", seconds: 22, atLeast: 18, heading: "Sculta", narration: `{Sculta|skull tah} is a small modeling engine, written in Rust. Here, ${XTL} programs work out the shapes as arrays, and write the model for {Sculta|skull tah} to build. Each one has its program, a picture, a blueprint, and a view you can turn.`, lines: [], capture: cap("try-sculta/xetal.html", [w(2), { scroll: "h2:text-is('staircase')" }, w(3), { click: "button:text-is('3D') >> nth=1" }, w(7)]) },
-  // try-sculta xetal.html: the Castles group
-  { id: "castles", seconds: 14, atLeast: 13, heading: "Castles", narration: "Larger models too. Two castles, computed the same way. Each one can be turned, and zoomed, in {3D|three dee}.", lines: [], capture: cap("try-sculta/xetal.html", [{ click: "button:has-text('Castles')" }, ...castle("castle_coast"), ...castle("castle_plains")]) },
-  // try-sculta README: the animation page, "the goblin follows your pointer and reaches where you click, answered by
+  { id: "forma", seconds: 22, atLeast: 18, heading: "Sculta", narration: `{Sculta|skull tah} is a small modeling engine, written in Rust. Here, ${XTL} programs work out the shapes as arrays, and write the model for {Sculta|skull tah} to build. Each one has its program, a picture, a blueprint, and a view you can turn.`, lines: [], capture: cap("try-3D-modelling-engines/xetal.html", [w(2), { scroll: "h2:text-is('staircase')" }, w(3), { click: "button:text-is('3D') >> nth=1" }, w(7)]) },
+  // try-3D-modelling-engines xetal.html: the Castles group
+  { id: "castles", seconds: 14, atLeast: 13, heading: "Castles", narration: "Larger models too. Two castles, computed the same way. Each one can be turned, and zoomed, in {3D|three dee}.", lines: [], capture: cap("try-3D-modelling-engines/xetal.html", [{ click: "button:has-text('Castles')" }, ...castle("castle_coast"), ...castle("castle_plains")]) },
+  // try-3D-modelling-engines README: the animation page, "the goblin follows your pointer and reaches where you click, answered by
   // X_eTaL running in the page as WebAssembly"
-  { id: "anim", seconds: 16, atLeast: 12, heading: "Animation", narration: `They can move. This goblin follows your pointer, and reaches where you click. ${XTL} works out each pose, running in the page.`, lines: [], capture: cap("try-sculta/anim.html", [w(2), { scroll: "h2 >> nth=1" }, w(2), { hover: "canvas >> nth=1" }, w(2), { click: "canvas >> nth=1", at: [0.3, 0.4] }, w(3), { click: "canvas >> nth=1", at: [0.7, 0.5] }, w(3)], null, true) },
+  { id: "anim", seconds: 16, atLeast: 12, heading: "Animation", narration: `They can move. This goblin follows your pointer, and reaches where you click. ${XTL} works out each pose, running in the page.`, lines: [], capture: cap("try-3D-modelling-engines/anim.html", [w(2), { scroll: "h2 >> nth=1" }, w(2), { hover: "canvas >> nth=1" }, w(2), { click: "canvas >> nth=1", at: [0.3, 0.4] }, w(3), { click: "canvas >> nth=1", at: [0.7, 0.5] }, w(3)], null, true) },
   // console-3D README: "The models are authored through X_eTaL's Blender extension"; its live page: the IBM 2741, 1053,
   // 5471, 3279, 029 and more
   { id: "blender", seconds: 20, atLeast: 16, heading: "Old machines, in Blender", narration: `Old machines, rebuilt in {3D|three dee}. These models are written through the Blender extension of ${XTL}. The {IBM|eye, bee, em} twenty seven forty one terminal, the {console|console} printer, and more.`, lines: [], capture: cap("console-3D/live/", [w(3), { drag: [200, 0, 3] }, w(1), btn("IBM 1053 console printer"), w(3), btn("IBM 029 keypunch"), w(3)]) },

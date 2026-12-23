@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-23
 
+- `docs` try-sculta (formerly try-forma) is now try-3D-modelling-engines: the repository and live-page links in the descriptions of episodes 14b, 14d and 14e, their capture URLs and the 14b repository slide, and the series plan; the published videos are unchanged (re-paste the descriptions on YouTube; the old Pages addresses do not redirect).
 - `lesson` sl-04-loops linked: YouTube WGztEMcdhZ4, published 2026-12-23.
 - `lesson` sl-04-loops: scene 20 says "The Forth word BEGIN, with AGAIN, loops forever" (BEGIN was heard as being); re-rendered (5:45); its YouTube title and description, with chapters.
 - `fix` review page: what whisper heard of a scene is compared with its narration word by word (scripts/heard-diff.mjs; numbers either way, either side of a mark, a few sound-alikes), and a word not in the script is orange, with the words never heard; the velvetvoice path had marked nothing.

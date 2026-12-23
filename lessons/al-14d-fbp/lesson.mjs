@@ -80,8 +80,8 @@ const scenes = [
   { id: "next", seconds: 8, heading: "Next time", narration: "Next time, graphics.", lines: [], slide: pts([1], ["Next time", "graphics: the GPU, ray tracing, 3D models"]) },
   // X_eTaL-graphics live page; the plan, 14e: X_eTaL-graphics (wgpu, WebGPU in the browser), ray tracing
   { id: "next-gpu", seconds: 12, atLeast: 10, heading: "Coming up: graphics", narration: `Graphics on the {GPU|gee, pee, you}, and ray tracing, written in ${XTL}, and running in your browser.`, lines: [], capture: cap("X_eTaL-graphics/", [w(8)]) },
-  // try-forma live page; the plan, 14e: 3D modeling with Forma, its live page
-  { id: "next-forma", seconds: 10, atLeast: 8, heading: "Coming up: 3D models", narration: "And {3D|three dee} models, built with Forma.", lines: [], capture: cap("try-forma/", [w(8)]) },
+  // try-3D-modelling-engines (then try-forma) live page; the plan, 14e: 3D modeling with Forma, its live page
+  { id: "next-forma", seconds: 10, atLeast: 8, heading: "Coming up: 3D models", narration: "And {3D|three dee} models, built with Forma.", lines: [], capture: cap("try-3D-modelling-engines/", [w(8)]) },
   { id: "exercise", seconds: 14, heading: "Before the next episode", narration: "Before the next episode, open the explorer. Change a rate, or a capacity, and guess when collect finishes. Then, run it. The links are in the description.", lines: ["open the Classical FBP Explorer", "change a rate or a capacity", "guess when collect finishes, then run it"] },
   S("cta"), S("close"),
 ];

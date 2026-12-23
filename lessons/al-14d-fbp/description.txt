@@ -39,14 +39,14 @@ Deployment simulator: https://softwarewrighter.github.io/X_eTaL-microservices/#s
 Proof of concept: https://softwarewrighter.github.io/X_eTaL-microservices/#poc
 Studio: https://softwarewrighter.github.io/X_eTaL-microservices/#studio
 Graphics: https://softwarewrighter.github.io/X_eTaL-graphics/
-Forma: https://softwarewrighter.github.io/try-forma/
+Forma: https://softwarewrighter.github.io/try-3D-modelling-engines/
 
 The repositories:
 X_eTaL: https://github.com/softwarewrighter/X_eTaL
 X_eTaL-FBP: https://github.com/softwarewrighter/X_eTaL-FBP
 X_eTaL-microservices: https://github.com/softwarewrighter/X_eTaL-microservices
 X_eTaL-graphics: https://github.com/softwarewrighter/X_eTaL-graphics
-try-forma: https://github.com/softwarewrighter/try-forma
+try-3D-modelling-engines (formerly try-forma): https://github.com/softwarewrighter/try-3D-modelling-engines
 
 Try X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
 Episode 16, Math in X_eTaL: https://youtu.be/8QTpAPzRZxw

@@ -392,7 +392,7 @@
       "narration": "{Sculta|skull tah} is a small modeling engine, written in Rust. Here, {X_eTaL|@xtl} programs work out the shapes as arrays, and write the model for {Sculta|skull tah} to build. Each one has its program, a picture, a blueprint, and a view you can turn.",
       "lines": [],
       "capture": {
-        "url": "https://softwarewrighter.github.io/try-sculta/xetal.html",
+        "url": "https://softwarewrighter.github.io/try-3D-modelling-engines/xetal.html",
         "scale": 1.5,
         "actions": [
           {
@@ -421,7 +421,7 @@
       "narration": "Larger models too. Two castles, computed the same way. Each one can be turned, and zoomed, in {3D|three dee}.",
       "lines": [],
       "capture": {
-        "url": "https://softwarewrighter.github.io/try-sculta/xetal.html",
+        "url": "https://softwarewrighter.github.io/try-3D-modelling-engines/xetal.html",
         "scale": 1.5,
         "actions": [
           {
@@ -492,7 +492,7 @@
       "narration": "They can move. This goblin follows your pointer, and reaches where you click. {X_eTaL|@xtl} works out each pose, running in the page.",
       "lines": [],
       "capture": {
-        "url": "https://softwarewrighter.github.io/try-sculta/anim.html",
+        "url": "https://softwarewrighter.github.io/try-3D-modelling-engines/anim.html",
         "scale": 1.5,
         "cursor": true,
         "actions": [

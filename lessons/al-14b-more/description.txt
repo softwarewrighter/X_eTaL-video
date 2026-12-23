@@ -45,7 +45,7 @@ Tower defense: https://softwarewrighter.github.io/X_eTaL-games/tower-defense/
 Extensions: https://softwarewrighter.github.io/X_eTaL-extensions/
 The neon city: https://softwarewrighter.github.io/X_eTaL-extensions/three/live/
 The robot assembly cell: https://softwarewrighter.github.io/X_eTaL-extensions/cell/live/
-Forma: https://softwarewrighter.github.io/try-forma/
+Forma: https://softwarewrighter.github.io/try-3D-modelling-engines/
 Sorting: https://softwarewrighter.github.io/X_eTaL-algorithms/sorting/
 Data structures: https://softwarewrighter.github.io/X_eTaL-data-structures/
 
@@ -54,7 +54,7 @@ X_eTaL: https://github.com/softwarewrighter/X_eTaL
 X_eTaL-demos: https://github.com/softwarewrighter/X_eTaL-demos
 X_eTaL-games: https://github.com/softwarewrighter/X_eTaL-games
 X_eTaL-extensions: https://github.com/softwarewrighter/X_eTaL-extensions
-try-forma: https://github.com/softwarewrighter/try-forma
+try-3D-modelling-engines (formerly try-forma): https://github.com/softwarewrighter/try-3D-modelling-engines
 X_eTaL-algorithms: https://github.com/softwarewrighter/X_eTaL-algorithms
 X_eTaL-data-structures: https://github.com/softwarewrighter/X_eTaL-data-structures
 X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries

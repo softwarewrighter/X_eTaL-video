@@ -37,8 +37,8 @@ Rooms: https://softwarewrighter.github.io/X_eTaL-graphics/#rooms
 RayTrace: https://softwarewrighter.github.io/X_eTaL-libraries/#RayTrace/sphere
 Glass: https://softwarewrighter.github.io/X_eTaL-libraries/#Glass/example
 X_eTaL-gpu: https://softwarewrighter.github.io/X_eTaL-gpu/
-Sculta, from X_eTaL: https://softwarewrighter.github.io/try-sculta/xetal.html
-Animation: https://softwarewrighter.github.io/try-sculta/anim.html
+Sculta, from X_eTaL: https://softwarewrighter.github.io/try-3D-modelling-engines/xetal.html
+Animation: https://softwarewrighter.github.io/try-3D-modelling-engines/anim.html
 Old machines in 3D: https://softwarewrighter.github.io/console-3D/live/
 Voxels and the Rubik cube: https://softwarewrighter.github.io/X_eTaL-extensions/
 The libraries, with an editor: https://softwarewrighter.github.io/X_eTaL-libraries/
@@ -48,7 +48,7 @@ X_eTaL: https://github.com/softwarewrighter/X_eTaL
 X_eTaL-graphics: https://github.com/softwarewrighter/X_eTaL-graphics
 X_eTaL-libraries: https://github.com/softwarewrighter/X_eTaL-libraries
 X_eTaL-gpu: https://github.com/softwarewrighter/X_eTaL-gpu
-try-sculta: https://github.com/softwarewrighter/try-sculta
+try-3D-modelling-engines: https://github.com/softwarewrighter/try-3D-modelling-engines
 console-3D: https://github.com/softwarewrighter/console-3D
 s1130-3D: https://github.com/softwarewrighter/s1130-3D
 lucy-3D: https://github.com/softwarewrighter/lucy-3D
