@@ -703,29 +703,29 @@
     },
     {
       "id": "again",
-      "narration": "{BEGIN|begin} with {AGAIN|again} loops forever. {SEE|see} shows a branch back to the start. The interpreter, which takes each line you type, is such a loop.",
-      "seconds": 7,
+      "narration": "The Forth word {BEGIN|begin}, with {AGAIN|again}, loops forever. {SEE|see} shows a branch back to the start. The interpreter, which takes each line you type, is such a loop.",
+      "seconds": 10.7,
       "sentences": [
         {
-          "text": "BEGIN with AGAIN loops forever.",
-          "heard": "Being with again loops forever",
-          "sent": "begin with again loops forever.",
+          "text": "The Forth word BEGIN, with AGAIN, loops forever.",
+          "heard": "The fourth word begin with again loops forever",
+          "sent": "The Forth word begin, with again, loops forever.",
           "start": 0.4,
-          "end": 1.63
+          "end": 3.99
         },
         {
           "text": "SEE shows a branch back to the start.",
-          "heard": "C shows a branch back to the start",
+          "heard": "C shows a branch back to the start. The interpreter",
           "sent": "see shows a branch back to the start.",
-          "start": 1.63,
-          "end": 3.2
+          "start": 3.99,
+          "end": 7.551
         },
         {
           "text": "The interpreter, which takes each line you type, is such a loop.",
-          "heard": "the interpreter which takes each line you type is such a loop",
+          "heard": "which takes each line you type is such a loop.",
           "sent": "The interpreter, which takes each line you type, is such a loop.",
-          "start": 3.321,
-          "end": 6.3
+          "start": 7.683,
+          "end": 10
         }
       ]
     },

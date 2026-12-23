@@ -1,0 +1,54 @@
+Stack Languages, episode 4. Last time, flags and decisions with IF, ELSE and THEN. Today, loops and words that call themselves. BEGIN UNTIL and BEGIN WHILE REPEAT, with a countdown and the greatest common divisor by Euclid, the stack a pass at a time. Counted loops with DO, LOOP and I, steps without +LOOP, ?DO, and nested loops with J. Leaving early with LEAVE, UNLOOP and EXIT. RECURSE and the factorial, with its base case and its stack; mutual recursion solved with a trampoline; the sum of one to a hundred three ways; why a loop must balance the stack; and AGAIN, which loops forever. Most lines run on COR24 Forth; LEAVE runs on Reva, which has it.
+
+Chapters:
+0:00 Loops and Recursion
+0:08 Last time
+0:15 The plan
+0:31 BEGIN UNTIL
+0:43 Its stack
+1:01 BEGIN WHILE REPEAT
+1:14 Its stack
+1:28 DO LOOP and I
+1:39 Steps
+1:50 ?DO
+1:58 Nested loops and J
+2:09 Leaving early
+2:26 RECURSE
+2:45 Its stack
+3:00 Mutual recursion
+3:27 The trampoline
+3:46 Its stack
+4:09 One to n, three ways
+4:25 A loop must balance
+4:41 AGAIN
+4:51 In short
+5:04 Next time
+5:10 Before the next episode
+
+The words of this episode:
+BEGIN UNTIL WHILE REPEAT AGAIN DO LOOP I J ?DO LEAVE UNLOOP EXIT RECURSE
+
+Try it:
+: COUNTDOWN ( n -- ) BEGIN DUP . 1- DUP 0= UNTIL DROP ;      ok
+5 COUNTDOWN      5 4 3 2 1  ok
+: GCD ( a b -- gcd ) BEGIN DUP WHILE TUCK MOD REPEAT DROP ;      ok
+48 18 GCD .      6  ok
+: SQUARES ( n -- ) 1+ 1 DO I DUP * . LOOP ;      ok
+5 SQUARES      1 4 9 16 25  ok
+: FACT ( n -- n! ) DUP 1 > IF DUP 1- RECURSE * THEN ;      ok
+5 FACT .      120  ok
+
+The exercise: define COLLATZ ( n -- steps ); 6 COLLATZ . should print 8.
+
+COR24 Forth in your browser: https://sw-embed.github.io/web-sw-cor24-forth/
+COR24 Forth: https://github.com/sw-embed/sw-cor24-forth
+The browser page: https://github.com/sw-embed/web-sw-cor24-forth
+The episode outline: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/sl-04-loops/outline.md
+Episode 1, What Is a Stack Language?: https://youtu.be/PvKMSWGNJXw
+Episode 2, Words: https://youtu.be/B0ollnRcz8Q
+Episode 3, Flags and Decisions: https://youtu.be/OLVGui9NxAs
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#Forth #StackLanguages #Programming #Tutorial #RetroComputing

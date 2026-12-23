@@ -601,9 +601,9 @@
     },
     {
       "id": "again",
-      "seconds": 7,
+      "seconds": 10.7,
       "heading": "AGAIN",
-      "narration": "{BEGIN|begin} with {AGAIN|again} loops forever. {SEE|see} shows a branch back to the start. The interpreter, which takes each line you type, is such a loop.",
+      "narration": "The Forth word {BEGIN|begin}, with {AGAIN|again}, loops forever. {SEE|see} shows a branch back to the start. The interpreter, which takes each line you type, is such a loop.",
       "lines": [],
       "panel": {
         "type": "code",
