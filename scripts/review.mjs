@@ -13,6 +13,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, symlinkSync, writeFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { heardHtml } from "./heard-diff.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const slug = process.argv[2];
@@ -99,8 +100,8 @@ const pair = (s) => {
   const one = (name, v, wav, as) => {
     const r = v?.scenes.find((x) => x.id === s.id && x.narration === s.narration);
     const has = r && link(wav, as);
-    const heard = r ? (r.heard ? esc(r.heard) : r.sentences.map((x) => x.unverified ? `<span class="warn">${esc(x.heard)}</span>` : esc(x.heard)).join(" ")) : "(not made yet)";
-    return `<div class="part"><b>${name}</b> <span class="dim">${has ? r.seconds.toFixed(1) + " s" : ""}</span><br>${has ? `<audio controls preload="none" src="${as}?${statSync(wav).mtime.getTime()}"></audio>` : '<span class="dim">(not made yet)</span>'}<p class="heard"><span class="dim">whisper:</span> ${heard}</p></div>`;
+    const heard = r ? (r.heard ? heardHtml(s.narration, r.heard, esc) : r.sentences.map((x) => x.unverified ? `<span class="warn">${esc(x.heard)}</span>` : esc(x.heard)).join(" ")) : "(not made yet)";
+    return `<div class="part"><b>${name}</b> <span class="dim">${has ? r.seconds.toFixed(1) + " s" : ""}</span><br>${has ? `<audio controls preload="none" src="${as}?${statSync(wav).mtime.getTime()}"></audio>` : '<span class="dim">(not made yet)</span>'}<p class="heard"><span class="dim">whisper (orange: a word not in the script, listen):</span> ${heard}</p></div>`;
   };
   return one("New voice: velvetvoice (used in the video)", velvetVoice, join(root, "work", slug, "velvet", `${s.id}.wav`), `audio/velvet-${s.id}.wav`)
     + one("Old voice: VoxCPM", voxVoice, join(root, "work", slug, voxKept ? "voxcpm" : "voice", `${s.id}.wav`), `audio/voxcpm-${s.id}.wav`);
@@ -136,7 +137,7 @@ const cards = lesson.scenes.map((s, i) => {
       ${s.narration ? `<div class="part"><b>1. Script</b> <span class="dim">as written, and the captions</span><p class="narr">${esc(written(s.narration))}</p></div>
       ${two ? pair(s) : `<div class="part"><b>2. Sent to the voice</b> <span class="dim">phonetic, commas and periods only: all the voice is given</span><p class="sent">${v ? esc(v.sentences.map((x) => x.sent ?? x.spoken ?? x.text).join(" ")) : "(not spoken yet)"}</p></div>
       <div class="part"><b>3. Audio</b> <span class="dim">what the voice returned</span><br>${audio ? `<audio controls preload="none" src="audio/${esc(s.id)}.wav"></audio>` : `<span class="dim">(not made yet)</span>`}</div>
-      <div class="part"><b>4. Whisper</b> <span class="dim">what it heard (orange: never matched, listen)</span><p class="heard">${v ? v.sentences.map((x) => x.unverified ? `<span class="warn">${esc(x.heard)}</span>` : esc(x.heard)).join(" ") : "(not spoken yet)"}</p>${clip && existsSync(clipFile.replace(/\.mp4$/, ".heard")) ? `<p class="clipheard"><span class="dim">the whole clip, as it plays:</span> ${esc(readFileSync(clipFile.replace(/\.mp4$/, ".heard"), "utf8").trim() || "(nothing heard)")}</p>` : ""}</div>`}
+      <div class="part"><b>4. Whisper</b> <span class="dim">what it heard (orange: never matched, listen)</span><p class="heard">${v && !v.sentences.some((x) => x.unverified) ? heardHtml(s.narration, v.sentences.map((x) => x.heard).join(" "), esc) : v ? v.sentences.map((x) => x.unverified ? `<span class="warn">${esc(x.heard)}</span>` : esc(x.heard)).join(" ") : "(not spoken yet)"}</p>${clip && existsSync(clipFile.replace(/\.mp4$/, ".heard")) ? `<p class="clipheard"><span class="dim">the whole clip, as it plays:</span> ${esc(readFileSync(clipFile.replace(/\.mp4$/, ".heard"), "utf8").trim() || "(nothing heard)")}</p>` : ""}</div>`}
       ${v && !two ? `<details><summary class="dim">sentence by sentence</summary><table><tr class="dim"><td>s</td><td>1. script</td><td>2. sent to the voice</td><td>4. whisper</td></tr>${v.sentences.map((x) => `<tr${x.unverified ? ' class="warn"' : ""}><td>${x.start.toFixed(1)}</td><td>${esc(x.text)}</td><td class="sent">${esc(x.sent ?? x.spoken ?? x.text)}</td><td class="heard">${esc(x.heard)}</td></tr>`).join("")}</table></details>` : ""}` : `<p class="dim">(no narration${s.id === "title" ? ": the title, with music" : s.clip ? ": the reused clip, its own audio" : s.id === "close" ? ": the close, with music" : ""})</p>${clip && existsSync(clipFile.replace(/\.mp4$/, ".heard")) ? `<p class="clipheard"><span class="dim">whisper, the clip as it plays:</span> ${esc(readFileSync(clipFile.replace(/\.mp4$/, ".heard"), "utf8").trim() || "(nothing heard)")}</p>` : ""}`}
       ${stale ? `<p class="warn">the narration changed since it was spoken</p>` : ""}
     </div>

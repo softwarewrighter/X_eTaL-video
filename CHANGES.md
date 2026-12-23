@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-23
+
+- `fix` review page: what whisper heard of a scene is compared with its narration word by word (scripts/heard-diff.mjs; numbers either way, either side of a mark, a few sound-alikes), and a word not in the script is orange, with the words never heard; the velvetvoice path had marked nothing.
+
 ## 2026-12-22
 
 - `lesson` sl-04-loops padded to 5:41 (the author): stack pictures for COUNTDOWN and FACT, mutual recursion with a trampoline (tags; DEFER and a variable named in passing), the stack of 3 EVEN?, a loop must balance shown with .S (SUM3, BAD3), the base case of recursion; the outline matched.
