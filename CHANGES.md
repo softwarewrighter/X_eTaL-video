@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-23
 
+- `docs` sl-05-memory outline for the blog: VARIABLE, fetch and store, +! defined, CONSTANT, HERE (a variable in COR24 Forth), comma and ALLOT, CREATE on Forthlet, CELLS defined, C@ C!, FILL and MOVE on Reva, an array word; every line run.
 - `docs` README picture with Stack Languages episode 4; saga, sl-04-loops done, sl-05-memory next.
 - `lesson` sl-04-loops linked: YouTube WGztEMcdhZ4, published 2026-12-23.
 - `lesson` sl-04-loops: scene 20 says "The Forth word BEGIN, with AGAIN, loops forever" (BEGIN was heard as being); re-rendered (5:45); its YouTube title and description, with chapters.
