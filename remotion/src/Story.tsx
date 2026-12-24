@@ -1,5 +1,5 @@
 import { Audio } from "@remotion/media";
-import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { applyPalette, theme } from "./theme";
 import { Slide } from "./Slide";
 import { Panel } from "./Panel";
@@ -67,7 +67,15 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
       {/* The title's picture (the thumbnail's too): square, on the right of the title. A
           .png or .webp may be transparent (the author, 2026-12-17): shown whole, unframed,
           with a glow that follows its outline; any other picture fills a framed square. */}
-      {picture && title ? (
+      {picture && title && /\.mp4$/i.test(picture) ? (
+        // A moving title picture (.mp4): framed as a still one, muted, looped by its length
+        // in frames (props.mjs probes it).
+        <AbsoluteFill>
+          <Loop durationInFrames={media.loop ?? 1} layout="none">
+            <OffthreadVideo src={staticFile(picture)} muted style={{ position: "absolute", right: tall ? (width - 760) / 2 : 110, top: tall ? 140 : (height - 760) / 2, width: 760, height: 760, opacity: show, objectFit: "cover", borderRadius: 24, boxShadow: `0 0 60px ${theme.glow}` }} />
+          </Loop>
+        </AbsoluteFill>
+      ) : picture && title ? (
         <AbsoluteFill>
           <Img src={staticFile(picture)} style={{ position: "absolute", right: tall ? (width - 760) / 2 : 110, top: tall ? 140 : (height - 760) / 2, width: 760, height: 760, opacity: show,
             ...(/\.(png|webp)$/i.test(picture) ? { objectFit: "contain", filter: `drop-shadow(0 0 28px ${theme.glow})` } : { objectFit: "cover", borderRadius: 24, boxShadow: `0 0 60px ${theme.glow}` }) }} />

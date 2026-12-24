@@ -32,7 +32,7 @@
     {"track":"music-pipe-rs/work/video-beds/comfort-and-joy.wav","used":["apl-timeline"],"planned":"Holiday, December"},
     {"track":"music-pipe-rs/work/video-beds/blue-lamp.wav","used":[],"planned":"spare"},
     {"track":"music-pipe-rs/work/video-beds/window-waltz.wav","used":[],"planned":"spare"},
-    {"track":"music-pipe-rs/work/video-beds/kalimba-path.wav","used":[],"planned":"spare"},
+    {"track":"music-pipe-rs/work/video-beds/kalimba-path.wav","used":["sl-06-text"],"planned":"spare"},
     {"track":"music-pipe-rs/work/video-beds/rain-on-neon.wav","used":[],"planned":"spare"},
     {"track":"music-pipe-rs/work/video-beds/hero-fanfare.wav","used":[],"planned":"spare"},
     {"track":"music-pipe-rs/work/video-beds/grenadier-stomp.wav","used":[],"planned":"spare"},

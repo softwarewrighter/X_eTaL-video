@@ -1,0 +1,77 @@
+{
+  "slug": "sl-06-text",
+  "kind": "story",
+  "title": "Text and Numbers",
+  "summary": "Stack languages: text and numbers in Forth. EMIT, CR, SPACE and SPACES, strings with .\" S\" and TYPE, CHAR and COUNT, BASE, HEX and DECIMAL, pictured numbers and .R defined, and a number table in columns.",
+  "order": 205,
+  "fps": 30,
+  "brand": "Stack Languages: episode 6",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/kalimba-path.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Text and Numbers",
+      "lines": [
+        "EMIT, TYPE, BASE,",
+        "and numbers in columns"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/title.mp4"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}
