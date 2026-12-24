@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-24
 
+- `lesson` sl-05-memory linked to its YouTube video (gguaE702F9M); the site published, the README picture updated.
 - `lesson` sl-05-memory: the title picture is block-defier-stacks.jpg (the author), re-rendered; YouTube title and description.
 - `docs` README picture of the live site, published with apl-timeline.
 - `lesson` apl-timeline: in the Throwback Thursday series (the author), branded Throwback Thursday on its title card and scenes, re-rendered; linked to its YouTube video (R723VnKqBRQ); the separate APL timeline series is gone.
