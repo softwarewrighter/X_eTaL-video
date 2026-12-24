@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-24
 
+- `docs` README picture of the live site, published with apl-timeline.
 - `lesson` apl-timeline: in the Throwback Thursday series (the author), branded Throwback Thursday on its title card and scenes, re-rendered; linked to its YouTube video (R723VnKqBRQ); the separate APL timeline series is gone.
 
 ## 2026-12-23
