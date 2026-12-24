@@ -1,0 +1,1 @@
+sl-05-memory, Stack Languages episode 5, Memory and Data: outline, lesson (21 scenes), velvetvoice narration (4:55), holly-concerto music, title picture block-defier-stacks.jpg; uploaded as https://youtu.be/gguaE702F9M, linked, site published, README picture updated. Also made alongside: apl-timeline (Throwback Thursday, R723VnKqBRQ), linked and published.

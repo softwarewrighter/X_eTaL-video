@@ -1,8 +1,9 @@
 number = 36
 slug = "sl-05-memory"
-status = "in-progress"
+status = "completed"
 description = "lessons/sl-05-memory/: Stack Languages episode 5, memory and data (docs/stack..."
 role = "production"
 context_files = []
 created_at = "2026-12-23T11:04:49"
-commits = []
+completed_at = "2026-12-24T07:30:26"
+commits = ["fa45c687b5d4bd42bb375d36d1f89f4031bd1472"]
