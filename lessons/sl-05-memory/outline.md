@@ -21,8 +21,7 @@ FILL MOVE`
    leaves an address on the stack. `!` (store) takes a number and an
    address; `@` (fetch) takes an address and leaves the number there:
    ```
-   VARIABLE X      ok
-   X .      7118  ok
+   VARIABLE X  X .      7118  ok
    5 X !  X @ .      5  ok
    ```
    The stack, a word at a time: `5`, `5 7118`, empty; `7118`, `5`.
@@ -37,7 +36,7 @@ FILL MOVE`
 3. **CONSTANT.** A name for a number that does not change; it leaves
    the number itself, not an address:
    ```
-   365 CONSTANT DAYS      ok
+   365 CONSTANT DAYS  DAYS .      365  ok
    DAYS 7 / .      52  ok
    ```
 4. **HERE, comma, ALLOT.** The dictionary is memory, and it grows.
@@ -86,6 +85,7 @@ FILL MOVE`
 9. **Idiom, an array word.** Room for three cells, and a word that
    turns an index into an address:
    ```
+   : CELLS ( n -- n*3 ) 3 * ;      ok
    VARIABLE DATA  2 CELLS ALLOT      ok
    : TH ( i a -- a' ) SWAP CELLS + ;      ok
    10 0 DATA TH !  20 1 DATA TH !  30 2 DATA TH !      ok

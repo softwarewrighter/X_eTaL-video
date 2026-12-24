@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-23
 
+- `docs` apl-timeline outline for the blog: a tour of sw-apl.softwarewrighter.com, the timeline at 1970 and each live demo (A U B C D E, each 3D model in Full, Half and Closeup, typed in Closeup), then sw-cor24-apl, sw-MLPL and X_eTaL; expressions run in each sw-apl mode and the pinned X_eTaL.
 - `docs` sl-05-memory outline for the blog: VARIABLE, fetch and store, +! defined, CONSTANT, HERE (a variable in COR24 Forth), comma and ALLOT, CREATE on Forthlet, CELLS defined, C@ C!, FILL and MOVE on Reva, an array word; every line run.
 - `docs` README picture with Stack Languages episode 4; saga, sl-04-loops done, sl-05-memory next.
 - `lesson` sl-04-loops linked: YouTube WGztEMcdhZ4, published 2026-12-23.
