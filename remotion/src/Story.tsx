@@ -1,5 +1,5 @@
 import { Audio } from "@remotion/media";
-import { AbsoluteFill, Img, Loop, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { applyPalette, theme } from "./theme";
 import { Slide } from "./Slide";
 import { Panel } from "./Panel";
@@ -68,12 +68,10 @@ export const Story: React.FC<StoryProps> = ({ lesson, timing, frames, voice, sto
           .png or .webp may be transparent (the author, 2026-12-17): shown whole, unframed,
           with a glow that follows its outline; any other picture fills a framed square. */}
       {picture && title && /\.mp4$/i.test(picture) ? (
-        // A moving title picture (.mp4): framed as a still one, muted, looped by its length
-        // in frames (props.mjs probes it).
+        // A moving title picture (.mp4): framed as a still one, muted, played once over the scene at
+        // the rate props.mjs gives (its length over the scene length), never restarted.
         <AbsoluteFill>
-          <Loop durationInFrames={media.loop ?? 1} layout="none">
-            <OffthreadVideo src={staticFile(picture)} muted style={{ position: "absolute", right: tall ? (width - 760) / 2 : 110, top: tall ? 140 : (height - 760) / 2, width: 760, height: 760, opacity: show, objectFit: "cover", borderRadius: 24, boxShadow: `0 0 60px ${theme.glow}` }} />
-          </Loop>
+          <OffthreadVideo src={staticFile(picture)} muted playbackRate={media.rate ?? 1} style={{ position: "absolute", right: tall ? (width - 760) / 2 : 110, top: tall ? 140 : (height - 760) / 2, width: 760, height: 760, opacity: show, objectFit: "cover", borderRadius: 24, boxShadow: `0 0 60px ${theme.glow}` }} />
         </AbsoluteFill>
       ) : picture && title ? (
         <AbsoluteFill>

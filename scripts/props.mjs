@@ -125,7 +125,7 @@ if (lesson.kind === "story") {
     for (let k = 0; k < Math.min(n, said.length) - 1; k++) { at += words[k]; cuts.push(Math.round((at / all) * s.seconds * fps)); }
     return cuts;
   };
-  const scenes = lesson.scenes.map((s) => {
+  const scenes = lesson.scenes.map((s, si) => {
     const out = {};
     if (s.images) {
       out.images = s.images.map((p, k) => {
@@ -138,10 +138,11 @@ if (lesson.kind === "story") {
       // sentence (voice.json, seconds into the scene's audio).
       const v = voice?.scenes.find((x) => x.id === s.id);
       out.cuts = v ? v.sentences.slice(1, out.images.length).map((x) => Math.round(x.start * fps)) : estimate(s, out.images.length);
-      // A moving picture (an .mp4, the author, 2026-12-24: the title of sl-06-text) loops for the
-      // scene, muted: its length in frames, probed here, is the loop.
+      // A moving picture (an .mp4, the author, 2026-12-24: the title of sl-06-text) plays once over the
+      // scene, muted, stretched to its length (never restarted: a restart jumps, the author): the rate
+      // is its length over the scene length, probed here.
       const moving = s.images.find((p) => /\.mp4$/i.test(p));
-      if (moving) out.loop = Math.max(1, Math.round(Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", abs(moving)], { encoding: "utf8" })) * fps));
+      if (moving) out.rate = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", abs(moving)], { encoding: "utf8" })) * fps / props.timing.durations[si];
     }
     if (s.panel) {
       // A cells panel's arrays are what the pinned xetal gives for its

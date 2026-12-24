@@ -103,7 +103,7 @@ export type LessonProps = {
 export type StoryScene = {
   images?: string[]; // under public/
   cuts?: number[]; // the scene's frames where pictures 2, 3, ... start (their sentences)
-  loop?: number; // a moving picture (.mp4) in images: its length in frames, looped over the scene
+  rate?: number; // a moving picture (.mp4) in images: its playback rate, stretched to play once over the scene
   clip?: string; // a reused segment, video and audio, under public/
   from?: string[]; // a cells panel's values, as the pinned xetal printed them
   to?: string[];

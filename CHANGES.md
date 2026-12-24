@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-24
 
+- `fix` a moving title picture plays once, stretched over the title (its rate is its length over the scene length), never looped: a restart jumps its zoom (the author).
 - `lesson` sl-05-memory: published 2026-12-24 after all (the author: published this morning); the 2026-12-26 schedule is episode 6.
 - `feat` a story title picture may be an .mp4, looped and muted in the title picture box (props.mjs probes its length; Story.tsx, the schema); sl-06-text started: its title with the author moving dragon picture, kalimba-path music, the review page.
 - `docs` sl-06-text outline for the blog: EMIT CR SPACE, SPACES BL TYPE defined, strings on Forthlet, CHAR [CHAR] COUNT, BASE HEX DECIMAL, pictured numbers and .R defined on COR24 Forth (the author, 2026-12-24: define them, none of the three Forths has them), an aligned table; every line run.
