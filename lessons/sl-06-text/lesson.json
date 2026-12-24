@@ -242,9 +242,9 @@
     },
     {
       "id": "chars",
-      "seconds": 15.3,
+      "seconds": 17.1,
       "heading": "CHAR and COUNT",
-      "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char} {A|eh} is sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
+      "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char}, given an {A|eh}, leaves sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
       "lines": [],
       "panel": {
         "type": "code",
@@ -463,9 +463,9 @@
     },
     {
       "id": "use-run",
-      "seconds": 26.2,
+      "seconds": 26.4,
       "heading": "Its stack",
-      "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the colon. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
+      "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the separator. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
       "lines": [],
       "images": [
         "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-0.svg",

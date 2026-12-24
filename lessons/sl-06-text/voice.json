@@ -192,36 +192,36 @@
     },
     {
       "id": "chars",
-      "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char} {A|eh} is sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
-      "seconds": 15.3,
+      "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char}, given an {A|eh}, leaves sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
+      "seconds": 17.1,
       "sentences": [
         {
-          "text": "CHAR takes the next word, and leaves the number of its first character, so CHAR A is sixty five.",
-          "heard": "Char takes the next word and leaves the number of its first character, so char is 65. Inside",
-          "sent": "char takes the next word, and leaves the number of its first character, so char eh is sixty five.",
+          "text": "CHAR takes the next word, and leaves the number of its first character, so CHAR, given an A, leaves sixty five.",
+          "heard": "Char takes the next word and leaves the number of its first character so char, given an A, leaves 65. Inside",
+          "sent": "char takes the next word, and leaves the number of its first character, so char, given an eh, leaves sixty five.",
           "start": 0.4,
-          "end": 5.443
+          "end": 5.909
         },
         {
           "text": "Inside a definition, it is written [CHAR].",
-          "heard": "a definition, it is written bracket char. Count",
+          "heard": "a definition, it is written bracket char. Count works",
           "sent": "Inside a definition, it is written bracket char.",
-          "start": 5.809,
-          "end": 8.066
+          "start": 6.319,
+          "end": 9.148
         },
         {
           "text": "COUNT works on a counted string, whose first byte is its length.",
-          "heard": "works on a counted string whose first byte is its length. It",
+          "heard": "works on a counted string, whose first byte is its length. It",
           "sent": "count works on a counted string, whose first byte is its length.",
-          "start": 8.398,
-          "end": 11.426
+          "start": 9.62,
+          "end": 12.923
         },
         {
           "text": "It leaves an address and a length, ready for TYPE.",
           "heard": "leaves an address and a length, ready for type.",
           "sent": "It leaves an address and a length, ready for type.",
-          "start": 12.057,
-          "end": 14.6
+          "start": 13.276,
+          "end": 16.4
         }
       ]
     },
@@ -409,8 +409,8 @@
     },
     {
       "id": "use-run",
-      "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the colon. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
-      "seconds": 26.2,
+      "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the separator. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
+      "seconds": 26.4,
       "sentences": [
         {
           "text": "Here is the time, a word at a time.",
@@ -442,38 +442,38 @@
         },
         {
           "text": "Fifty eight goes on the stack.",
-          "heard": "on the stack hold",
+          "heard": "on the stack hold holds",
           "sent": "Fifty eight goes on the stack.",
           "start": 12.593,
-          "end": 13.78
+          "end": 13.777
         },
         {
-          "text": "HOLD holds the colon.",
-          "heard": "holds the column Number sign s",
-          "sent": "hold holds the colon.",
+          "text": "HOLD holds the separator.",
+          "heard": "the separator Number sign s",
+          "sent": "hold holds the separator.",
           "start": 13.93,
-          "end": 15.784
+          "end": 15.944
         },
         {
           "text": "#S holds the one and the two, and leaves zero.",
           "heard": "s holds the one and the two and leaves zero Number sign",
           "sent": "number sign ess holds the one and the two, and leaves zero.",
-          "start": 16.019,
-          "end": 19.449
+          "start": 16.179,
+          "end": 19.609
         },
         {
           "text": "#> drops the zero, and leaves the address and the length, five.",
           "heard": "greater drops the zero and leaves the address and the length five and type",
           "sent": "number sign greater drops the zero, and leaves the address and the length, five.",
-          "start": 20.235,
-          "end": 24.059
+          "start": 20.395,
+          "end": 24.219
         },
         {
           "text": "And TYPE prints it.",
           "heard": "princess",
           "sent": "And type prints it.",
-          "start": 24.745,
-          "end": 25.5
+          "start": 24.905,
+          "end": 25.7
         }
       ]
     },
