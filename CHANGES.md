@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-24
 
+- `lesson` sl-06-text narrated (5:04), with velvetvoice; the full video on the review page.
 - `lesson` sl-06-text, Stack Languages episode 6, Text and Numbers: the lesson (21 scenes: EMIT CR SPACE, SPACES and BL defined, strings on Forthlet, TYPE defined, CHAR and COUNT, BASE HEX DECIMAL, the pictured number words defined, one digit, used, the time as a stack, .R defined, a number table, which Forth), every Forth line run; narration queued.
 - `fix` a moving title picture plays once, stretched over the title (its rate is its length over the scene length), never looped: a restart jumps its zoom (the author).
 - `lesson` sl-05-memory: published 2026-12-24 after all (the author: published this morning); the 2026-12-26 schedule is episode 6.

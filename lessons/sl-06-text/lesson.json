@@ -213,7 +213,7 @@
     },
     {
       "id": "type",
-      "seconds": 14,
+      "seconds": 12.4,
       "heading": "TYPE, defined",
       "narration": "A string is just two numbers, like everything else on the stack. So {TYPE|type} is a short loop. For each byte, it fetches it with {C@|see fetch}, and prints it with {EMIT|emit}. This one is for {COR24|core twenty four} Forth.",
       "lines": [],
@@ -242,7 +242,7 @@
     },
     {
       "id": "chars",
-      "seconds": 18,
+      "seconds": 15.3,
       "heading": "CHAR and COUNT",
       "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char} {A|eh} is sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
       "lines": [],
@@ -280,7 +280,7 @@
     },
     {
       "id": "base",
-      "seconds": 18,
+      "seconds": 16.7,
       "heading": "BASE, HEX, DECIMAL",
       "narration": "{BASE|base} is a variable, the number base for reading and printing. It starts at ten. {HEX|hex} sets it to sixteen, so two hundred fifty five prints as {FF|eff, eff}. {DECIMAL|decimal} sets it back to ten. Any base can be stored, and in base two, five prints as one, zero, one.",
       "lines": [],
@@ -318,7 +318,7 @@
     },
     {
       "id": "pictured",
-      "seconds": 26,
+      "seconds": 26.9,
       "heading": "Pictured numbers, defined",
       "narration": "Standard Forth builds the text of a number in a buffer, from the right, a digit at a time. {COR24|core twenty four} Forth has none of these words, so here they are, in seven lines. {<#|less number sign} starts at the end of the buffer. {HOLD|hold} adds one character, to the left of the rest. {#|number sign} adds one digit, {#S|number sign ess} adds the rest, and {#>|number sign greater} leaves the text as an {address|address} and a length. {SIGN|sign} adds a minus sign, for a negative number.",
       "lines": [],
@@ -379,7 +379,7 @@
     },
     {
       "id": "digit",
-      "seconds": 20,
+      "seconds": 18.4,
       "heading": "One digit",
       "narration": "Here is the heart of it. {#|number sign} divides by the base. The remainder becomes a digit. Forty eight is the character zero, and seven more skips to the letter {A|eh}, for digits over nine. The quotient stays on the stack, for the next digit. Standard Forth does this with double numbers, and these words take one cell.",
       "lines": [],
@@ -419,7 +419,7 @@
     },
     {
       "id": "use",
-      "seconds": 18,
+      "seconds": 16.9,
       "heading": "Pictured numbers, used",
       "narration": "Now they print numbers in any shape. Twelve oh five becomes a time, with fifty eight, a colon, held between the digits. Minus forty two keeps its sign. Two number signs give seven a leading zero. And in hex, two hundred fifty five is {FF|eff, eff}.",
       "lines": [],
@@ -463,7 +463,7 @@
     },
     {
       "id": "use-run",
-      "seconds": 22,
+      "seconds": 26.2,
       "heading": "Its stack",
       "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the colon. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
       "lines": [],
@@ -481,7 +481,7 @@
     },
     {
       "id": "dotr",
-      "seconds": 16,
+      "seconds": 15.8,
       "heading": "Dot R, defined",
       "narration": "{.R|dot, are} prints a number right aligned, in a field of a given width. Built from the pictured number words, it is one line. It makes the text, takes its length from the width, and prints that many spaces first. Forty two in a field of five gets three spaces.",
       "lines": [],
@@ -513,7 +513,7 @@
     },
     {
       "id": "table",
-      "seconds": 16,
+      "seconds": 13.1,
       "heading": "A number table",
       "narration": "Here is an idiom, a number table, aligned. {ROW|row} prints a number, its square, and its cube, each in its own field. {TABLE|table} runs {ROW|row} for each number from one up. Five {TABLE|table} prints five rows, in columns.",
       "lines": [],
@@ -566,7 +566,7 @@
     },
     {
       "id": "which",
-      "seconds": 16,
+      "seconds": 20.1,
       "heading": "Which Forth",
       "narration": "{COR24|core twenty four} Forth is small. It has {EMIT|emit}, {CR|see, are}, {SPACE|space}, and {BASE|base}, and everything else here was built from them, in a few lines. Forthlet has the string words, and Reva has {SPACES|spaces} and {.R|dot, are} too, in lower case. Standard Forth also has {U.|you dot}, which prints a number as unsigned. None of the three has it.",
       "lines": [],
@@ -597,7 +597,7 @@
     },
     {
       "id": "short",
-      "seconds": 16,
+      "seconds": 15.2,
       "heading": "In short",
       "narration": "So, {EMIT|emit} prints a character, and {TYPE|type} prints a string, an {address|address} and a length. {BASE|base} sets the number base. Pictured numbers build text a digit at a time, from the right. And {.R|dot, are} lines numbers up in columns.",
       "lines": [],
@@ -631,7 +631,7 @@
     },
     {
       "id": "next",
-      "seconds": 8,
+      "seconds": 6.1,
       "heading": "Next time",
       "narration": "Next time, inside a Forth. The return stack, {EXECUTE|execute}, and tick.",
       "lines": [],
@@ -651,7 +651,7 @@
     },
     {
       "id": "exercise",
-      "seconds": 14,
+      "seconds": 8.8,
       "heading": "Before the next episode",
       "narration": "Before the next episode, define {BIN|bin}. It prints a number in binary, and leaves {BASE|base} as it was. Ten {BIN|bin} should print one, zero, one, zero.",
       "lines": [

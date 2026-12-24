@@ -1,0 +1,677 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, memory, and the data a program keeps there. Today, text and numbers, and how Forth prints them.",
+      "seconds": 8.2,
+      "sentences": [
+        {
+          "text": "Last time, memory, and the data a program keeps there.",
+          "heard": "Last time memory and the data program keeps there. Today",
+          "sent": "Last time, memory, and the data a program keeps there.",
+          "start": 0.4,
+          "end": 4.973
+        },
+        {
+          "text": "Today, text and numbers, and how Forth prints them.",
+          "heard": "text and numbers and how forth prints them.",
+          "sent": "Today, text and numbers, and how Forth prints them.",
+          "start": 5.109,
+          "end": 7.5
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, characters, spaces, and strings. Second, number bases. Third, pictured numbers, built a digit at a time, and numbers printed in columns. Most lines run on {COR24|core twenty four} Forth, and the string words run on Forthlet.",
+      "seconds": 15.1,
+      "sentences": [
+        {
+          "text": "First, characters, spaces, and strings.",
+          "heard": "First characters spaces and strings",
+          "sent": "First, characters, spaces, and strings.",
+          "start": 0.4,
+          "end": 3.093
+        },
+        {
+          "text": "Second, number bases.",
+          "heard": "second number bases",
+          "sent": "Second, number bases.",
+          "start": 3.532,
+          "end": 4.889
+        },
+        {
+          "text": "Third, pictured numbers, built a digit at a time, and numbers printed in columns.",
+          "heard": "third pictured numbers built a digit at a time and numbers printed in columns",
+          "sent": "Third, pictured numbers, built a digit at a time, and numbers printed in columns.",
+          "start": 5.196,
+          "end": 9.154
+        },
+        {
+          "text": "Most lines run on COR24 Forth, and the string words run on Forthlet.",
+          "heard": "Most lines run on core 24 fourth and the string words run on fourth layer",
+          "sent": "Most lines run on core twenty four Forth, and the string words run on Forthlet.",
+          "start": 9.519,
+          "end": 14.4
+        }
+      ]
+    },
+    {
+      "id": "emit",
+      "narration": "{EMIT|emit} takes a number, and prints the character it stands for. Sixty five is the letter {A|eh}, and sixty six is {B|bee}. {CR|see, are} starts a new line, and {SPACE|space} prints one space.",
+      "seconds": 11.4,
+      "sentences": [
+        {
+          "text": "EMIT takes a number, and prints the character it stands for.",
+          "heard": "emit\" takes a number and prints the character it stands for. 65",
+          "sent": "emit takes a number, and prints the character it stands for.",
+          "start": 0.4,
+          "end": 3.236
+        },
+        {
+          "text": "Sixty five is the letter A, and sixty six is B.",
+          "heard": "65 is the letter \"a\" and 66 is \"b\". \"c\"",
+          "sent": "Sixty five is the letter eh, and sixty six is bee.",
+          "start": 3.851,
+          "end": 6.803
+        },
+        {
+          "text": "CR starts a new line, and SPACE prints one space.",
+          "heard": "starts a new line and space prints one space.",
+          "sent": "see, are starts a new line, and space prints one space.",
+          "start": 7.281,
+          "end": 10.7
+        }
+      ]
+    },
+    {
+      "id": "spaces",
+      "narration": "{COR24|core twenty four} Forth has no {BL|bee, el}, and no {SPACES|spaces}, so here they are. {BL|bee, el} is the number of a space, thirty two. {SPACES|spaces} prints that many spaces, with the loop from episode four. So three spaces sit between the two letters.",
+      "seconds": 13.3,
+      "sentences": [
+        {
+          "text": "COR24 Forth has no BL, and no SPACES, so here they are.",
+          "heard": "Core 24/4 has no B, L, and no spaces, so here they are B. L",
+          "sent": "core twenty four Forth has no bee, el, and no spaces, so here they are.",
+          "start": 0.4,
+          "end": 4.397
+        },
+        {
+          "text": "BL is the number of a space, thirty two.",
+          "heard": "is the number of a space, 32. Spaces",
+          "sent": "bee, el is the number of a space, thirty two.",
+          "start": 4.944,
+          "end": 6.545
+        },
+        {
+          "text": "SPACES prints that many spaces, with the loop from episode four.",
+          "heard": "prints that many spaces, with the loop from episode 4.",
+          "sent": "spaces prints that many spaces, with the loop from episode four.",
+          "start": 6.868,
+          "end": 10.044
+        },
+        {
+          "text": "So three spaces sit between the two letters.",
+          "heard": "So three spaces sit between the two letters.",
+          "sent": "So three spaces sit between the two letters.",
+          "start": 10.563,
+          "end": 12.6
+        }
+      ]
+    },
+    {
+      "id": "strings",
+      "narration": "Text needs strings, and {COR24|core twenty four} Forth has none, so these run on Forthlet. {.\"|dot quote} prints the text up to the next quote mark. {S\"|ess quote} leaves a string on the stack, as two items, its {address|address} and its length. {TYPE|type} takes the two, and prints the text.",
+      "seconds": 15.4,
+      "sentences": [
+        {
+          "text": "Text needs strings, and COR24 Forth has none, so these run on Forthlet.",
+          "heard": "text needs strings, and core 24/4 has none, so these run on forthlet",
+          "sent": "Text needs strings, and core twenty four Forth has none, so these run on Forthlet.",
+          "start": 0.4,
+          "end": 5.24
+        },
+        {
+          "text": ".",
+          "heard": "dot quote prints the text up to the next quote mark.",
+          "sent": "dot quote prints the text up to the next quote mark.",
+          "start": 5.379,
+          "end": 7.861
+        },
+        {
+          "text": "\" prints the text up to the next quote mark.",
+          "heard": "S quote leaves a string on the stack, has two items, its address, and its length",
+          "sent": "ess quote leaves a string on the stack, as two items, its address and its length.",
+          "start": 8.232,
+          "end": 12.194
+        },
+        {
+          "text": "S\" leaves a string on the stack, as two items, its address and its length.",
+          "heard": "type takes the two, and prints the text.",
+          "sent": "type takes the two, and prints the text.",
+          "start": 12.339,
+          "end": 14.7
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "narration": "A string is just two numbers, like everything else on the stack. So {TYPE|type} is a short loop. For each byte, it fetches it with {C@|see fetch}, and prints it with {EMIT|emit}. This one is for {COR24|core twenty four} Forth.",
+      "seconds": 12.4,
+      "sentences": [
+        {
+          "text": "A string is just two numbers, like everything else on the stack.",
+          "heard": "string is just two numbers like everything else on the stack,",
+          "sent": "A string is just two numbers, like everything else on the stack.",
+          "start": 0.4,
+          "end": 2.997
+        },
+        {
+          "text": "So TYPE is a short loop.",
+          "heard": "so type is a short loop.",
+          "sent": "So type is a short loop.",
+          "start": 3.196,
+          "end": 5.227
+        },
+        {
+          "text": "For each byte, it fetches it with C@, and prints it with EMIT.",
+          "heard": "For each byte, it fetches it with cfetch and prints it with emit.",
+          "sent": "For each byte, it fetches it with see fetch, and prints it with emit.",
+          "start": 5.381,
+          "end": 9.603
+        },
+        {
+          "text": "This one is for COR24 Forth.",
+          "heard": "This one is for core244.",
+          "sent": "This one is for core twenty four Forth.",
+          "start": 10.167,
+          "end": 11.7
+        }
+      ]
+    },
+    {
+      "id": "chars",
+      "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char} {A|eh} is sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
+      "seconds": 15.3,
+      "sentences": [
+        {
+          "text": "CHAR takes the next word, and leaves the number of its first character, so CHAR A is sixty five.",
+          "heard": "Char takes the next word and leaves the number of its first character, so char is 65. Inside",
+          "sent": "char takes the next word, and leaves the number of its first character, so char eh is sixty five.",
+          "start": 0.4,
+          "end": 5.443
+        },
+        {
+          "text": "Inside a definition, it is written [CHAR].",
+          "heard": "a definition, it is written bracket char. Count",
+          "sent": "Inside a definition, it is written bracket char.",
+          "start": 5.809,
+          "end": 8.066
+        },
+        {
+          "text": "COUNT works on a counted string, whose first byte is its length.",
+          "heard": "works on a counted string whose first byte is its length. It",
+          "sent": "count works on a counted string, whose first byte is its length.",
+          "start": 8.398,
+          "end": 11.426
+        },
+        {
+          "text": "It leaves an address and a length, ready for TYPE.",
+          "heard": "leaves an address and a length, ready for type.",
+          "sent": "It leaves an address and a length, ready for type.",
+          "start": 12.057,
+          "end": 14.6
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "narration": "{BASE|base} is a variable, the number base for reading and printing. It starts at ten. {HEX|hex} sets it to sixteen, so two hundred fifty five prints as {FF|eff, eff}. {DECIMAL|decimal} sets it back to ten. Any base can be stored, and in base two, five prints as one, zero, one.",
+      "seconds": 16.7,
+      "sentences": [
+        {
+          "text": "BASE is a variable, the number base for reading and printing.",
+          "heard": "Base is a variable, number base for reading and printing. It",
+          "sent": "base is a variable, the number base for reading and printing.",
+          "start": 0.4,
+          "end": 3.12
+        },
+        {
+          "text": "It starts at ten.",
+          "heard": "",
+          "sent": "It starts at ten.",
+          "start": 3.681,
+          "end": 3.38
+        },
+        {
+          "text": "HEX sets it to sixteen, so two hundred fifty five prints as FF.",
+          "heard": "It starts at 10, hex sets it to 16, so 255 prints as F, F.",
+          "sent": "hex sets it to sixteen, so two hundred fifty five prints as eff, eff.",
+          "start": 3.38,
+          "end": 9.637
+        },
+        {
+          "text": "DECIMAL sets it back to ten.",
+          "heard": "Decimal sets it back to 10. Any base",
+          "sent": "decimal sets it back to ten.",
+          "start": 9.914,
+          "end": 11.275
+        },
+        {
+          "text": "Any base can be stored, and in base two, five prints as one, zero, one.",
+          "heard": "can be stored, and in base 2-5 prints as 1-0-1.",
+          "sent": "Any base can be stored, and in base two, five prints as one, zero, one.",
+          "start": 12.138,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "pictured",
+      "narration": "Standard Forth builds the text of a number in a buffer, from the right, a digit at a time. {COR24|core twenty four} Forth has none of these words, so here they are, in seven lines. {<#|less number sign} starts at the end of the buffer. {HOLD|hold} adds one character, to the left of the rest. {#|number sign} adds one digit, {#S|number sign ess} adds the rest, and {#>|number sign greater} leaves the text as an {address|address} and a length. {SIGN|sign} adds a minus sign, for a negative number.",
+      "seconds": 26.9,
+      "sentences": [
+        {
+          "text": "Standard Forth builds the text of a number in a buffer, from the right, a digit at a time.",
+          "heard": "Standard fourth builds the text of a number in a buffer from the right a digit at a time.",
+          "sent": "Standard Forth builds the text of a number in a buffer, from the right, a digit at a time.",
+          "start": 0.4,
+          "end": 4.686
+        },
+        {
+          "text": "COR24 Forth has none of these words, so here they are, in seven lines.",
+          "heard": "Core 24/4 has none of these words so here they are in seven lines less",
+          "sent": "core twenty four Forth has none of these words, so here they are, in seven lines.",
+          "start": 5.116,
+          "end": 9.5
+        },
+        {
+          "text": "<# starts at the end of the buffer.",
+          "heard": "less number sign starts at the end of the buffer.",
+          "sent": "less number sign starts at the end of the buffer.",
+          "start": 9.5,
+          "end": 11.274
+        },
+        {
+          "text": "HOLD adds one character, to the left of the rest.",
+          "heard": "Hold adds one character to the left of the rest. Number",
+          "sent": "hold adds one character, to the left of the rest.",
+          "start": 11.676,
+          "end": 15.314
+        },
+        {
+          "text": "# adds one digit, #S adds the rest, and #> leaves the text as an address and a length.",
+          "heard": "sign adds one digit number sign S adds the rest and number sign greater leaves the text as an address and a length.",
+          "sent": "number sign adds one digit, number sign ess adds the rest, and number sign greater leaves the text as an address and a length.",
+          "start": 15.576,
+          "end": 23.083
+        },
+        {
+          "text": "SIGN adds a minus sign, for a negative number.",
+          "heard": "Sign adds a minus sign for a negative number.",
+          "sent": "sign adds a minus sign, for a negative number.",
+          "start": 23.428,
+          "end": 26.2
+        }
+      ]
+    },
+    {
+      "id": "digit",
+      "narration": "Here is the heart of it. {#|number sign} divides by the base. The remainder becomes a digit. Forty eight is the character zero, and seven more skips to the letter {A|eh}, for digits over nine. The quotient stays on the stack, for the next digit. Standard Forth does this with double numbers, and these words take one cell.",
+      "seconds": 18.4,
+      "sentences": [
+        {
+          "text": "Here is the heart of it.",
+          "heard": "is the heart of it number",
+          "sent": "Here is the heart of it.",
+          "start": 0.4,
+          "end": 1.125
+        },
+        {
+          "text": "# divides by the base.",
+          "heard": "sign divides by the base The",
+          "sent": "number sign divides by the base.",
+          "start": 1.394,
+          "end": 2.999
+        },
+        {
+          "text": "The remainder becomes a digit.",
+          "heard": "remainder becomes a digit",
+          "sent": "The remainder becomes a digit.",
+          "start": 3.727,
+          "end": 4.825
+        },
+        {
+          "text": "Forty eight is the character zero, and seven more skips to the letter A, for digits over nine.",
+          "heard": "48 is the character 0 and 7 more skips to the letter a for digits over 9 The quotient",
+          "sent": "Forty eight is the character zero, and seven more skips to the letter eh, for digits over nine.",
+          "start": 5.255,
+          "end": 10.525
+        },
+        {
+          "text": "The quotient stays on the stack, for the next digit.",
+          "heard": "stays on the stack for the next digit standard",
+          "sent": "The quotient stays on the stack, for the next digit.",
+          "start": 11.278,
+          "end": 13.337
+        },
+        {
+          "text": "Standard Forth does this with double numbers, and these words take one cell.",
+          "heard": "fourth does this with double numbers and these words take one cell",
+          "sent": "Standard Forth does this with double numbers, and these words take one cell.",
+          "start": 13.806,
+          "end": 17.7
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "narration": "Now they print numbers in any shape. Twelve oh five becomes a time, with fifty eight, a colon, held between the digits. Minus forty two keeps its sign. Two number signs give seven a leading zero. And in hex, two hundred fifty five is {FF|eff, eff}.",
+      "seconds": 16.9,
+      "sentences": [
+        {
+          "text": "Now they print numbers in any shape.",
+          "heard": "they print numbers in any shape",
+          "sent": "Now they print numbers in any shape.",
+          "start": 0.4,
+          "end": 1.915
+        },
+        {
+          "text": "Twelve oh five becomes a time, with fifty eight, a colon, held between the digits.",
+          "heard": "1205 becomes a time with 58 colon held between the digits Minus",
+          "sent": "Twelve oh five becomes a time, with fifty eight, a colon, held between the digits.",
+          "start": 2.142,
+          "end": 6.619
+        },
+        {
+          "text": "Minus forty two keeps its sign.",
+          "heard": "Minus 42 keeps its sign",
+          "sent": "Minus forty two keeps its sign.",
+          "start": 7.566,
+          "end": 9.142
+        },
+        {
+          "text": "Two number signs give seven a leading zero.",
+          "heard": "two number signs gives seven a leading zero",
+          "sent": "Two number signs give seven a leading zero.",
+          "start": 9.5,
+          "end": 12.218
+        },
+        {
+          "text": "And in hex, two hundred fifty five is FF.",
+          "heard": "zero and in hex 255 is F F",
+          "sent": "And in hex, two hundred fifty five is eff, eff.",
+          "start": 12.341,
+          "end": 16.2
+        }
+      ]
+    },
+    {
+      "id": "use-run",
+      "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the colon. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
+      "seconds": 26.2,
+      "sentences": [
+        {
+          "text": "Here is the time, a word at a time.",
+          "heard": "Here is the time a word at",
+          "sent": "Here is the time, a word at a time.",
+          "start": 0.4,
+          "end": 1.149
+        },
+        {
+          "text": "<# starts an empty buffer.",
+          "heard": "a time less number sign starts an empty",
+          "sent": "less number sign starts an empty buffer.",
+          "start": 1.592,
+          "end": 4.16
+        },
+        {
+          "text": "# holds the five, and leaves one hundred twenty.",
+          "heard": "buffer number sign holds the five and leaves 120 Number sign",
+          "sent": "number sign holds the five, and leaves one hundred twenty.",
+          "start": 4.16,
+          "end": 9.465
+        },
+        {
+          "text": "# holds the zero, and leaves twelve.",
+          "heard": "holds the zero and leaves 12 58 goes",
+          "sent": "number sign holds the zero, and leaves twelve.",
+          "start": 9.759,
+          "end": 11.97
+        },
+        {
+          "text": "Fifty eight goes on the stack.",
+          "heard": "on the stack hold",
+          "sent": "Fifty eight goes on the stack.",
+          "start": 12.593,
+          "end": 13.78
+        },
+        {
+          "text": "HOLD holds the colon.",
+          "heard": "holds the column Number sign s",
+          "sent": "hold holds the colon.",
+          "start": 13.93,
+          "end": 15.784
+        },
+        {
+          "text": "#S holds the one and the two, and leaves zero.",
+          "heard": "s holds the one and the two and leaves zero Number sign",
+          "sent": "number sign ess holds the one and the two, and leaves zero.",
+          "start": 16.019,
+          "end": 19.449
+        },
+        {
+          "text": "#> drops the zero, and leaves the address and the length, five.",
+          "heard": "greater drops the zero and leaves the address and the length five and type",
+          "sent": "number sign greater drops the zero, and leaves the address and the length, five.",
+          "start": 20.235,
+          "end": 24.059
+        },
+        {
+          "text": "And TYPE prints it.",
+          "heard": "princess",
+          "sent": "And type prints it.",
+          "start": 24.745,
+          "end": 25.5
+        }
+      ]
+    },
+    {
+      "id": "dotr",
+      "narration": "{.R|dot, are} prints a number right aligned, in a field of a given width. Built from the pictured number words, it is one line. It makes the text, takes its length from the width, and prints that many spaces first. Forty two in a field of five gets three spaces.",
+      "seconds": 15.8,
+      "sentences": [
+        {
+          "text": "R prints a number right aligned, in a field of a given width.",
+          "heard": "or prints a number right aligned in a field of a given width.",
+          "sent": "dot, are prints a number right aligned, in a field of a given width.",
+          "start": 0.4,
+          "end": 4.028
+        },
+        {
+          "text": "Built from the pictured number words, it is one line.",
+          "heard": "Built from the pictured number words, it is one line. It",
+          "sent": "Built from the pictured number words, it is one line.",
+          "start": 4.272,
+          "end": 6.72
+        },
+        {
+          "text": "It makes the text, takes its length from the width, and prints that many spaces first.",
+          "heard": "It makes the text, takes its length from the width, and prints that many spaces first.",
+          "sent": "It makes the text, takes its length from the width, and prints that many spaces first.",
+          "start": 7.12,
+          "end": 12.244
+        },
+        {
+          "text": "Forty two in a field of five gets three spaces.",
+          "heard": "42 in a field of five gets three spaces.",
+          "sent": "Forty two in a field of five gets three spaces.",
+          "start": 12.484,
+          "end": 15.1
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "narration": "Here is an idiom, a number table, aligned. {ROW|row} prints a number, its square, and its cube, each in its own field. {TABLE|table} runs {ROW|row} for each number from one up. Five {TABLE|table} prints five rows, in columns.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "Here is an idiom, a number table, aligned.",
+          "heard": "Here is an idiom, a number table,",
+          "sent": "Here is an idiom, a number table, aligned.",
+          "start": 0.4,
+          "end": 2.312
+        },
+        {
+          "text": "ROW prints a number, its square, and its cube, each in its own field.",
+          "heard": "aligned, row prints a number, its square and its cube, each in its own field. The table",
+          "sent": "row prints a number, its square, and its cube, each in its own field.",
+          "start": 2.49,
+          "end": 7.147
+        },
+        {
+          "text": "TABLE runs ROW for each number from one up.",
+          "heard": "table runs row for each number from one up. Five",
+          "sent": "table runs row for each number from one up.",
+          "start": 7.539,
+          "end": 10.103
+        },
+        {
+          "text": "Five TABLE prints five rows, in columns.",
+          "heard": "table prints, five rows and columns.",
+          "sent": "Five table prints five rows, in columns.",
+          "start": 10.42,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "narration": "{COR24|core twenty four} Forth is small. It has {EMIT|emit}, {CR|see, are}, {SPACE|space}, and {BASE|base}, and everything else here was built from them, in a few lines. Forthlet has the string words, and Reva has {SPACES|spaces} and {.R|dot, are} too, in lower case. Standard Forth also has {U.|you dot}, which prints a number as unsigned. None of the three has it.",
+      "seconds": 20.1,
+      "sentences": [
+        {
+          "text": "COR24 Forth is small.",
+          "heard": "Core 24/4 is small. It",
+          "sent": "core twenty four Forth is small.",
+          "start": 0.4,
+          "end": 2.297
+        },
+        {
+          "text": "It has EMIT, CR, SPACE, and BASE, and everything else here was built from them, in a few lines.",
+          "heard": "has emit, C, R, space, and bass, and everything else here was built from them in a few lines. The",
+          "sent": "It has emit, see, are, space, and base, and everything else here was built from them, in a few lines.",
+          "start": 2.508,
+          "end": 7.877
+        },
+        {
+          "text": "Forthlet has the string words, and Reva has SPACES and .",
+          "heard": "fourthlet has the string words, and Riva has spaces and dot, R2 in lowercase. Standard",
+          "sent": "Forthlet has the string words, and Reva has spaces and dot, are too, in lower case.",
+          "start": 8.151,
+          "end": 13.168
+        },
+        {
+          "text": "R too, in lower case.",
+          "heard": "fourth also has you dot, which prints a number as unsigned.",
+          "sent": "Standard Forth also has you dot, which prints a number as unsigned.",
+          "start": 13.752,
+          "end": 17.219
+        },
+        {
+          "text": "Standard Forth also has U.",
+          "heard": "None of the three has it.",
+          "sent": "None of the three has it.",
+          "start": 17.597,
+          "end": 19.4
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "narration": "So, {EMIT|emit} prints a character, and {TYPE|type} prints a string, an {address|address} and a length. {BASE|base} sets the number base. Pictured numbers build text a digit at a time, from the right. And {.R|dot, are} lines numbers up in columns.",
+      "seconds": 15.2,
+      "sentences": [
+        {
+          "text": "So, EMIT prints a character, and TYPE prints a string, an address and a length.",
+          "heard": "emit prints a character and type prints a string, an address,",
+          "sent": "So, emit prints a character, and type prints a string, an address and a length.",
+          "start": 0.4,
+          "end": 5.544
+        },
+        {
+          "text": "BASE sets the number base.",
+          "heard": "and a length. Base sets the number base. Pictured",
+          "sent": "base sets the number base.",
+          "start": 5.688,
+          "end": 8.386
+        },
+        {
+          "text": "Pictured numbers build text a digit at a time, from the right.",
+          "heard": "numbers build text a digit at a time from the right. And",
+          "sent": "Pictured numbers build text a digit at a time, from the right.",
+          "start": 8.63,
+          "end": 12.179
+        },
+        {
+          "text": "And .",
+          "heard": "dot our lines numbers up in columns.",
+          "sent": "And dot, are lines numbers up in columns.",
+          "start": 12.346,
+          "end": 14.5
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, inside a Forth. The return stack, {EXECUTE|execute}, and tick.",
+      "seconds": 6.1,
+      "sentences": [
+        {
+          "text": "Next time, inside a Forth.",
+          "heard": "Next time, inside a fourth.",
+          "sent": "Next time, inside a Forth.",
+          "start": 0.4,
+          "end": 3.32
+        },
+        {
+          "text": "The return stack, EXECUTE, and tick.",
+          "heard": "The return stack, execute and tick.",
+          "sent": "The return stack, execute, and tick.",
+          "start": 3.32,
+          "end": 5.4
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, define {BIN|bin}. It prints a number in binary, and leaves {BASE|base} as it was. Ten {BIN|bin} should print one, zero, one, zero.",
+      "seconds": 8.8,
+      "sentences": [
+        {
+          "text": "Before the next episode, define BIN.",
+          "heard": "before the next episode define bin it",
+          "sent": "Before the next episode, define bin.",
+          "start": 0.4,
+          "end": 2.052
+        },
+        {
+          "text": "It prints a number in binary, and leaves BASE as it was.",
+          "heard": "prints a number in binary and leaves base as it was",
+          "sent": "It prints a number in binary, and leaves base as it was.",
+          "start": 2.61,
+          "end": 5.576
+        },
+        {
+          "text": "Ten BIN should print one, zero, one, zero.",
+          "heard": "10 bin should print 1 0 1 0",
+          "sent": "Ten bin should print one, zero, one, zero.",
+          "start": 5.84,
+          "end": 8.1
+        }
+      ]
+    }
+  ]
+}
