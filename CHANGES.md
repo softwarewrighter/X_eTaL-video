@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-24
 
+- `docs` sl-06-text outline for the blog: EMIT CR SPACE, SPACES BL TYPE defined, strings on Forthlet, CHAR [CHAR] COUNT, BASE HEX DECIMAL, pictured numbers and .R defined on COR24 Forth (the author, 2026-12-24: define them, none of the three Forths has them), an aligned table; every line run.
 - `lesson` sl-05-memory: published 2026-12-26, the day YouTube is scheduled to make it public (the author).
 - `docs` Stack Languages plan: episode 6 title picture is block-text-numbers-dragon.jpg (the author).
 - `chore` saga: step 036 sl-05-memory complete.
