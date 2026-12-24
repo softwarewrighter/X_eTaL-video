@@ -1,0 +1,55 @@
+Stack Languages, episode 5. Last time, loops and words that call themselves. Today, memory, and the data a program keeps there. VARIABLE, store and fetch, with the stack at each step; plus store, defined from fetch and store; CONSTANT; HERE, comma and ALLOT, the dictionary as memory; CREATE on Forthlet; CELLS and CELL+, defined for a three byte cell; C@ and C!, a byte at a time; FILL and MOVE on Reva; an array word, drawn as memory; and why Forth uses few variables. Most lines run on COR24 Forth; CREATE runs on Forthlet, and FILL and MOVE on Reva, which have them.
+
+Chapters:
+0:00 Memory and Data
+0:08 Last time
+0:15 The plan
+0:31 VARIABLE, store and fetch
+0:51 Its stack
+1:11 Plus store, a counter
+1:25 CONSTANT
+1:36 HERE, comma, ALLOT
+1:57 As memory
+2:07 CREATE
+2:28 CELLS and CELL+
+2:48 C@ and C!, bytes
+3:02 FILL and MOVE
+3:19 An array word
+3:36 As memory
+3:46 Few variables
+4:02 In short
+4:15 Next time
+4:21 Before the next episode
+
+The words of this episode:
+VARIABLE ! @ +! CONSTANT HERE , C, ALLOT CREATE CELLS CELL+ C@ C! FILL MOVE
+
+Try it:
+VARIABLE X  X .      7118  ok
+5 X !  X @ .      5  ok
+: +! ( n a -- ) DUP @ ROT + SWAP ! ;      ok
+VARIABLE HITS  0 HITS !      ok
+1 HITS +!  1 HITS +!  HITS @ .      2  ok
+365 CONSTANT DAYS  DAYS .      365  ok
+DAYS 7 / .      52  ok
+: CELLS ( n -- n*3 ) 3 * ;      ok
+VARIABLE DATA  2 CELLS ALLOT      ok
+: TH ( i a -- a' ) SWAP CELLS + ;      ok
+10 0 DATA TH !  20 1 DATA TH !  30 2 DATA TH !      ok
+1 DATA TH @ .      20  ok
+
+The exercise: define SUM ( a n -- sum ); DATA 3 SUM . should print 60.
+
+COR24 Forth in your browser: https://sw-embed.github.io/web-sw-cor24-forth/
+COR24 Forth: https://github.com/sw-embed/sw-cor24-forth
+The browser page: https://github.com/sw-embed/web-sw-cor24-forth
+The episode outline: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/sl-05-memory/outline.md
+Episode 1, What Is a Stack Language?: https://youtu.be/PvKMSWGNJXw
+Episode 2, Words: https://youtu.be/B0ollnRcz8Q
+Episode 3, Flags and Decisions: https://youtu.be/OLVGui9NxAs
+Episode 4, Loops and Recursion: https://youtu.be/WGztEMcdhZ4
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#Forth #StackLanguages #Programming #Tutorial #RetroComputing
