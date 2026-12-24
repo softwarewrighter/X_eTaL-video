@@ -21,7 +21,9 @@ mkdirSync(dir, { recursive: true });
 const SAID = { xtl: "Ex-tee-ell" };
 const sent = (t) => t.replace(/\{([^{}|]+)\|([^{}|]*)\}/g, (_, w, s) => s.startsWith("@") ? (SAID[s.slice(1)] ?? w) : s);
 const written = (t) => t.replace(/\{([^{}|]+)\|([^{}|]*)\}/g, "$1");
-const sentences = (t) => t.match(/[^.?!]+[.?!]/g).map((s) => s.trim());
+// a run of letters with periods between (A. P. L, spelled so the voice says each letter), or one letter with its period
+// before a word (E. ninety five), is one word, not sentence ends
+const sentences = (t) => t.replace(/\b(?:[A-Z]\. )+[A-Z]\b\.?|\b[A-Z]\.(?= [a-z])/g, (m) => m.replace(/\./g, "\u2024")).match(/[^.?!]+[.?!]/g).map((s) => s.trim().replace(/\u2024/g, "."));
 const scenes = lesson.scenes.filter((s) => s.narration);
 const keyOf = (s) => `${s.id}-${createHash("sha256").update(sent(s.narration)).digest("hex").slice(0, 10)}`;
 const made = (s) => `work/velvetq/done/${slug}-${keyOf(s)}.wav`;

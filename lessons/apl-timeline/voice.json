@@ -1,0 +1,411 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "timeline",
+      "narration": "This is my timeline of {APL|A. P. L}, on the web. It opens on nineteen seventy. Earlier history is to the left, and later years are to the right, with my own array languages at the end. Each callout marked my {live|lyve} demonstration opens a working {APL|A. P. L}, on a model of its machine.",
+      "seconds": 17.5,
+      "sentences": [
+        {
+          "text": "This is my timeline of APL, on the web.",
+          "heard": "This is my timeline of APL on the web.",
+          "sent": "This is my timeline of A. P. L, on the web.",
+          "start": 0.4,
+          "end": 2.888
+        },
+        {
+          "text": "It opens on nineteen seventy.",
+          "heard": "It opens on 1970.",
+          "sent": "It opens on nineteen seventy.",
+          "start": 3.459,
+          "end": 4.785
+        },
+        {
+          "text": "Earlier history is to the left, and later years are to the right, with my own array languages at the end.",
+          "heard": "Earlier history is to the left and later years are to the right with my own array languages at the end. Each",
+          "sent": "Earlier history is to the left, and later years are to the right, with my own array languages at the end.",
+          "start": 5.218,
+          "end": 10.993
+        },
+        {
+          "text": "Each callout marked my live demonstration opens a working APL, on a model of its machine.",
+          "heard": "callout marked my live demonstration opens a working APL on a model of its machine.",
+          "sent": "Each callout marked my lyve demonstration opens a working A. P. L, on a model of its machine.",
+          "start": 11.348,
+          "end": 16.8
+        }
+      ]
+    },
+    {
+      "id": "a70",
+      "narration": "First, {A|eh} seventy. {APL|A. P. L} three sixty, with domino, the {IBM|eye bee em} Program Product, typed on an {IBM|eye bee em} twenty seven forty one. I learned {APL|A. P. L} on a twenty seven forty one, in nineteen seventy two. Here is the model, in full, in half, and in closeup. Iota five counts from one to five. Plus reduce of iota ten adds one to ten, fifty five. And two three rho iota six makes a table of two rows.",
+      "seconds": 27.7,
+      "sentences": [
+        {
+          "text": "First, A seventy.",
+          "heard": "First A70. APL",
+          "sent": "First, eh seventy.",
+          "start": 0.4,
+          "end": 1.333
+        },
+        {
+          "text": "APL three sixty, with domino, the IBM Program Product, typed on an IBM twenty seven forty one.",
+          "heard": "360 with Domino, the IBM program product, typed on an IBM 2741. I learned APL on a 2741 in 1972. Here",
+          "sent": "A. P. L three sixty, with domino, the eye bee em Program Product, typed on an eye bee em twenty seven forty one.",
+          "start": 2.943,
+          "end": 14.091
+        },
+        {
+          "text": "I learned APL on a twenty seven forty one, in nineteen seventy two.",
+          "heard": "is the model in full, in half, and in close-up. Iota",
+          "sent": "I learned A. P. L on a twenty seven forty one, in nineteen seventy two.",
+          "start": 14.356,
+          "end": 17.01
+        },
+        {
+          "text": "Here is the model, in full, in half, and in closeup.",
+          "heard": "5 counts from 1 to 5. Plus",
+          "sent": "Here is the model, in full, in half, and in closeup.",
+          "start": 17.514,
+          "end": 19.842
+        },
+        {
+          "text": "Iota five counts from one to five.",
+          "heard": "",
+          "sent": "Iota five counts from one to five.",
+          "start": 20.065,
+          "end": 20.01
+        },
+        {
+          "text": "Plus reduce of iota ten adds one to ten, fifty five.",
+          "heard": "Plus reduce of Iota 10 adds 1 to 10, 55.",
+          "sent": "Plus reduce of iota ten adds one to ten, fifty five.",
+          "start": 20.01,
+          "end": 23.186
+        },
+        {
+          "text": "And two three rho iota six makes a table of two rows.",
+          "heard": "And 2, 3 row Aota 6 makes a table of two rows.",
+          "sent": "And two three rho iota six makes a table of two rows.",
+          "start": 23.621,
+          "end": 27
+        }
+      ]
+    },
+    {
+      "id": "u74",
+      "narration": "Next, {U|you} seventy four. University of Maryland {APL|A. P. L}, on a {UNIVAC|you nee vack} eleven ten. Its programs came in on punched cards, from an {IBM|eye bee em} oh twenty nine keypunch. I punched decks like these at {SUNY|sue nee} Albany, in nineteen seventy six and seventy seven. The oh twenty nine has no characters for {APL|A. P. L}, so a glyph is a dollar sign and two letters. Dollar, {I|eye}, {O|oh}, is iota.",
+      "seconds": 25.3,
+      "sentences": [
+        {
+          "text": "Next, U seventy four.",
+          "heard": "Next, U74.",
+          "sent": "Next, you seventy four.",
+          "start": 0.4,
+          "end": 1.503
+        },
+        {
+          "text": "University of Maryland APL, on a UNIVAC eleven ten.",
+          "heard": "University of Maryland APL on a UNIVAC 1110. Its",
+          "sent": "University of Maryland A. P. L, on a you nee vack eleven ten.",
+          "start": 2.078,
+          "end": 6.356
+        },
+        {
+          "text": "Its programs came in on punched cards, from an IBM oh twenty nine keypunch.",
+          "heard": "programs came in on punched cards from an IBM 029 key punch. They had",
+          "sent": "Its programs came in on punched cards, from an eye bee em oh twenty nine keypunch.",
+          "start": 6.977,
+          "end": 10.935
+        },
+        {
+          "text": "I punched decks like these at SUNY Albany, in nineteen seventy six and seventy seven.",
+          "heard": "punched decks like these at SUNY Albany in 1976 and 77.",
+          "sent": "I punched decks like these at sue nee Albany, in nineteen seventy six and seventy seven.",
+          "start": 11.214,
+          "end": 15.966
+        },
+        {
+          "text": "The oh twenty nine has no characters for APL, so a glyph is a dollar sign and two letters.",
+          "heard": "The 029 has no characters for AP. So a glyph is a dollar sign and two letters.",
+          "sent": "The oh twenty nine has no characters for A. P. L, so a glyph is a dollar sign and two letters.",
+          "start": 16.179,
+          "end": 22.543
+        },
+        {
+          "text": "Dollar, I, O, is iota.",
+          "heard": "Dollar I. O is iota.",
+          "sent": "Dollar, eye, oh, is iota.",
+          "start": 22.664,
+          "end": 24.6
+        }
+      ]
+    },
+    {
+      "id": "b75",
+      "narration": "{B|bee} seventy five is the {IBM|eye bee em} fifty one hundred, with {APL|A. P. L} from {APLSV|A. P. L. S. V}, on a desk. It was announced in September, nineteen seventy five. Plus scan of iota five gives the running totals. Times reduce of iota five is five factorial, a hundred and twenty. And circle one is pi.",
+      "seconds": 20.4,
+      "sentences": [
+        {
+          "text": "B seventy five is the IBM fifty one hundred, with APL from APLSV, on a desk.",
+          "heard": "B75 is the IBM 5100 with APL from APLSV on a desk. It was announced in September 1975.",
+          "sent": "bee seventy five is the eye bee em fifty one hundred, with A. P. L from A. P. L. S. V, on a desk.",
+          "start": 0.4,
+          "end": 11.361
+        },
+        {
+          "text": "It was announced in September, nineteen seventy five.",
+          "heard": "Plus scan of iota 5 gives the running totals.",
+          "sent": "It was announced in September, nineteen seventy five.",
+          "start": 11.57,
+          "end": 14.321
+        },
+        {
+          "text": "Plus scan of iota five gives the running totals.",
+          "heard": "",
+          "sent": "Plus scan of iota five gives the running totals.",
+          "start": 14.477,
+          "end": 14.44
+        },
+        {
+          "text": "Times reduce of iota five is five factorial, a hundred and twenty.",
+          "heard": "Times reduce of iota 5 is 5 factorial 120, and circle",
+          "sent": "Times reduce of iota five is five factorial, a hundred and twenty.",
+          "start": 14.44,
+          "end": 19.2
+        },
+        {
+          "text": "And circle one is pi.",
+          "heard": "1 is pi.",
+          "sent": "And circle one is pi.",
+          "start": 19.2,
+          "end": 19.7
+        }
+      ]
+    },
+    {
+      "id": "c80",
+      "narration": "{C|see} eighty is {APL|A. P. L} eighty, on the {TRS-80|tee, are, ess, eighty} Model One. It was typed in its own characters, on a green screen of sixty four columns by sixteen lines. A glyph is a shifted letter, so {i|eye} is iota, and {p|pee} is rho. I used {APL|A. P. L} eighty in nineteen eighty. Here are the same lines, in its letters.",
+      "seconds": 23.5,
+      "sentences": [
+        {
+          "text": "C eighty is APL eighty, on the TRS-80 Model One.",
+          "heard": "C80 is APL-80 on the TRS-80 Model 1.",
+          "sent": "see eighty is A. P. L eighty, on the tee, are, ess, eighty Model One.",
+          "start": 0.4,
+          "end": 5.688
+        },
+        {
+          "text": "It was typed in its own characters, on a green screen of sixty four columns by sixteen lines.",
+          "heard": "It was typed in its own characters on a green screen of 64 columns by 16 lines.",
+          "sent": "It was typed in its own characters, on a green screen of sixty four columns by sixteen lines.",
+          "start": 6.073,
+          "end": 11.35
+        },
+        {
+          "text": "A glyph is a shifted letter, so i is iota, and p is rho.",
+          "heard": "A glyph is a shifted letter, so I is Iota and P is Rho.",
+          "sent": "A glyph is a shifted letter, so eye is iota, and pee is rho.",
+          "start": 12.534,
+          "end": 15.832
+        },
+        {
+          "text": "I used APL eighty in nineteen eighty.",
+          "heard": "I used APL-80 in 1980.",
+          "sent": "I used A. P. L eighty in nineteen eighty.",
+          "start": 16.964,
+          "end": 20.574
+        },
+        {
+          "text": "Here are the same lines, in its letters.",
+          "heard": "Here are the same lines in its letters.",
+          "sent": "Here are the same lines, in its letters.",
+          "start": 20.804,
+          "end": 22.8
+        }
+      ]
+    },
+    {
+      "id": "d83",
+      "narration": "{D|dee} eighty three is {IBM|eye bee em} {PC|pee, see} {APL|A. P. L}, from the {IBM|eye bee em} Madrid Scientific Center. It required the eighty eighty seven math {coprocessor|co processor}. Times reduce of iota five is again a hundred and twenty. And two two rho iota four is a table of two rows.",
+      "seconds": 17.8,
+      "sentences": [
+        {
+          "text": "D eighty three is IBM PC APL, from the IBM Madrid Scientific Center.",
+          "heard": "D83 is IBM PCAPL from the IBM Madrid Scientific Center. It required the 8087 math coprocessor.",
+          "sent": "dee eighty three is eye bee em pee, see A. P. L, from the eye bee em Madrid Scientific Center.",
+          "start": 0.4,
+          "end": 9.992
+        },
+        {
+          "text": "It required the eighty eighty seven math coprocessor.",
+          "heard": "",
+          "sent": "It required the eighty eighty seven math co processor.",
+          "start": 10.304,
+          "end": 10.24
+        },
+        {
+          "text": "Times reduce of iota five is again a hundred and twenty.",
+          "heard": "Times reduce of iota five is again 120.",
+          "sent": "Times reduce of iota five is again a hundred and twenty.",
+          "start": 10.24,
+          "end": 13.843
+        },
+        {
+          "text": "And two two rho iota four is a table of two rows.",
+          "heard": "And two two row iota four is a table of two rows.",
+          "sent": "And two two rho iota four is a table of two rows.",
+          "start": 14.092,
+          "end": 17.1
+        }
+      ]
+    },
+    {
+      "id": "e95",
+      "narration": "{E|E.} ninety five is {APL|A. P. L} two, version two, under {VM|vee, em} and {CMS|see, em, ess}. It was typed on a thirty two seventy nine color graphics terminal, with graphs drawn on the same screen. I used it in the mid nineteen nineties. Its arrays can nest. Here is a vector of vectors, and three words made into a matrix.",
+      "seconds": 21.3,
+      "sentences": [
+        {
+          "text": "E ninety five is APL two, version two, under VM and CMS.",
+          "heard": "E95 is APL2 version 2 under VM and CMS. It was typed on a",
+          "sent": "E. ninety five is A. P. L two, version two, under vee, em and see, em, ess.",
+          "start": 0.4,
+          "end": 7.82
+        },
+        {
+          "text": "It was typed on a thirty two seventy nine color graphics terminal, with graphs drawn on the same screen.",
+          "heard": "3279 color graphics terminal with graphs drawn on the same screen. I used it in the mid 1990s.",
+          "sent": "It was typed on a thirty two seventy nine color graphics terminal, with graphs drawn on the same screen.",
+          "start": 7.82,
+          "end": 15.084
+        },
+        {
+          "text": "I used it in the mid nineteen nineties.",
+          "heard": "Its arrays can nest.",
+          "sent": "I used it in the mid nineteen nineties.",
+          "start": 15.724,
+          "end": 16.851
+        },
+        {
+          "text": "Its arrays can nest.",
+          "heard": "",
+          "sent": "Its arrays can nest.",
+          "start": 17.465,
+          "end": 17.4
+        },
+        {
+          "text": "Here is a vector of vectors, and three words made into a matrix.",
+          "heard": "Here is a vector of vectors and three words made into a matrix.",
+          "sent": "Here is a vector of vectors, and three words made into a matrix.",
+          "start": 17.4,
+          "end": 20.6
+        }
+      ]
+    },
+    {
+      "id": "cor24",
+      "narration": "Last, my own array languages, each on its own page. {COR24|core twenty four} {APL|A. P. L} is my {APL|A. P. L} for the {COR24|core twenty four} development board, written in {C|see}. It is an integer only subset of {APL|A. P. L}, written with names in place of glyphs.",
+      "seconds": 16.5,
+      "sentences": [
+        {
+          "text": "Last, my own array languages, each on its own page.",
+          "heard": "Last, my own array languages, each on its own page.",
+          "sent": "Last, my own array languages, each on its own page.",
+          "start": 0.4,
+          "end": 4.481
+        },
+        {
+          "text": "COR24 APL is my APL for the COR24 development board, written in C.",
+          "heard": "Core 24 APL is my APL for the Core 24 Development Board written in",
+          "sent": "core twenty four A. P. L is my A. P. L for the core twenty four development board, written in see.",
+          "start": 4.649,
+          "end": 10.173
+        },
+        {
+          "text": "It is an integer only subset of APL, written with names in place of glyphs.",
+          "heard": "C. It is an integer only subset of APL written with names in place of glyphs.",
+          "sent": "It is an integer only subset of A. P. L, written with names in place of glyphs.",
+          "start": 10.453,
+          "end": 15.8
+        }
+      ]
+    },
+    {
+      "id": "mlpl",
+      "narration": "{MLPL|em, el, pee, el} is my first custom array language, in Rust, for machine learning and general purpose work. Here are a range, and a reshape into two rows and three columns.",
+      "seconds": 13.1,
+      "sentences": [
+        {
+          "text": "MLPL is my first custom array language, in Rust, for machine learning and general purpose work.",
+          "heard": "MLP, L is my first custom array language in Rust for machine learning and general purpose work.",
+          "sent": "em, el, pee, el is my first custom array language, in Rust, for machine learning and general purpose work.",
+          "start": 0.4,
+          "end": 8.483
+        },
+        {
+          "text": "Here are a range, and a reshape into two rows and three columns.",
+          "heard": "Here are a range and a reshape into two rows and three columns.",
+          "sent": "Here are a range, and a reshape into two rows and three columns.",
+          "start": 8.656,
+          "end": 12.4
+        }
+      ]
+    },
+    {
+      "id": "xetal",
+      "narration": "And {X_eTaL|ex, tee, el}, my newest custom array language, in Rust. It runs math on {CPUs|see, pee, yous}, {GPUs|gee, pee, yous}, and {FPGAs|field programmable gate arrays}. Here are the same three lines as {A|eh} seventy, in its words. Range five, plus reduce of range ten, and two three reshape of range six.",
+      "seconds": 20.4,
+      "sentences": [
+        {
+          "text": "And X_eTaL, my newest custom array language, in Rust.",
+          "heard": "and X, T, L, my newest custom array language in Rust. It",
+          "sent": "And ex, tee, el, my newest custom array language, in Rust.",
+          "start": 0.4,
+          "end": 4.998
+        },
+        {
+          "text": "It runs math on CPUs, GPUs, and FPGAs.",
+          "heard": "runs math on C, P, Us, G, P, Us, and field programmable gate arrays.",
+          "sent": "It runs math on see, pee, yous, gee, pee, yous, and field programmable gate arrays.",
+          "start": 5.347,
+          "end": 10.771
+        },
+        {
+          "text": "Here are the same three lines as A seventy, in its words.",
+          "heard": "Here are the same three lines as A70 in its words.",
+          "sent": "Here are the same three lines as eh seventy, in its words.",
+          "start": 10.975,
+          "end": 14.978
+        },
+        {
+          "text": "Range five, plus reduce of range ten, and two three reshape of range six.",
+          "heard": "Range 5, plus reduce of range 10, and 2, 3 reshape of range 6.",
+          "sent": "Range five, plus reduce of range ten, and two three reshape of range six.",
+          "start": 15.143,
+          "end": 19.7
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "narration": "From an {IBM|eye bee em} twenty seven forty one in nineteen seventy, to a {FPGA|field programmable gate array} now, the same few lines run in each. The timeline and every demonstration are on the site, linked below, ready to try.",
+      "seconds": 12.9,
+      "sentences": [
+        {
+          "text": "From an IBM twenty seven forty one in nineteen seventy, to a FPGA now, the same few lines run in each.",
+          "heard": "From an IBM 2741 in 1970 to a field programmable gate array now, same few lines run in each.",
+          "sent": "From an eye bee em twenty seven forty one in nineteen seventy, to a field programmable gate array now, the same few lines run in each.",
+          "start": 0.4,
+          "end": 7.64
+        },
+        {
+          "text": "The timeline and every demonstration are on the site, linked below, ready to try.",
+          "heard": "Timeline and every demonstration are on the site, linked below, ready to try.",
+          "sent": "The timeline and every demonstration are on the site, linked below, ready to try.",
+          "start": 7.929,
+          "end": 12.2
+        }
+      ]
+    }
+  ]
+}

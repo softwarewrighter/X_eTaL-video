@@ -1,0 +1,542 @@
+{
+  "slug": "apl-timeline",
+  "kind": "story",
+  "title": "A Timeline of APL, Live",
+  "summary": "A tour of the APL timeline at sw-apl.softwarewrighter.com: each live demo from APL\\360 on the IBM 2741 to APL2 on the 3279, its 3D model in three views, then the author's own array languages.",
+  "order": 123,
+  "fps": 30,
+  "brand": "APL timeline",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/comfort-and-joy.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 6,
+      "heading": "A Timeline of APL, Live",
+      "lines": [
+        "From the IBM 2741 in 1970",
+        "to my own array languages now"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/apl-timeline/title.png"
+      ]
+    },
+    {
+      "id": "timeline",
+      "seconds": 17.5,
+      "heading": "The timeline",
+      "narration": "This is my timeline of {APL|A. P. L}, on the web. It opens on nineteen seventy. Earlier history is to the left, and later years are to the right, with my own array languages at the end. Each callout marked my {live|lyve} demonstration opens a working {APL|A. P. L}, on a model of its machine.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/",
+        "actions": [
+          {
+            "wait": 5
+          },
+          {
+            "click": "button.go[data-go='1']"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "click": "button.go[data-go='1']"
+          },
+          {
+            "wait": 4
+          },
+          {
+            "click": "button.go[data-go='-1']"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "button.go[data-go='-1']"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a70",
+      "seconds": 27.7,
+      "heading": "A'70: APL\\360",
+      "narration": "First, {A|eh} seventy. {APL|A. P. L} three sixty, with domino, the {IBM|eye bee em} Program Product, typed on an {IBM|eye bee em} twenty seven forty one. I learned {APL|A. P. L} on a twenty seven forty one, in nineteen seventy two. Here is the model, in full, in half, and in closeup. Iota five counts from one to five. Plus reduce of iota ten adds one to ten, fifty five. And two three rho iota six makes a table of two rows.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/demo.html?mode=A",
+        "ready": "#line:not(.waiting)",
+        "start": "button:has-text('Start with sound')",
+        "actions": [
+          {
+            "click": ".zoom button:has-text('Full')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Half')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Closeup')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "type": "⍳5"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "+/⍳10"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "2 3⍴⍳6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u74",
+      "seconds": 25.3,
+      "heading": "U'74: University of Maryland APL",
+      "narration": "Next, {U|you} seventy four. University of Maryland {APL|A. P. L}, on a {UNIVAC|you nee vack} eleven ten. Its programs came in on punched cards, from an {IBM|eye bee em} oh twenty nine keypunch. I punched decks like these at {SUNY|sue nee} Albany, in nineteen seventy six and seventy seven. The oh twenty nine has no characters for {APL|A. P. L}, so a glyph is a dollar sign and two letters. Dollar, {I|eye}, {O|oh}, is iota.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/demo.html?mode=U",
+        "actions": [
+          {
+            "click": ".zoom button:has-text('Full')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Half')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Closeup')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#next"
+          },
+          {
+            "click": "#feed"
+          },
+          {
+            "wait": 0.5
+          },
+          {
+            "keys": "+/$IO 10"
+          },
+          {
+            "wait": 2
+          },
+          {
+            "click": "#submit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b75",
+      "seconds": 20.4,
+      "heading": "B'75: the IBM 5100",
+      "narration": "{B|bee} seventy five is the {IBM|eye bee em} fifty one hundred, with {APL|A. P. L} from {APLSV|A. P. L. S. V}, on a desk. It was announced in September, nineteen seventy five. Plus scan of iota five gives the running totals. Times reduce of iota five is five factorial, a hundred and twenty. And circle one is pi.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/demo.html?mode=B",
+        "ready": "#line:not(.waiting)",
+        "actions": [
+          {
+            "click": ".zoom button:has-text('Full')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Half')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Closeup')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "type": "+\\⍳5"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "×/⍳5"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "○1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c80",
+      "seconds": 23.5,
+      "heading": "C'80: APL80 on the TRS-80",
+      "narration": "{C|see} eighty is {APL|A. P. L} eighty, on the {TRS-80|tee, are, ess, eighty} Model One. It was typed in its own characters, on a green screen of sixty four columns by sixteen lines. A glyph is a shifted letter, so {i|eye} is iota, and {p|pee} is rho. I used {APL|A. P. L} eighty in nineteen eighty. Here are the same lines, in its letters.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/demo.html?mode=C",
+        "ready": "#line:not(.waiting)",
+        "actions": [
+          {
+            "click": ".zoom button:has-text('Full')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Half')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Closeup')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "type": "i5"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "+/i10"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "3 3pi9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d83",
+      "seconds": 17.8,
+      "heading": "D'83: IBM PC APL",
+      "narration": "{D|dee} eighty three is {IBM|eye bee em} {PC|pee, see} {APL|A. P. L}, from the {IBM|eye bee em} Madrid Scientific Center. It required the eighty eighty seven math {coprocessor|co processor}. Times reduce of iota five is again a hundred and twenty. And two two rho iota four is a table of two rows.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/demo.html?mode=D",
+        "ready": "#line:not(.waiting)",
+        "actions": [
+          {
+            "click": ".zoom button:has-text('Full')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Half')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Closeup')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "type": "×/⍳5"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "type": "2 2⍴⍳4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e95",
+      "seconds": 21.3,
+      "heading": "E'95: APL2",
+      "narration": "{E|E.} ninety five is {APL|A. P. L} two, version two, under {VM|vee, em} and {CMS|see, em, ess}. It was typed on a thirty two seventy nine color graphics terminal, with graphs drawn on the same screen. I used it in the mid nineteen nineties. Its arrays can nest. Here is a vector of vectors, and three words made into a matrix.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-apl.softwarewrighter.com/demo.html?mode=E",
+        "scale": 1.5,
+        "actions": [
+          {
+            "click": ".zoom button:has-text('Full')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Half')"
+          },
+          {
+            "wait": 3.5
+          },
+          {
+            "click": ".zoom button:has-text('Closeup')"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "keys": "(1 2 3) (4 5) 6 (7 8 9 10)"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "keys": "⊃'ONE' 'TWO' 'THREE'"
+          },
+          {
+            "press": "Enter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cor24",
+      "seconds": 16.5,
+      "heading": "sw-cor24-apl",
+      "narration": "Last, my own array languages, each on its own page. {COR24|core twenty four} {APL|A. P. L} is my {APL|A. P. L} for the {COR24|core twenty four} development board, written in {C|see}. It is an integer only subset of {APL|A. P. L}, written with names in place of glyphs.",
+      "lines": [],
+      "capture": {
+        "url": "https://sw-embed.github.io/web-sw-cor24-apl/",
+        "actions": [
+          {
+            "wait": 2
+          },
+          {
+            "click": "button:has-text('keywords')"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "body",
+            "at": [
+              0.2,
+              0.3
+            ]
+          },
+          {
+            "keys": "iota 5"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "keys": "+/ iota 10"
+          },
+          {
+            "press": "Enter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mlpl",
+      "seconds": 13.1,
+      "heading": "sw-MLPL",
+      "narration": "{MLPL|em, el, pee, el} is my first custom array language, in Rust, for machine learning and general purpose work. Here are a range, and a reshape into two rows and three columns.",
+      "lines": [],
+      "capture": {
+        "url": "https://mlpl.softwarewrighter.com/",
+        "setup": [
+          {
+            "click": "button:has-text('Dismiss')"
+          }
+        ],
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "#repl-input"
+          },
+          {
+            "keys": "range(5)"
+          },
+          {
+            "press": "Enter"
+          },
+          {
+            "wait": 2.5
+          },
+          {
+            "keys": "reshape(range(6), [2, 3])"
+          },
+          {
+            "press": "Enter"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xetal",
+      "seconds": 20.4,
+      "heading": "X_eTaL",
+      "narration": "And {X_eTaL|ex, tee, el}, my newest custom array language, in Rust. It runs math on {CPUs|see, pee, yous}, {GPUs|gee, pee, yous}, and {FPGAs|field programmable gate arrays}. Here are the same three lines as {A|eh} seventy, in its words. Range five, plus reduce of range ten, and two three reshape of range six.",
+      "lines": [],
+      "capture": {
+        "url": "https://softwarewrighter.github.io/X_eTaL/",
+        "actions": [
+          {
+            "wait": 1
+          },
+          {
+            "click": "button:has-text('Clear')"
+          },
+          {
+            "wait": 1
+          },
+          {
+            "click": "textarea"
+          },
+          {
+            "keys": "r_ange 5\n'+ r_/ r_ange 10\n2 3 r_eshape r_ange 6\n"
+          },
+          {
+            "wait": 1.5
+          },
+          {
+            "click": "button:has-text('Run')"
+          }
+        ]
+      }
+    },
+    {
+      "id": "end",
+      "seconds": 12.9,
+      "heading": "Live, every one",
+      "narration": "From an {IBM|eye bee em} twenty seven forty one in nineteen seventy, to a {FPGA|field programmable gate array} now, the same few lines run in each. The timeline and every demonstration are on the site, linked below, ready to try.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "sw-apl.softwarewrighter.com",
+            "sub": "the timeline, and every live demo"
+          },
+          {
+            "text": "A'70 U'74 B'75 C'80 D'83 E'95",
+            "sub": "then sw-cor24-apl, sw-MLPL, X_eTaL"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

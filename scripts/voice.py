@@ -100,6 +100,7 @@ def tts_problems(t: str) -> list[str]:
     no digits; acronyms spelled out phonetically, never as capitals
     ("APL") or single letters ("A P L", "A, pee")."""
     out = []
+    t = DOTTED.sub("letters", t)
     bad = sorted(set(re.findall(r"[^A-Za-z ,.?!]", t)))
     if bad:
         out.append(f"unusual characters {''.join(bad)!r}")
@@ -175,8 +176,15 @@ def lint(scene_id: str, raw: str) -> list[str]:
     return [f"scene {scene_id}: {p}" for p in problems]
 
 
+# A run of letters with periods between them, "A. P. L" (no period after the last when a word follows: the voice
+# pauses there), or one letter with its period before a word ("E. ninety five"), is one word: the author chose it for velvetvoice
+# (2026-12-23), which says each letter so; it ends no sentence and is no single letter.
+DOTTED = re.compile(r"\b(?:[A-Z]\. )+[A-Z]\b\.?|\b[A-Z]\.(?= [a-z])")
+
+
 def sentences(text: str) -> list[str]:
-    return [s.strip() for s in re.split(r"(?<=\.)\s+", text.strip()) if s.strip()]
+    kept = DOTTED.sub(lambda m: m.group().replace(".", "\u2024"), text.strip())
+    return [s.strip().replace("\u2024", ".") for s in re.split(r"(?<=\.)\s+", kept) if s.strip()]
 
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()

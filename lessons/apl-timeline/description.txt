@@ -1,0 +1,38 @@
+A walk along my timeline of APL, on the web, from 1970 to now. Each live demonstration opens a working APL on a 3D model of its machine, shown in full, in half and in closeup, with a few APL lines typed in each. APL\360 on an IBM 2741 (A'70), University of Maryland APL on a UNIVAC 1110 from punched cards (U'74), the IBM 5100 (B'75), APL80 on the TRS-80 Model I (C'80), IBM PC APL (D'83) and APL2 on a 3279 color graphics terminal (E'95). Then my own array languages: COR24 APL, sw-MLPL and X_eTaL.
+
+Chapters:
+0:00 A Timeline of APL, Live
+0:06 The timeline
+0:23 A'70: APL\360
+0:51 U'74: University of Maryland APL
+1:16 B'75: the IBM 5100
+1:36 C'80: APL80 on the TRS-80
+2:00 D'83: IBM PC APL
+2:18 E'95: APL2
+2:39 sw-cor24-apl
+2:56 sw-MLPL
+3:09 X_eTaL
+3:29 Live, every one
+3:42 Links
+
+The lines typed:
+A'70: iota 5, plus reduce of iota 10 (55), and 2 3 rho iota 6
+U'74: $IO 5 and +/$IO 10, from a deck of punched cards
+B'75: plus scan of iota 5, times reduce of iota 5 (120), circle 1
+C'80: the same lines as A'70, in APL80's shifted letters
+D'83: times reduce of iota 5, and 2 2 rho iota 4
+E'95: a vector of vectors, and three words made into a matrix
+sw-cor24-apl: iota 5 and +/ iota 10
+sw-MLPL: range(5) and reshape(range(6), [2, 3])
+X_eTaL: range 5, plus reduce of range 10, and 2 3 reshape of range 6
+
+The APL timeline, with every live demonstration: https://sw-apl.softwarewrighter.com/
+COR24 APL in your browser: https://sw-embed.github.io/web-sw-cor24-apl/
+sw-MLPL in your browser: https://mlpl.softwarewrighter.com/
+X_eTaL in your browser: https://softwarewrighter.github.io/X_eTaL/
+The video outline: https://github.com/softwarewrighter/X_eTaL-video/blob/main/lessons/apl-timeline/outline.md
+
+Blog: https://blog.softwarewrighter.com/
+Discord: https://discord.gg/Ctzk5uHggZ
+
+#APL #ArrayProgramming #RetroComputing #ProgrammingHistory #Programming

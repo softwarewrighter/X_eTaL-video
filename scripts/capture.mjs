@@ -94,9 +94,10 @@ const LISTEN = () => {
 
 // A line typed a character at a time, as a typist would (an uneven but
 // repeatable pace), each character pasted so any glyph can be typed,
-// then Return. With the demo's "ready", waits for the page to take input.
+// then Return. With the run's "ready" (capture.ready of its first scene, else the demo's), waits for the page to take input.
+let ready = null;
 async function type(page, text) {
-  if (lesson.demo?.ready) await page.locator(lesson.demo.ready).first().waitFor({ timeout: 120000 });
+  if (ready) await page.locator(ready).first().waitFor({ timeout: 120000 });
   let k = 0;
   for (const ch of text) {
     await page.evaluate((c) => {
@@ -217,11 +218,16 @@ for (const format of formats.length ? formats : Object.keys(AREAS)) {
     if (run.scenes[0].capture.cursor) await context.addInitScript(CURSOR);
     const began = Date.now();              // the recording starts with the context
     const page = await context.newPage();
+    // a page with a 3D model loads slowly while other work runs: 90 s for a click or a wait, not 30
+    page.setDefaultTimeout(90000);
     await page.goto(pageOf(run.scenes[0]));
     // a page that streams (a video opened by itself) never goes quiet: loaded is enough after 3 s
     await page.waitForLoadState("networkidle", { timeout: 3000 }).catch(() => {});
     await sleep(1500);                     // the page has run
-    if (lesson.demo?.start) { await page.locator(lesson.demo.start).first().click(); await sleep(1500); }
+    // capture.start and capture.ready (the run's first scene) for a run on its own page, else the demo's
+    const start = run.scenes[0].capture.start ?? lesson.demo?.start;
+    ready = run.scenes[0].capture.ready ?? lesson.demo?.ready ?? null;
+    if (start) { await page.locator(start).first().click(); await sleep(1500); }
     // capture.setup: what is done to the page before the recording starts.
     for (const action of run.scenes[0].capture.setup || []) await act(page, action);
     const shots = [];

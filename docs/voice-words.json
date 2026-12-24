@@ -361,6 +361,46 @@
       "voice": "velvetvoice",
       "date": "2026-12-10",
       "note": "al-13-read: said DEE-moze, like the moon; it is DEM-ohs (the author, after upload); whisper hears either as demos, so only a listen decides. Say demonstrations instead (the author, 2026-12-11)"
+    },
+    {
+      "word": "APL",
+      "use": "A. P. L",
+      "said": "A. P. L",
+      "heard": "APL",
+      "ok": true,
+      "voice": "velvetvoice",
+      "date": "2026-12-23",
+      "note": "the author picked it of eight takes (A. P. L.); a period after the L made a pause before a following word, so none there; ay, pea, elle was heard IPL; eh, pee, elle sounded wrong to the author"
+    },
+    {
+      "word": "IBM",
+      "use": "eye bee em",
+      "said": "eye bee em",
+      "heard": "IBM",
+      "ok": true,
+      "voice": "velvetvoice",
+      "date": "2026-12-23",
+      "note": "the author picked it of six takes; with commas (eye, bee, em) it came out I B in"
+    },
+    {
+      "word": "E",
+      "use": "E.",
+      "said": "E.",
+      "heard": "E",
+      "ok": true,
+      "voice": "velvetvoice",
+      "date": "2026-12-23",
+      "note": "as a mode letter before a number (E. ninety five); eee was heard 3, eeh Rene"
+    },
+    {
+      "word": "FPGAs",
+      "use": "field programmable gate arrays",
+      "said": "field programmable gate arrays",
+      "heard": "field programmable gate arrays",
+      "ok": true,
+      "voice": "velvetvoice",
+      "date": "2026-12-23",
+      "note": "eff, pee, gee, ehs was said FPGAA (the author)"
     }
   ]
 }
