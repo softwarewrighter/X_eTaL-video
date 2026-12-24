@@ -199,7 +199,7 @@ Exercise: a word that sums an array.
 8. Which Forth (12): COR24 Forth has no `."` or `TYPE`; these run on
    Forthlet.
 Exercise: print a number in binary.
-Title picture: block-defier-stacks.jpg, from the author images folder (the author, 2026-12-23).
+Title picture: block-text-numbers-dragon.jpg, from the author images folder (the author, 2026-12-24); block-defier-stacks.jpg went to episode 5.
 
 **7. Inside a Forth** (5:30; words: `>R R> R@ EXECUTE ' ['] EXIT FIND`)
 1. Two stacks (16): data and return.
