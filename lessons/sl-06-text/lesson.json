@@ -42,6 +42,625 @@
       ]
     },
     {
+      "id": "recap",
+      "seconds": 8.2,
+      "heading": "Last time",
+      "narration": "Last time, memory, and the data a program keeps there. Today, text and numbers, and how Forth prints them.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Last time: memory and data",
+            "sub": "VARIABLE @ !  HERE , ALLOT  CELLS"
+          },
+          {
+            "text": "Today: text and numbers",
+            "sub": "EMIT TYPE .\"  BASE HEX  <# # #>  .R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 15.1,
+      "heading": "The plan",
+      "narration": "First, characters, spaces, and strings. Second, number bases. Third, pictured numbers, built a digit at a time, and numbers printed in columns. Most lines run on {COR24|core twenty four} Forth, and the string words run on Forthlet.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Characters and strings",
+            "sub": "EMIT CR SPACE SPACES TYPE .\" S\""
+          },
+          {
+            "text": "Number bases",
+            "sub": "BASE HEX DECIMAL"
+          },
+          {
+            "text": "Pictured numbers, columns",
+            "sub": "<# # #S HOLD SIGN #> .R"
+          },
+          {
+            "text": "Two Forths",
+            "sub": "COR24 Forth, and Forthlet for strings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "emit",
+      "seconds": 11.4,
+      "heading": "EMIT, CR, SPACE",
+      "narration": "{EMIT|emit} takes a number, and prints the character it stands for. Sixty five is the letter {A|eh}, and sixty six is {B|bee}. {CR|see, are} starts a new line, and {SPACE|space} prints one space.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "65 EMIT CR 66 EMIT"
+          },
+          {
+            "code": "A"
+          },
+          {
+            "code": "B"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "spaces",
+      "seconds": 13.3,
+      "heading": "SPACES and BL",
+      "narration": "{COR24|core twenty four} Forth has no {BL|bee, el}, and no {SPACES|spaces}, so here they are. {BL|bee, el} is the number of a space, thirty two. {SPACES|spaces} prints that many spaces, with the loop from episode four. So three spaces sit between the two letters.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": BL 32 ;      ok"
+          },
+          {
+            "code": "BL .      32  ok"
+          },
+          {
+            "code": ": SPACES ( n -- ) 0 ?DO SPACE LOOP ;      ok"
+          },
+          {
+            "code": "65 EMIT 3 SPACES 66 EMIT      A   B ok"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "strings",
+      "seconds": 15.4,
+      "heading": "Strings",
+      "narration": "Text needs strings, and {COR24|core twenty four} Forth has none, so these run on Forthlet. {.\"|dot quote} prints the text up to the next quote mark. {S\"|ess quote} leaves a string on the stack, as two items, its {address|address} and its length. {TYPE|type} takes the two, and prints the text.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": ": GREET ( -- ) .\" Hello, Forth\" CR ; GREET      Hello, Forth"
+          },
+          {
+            "code": "S\" stack\" . .      5 6950"
+          },
+          {
+            "code": "S\" stack\" TYPE      stack"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "type",
+      "seconds": 14,
+      "heading": "TYPE, defined",
+      "narration": "A string is just two numbers, like everything else on the stack. So {TYPE|type} is a short loop. For each byte, it fetches it with {C@|see fetch}, and prints it with {EMIT|emit}. This one is for {COR24|core twenty four} Forth.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": TYPE ( a n -- ) 0 ?DO DUP C@ EMIT 1+ LOOP DROP ;      ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chars",
+      "seconds": 18,
+      "heading": "CHAR and COUNT",
+      "narration": "{CHAR|char} takes the next word, and leaves the number of its first character, so {CHAR|char} {A|eh} is sixty five. Inside a definition, it is written {[CHAR]|bracket char}. {COUNT|count} works on a counted string, whose first byte is its length. It leaves an {address|address} and a length, ready for {TYPE|type}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": "CHAR A .      65"
+          },
+          {
+            "code": ": A? ( c -- f ) [CHAR] A = ; 65 A? .      -1"
+          },
+          {
+            "code": "CREATE HI 2 C, 104 C, 105 C,  HI COUNT TYPE      hi"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "base",
+      "seconds": 18,
+      "heading": "BASE, HEX, DECIMAL",
+      "narration": "{BASE|base} is a variable, the number base for reading and printing. It starts at ten. {HEX|hex} sets it to sixteen, so two hundred fifty five prints as {FF|eff, eff}. {DECIMAL|decimal} sets it back to ten. Any base can be stored, and in base two, five prints as one, zero, one.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "BASE @ .      10  ok"
+          },
+          {
+            "code": "DECIMAL 255 HEX . DECIMAL      FF  ok"
+          },
+          {
+            "code": "5 2 BASE ! . DECIMAL      101  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pictured",
+      "seconds": 26,
+      "heading": "Pictured numbers, defined",
+      "narration": "Standard Forth builds the text of a number in a buffer, from the right, a digit at a time. {COR24|core twenty four} Forth has none of these words, so here they are, in seven lines. {<#|less number sign} starts at the end of the buffer. {HOLD|hold} adds one character, to the left of the rest. {#|number sign} adds one digit, {#S|number sign ess} adds the rest, and {#>|number sign greater} leaves the text as an {address|address} and a length. {SIGN|sign} adds a minus sign, for a negative number.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "VARIABLE BUF  30 ALLOT  VARIABLE HLD  BUF .      7231  ok"
+          },
+          {
+            "code": ": <# ( n -- n ) BUF 30 + HLD ! ;      ok"
+          },
+          {
+            "code": ": HOLD ( c -- ) HLD @ 1- DUP HLD ! C! ;      ok"
+          },
+          {
+            "code": ": # ( n -- n/base ) BASE @ /MOD SWAP DUP 9 > IF 7 + THEN 48 + HOLD ;      ok"
+          },
+          {
+            "code": ": #S ( n -- 0 ) BEGIN # DUP 0= UNTIL ;      ok"
+          },
+          {
+            "code": ": #> ( n -- a len ) DROP HLD @ BUF 30 + OVER - ;      ok"
+          },
+          {
+            "code": ": SIGN ( n -- ) 0< IF 45 HOLD THEN ;      ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "digit",
+      "seconds": 20,
+      "heading": "One digit",
+      "narration": "Here is the heart of it. {#|number sign} divides by the base. The remainder becomes a digit. Forty eight is the character zero, and seven more skips to the letter {A|eh}, for digits over nine. The quotient stays on the stack, for the next digit. Standard Forth does this with double numbers, and these words take one cell.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": # ( n -- n/base ) BASE @ /MOD SWAP DUP 9 > IF 7 + THEN 48 + HOLD ;      ok"
+          },
+          {
+            "code": ": #S ( n -- 0 ) BEGIN # DUP 0= UNTIL ;      ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "use",
+      "seconds": 18,
+      "heading": "Pictured numbers, used",
+      "narration": "Now they print numbers in any shape. Twelve oh five becomes a time, with fifty eight, a colon, held between the digits. Minus forty two keeps its sign. Two number signs give seven a leading zero. And in hex, two hundred fifty five is {FF|eff, eff}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "1205 <# # # 58 HOLD #S #> TYPE      12:05 ok"
+          },
+          {
+            "code": "-42 DUP ABS <# #S SWAP SIGN #> TYPE      -42 ok"
+          },
+          {
+            "code": "7 <# # # #> TYPE      07 ok"
+          },
+          {
+            "code": "255 HEX <# #S #> TYPE DECIMAL      FF ok"
+          }
+        ],
+        "focus": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "use-run",
+      "seconds": 22,
+      "heading": "Its stack",
+      "narration": "Here is the time, a word at a time. {<#|less number sign} starts an empty buffer. {#|number sign} holds the five, and leaves one hundred twenty. {#|number sign} holds the zero, and leaves twelve. Fifty eight goes on the stack. {HOLD|hold} holds the colon. {#S|number sign ess} holds the one and the two, and leaves zero. {#>|number sign greater} drops the zero, and leaves the {address|address} and the length, five. And {TYPE|type} prints it.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-5.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-6.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-7.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-06-text/pics/time-8.svg"
+      ]
+    },
+    {
+      "id": "dotr",
+      "seconds": 16,
+      "heading": "Dot R, defined",
+      "narration": "{.R|dot, are} prints a number right aligned, in a field of a given width. Built from the pictured number words, it is one line. It makes the text, takes its length from the width, and prints that many spaces first. Forty two in a field of five gets three spaces.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": .R ( n w -- ) SWAP <# #S #> ROT OVER - SPACES TYPE ;      ok"
+          },
+          {
+            "code": "42 5 .R      42 ok"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "table",
+      "seconds": 16,
+      "heading": "A number table",
+      "narration": "Here is an idiom, a number table, aligned. {ROW|row} prints a number, its square, and its cube, each in its own field. {TABLE|table} runs {ROW|row} for each number from one up. Five {TABLE|table} prints five rows, in columns.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": ROW ( n -- ) DUP 4 .R DUP DUP * 6 .R DUP DUP * * 8 .R CR ;      ok"
+          },
+          {
+            "code": ": TABLE ( n -- ) 1+ 1 DO I ROW LOOP ;      ok"
+          },
+          {
+            "code": "5 TABLE"
+          },
+          {
+            "code": "   1     1       1"
+          },
+          {
+            "code": "   2     4       8"
+          },
+          {
+            "code": "   3     9      27"
+          },
+          {
+            "code": "   4    16      64"
+          },
+          {
+            "code": "   5    25     125"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "id": "which",
+      "seconds": 16,
+      "heading": "Which Forth",
+      "narration": "{COR24|core twenty four} Forth is small. It has {EMIT|emit}, {CR|see, are}, {SPACE|space}, and {BASE|base}, and everything else here was built from them, in a few lines. Forthlet has the string words, and Reva has {SPACES|spaces} and {.R|dot, are} too, in lower case. Standard Forth also has {U.|you dot}, which prints a number as unsigned. None of the three has it.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "items": [
+          {
+            "text": "COR24 Forth",
+            "sub": "EMIT CR SPACE BASE, the rest built here"
+          },
+          {
+            "text": "Forthlet and Reva",
+            "sub": "the string words; spaces and .r"
+          },
+          {
+            "text": "U.",
+            "sub": "standard, unsigned; in none of the three"
+          }
+        ]
+      }
+    },
+    {
+      "id": "short",
+      "seconds": 16,
+      "heading": "In short",
+      "narration": "So, {EMIT|emit} prints a character, and {TYPE|type} prints a string, an {address|address} and a length. {BASE|base} sets the number base. Pictured numbers build text a digit at a time, from the right. And {.R|dot, are} lines numbers up in columns.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "EMIT, TYPE",
+            "sub": "a character; a string, address and length"
+          },
+          {
+            "text": "BASE HEX DECIMAL",
+            "sub": "the number base"
+          },
+          {
+            "text": "<# # #S HOLD SIGN #>",
+            "sub": "text from the right"
+          },
+          {
+            "text": ".R",
+            "sub": "columns"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 8,
+      "heading": "Next time",
+      "narration": "Next time, inside a Forth. The return stack, {EXECUTE|execute}, and tick.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0
+        ],
+        "items": [
+          {
+            "text": "Next time: inside a Forth",
+            "sub": ">R R> R@  EXECUTE  '"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 14,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, define {BIN|bin}. It prints a number in binary, and leaves {BASE|base} as it was. Ten {BIN|bin} should print one, zero, one, zero.",
+      "lines": [
+        ": BIN ( n -- ) ... ;",
+        "10 BIN   \\ 1010",
+        "try it at sw-embed.github.io/web-sw-cor24-forth"
+      ]
+    },
+    {
       "id": "cta",
       "seconds": 12.8,
       "heading": "Call to action",
