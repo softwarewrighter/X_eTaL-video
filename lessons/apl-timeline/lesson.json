@@ -5,7 +5,7 @@
   "summary": "A tour of the APL timeline at sw-apl.softwarewrighter.com: each live demo from APL\\360 on the IBM 2741 to APL2 on the 3279, its 3D model in three views, then the author's own array languages.",
   "order": 123,
   "fps": 30,
-  "brand": "APL timeline",
+  "brand": "Throwback Thursday",
   "music": {
     "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/comfort-and-joy.wav",
     "intro": {
@@ -27,6 +27,8 @@
     }
   },
   "thumbnail": 200,
+  "youtube": "R723VnKqBRQ",
+  "published": "2026-12-24",
   "palette": "green",
   "scenes": [
     {

@@ -46,6 +46,6 @@ const scenes = [
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, demo: _d, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/comfort-and-joy.wav" };
-const lesson = { ...h, slug: "apl-timeline", kind: "story", title: "A Timeline of APL, Live", summary: "A tour of the APL timeline at sw-apl.softwarewrighter.com: each live demo from APL\\360 on the IBM 2741 to APL2 on the 3279, its 3D model in three views, then the author's own array languages.", order: 123, palette: "green", brand: "APL timeline", scenes };
+const lesson = { ...h, slug: "apl-timeline", kind: "story", title: "A Timeline of APL, Live", summary: "A tour of the APL timeline at sw-apl.softwarewrighter.com: each live demo from APL\\360 on the IBM 2741 to APL2 on the 3279, its 3D model in three views, then the author's own array languages.", order: 123, youtube: "R723VnKqBRQ", published: "2026-12-24", palette: "green", brand: "Throwback Thursday", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));

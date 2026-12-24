@@ -43,7 +43,6 @@ const SERIES = [
   { group: "about", title: "Short demonstrations", about: "Short videos, most built from one live demo page.", has: (l) => !l.brand },
   { group: "about", title: "The assembly cell", about: "A robot cell, written as an X_eTaL extension, builds circuits.", has: (l) => /^X_eTaL extensions: the assembly cell/.test(l.brand ?? "") },
   { group: "built", title: "Stack Languages", about: "The tutorial series on stack languages: Forth, from COR24 Forth through Reva to Forthlet, an episode at a time.", has: (l) => /^Stack Languages: episode \d+$/.test(l.brand ?? "") },
-  { group: "built", title: "APL timeline", about: "A tour of the APLs I used, from 1970 to now, each running live on a 3D model of its machine.", has: (l) => /^APL timeline/.test(l.brand ?? "") },
   { group: "built", title: "Throwback Thursday", about: "Computing history, with 3D models made in X_eTaL.", has: (l) => /^Throwback Thursday/.test(l.brand ?? "") },
 ];
 const missed = lessons.filter((l) => !SERIES.some((g) => g.has(l)));

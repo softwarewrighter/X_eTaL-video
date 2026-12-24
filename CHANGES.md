@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-24
+
+- `lesson` apl-timeline: in the Throwback Thursday series (the author), branded Throwback Thursday on its title card and scenes, re-rendered; linked to its YouTube video (R723VnKqBRQ); the separate APL timeline series is gone.
+
 ## 2026-12-23
 
 - `fix` build-catalog: an APL timeline series for apl-timeline, whose brand matched no series and failed the gate (since 983dbd9).
