@@ -1,0 +1,615 @@
+{
+  "slug": "sl-05-memory",
+  "kind": "story",
+  "title": "Memory and Data",
+  "summary": "Stack languages: memory and data in Forth. VARIABLE, fetch and store, +!, CONSTANT, HERE, comma and ALLOT, CREATE, CELLS and CELL+, C@ and C!, FILL and MOVE, an array word, and few variables.",
+  "order": 204,
+  "fps": 30,
+  "brand": "Stack Languages: episode 5",
+  "music": {
+    "file": "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/holly-concerto.wav",
+    "intro": {
+      "seconds": 5,
+      "fadeOut": 0.5
+    },
+    "outro": {
+      "seconds": 5,
+      "fadeIn": 0.5
+    },
+    "slides": {
+      "volume": 0.3,
+      "fade": 0.4,
+      "starts": [
+        5,
+        10,
+        15
+      ]
+    }
+  },
+  "thumbnail": 200,
+  "palette": "green",
+  "scenes": [
+    {
+      "id": "title",
+      "seconds": 8,
+      "heading": "Memory and Data",
+      "lines": [
+        "VARIABLE, CONSTANT, HERE,",
+        "cells, bytes, and arrays"
+      ],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/title.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "seconds": 7,
+      "heading": "Last time",
+      "narration": "Last time, loops, and words that call themselves. Today, memory, and the data a program keeps there.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1
+        ],
+        "items": [
+          {
+            "text": "Last time: loops and recursion",
+            "sub": "BEGIN UNTIL  DO LOOP  RECURSE"
+          },
+          {
+            "text": "Today: memory and data",
+            "sub": "VARIABLE @ !  HERE , ALLOT  CELLS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plan",
+      "seconds": 16.2,
+      "heading": "The plan",
+      "narration": "First, variables and constants, and the two words that get and set memory. Second, the dictionary, which is memory too, and how it grows. Third, cells, bytes, and an array. Most lines run on {COR24|core twenty four} Forth, and a few on Forthlet and Reva.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "Variables and constants",
+            "sub": "VARIABLE @ ! +! CONSTANT"
+          },
+          {
+            "text": "The dictionary grows",
+            "sub": "HERE , C, ALLOT CREATE"
+          },
+          {
+            "text": "Cells, bytes, an array",
+            "sub": "CELLS CELL+ C@ C! FILL MOVE"
+          },
+          {
+            "text": "Three Forths",
+            "sub": "COR24 Forth, Forthlet, Reva"
+          }
+        ]
+      }
+    },
+    {
+      "id": "var",
+      "seconds": 20.5,
+      "heading": "VARIABLE, store and fetch",
+      "narration": "{VARIABLE|variable} {X|ex} makes a word named {X|ex}. {X|ex} leaves an {address|address} on the stack, a number naming a place in memory. Store, written as an exclamation mark, takes a number and an {address|address}, and puts the number there. Fetch, written as an at sign, takes an {address|address}, and leaves the number found there. So five {X|ex} store, {X|ex} fetch, dot, prints five.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "VARIABLE X  X .      7118  ok"
+          },
+          {
+            "code": "5 X !  X @ .      5  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "var-run",
+      "seconds": 19.5,
+      "heading": "Its stack",
+      "narration": "Here is that line, a word at a time. Five goes on the stack. {X|ex} puts its {address|address} on top. Store takes both, and the stack is empty. {X|ex} puts the {address|address} back, and fetch replaces it with five. Last, dot prints the five.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/var-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/var-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/var-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/var-3.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/var-4.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/var-5.svg"
+      ]
+    },
+    {
+      "id": "plus",
+      "seconds": 14.3,
+      "heading": "Plus store, a counter",
+      "narration": "Standard Forth has plus store, which adds a number to what a variable holds. {COR24|core twenty four} Forth does not have it, so here it is, made from fetch and store. It fetches the old value, adds, and stores the sum. {HITS|hits} counts to two.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": +! ( n a -- ) DUP @ ROT + SWAP ! ;      ok"
+          },
+          {
+            "code": "VARIABLE HITS  0 HITS !      ok"
+          },
+          {
+            "code": "1 HITS +!  1 HITS +!  HITS @ .      2  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "constant",
+      "seconds": 10.9,
+      "heading": "CONSTANT",
+      "narration": "{CONSTANT|constant} names a number that does not change. {DAYS|days} leaves the number itself, not an {address|address}, so there is no fetch. A year of days, divided by seven, is fifty two weeks.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "365 CONSTANT DAYS  DAYS .      365  ok"
+          },
+          {
+            "code": "DAYS 7 / .      52  ok"
+          }
+        ],
+        "focus": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "here",
+      "seconds": 21.3,
+      "heading": "HERE, comma, ALLOT",
+      "narration": "The dictionary is memory too, and it grows as words are added. In standard Forth, {HERE|here} leaves the next free {address|address}. In {COR24|core twenty four} Forth, {HERE|here} is the variable that holds it, so {HERE|here} fetch leaves it. Comma stores a number there, and moves on by one cell, three bytes here. {C,|see comma} stores one byte, and {ALLOT|a lot} moves on by any number of bytes.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "HERE @ .      7098  ok"
+          },
+          {
+            "code": "7 , HERE @ .      7101  ok"
+          },
+          {
+            "code": "65 C, HERE @ .      7102  ok"
+          },
+          {
+            "code": "10 ALLOT HERE @ .      7112  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "here-run",
+      "seconds": 10.2,
+      "heading": "As memory",
+      "narration": "Here it is as memory. Seven fills three bytes, at the old free {address|address}. Sixty five fills one more. {ALLOT|a lot} keeps ten bytes for later, and the free {address|address} ends past them.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/here-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/here-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/here-2.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/here-3.svg"
+      ]
+    },
+    {
+      "id": "create",
+      "seconds": 20.8,
+      "heading": "CREATE",
+      "narration": "Standard {CREATE|create} makes a word that leaves the {address|address} of what follows it, a named place in memory. Comma fills it. On Forthlet, {X|ex} holds three and four. In {COR24|core twenty four} Forth, {CREATE|create} makes only the bare header of a word, and {VARIABLE|variable} is built from it. So in {COR24|core twenty four} Forth, an array is a variable, with more memory allotted.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": "CREATE X 3 , 4 ,  X @ .  X CELL+ @ .      3 4"
+          },
+          {
+            "code": "\\ on COR24 Forth"
+          },
+          {
+            "code": "SEE VARIABLE      CREATE ,DOCOL HERE @ LIT 9 + LIT LIT , , LIT EXIT , LIT 0 , ;   ok"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cells",
+      "seconds": 19.4,
+      "heading": "CELLS and CELL+",
+      "narration": "A cell is one stack item. On {COR24|core twenty four}, a twenty four bit {CPU|see, pee, you}, it is three bytes. On Forthlet and Reva, it is four. {CELLS|cells} turns a number of cells into bytes, and {CELL+|cell plus} moves an {address|address} on by one cell. {COR24|core twenty four} Forth has neither, so here they are.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Forthlet"
+          },
+          {
+            "code": "2 CELLS .      8"
+          },
+          {
+            "code": "\\ on COR24 Forth"
+          },
+          {
+            "code": ": CELLS ( n -- n*3 ) 3 * ;      ok"
+          },
+          {
+            "code": ": CELL+ ( a -- a+3 ) 3 + ;      ok"
+          },
+          {
+            "code": "2 CELLS .  100 CELL+ .      6 103  ok"
+          }
+        ],
+        "focus": [
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bytes",
+      "seconds": 14.1,
+      "heading": "C@ and C!, bytes",
+      "narration": "{C@|see fetch} and {C!|see store} are fetch and store, a byte at a time. Here, sixty five and sixty six go into the first two bytes of {W|double you}. Fetched, they print as numbers. The word {EMIT|emit} prints them as the letters {A|capital eh} and {B|capital bee}.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "VARIABLE W  65 W C!  66 W 1+ C!      ok"
+          },
+          {
+            "code": "W C@ .  W 1+ C@ .      65 66  ok"
+          },
+          {
+            "code": "W C@ EMIT  W 1+ C@ EMIT      AB ok"
+          }
+        ],
+        "focus": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fillmove",
+      "seconds": 17,
+      "heading": "FILL and MOVE",
+      "narration": "{FILL|fill} sets a stretch of bytes to one value, and {MOVE|move} copies a stretch. {COR24|core twenty four} Forth has neither, so these run on Reva, in lower case. Eight bytes of forty two print as eight stars. And after the move, the copy holds one, two, and three, so its third cell is three.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": "\\ on Reva"
+          },
+          {
+            "code": "create buf 8 allot  buf 8 42 fill  buf 8 type      ********"
+          },
+          {
+            "code": "create a 1 , 2 , 3 ,  create b 3 cells allot  a b 3 cells move  b 2 cells + @ .      3"
+          }
+        ],
+        "focus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "array",
+      "seconds": 16.8,
+      "heading": "An array word",
+      "narration": "Here is an idiom, an array word. {VARIABLE|variable} gives the first cell, and {ALLOT|a lot} two more. {TH|tee, aitch} takes an index and an {address|address}, and leaves the {address|address} of that cell. Ten, twenty, and thirty go in, and cell one holds twenty. Counting starts at zero.",
+      "lines": [],
+      "panel": {
+        "type": "code",
+        "lines": [
+          {
+            "code": ": CELLS ( n -- n*3 ) 3 * ;      ok"
+          },
+          {
+            "code": "VARIABLE DATA  2 CELLS ALLOT      ok"
+          },
+          {
+            "code": ": TH ( i a -- a' ) SWAP CELLS + ;      ok"
+          },
+          {
+            "code": "10 0 DATA TH !  20 1 DATA TH !  30 2 DATA TH !      ok"
+          },
+          {
+            "code": "1 DATA TH @ .      20  ok"
+          }
+        ],
+        "focus": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "array-run",
+      "seconds": 10.3,
+      "heading": "As memory",
+      "narration": "Here is the array in memory. Each cell is three bytes, so cell one starts three bytes in. The index times the cell size, plus the {address|address}, finds any cell.",
+      "lines": [],
+      "images": [
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/arr-0.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/arr-1.svg",
+        "/Users/mike/github/softwarewrighter/X_eTaL-video/work/sl-05-memory/pics/arr-2.svg"
+      ]
+    },
+    {
+      "id": "few",
+      "seconds": 16.6,
+      "heading": "Few variables",
+      "narration": "Forth programs keep few variables. A word takes its inputs from the stack, and leaves its results there, so it can be tested on its own. A variable is for state that lasts between words, like a counter, or a setting. And a value that never changes is a constant.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "items": [
+          {
+            "text": "The stack first",
+            "sub": "inputs and results on the stack"
+          },
+          {
+            "text": "A variable for state",
+            "sub": "a counter, a setting"
+          },
+          {
+            "text": "A constant for a fixed value",
+            "sub": "365 CONSTANT DAYS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "short",
+      "seconds": 13,
+      "heading": "In short",
+      "narration": "So, {VARIABLE|variable} names an {address|address}, and fetch and store get and set it. {CONSTANT|constant} names a number. {HERE|here}, comma, and {ALLOT|a lot} grow the dictionary. And an array is an {address|address}, plus an index times the cell size.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          {
+            "text": "VARIABLE @ ! +!",
+            "sub": "an address, read and written"
+          },
+          {
+            "text": "CONSTANT",
+            "sub": "a number, named"
+          },
+          {
+            "text": "HERE , C, ALLOT",
+            "sub": "the dictionary grows"
+          },
+          {
+            "text": "CELLS, an index",
+            "sub": "an array"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next",
+      "seconds": 6,
+      "heading": "Next time",
+      "narration": "Next time, text and numbers. {EMIT|emit}, {TYPE|type}, number bases, and numbers printed in columns.",
+      "lines": [],
+      "slide": {
+        "type": "points",
+        "steps": [
+          0
+        ],
+        "items": [
+          {
+            "text": "Next time: text and numbers",
+            "sub": "EMIT CR TYPE .\" BASE HEX DECIMAL .R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "exercise",
+      "seconds": 11.8,
+      "heading": "Before the next episode",
+      "narration": "Before the next episode, define sum. It takes the {address|address} of an array and a count, and adds up that many cells. With the array from this episode, {DATA|data} three sum, dot, should print sixty.",
+      "lines": [
+        ": SUM ( a n -- sum ) ... ;",
+        "DATA 3 SUM .   \\ 60",
+        "try it at sw-embed.github.io/web-sw-cor24-forth"
+      ]
+    },
+    {
+      "id": "cta",
+      "seconds": 12.8,
+      "heading": "Call to action",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99b-epilog.mp4",
+      "transcript": [
+        {
+          "start": 0,
+          "end": 4.6,
+          "text": "If you found this helpful, please like and subscribe."
+        },
+        {
+          "start": 4.6,
+          "end": 9.5,
+          "text": "Hit the bell for notifications, and leave a comment if you have questions."
+        },
+        {
+          "start": 9.5,
+          "end": 12,
+          "text": "See you in the next one, bye."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "seconds": 8,
+      "heading": "End screen",
+      "lines": [],
+      "clip": "../video-publishing/reference/epilog/99c-epilog-ext-swing9.mp4",
+      "mute": true
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "voice": "velvetvoice (large12.local)",
+  "scenes": [
+    {
+      "id": "recap",
+      "narration": "Last time, loops, and words that call themselves. Today, memory, and the data a program keeps there.",
+      "seconds": 7,
+      "sentences": [
+        {
+          "text": "Last time, loops, and words that call themselves.",
+          "heard": "Last time loops and words that call themselves.",
+          "sent": "Last time, loops, and words that call themselves.",
+          "start": 0.4,
+          "end": 3.474
+        },
+        {
+          "text": "Today, memory, and the data a program keeps there.",
+          "heard": "Today memory and the data a program keeps there.",
+          "sent": "Today, memory, and the data a program keeps there.",
+          "start": 3.664,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "narration": "First, variables and constants, and the two words that get and set memory. Second, the dictionary, which is memory too, and how it grows. Third, cells, bytes, and an array. Most lines run on {COR24|core twenty four} Forth, and a few on Forthlet and Reva.",
+      "seconds": 16.2,
+      "sentences": [
+        {
+          "text": "First, variables and constants, and the two words that get and set memory.",
+          "heard": "First, variables and constants, and the two words that get and set memory.",
+          "sent": "First, variables and constants, and the two words that get and set memory.",
+          "start": 0.4,
+          "end": 4.321
+        },
+        {
+          "text": "Second, the dictionary, which is memory too, and how it grows.",
+          "heard": "Second, the dictionary, which is memory 2, and how it grows.",
+          "sent": "Second, the dictionary, which is memory too, and how it grows.",
+          "start": 4.924,
+          "end": 8.851
+        },
+        {
+          "text": "Third, cells, bytes, and an array.",
+          "heard": "Third, cells, bytes, and an array. Most",
+          "sent": "Third, cells, bytes, and an array.",
+          "start": 9.132,
+          "end": 11.646
+        },
+        {
+          "text": "Most lines run on COR24 Forth, and a few on Forthlet and Reva.",
+          "heard": "lines run on Core 24/4, and a few on Forthlet and Reva.",
+          "sent": "Most lines run on core twenty four Forth, and a few on Forthlet and Reva.",
+          "start": 11.84,
+          "end": 15.5
+        }
+      ]
+    },
+    {
+      "id": "var",
+      "narration": "{VARIABLE|variable} {X|ex} makes a word named {X|ex}. {X|ex} leaves an {address|address} on the stack, a number naming a place in memory. Store, written as an exclamation mark, takes a number and an {address|address}, and puts the number there. Fetch, written as an at sign, takes an {address|address}, and leaves the number found there. So five {X|ex} store, {X|ex} fetch, dot, prints five.",
+      "seconds": 20.5,
+      "sentences": [
+        {
+          "text": "VARIABLE X makes a word named X.",
+          "heard": "Variable x makes a word named x",
+          "sent": "variable ex makes a word named ex.",
+          "start": 0.4,
+          "end": 2.18
+        },
+        {
+          "text": "X leaves an address on the stack, a number naming a place in memory.",
+          "heard": "x leaves an address on the stack. A number naming a place in memory. Store",
+          "sent": "ex leaves an address on the stack, a number naming a place in memory.",
+          "start": 2.18,
+          "end": 6.002
+        },
+        {
+          "text": "Store, written as an exclamation mark, takes a number and an address, and puts the number there.",
+          "heard": "Store written as an exclamation mark takes a number and an address and puts the number there.",
+          "sent": "Store, written as an exclamation mark, takes a number and an address, and puts the number there.",
+          "start": 6.476,
+          "end": 11.484
+        },
+        {
+          "text": "Fetch, written as an at sign, takes an address, and leaves the number found there.",
+          "heard": "Fetch written as an at sign takes an address and leaves the number found there. So",
+          "sent": "Fetch, written as an at sign, takes an address, and leaves the number found there.",
+          "start": 11.832,
+          "end": 15.631
+        },
+        {
+          "text": "So five X store, X fetch, dot, prints five.",
+          "heard": "5x store x fetch dot prints 5.",
+          "sent": "So five ex store, ex fetch, dot, prints five.",
+          "start": 16.518,
+          "end": 19.8
+        }
+      ]
+    },
+    {
+      "id": "var-run",
+      "narration": "Here is that line, a word at a time. Five goes on the stack. {X|ex} puts its {address|address} on top. Store takes both, and the stack is empty. {X|ex} puts the {address|address} back, and fetch replaces it with five. Last, dot prints the five.",
+      "seconds": 19.5,
+      "sentences": [
+        {
+          "text": "Here is that line, a word at a time.",
+          "heard": "Here is that line a word",
+          "sent": "Here is that line, a word at a time.",
+          "start": 0.4,
+          "end": 1.258
+        },
+        {
+          "text": "Five goes on the stack.",
+          "heard": "at a time five goes on the stack",
+          "sent": "Five goes on the stack.",
+          "start": 1.571,
+          "end": 3.8
+        },
+        {
+          "text": "X puts its address on top.",
+          "heard": "X puts its address on top",
+          "sent": "ex puts its address on top.",
+          "start": 3.8,
+          "end": 6.48
+        },
+        {
+          "text": "Store takes both, and the stack is empty.",
+          "heard": "store takes both and the stack is empty",
+          "sent": "Store takes both, and the stack is empty.",
+          "start": 6.48,
+          "end": 10.789
+        },
+        {
+          "text": "X puts the address back, and fetch replaces it with five.",
+          "heard": "X puts the address back and fetch replaces it with five last dot prints",
+          "sent": "ex puts the address back, and fetch replaces it with five.",
+          "start": 11.214,
+          "end": 16.386
+        },
+        {
+          "text": "Last, dot prints the five.",
+          "heard": "prints the five",
+          "sent": "Last, dot prints the five.",
+          "start": 17.372,
+          "end": 18.8
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "narration": "Standard Forth has plus store, which adds a number to what a variable holds. {COR24|core twenty four} Forth does not have it, so here it is, made from fetch and store. It fetches the old value, adds, and stores the sum. {HITS|hits} counts to two.",
+      "seconds": 14.3,
+      "sentences": [
+        {
+          "text": "Standard Forth has plus store, which adds a number to what a variable holds.",
+          "heard": "Standard 4th has plus store, which adds a number to what a variable holds.",
+          "sent": "Standard Forth has plus store, which adds a number to what a variable holds.",
+          "start": 0.4,
+          "end": 4.066
+        },
+        {
+          "text": "COR24 Forth does not have it, so here it is, made from fetch and store.",
+          "heard": "Core 24/4 does not have it, so here it is made from fetch and store.",
+          "sent": "core twenty four Forth does not have it, so here it is, made from fetch and store.",
+          "start": 4.814,
+          "end": 9.533
+        },
+        {
+          "text": "It fetches the old value, adds, and stores the sum.",
+          "heard": "It fetches the old value, adds, and stores the sum, hits counts",
+          "sent": "It fetches the old value, adds, and stores the sum.",
+          "start": 9.889,
+          "end": 13.1
+        },
+        {
+          "text": "HITS counts to two.",
+          "heard": "counts to 2.",
+          "sent": "hits counts to two.",
+          "start": 13.1,
+          "end": 13.6
+        }
+      ]
+    },
+    {
+      "id": "constant",
+      "narration": "{CONSTANT|constant} names a number that does not change. {DAYS|days} leaves the number itself, not an {address|address}, so there is no fetch. A year of days, divided by seven, is fifty two weeks.",
+      "seconds": 10.9,
+      "sentences": [
+        {
+          "text": "CONSTANT names a number that does not change.",
+          "heard": "constant names a number that does not change",
+          "sent": "constant names a number that does not change.",
+          "start": 0.4,
+          "end": 2
+        },
+        {
+          "text": "DAYS leaves the number itself, not an address, so there is no fetch.",
+          "heard": "days leaves the number itself not an address so there is no fetch",
+          "sent": "days leaves the number itself, not an address, so there is no fetch.",
+          "start": 2,
+          "end": 6.388
+        },
+        {
+          "text": "A year of days, divided by seven, is fifty two weeks.",
+          "heard": "fetch a year of days divided by seven is 52 weeks",
+          "sent": "A year of days, divided by seven, is fifty two weeks.",
+          "start": 6.712,
+          "end": 10.2
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "narration": "The dictionary is memory too, and it grows as words are added. In standard Forth, {HERE|here} leaves the next free {address|address}. In {COR24|core twenty four} Forth, {HERE|here} is the variable that holds it, so {HERE|here} fetch leaves it. Comma stores a number there, and moves on by one cell, three bytes here. {C,|see comma} stores one byte, and {ALLOT|a lot} moves on by any number of bytes.",
+      "seconds": 21.3,
+      "sentences": [
+        {
+          "text": "The dictionary is memory too, and it grows as words are added.",
+          "heard": "The dictionary is memory two and it grows as words are added. In",
+          "sent": "The dictionary is memory too, and it grows as words are added.",
+          "start": 0.4,
+          "end": 4.126
+        },
+        {
+          "text": "In standard Forth, HERE leaves the next free address.",
+          "heard": "standard fourth, here leaves the next free address. In",
+          "sent": "In standard Forth, here leaves the next free address.",
+          "start": 4.861,
+          "end": 7.865
+        },
+        {
+          "text": "In COR24 Forth, HERE is the variable that holds it, so HERE fetch leaves it.",
+          "heard": "core 24 fourth, here is the variable that holds it, so here fetch leaves it.",
+          "sent": "In core twenty four Forth, here is the variable that holds it, so here fetch leaves it.",
+          "start": 8.175,
+          "end": 12.359
+        },
+        {
+          "text": "Comma stores a number there, and moves on by one cell, three bytes here.",
+          "heard": "Comma stores a number there and moves on by one cell, three bytes here.",
+          "sent": "Comma stores a number there, and moves on by one cell, three bytes here.",
+          "start": 12.554,
+          "end": 15.792
+        },
+        {
+          "text": "C, stores one byte, and ALLOT moves on by any number of bytes.",
+          "heard": "here. C comma stores one byte and a lot moves on by any number of bytes.",
+          "sent": "see comma stores one byte, and a lot moves on by any number of bytes.",
+          "start": 16.119,
+          "end": 20.6
+        }
+      ]
+    },
+    {
+      "id": "here-run",
+      "narration": "Here it is as memory. Seven fills three bytes, at the old free {address|address}. Sixty five fills one more. {ALLOT|a lot} keeps ten bytes for later, and the free {address|address} ends past them.",
+      "seconds": 10.2,
+      "sentences": [
+        {
+          "text": "Here it is as memory.",
+          "heard": "Here it is as memory.",
+          "sent": "Here it is as memory.",
+          "start": 0.4,
+          "end": 1.296
+        },
+        {
+          "text": "Seven fills three bytes, at the old free address.",
+          "heard": "7 fills three bytes at the old free address.",
+          "sent": "Seven fills three bytes, at the old free address.",
+          "start": 1.618,
+          "end": 3.994
+        },
+        {
+          "text": "Sixty five fills one more.",
+          "heard": "65 fills one more. The lot",
+          "sent": "Sixty five fills one more.",
+          "start": 4.427,
+          "end": 5.859
+        },
+        {
+          "text": "ALLOT keeps ten bytes for later, and the free address ends past them.",
+          "heard": "keeps 10 bytes for later and the free address ends past them.",
+          "sent": "a lot keeps ten bytes for later, and the free address ends past them.",
+          "start": 6.253,
+          "end": 9.5
+        }
+      ]
+    },
+    {
+      "id": "create",
+      "narration": "Standard {CREATE|create} makes a word that leaves the {address|address} of what follows it, a named place in memory. Comma fills it. On Forthlet, {X|ex} holds three and four. In {COR24|core twenty four} Forth, {CREATE|create} makes only the bare header of a word, and {VARIABLE|variable} is built from it. So in {COR24|core twenty four} Forth, an array is a variable, with more memory allotted.",
+      "seconds": 20.8,
+      "sentences": [
+        {
+          "text": "Standard CREATE makes a word that leaves the address of what follows it, a named place in memory.",
+          "heard": "standard CREATE makes a word that leaves the address of what follows it,",
+          "sent": "Standard create makes a word that leaves the address of what follows it, a named place in memory.",
+          "start": 0.4,
+          "end": 3.423
+        },
+        {
+          "text": "Comma fills it.",
+          "heard": "a name place in memory, comma",
+          "sent": "Comma fills it.",
+          "start": 4.014,
+          "end": 5.039
+        },
+        {
+          "text": "On Forthlet, X holds three and four.",
+          "heard": "fills it, on forthlet X holds 3 and 4.",
+          "sent": "On Forthlet, ex holds three and four.",
+          "start": 5.814,
+          "end": 9.093
+        },
+        {
+          "text": "In COR24 Forth, CREATE makes only the bare header of a word, and VARIABLE is built from it.",
+          "heard": "In Core 24/4, CREATE makes only the bare header of a word and variable is built from it.",
+          "sent": "In core twenty four Forth, create makes only the bare header of a word, and variable is built from it.",
+          "start": 9.525,
+          "end": 14.699
+        },
+        {
+          "text": "So in COR24 Forth, an array is a variable, with more memory allotted.",
+          "heard": "So in Core 24/4, an array is a variable with more memory allotted.",
+          "sent": "So in core twenty four Forth, an array is a variable, with more memory allotted.",
+          "start": 15.2,
+          "end": 20.1
+        }
+      ]
+    },
+    {
+      "id": "cells",
+      "narration": "A cell is one stack item. On {COR24|core twenty four}, a twenty four bit {CPU|see, pee, you}, it is three bytes. On Forthlet and Reva, it is four. {CELLS|cells} turns a number of cells into bytes, and {CELL+|cell plus} moves an {address|address} on by one cell. {COR24|core twenty four} Forth has neither, so here they are.",
+      "seconds": 19.4,
+      "sentences": [
+        {
+          "text": "A cell is one stack item.",
+          "heard": "The cell is one stack item.",
+          "sent": "A cell is one stack item.",
+          "start": 0.4,
+          "end": 1.678
+        },
+        {
+          "text": "On COR24, a twenty four bit CPU, it is three bytes.",
+          "heard": "On core 24, a 24-bit CPU, it is 3 bytes. On",
+          "sent": "On core twenty four, a twenty four bit see, pee, you, it is three bytes.",
+          "start": 2.642,
+          "end": 7.961
+        },
+        {
+          "text": "On Forthlet and Reva, it is four.",
+          "heard": "4-foot and Riva, it is 4.",
+          "sent": "On Forthlet and Reva, it is four.",
+          "start": 8.719,
+          "end": 10.706
+        },
+        {
+          "text": "CELLS turns a number of cells into bytes, and CELL+ moves an address on by one cell.",
+          "heard": "Cells turns a number of cells into bytes, and cell plus moves an address on by one cell.",
+          "sent": "cells turns a number of cells into bytes, and cell plus moves an address on by one cell.",
+          "start": 11.031,
+          "end": 15.587
+        },
+        {
+          "text": "COR24 Forth has neither, so here they are.",
+          "heard": "Core 24/4 has neither, so here they are.",
+          "sent": "core twenty four Forth has neither, so here they are.",
+          "start": 15.992,
+          "end": 18.7
+        }
+      ]
+    },
+    {
+      "id": "bytes",
+      "narration": "{C@|see fetch} and {C!|see store} are fetch and store, a byte at a time. Here, sixty five and sixty six go into the first two bytes of {W|double you}. Fetched, they print as numbers. The word {EMIT|emit} prints them as the letters {A|capital eh} and {B|capital bee}.",
+      "seconds": 14.1,
+      "sentences": [
+        {
+          "text": "C@ and C!",
+          "heard": "fetch and C store are fetch and store, a byte at a time. Here",
+          "sent": "see fetch and see store are fetch and store, a byte at a time.",
+          "start": 0.4,
+          "end": 4.132
+        },
+        {
+          "text": "are fetch and store, a byte at a time.",
+          "heard": "65 and 66 go into the first two bytes of W.",
+          "sent": "Here, sixty five and sixty six go into the first two bytes of double you.",
+          "start": 4.256,
+          "end": 7
+        },
+        {
+          "text": "Here, sixty five and sixty six go into the first two bytes of W.",
+          "heard": "When fetched, they print as numbers.",
+          "sent": "Fetched, they print as numbers.",
+          "start": 7,
+          "end": 9
+        },
+        {
+          "text": "Fetched, they print as numbers.",
+          "heard": "The word emit prints them as the letters capital A and capital B.",
+          "sent": "The word emit prints them as the letters capital eh and capital bee.",
+          "start": 9,
+          "end": 13.4
+        }
+      ]
+    },
+    {
+      "id": "fillmove",
+      "narration": "{FILL|fill} sets a stretch of bytes to one value, and {MOVE|move} copies a stretch. {COR24|core twenty four} Forth has neither, so these run on Reva, in lower case. Eight bytes of forty two print as eight stars. And after the move, the copy holds one, two, and three, so its third cell is three.",
+      "seconds": 17,
+      "sentences": [
+        {
+          "text": "FILL sets a stretch of bytes to one value, and MOVE copies a stretch.",
+          "heard": "sets a stretch of bytes to one value and move",
+          "sent": "fill sets a stretch of bytes to one value, and move copies a stretch.",
+          "start": 0.4,
+          "end": 2.399
+        },
+        {
+          "text": "COR24 Forth has neither, so these run on Reva, in lower case.",
+          "heard": "copies a stretch core 24 fourth has neither so these run on Riva in lowercase eight",
+          "sent": "core twenty four Forth has neither, so these run on Reva, in lower case.",
+          "start": 2.581,
+          "end": 8.533
+        },
+        {
+          "text": "Eight bytes of forty two print as eight stars.",
+          "heard": "bytes of 42 print is eight stars and",
+          "sent": "Eight bytes of forty two print as eight stars.",
+          "start": 8.723,
+          "end": 11.119
+        },
+        {
+          "text": "And after the move, the copy holds one, two, and three, so its third cell is three.",
+          "heard": "after the move the copy holds one two and three so its third cell is three",
+          "sent": "And after the move, the copy holds one, two, and three, so its third cell is three.",
+          "start": 11.401,
+          "end": 16.3
+        }
+      ]
+    },
+    {
+      "id": "array",
+      "narration": "Here is an idiom, an array word. {VARIABLE|variable} gives the first cell, and {ALLOT|a lot} two more. {TH|tee, aitch} takes an index and an {address|address}, and leaves the {address|address} of that cell. Ten, twenty, and thirty go in, and cell one holds twenty. Counting starts at zero.",
+      "seconds": 16.8,
+      "sentences": [
+        {
+          "text": "Here is an idiom, an array word.",
+          "heard": "Here is an idiom, an array word, variable",
+          "sent": "Here is an idiom, an array word.",
+          "start": 0.4,
+          "end": 2.277
+        },
+        {
+          "text": "VARIABLE gives the first cell, and ALLOT two more.",
+          "heard": "variable gives the first cell, and a lot two more.",
+          "sent": "variable gives the first cell, and a lot two more.",
+          "start": 2.469,
+          "end": 4.911
+        },
+        {
+          "text": "TH takes an index and an address, and leaves the address of that cell.",
+          "heard": "T, H takes an index and an address, and leaves the address of that cell. 10,",
+          "sent": "tee, aitch takes an index and an address, and leaves the address of that cell.",
+          "start": 5.28,
+          "end": 10.161
+        },
+        {
+          "text": "Ten, twenty, and thirty go in, and cell one holds twenty.",
+          "heard": "10, 20, and 30 go in, and cell 1 holds 20.",
+          "sent": "Ten, twenty, and thirty go in, and cell one holds twenty.",
+          "start": 11.318,
+          "end": 14.478
+        },
+        {
+          "text": "Counting starts at zero.",
+          "heard": "Counting starts at 0.",
+          "sent": "Counting starts at zero.",
+          "start": 14.881,
+          "end": 16.1
+        }
+      ]
+    },
+    {
+      "id": "array-run",
+      "narration": "Here is the array in memory. Each cell is three bytes, so cell one starts three bytes in. The index times the cell size, plus the {address|address}, finds any cell.",
+      "seconds": 10.3,
+      "sentences": [
+        {
+          "text": "Here is the array in memory.",
+          "heard": "Here is the array in memory.",
+          "sent": "Here is the array in memory.",
+          "start": 0.4,
+          "end": 1.626
+        },
+        {
+          "text": "Each cell is three bytes, so cell one starts three bytes in.",
+          "heard": "Each cell is 3 bytes, so cell 1 starts 3 bytes in. The",
+          "sent": "Each cell is three bytes, so cell one starts three bytes in.",
+          "start": 2.064,
+          "end": 6.03
+        },
+        {
+          "text": "The index times the cell size, plus the address, finds any cell.",
+          "heard": "index times the cell size plus the address finds any cell.",
+          "sent": "The index times the cell size, plus the address, finds any cell.",
+          "start": 6.309,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "id": "few",
+      "narration": "Forth programs keep few variables. A word takes its inputs from the stack, and leaves its results there, so it can be tested on its own. A variable is for state that lasts between words, like a counter, or a setting. And a value that never changes is a constant.",
+      "seconds": 16.6,
+      "sentences": [
+        {
+          "text": "Forth programs keep few variables.",
+          "heard": "Fourth programs keep few variables. A",
+          "sent": "Forth programs keep few variables.",
+          "start": 0.4,
+          "end": 2.244
+        },
+        {
+          "text": "A word takes its inputs from the stack, and leaves its results there, so it can be tested on its own.",
+          "heard": "A word takes its inputs from the stack and leaves its results there so it can be tested on its own.",
+          "sent": "A word takes its inputs from the stack, and leaves its results there, so it can be tested on its own.",
+          "start": 3.076,
+          "end": 8.304
+        },
+        {
+          "text": "A variable is for state that lasts between words, like a counter, or a setting.",
+          "heard": "A variable is for state that lasts between words like a counter or a setting, and a value",
+          "sent": "A variable is for state that lasts between words, like a counter, or a setting.",
+          "start": 8.738,
+          "end": 13.283
+        },
+        {
+          "text": "And a value that never changes is a constant.",
+          "heard": "that never changes is a constant.",
+          "sent": "And a value that never changes is a constant.",
+          "start": 13.827,
+          "end": 15.9
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "narration": "So, {VARIABLE|variable} names an {address|address}, and fetch and store get and set it. {CONSTANT|constant} names a number. {HERE|here}, comma, and {ALLOT|a lot} grow the dictionary. And an array is an {address|address}, plus an index times the cell size.",
+      "seconds": 13,
+      "sentences": [
+        {
+          "text": "So, VARIABLE names an address, and fetch and store get and set it.",
+          "heard": "variable names and address and fetch and store get and",
+          "sent": "So, variable names an address, and fetch and store get and set it.",
+          "start": 0.4,
+          "end": 3.245
+        },
+        {
+          "text": "CONSTANT names a number.",
+          "heard": "set it constant names and number here",
+          "sent": "constant names a number.",
+          "start": 3.714,
+          "end": 5.425
+        },
+        {
+          "text": "HERE, comma, and ALLOT grow the dictionary.",
+          "heard": "comma and a lot grow the dictionary and",
+          "sent": "here, comma, and a lot grow the dictionary.",
+          "start": 5.8,
+          "end": 7.691
+        },
+        {
+          "text": "And an array is an address, plus an index times the cell size.",
+          "heard": "an array is an address plus an index times the cell size.",
+          "sent": "And an array is an address, plus an index times the cell size.",
+          "start": 8.133,
+          "end": 12.3
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "narration": "Next time, text and numbers. {EMIT|emit}, {TYPE|type}, number bases, and numbers printed in columns.",
+      "seconds": 6,
+      "sentences": [
+        {
+          "text": "Next time, text and numbers.",
+          "heard": "Next time, text and numbers emit type,",
+          "sent": "Next time, text and numbers.",
+          "start": 0.4,
+          "end": 2.837
+        },
+        {
+          "text": "EMIT, TYPE, number bases, and numbers printed in columns.",
+          "heard": "number bases, and numbers printed in columns.",
+          "sent": "emit, type, number bases, and numbers printed in columns.",
+          "start": 3.094,
+          "end": 5.3
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "narration": "Before the next episode, define sum. It takes the {address|address} of an array and a count, and adds up that many cells. With the array from this episode, {DATA|data} three sum, dot, should print sixty.",
+      "seconds": 11.8,
+      "sentences": [
+        {
+          "text": "Before the next episode, define sum.",
+          "heard": "Before the next episode, define sum.",
+          "sent": "Before the next episode, define sum.",
+          "start": 0.4,
+          "end": 2.134
+        },
+        {
+          "text": "It takes the address of an array and a count, and adds up that many cells.",
+          "heard": "It takes the address of an array and a count and adds up that many cells. With",
+          "sent": "It takes the address of an array and a count, and adds up that many cells.",
+          "start": 2.527,
+          "end": 7.186
+        },
+        {
+          "text": "With the array from this episode, DATA three sum, dot, should print sixty.",
+          "heard": "the array from this episode, data3sum. should print 60.",
+          "sent": "With the array from this episode, data three sum, dot, should print sixty.",
+          "start": 7.401,
+          "end": 11.1
+        }
+      ]
+    }
+  ]
+}
