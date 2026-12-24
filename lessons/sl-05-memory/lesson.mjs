@@ -174,6 +174,6 @@ const scenes = [
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/holly-concerto.wav" };
-const lesson = { ...h, slug: "sl-05-memory", title: "Memory and Data", summary: "Stack languages: memory and data in Forth. VARIABLE, fetch and store, +!, CONSTANT, HERE, comma and ALLOT, CREATE, CELLS and CELL+, C@ and C!, FILL and MOVE, an array word, and few variables.", order: 204, youtube: "gguaE702F9M", published: "2026-12-24", palette: "green", brand: "Stack Languages: episode 5", scenes };
+const lesson = { ...h, slug: "sl-05-memory", title: "Memory and Data", summary: "Stack languages: memory and data in Forth. VARIABLE, fetch and store, +!, CONSTANT, HERE, comma and ALLOT, CREATE, CELLS and CELL+, C@ and C!, FILL and MOVE, an array word, and few variables.", order: 204, youtube: "gguaE702F9M", published: "2026-12-26", palette: "green", brand: "Stack Languages: episode 5", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));

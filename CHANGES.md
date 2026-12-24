@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-24
 
+- `lesson` sl-05-memory: published 2026-12-26, the day YouTube is scheduled to make it public (the author).
 - `docs` Stack Languages plan: episode 6 title picture is block-text-numbers-dragon.jpg (the author).
 - `chore` saga: step 036 sl-05-memory complete.
 - `lesson` sl-05-memory linked to its YouTube video (gguaE702F9M); the site published, the README picture updated.
