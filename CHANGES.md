@@ -13,6 +13,7 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 
 ## 2026-12-26
 
+- `chore` saga step 037 (sl-06-text) complete.
 - `docs` README screen capture after episode 6.
 - `lesson` sl-06-text linked to YouTube (XYX9f8wLiaM), published 2026-12-26.
 

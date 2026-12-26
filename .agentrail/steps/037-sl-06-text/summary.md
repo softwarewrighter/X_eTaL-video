@@ -1,0 +1,1 @@
+sl-06-text (Text and Numbers, Stack Languages episode 6): outline, 21-scene lesson on COR24 Forth with Forthlet and Reva for missing words, velvetvoice narration, the moving dragon title stretched to play once, author fixes to scenes 8 and 13, 5:06 render, upload folder; published 2026-12-26 as XYX9f8wLiaM, site published, screen capture.
