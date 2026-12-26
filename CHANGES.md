@@ -11,6 +11,10 @@ Categories: `feat` new capability, `fix` a bug or wrong behavior,
 `chore` agentrail bookkeeping (step complete, saga archive),
 `vendor` a move of the pinned X_eTaL.
 
+## 2026-12-26
+
+- `lesson` sl-06-text linked to YouTube (XYX9f8wLiaM), published 2026-12-26.
+
 ## 2026-12-24
 
 - `lesson` sl-06-text: scene 8 says CHAR, given an A, and scene 13 holds the separator (the author); re-rendered (5:06); YouTube title and description.

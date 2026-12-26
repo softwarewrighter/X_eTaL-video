@@ -145,6 +145,6 @@ const scenes = [
 try { const v = JSON.parse(readFileSync(`${D}/voice.json`, "utf8")); for (const s of scenes) { const t = v.scenes.find((z) => z.id === s.id && z.narration === s.narration); if (t) s.seconds = t.seconds; } } catch { /* not narrated yet */ }
 const { scenes: _, youtube, poster, published, ...h } = l;
 h.music = { ...h.music, file: "/Users/mike/github/softwarewrighter/music-pipe-rs/work/video-beds/kalimba-path.wav" };
-const lesson = { ...h, slug: "sl-06-text", title: "Text and Numbers", summary: "Stack languages: text and numbers in Forth. EMIT, CR, SPACE and SPACES, strings with .\" S\" and TYPE, CHAR and COUNT, BASE, HEX and DECIMAL, pictured numbers and .R defined, and a number table in columns.", order: 205, palette: "green", brand: "Stack Languages: episode 6", scenes };
+const lesson = { ...h, slug: "sl-06-text", title: "Text and Numbers", summary: "Stack languages: text and numbers in Forth. EMIT, CR, SPACE and SPACES, strings with .\" S\" and TYPE, CHAR and COUNT, BASE, HEX and DECIMAL, pictured numbers and .R defined, and a number table in columns.", order: 205, youtube: "XYX9f8wLiaM", published: "2026-12-26", palette: "green", brand: "Stack Languages: episode 6", scenes };
 writeFileSync(`${D}/lesson.json`, JSON.stringify(lesson, null, 2) + "\n");
 console.log(scenes.reduce((a, s) => a + s.seconds, 0) / 60, scenes.reduce((a, s) => a + (s.narration || "").split(/\s+/).length, 0));
